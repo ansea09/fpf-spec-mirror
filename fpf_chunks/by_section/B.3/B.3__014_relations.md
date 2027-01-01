@@ -6,12 +6,12 @@ section_id: "B.3:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__014_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:11 — Relations"
-line_start: 51341
-line_end: 51347
+line_start: 51578
+line_end: 51584
 dependencies:
   - "A.10"
   - "A.15.1"

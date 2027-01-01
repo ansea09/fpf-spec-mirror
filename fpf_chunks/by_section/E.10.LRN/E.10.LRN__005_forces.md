@@ -6,12 +6,12 @@ section_id: "E.10.LRN:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__005_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:3 — Forces"
-line_start: 126136
-line_end: 126146
+line_start: 127018
+line_end: 127028
 dependencies:
   - "A.10"
   - "A.15"

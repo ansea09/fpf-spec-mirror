@@ -6,12 +6,12 @@ section_id: "C.30.ILC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:1 — Problem frame"
-line_start: 85373
-line_end: 85428
+line_start: 85813
+line_end: 85868
 dependencies:
   - "A.10"
   - "A.22"
@@ -71,7 +71,7 @@ A phrase in a description, a diagram label, or a mathematical-lens output may ma
 
 **Composition** tells you which parts constitute a whole and, with the way they interact, what their contributions can achieve together. **Scope** tells you where a claim holds or a condition applies. Determine both wherever the inference needs them. For a contribution to several wholes, find out whether they can use it on the same terms. Even at a single scale, two uses may compete for one resource. Different purposes can also be served together.
 
-For each use find which contribution has to be shared. Could a change to who sees it, or to what each person receives, let both uses continue? [Try this where the same information serves different purposes](https://fpf.tools/C.30.ILC:5.1).
+For each use find which contribution has to be shared. Could a change to who sees it, or to what each recipient receives, let both uses continue? [Try this where the same information serves different purposes](https://fpf.tools/C.30.ILC:5.1).
 
 Keep a conflict confined to one scale and scope with its subject method. Where the connection across scopes is still a conjecture, state what observation or design fact would settle it.
 
@@ -94,7 +94,7 @@ The practitioner can now say what connects the results, which local choices are 
 
 When a source calls the difficulty an *interlevel conflict* or *frustration*, recover the affected outcomes and the structure that couples them. Which change helps one use, what does it cost another, and where does that loss remain?
 
-Locate the loss. Follow a change through the affected parts and wholes, uses, working conditions and limits on evidence. It may change how people can group observations, divide resources, coordinate controls or exchange results. If the loss concerns a publication, find the passage the reader uses and what would require going back to the source. For a composition scale, identify the kind of whole, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
+Locate the loss. Follow a change through the affected parts and wholes, uses, working conditions and limits on evidence. It may change how participants can group observations, divide resources, coordinate controls or exchange results. If the loss concerns a publication, find the passage the reader uses and what would require going back to the source. For a composition scale, identify the kind of whole, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
 
 Use the subject pattern when the issue under repair is only ethical value framing, ethical conflict structure, ethical mediation or decision use, measurement, scale relation, coarse-graining relation, mathematical-lens validation, candidate generation, residual-reducing candidate-set work, final selection, causal outcome, evidence, or assurance. Return to C.30.ILC when a dependence across composition scales or scopes raises a question about the arrangement itself.
 

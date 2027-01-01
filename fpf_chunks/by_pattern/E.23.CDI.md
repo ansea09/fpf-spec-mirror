@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.CDI.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
-line_start: 142943
-line_end: 143252
+line_start: 143878
+line_end: 144187
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -92,7 +92,7 @@ Decide whose capability to develop from the work that will be entrusted. Follow 
 1. Start from an evidence-backed account of the domain Methods needed for the named Work and how their contributions relate.
 2. Name the operating envelope and the qualification window or currentness condition that can change whether the Work succeeds.
 3. Before choosing an intervention, state what the holder can do now and on what evidence. Include the measures that bear on the decision, the values or test of success proposed for the change and the trade-offs still acceptable. Identify who relies on the work during and after the change. Trace what a loss in one aspect of performance would keep them from doing and what the applicable rules and agreements protect. The desired result is a target for later evaluation, not an established current ability or an actual change.
-4. Establish what prevents the required result far enough to choose the next contribution. If several explanations call for the same useful response, explain why it fits them and keep their causes open. If the explanations lead to different choices, obtain the distinction that matters. When the issue is which organization of a particular Method the holder can use, apply A.2.2:2.1 at the grain that exposes the missing relation; use :4.2.1 below to choose how it will become usable.
+4. Establish what prevents the required result far enough to choose the next contribution. If several explanations call for the same useful response, explain why it fits them and keep their causes open. If the choice turns on which explanation holds, work out what each would imply for the target work. Look for evidence that distinguishes them in time (§4.2.1). If uncertainty remains, check whether a common preparation can keep the needed responses open or a first intervention can help resolve it (CC-E23CDI-2). Leave an unsupported choice open. When the issue is which organization of a particular Method the holder can use, apply A.2.2:2.1 at the grain that exposes the missing relation; use :4.2.1 below to choose how it will become usable.
 5. Choose an intervention grounded in that assessment and identify any provider on whom it depends. The intervention may use, for example, practice, coaching, adaptation, tooling, changed support, or a changed Method; the receiving domain supplies the choice.
 6. Check how the chosen intervention will preserve the contributions and respect the limits identified in step 3, including during the changeover. Keep the selected intervention or plan separate from any development Work that is later performed.
 7. Declare a transfer check that tests the stated target in representative Work under the relevant operating conditions. When that check is performed, keep the transfer Work, its evidence and result, and the resulting capability statement or currentness assessment separate. Exercise completion, attendance or provider delivery alone does not establish transfer. Reuse evidence from an exercise or another check when it tests the declared target in representative Work under the receiving conditions and satisfies its evidence requirements. If a fresh performance by the holder is itself commissioned, obtain that performance under the specified support conditions.
@@ -136,7 +136,7 @@ Use feedback to choose the next intervention. Does it reveal the missing relatio
 
 **What must I learn before I can ask?** Take the next choice. Try changing a condition it depends on while keeping my notes true. If the answer, its justification or the action could change, look for a way to check that condition in time, myself or with someone who can tell me (C.39.SMS §4.3.1). A reminder hidden inside a closed source cannot prompt me to open it. Can I spot the need, obtain help and detect an error? A cue can teach retrieval. For independent recognition, use work in which no added cue supplied the choice. Retain signals available in the target work. Use a fresh occasion where needed. Silence alone leaves noticing, recall and ability open (C.44 §4).
 
-**Can practice favour a wrong rule?** What else fits every demonstration? [Find a feasible change on which the rules disagree](https://fpf.tools/C.40:4.6). Work out what each rule predicts and what the learner could observe. To isolate the contribution of one change, ask what else could produce the difference. Hold those other influences fixed or arrange comparisons that distinguish their effects (§5). Teach why. Leave the next choice open (C.39 §4.3.4).
+**Can practice favour a wrong rule?** What else fits every demonstration? [Look for a feasible change on which the rules disagree](https://fpf.tools/C.40:4.6). If they agree on every relevant outcome, check whether the target also requires a particular method or justification. What could distinguish the operations before the answer (§4.2, step 7)? Work out what each rule predicts and what the learner could observe. To isolate the contribution of one change, ask what else could produce the difference. Hold those other influences fixed or arrange comparisons that distinguish their effects (§5). Teach why. Leave the next choice open (C.39 §4.3.4).
 
 **When will examples suffice?** In [preference-based teaching](https://proceedings.mlr.press/v49/gao16.pdf#page=2) a learner prefers some rules to others. Suppose the learner has finitely many rules in a fixed strict partial order. A rule *fits* when it agrees with every demonstration as the learner interprets it. Any fitting rule with no preferred fitting rival can win. A fixed ranking gives the first rule that fits. Prior learning can put a wrong rule first even as both explanations get shorter (C.39.SMS §4.4).
 
@@ -153,13 +153,13 @@ To teach a lower-ranked rule, take a rival that the learner would try first. Cho
 * Does a rule preferred to $h$ fit all of $E_h$ too? It will still beat $h$ on any part of that collection.
 * Otherwise keep in $K$ at least one demonstration outside $E_h$. It defeats $h$ in every lesson. Without one, $E_h$ itself is an allowed lesson in which $h$ can win.
 
-These conditions suffice and each is necessary. For a common lesson collect the exclusions for all intended learners. One demonstration can meet several. Start with the collection and drop each demonstration in turn if all exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check time and means for teaching and use. If this selection costs too much, others may still fit.
+These conditions suffice and each is necessary. For a common lesson first check that each learner has a rule fitting the full collection as they interpret it. Collect the exclusions for all intended learners. If a rule must be excluded and no demonstration rules it out for that learner, the full lesson already lets that unsound rule win. No selection can secure the guarantee. Otherwise start with the whole collection. One demonstration can meet several exclusions. Drop each demonstration in turn if all the exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check time and means for teaching and use. If this selection costs too much, others may still fit.
 
 **What if the lesson must leave the means to teach?** A choice can be sound only with support that passes to the next holder. Suppose a particular need of rule $h$ is met exactly when the selection contains at least one item from a set $G$. An item can include a demonstration, leave a usable record or do both. If only retained for later, it fits every rule now. Let $E_h$ include every item in the collection compatible with $h$. As before, require a rule that fits the full collection. Any selection containing $K$ is possible.
 
 Take the largest selection that fits $h$ **and lacks that support**, $M = E_h \setminus G$. If a preferred rule fits all of $M$, it beats $h$ whenever that need goes unmet. Otherwise $M$ itself permits failure unless $K$ contains an item outside $M$. Thus **either supply the means or prevent the dependent choice**. Do this for each need. An intrinsically unsound rule has an impossible need, $G$ empty. Use this test when these needs together settle suitability and each supply can actually be used alongside the others. For coupled choices or shared resources follow the whole arrangement (C.36.RP §4.6).
 
-**When can more examples only help?** Suppose every possible winner of the first lesson is sound. If further demonstrations fit every sound rule, those winners remain. Each other original survivor still loses to one of them by transitivity and finiteness. So a sound choice stays secure.
+**When can more examples only help?** Suppose the first lesson has at least one possible winner and every possible winner is sound. Keep interpretation and preferences fixed. If further demonstrations fit every sound rule and leave the winners’ support intact, those winners remain sound and can still win. Each other original survivor still loses to one of them by transitivity and finiteness. So a sound choice stays secure.
 
 **What if only certain lessons are possible?** Can the required items occur together in any allowed lesson? The unrestricted guarantee still suffices for these lessons. To show an exclusion necessary we need an allowed lesson exposing the loss. The largest lesson fitting a poor rule may be forbidden.
 
@@ -199,7 +199,7 @@ A causal Transformation claim additionally needs an independently identified `A.
 
 ### E.23.CDI:5 - Archetypal Grounding
 
-**Working rule.** Compare what the holder can do with what the work calls for. Trace the gap to the contributions the work depends on. If the same intervention fits the remaining explanations, show why. Where the choice differs, first distinguish the explanations that matter. Check what the holder can then do in representative work under the intended conditions (§4.2).
+**Working rule.** Compare what the holder can do with what the work calls for. Trace the gap to the contributions the work depends on. If the same intervention fits the remaining explanations, show why. Where the choice differs, look for grounds to distinguish the explanations in time or a justified step while the question remains open (§4.2, step 4). Check what the holder can then do in representative work under the intended conditions (§4.2).
 
 **Coordinating an ensemble.** At a tempo change, a cue may come late or the players may respond on different beats. Where the ensemble controls both, rehearse the transition together. Give a preparatory cue earlier while keeping the agreed beat for the change. Either cause can remain open while the ensemble tries this response. Assess coordination in the target performance with the intended support.
 

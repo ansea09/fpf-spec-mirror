@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 131558
-line_end: 131666
+line_start: 132466
+line_end: 132576
 dependencies:
   - "A.10"
   - "A.21"
@@ -66,7 +66,9 @@ Record only the fields needed for the current conclusion, repair, stop, or later
 
 #### E.13:4.1 - Name the Value Before the Proxy
 
-Name the intended value, objective, or practical payoff in terms of the work it is supposed to improve. If you have only a score, look for a rule or decision that uses it. Trace what would change at another score. Look for the intended gain and who depends on it in the original request, the rule or the work the change would affect. Ask the people involved where possible. Compare any proposed purpose with the available evidence of the original aim and with that work (§4.3). If only the proxy can still be named, report that the project has a measure. Its connection to the intended value has yet to be shown.
+Name the intended value, objective, or practical payoff in terms of the work it is supposed to improve. If you have only a score, look for a rule or decision that uses it. Trace what would change at another score. Look for the intended gain and who depends on it in the original request, the rule or the work the change would affect. Compare any proposed purpose with the available evidence of the original aim and with that work (§4.3). Which obligations and consequences can you already establish? Seek the views of those involved where their aims or judgements matter and respect their right to take part. If only the proxy can still be named, report that the project has a measure. Its connection to the intended value has yet to be shown.
+
+If a project uses a state-of-the-art claim to choose a method, what was compared? A method can lead on a benchmark while requiring help the team cannot obtain. It can also belong on the [current front](https://fpf.tools/E.8:11) with other methods and still make a trade-off the user would decline. Recover what each intended user needs and the means each would have in time. Keep any comparison that still bears on their choice.
 
 #### E.13:4.2 - Type the Proxy Use
 
@@ -127,7 +129,7 @@ After any such repair, resume reliance when the repaired use is justified within
 
 **Build a rule from the approvals owed.** For a guarantee include all ways a proposal can reach its assessors with what they would know by decision time. Trace each proposal through the observations, summaries and handovers that supply the checks. Enter one line per proposal and possible joint report, including errors, delays and missing readings as they can occur together. If an assessor can also see an earlier reading, include it in that assessor’s report. Use the same local report wherever that assessor sees the same information. For this finite calculation hold the reports and the path through the checks fixed. Work stops at the first refusal. Include what later checks would see if reached. Each check can use any rule on its own reports consistent with the promised comparisons. There are no quotas.
 
-Mark the lines that must pass. Follow what those approvals commit the assessors to ([closure under joint implications](https://fpf.tools/C.39.SMS:4.4)). Here a case is one line in the review.
+From the commitments and protected limits, independently of the proposed rule on the readings, derive which lines must pass and which must fail. If the verdict is required for a proposal whatever the report, include every possible line for it. Mark the required passes. Keep the required refusals for the conflict check below. Follow what those approvals commit the assessors to ([closure under joint implications](https://fpf.tools/C.39.SMS:4.4)). Here a case is one line in the review.
 
 * A marked case requires approval of each of its local reports. The same report at the same check always gets the same verdict.
 * Starting from each marked local report, mark every report at that check that the comparison rule treats as at least as good and requires to pass. Where improvement concerns the **work**, mark each required successor of a marked case even if all its readings change.

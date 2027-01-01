@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.MI.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
-line_start: 13186
-line_end: 13456
+line_start: 13288
+line_end: 13558
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"
@@ -250,7 +250,7 @@ For `Reviewer-23`, `CAP-R23-1` already covers the Work, mixed-unit reports, dete
 | “The tool was available, so the Method was used.” | Establish what the performer did, the Method followed and what resulted, including any failed attempt. How did the performer use the tool, its action or its output (A.15 §4)? If only availability is established, leave use open. For a precise connection, recover the operation binding or domain relation under A.6.P.WMR and resolve missing grounds under A.6.RCD. |
 | “Management sponsored it, so the team was authorized.” | Recover assignment, permission or authority, Agent basis, and scope separately. |
 | “Results improved after launch, so the Method caused them.” | Recover which operations took place and when. Ask whether a change in the Method, another change or their joint action could explain the improvement. If the explanation is requested or a revision depends on it, look for what would distinguish the accounts (§4.5). |
-| “Several projects used it, so the culture adopted it.” | Whose practice might have changed? Use C.36.MC §0 to trace how participants came to make a particular choice and whether they retained it. Limit the conclusion to the people, work and period the evidence covers. |
+| “Several projects used it, so the culture adopted it.” | Whose practice might have changed? Use C.36.MC §0 to trace how participants came to make a particular choice and whether they retained it. Limit the conclusion to the participants, work and period the evidence covers. |
 
 ### A.3.1.MI:9 - Consequences
 

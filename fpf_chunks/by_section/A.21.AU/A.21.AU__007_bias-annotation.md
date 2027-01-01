@@ -6,12 +6,12 @@ section_id: "A.21.AU:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:6 — Bias-Annotation"
-line_start: 45935
-line_end: 45938
+line_start: 46157
+line_end: 46160
 dependencies:
   - "A.2.8.RT"
   - "A.21"

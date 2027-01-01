@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.LRN.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
-line_start: 126093
-line_end: 126312
+line_start: 126975
+line_end: 127194
 dependencies:
   - "A.10"
   - "A.15"
@@ -68,9 +68,9 @@ Use this pattern when claim-bearing wording says *learn*, *learning*, *learned*,
 
 The same word family is used for different situations:
 
-- a person inquires, notices, remembers, or reorganizes an episteme;
+- an agent investigates a claim or revises an episteme, or a person notices or remembers something;
 - another System performs teaching, coaching, demonstration, or feedback Work;
-- a person acquires a capability for later Work;
+- a person, team or other System acquires a capability for later Work;
 - a computing System performs parameter-estimation or optimization Work using an algorithm and returns a fitted model;
 - an inference Method returns a posterior or approximate distribution;
 - a query policy acquires data or reduces uncertainty;
@@ -102,7 +102,7 @@ The repair must preserve familiar language while preventing those transfers. The
 
 Recover the current claim from its participants, subject, operation, result, and use rather than from the word *learning*.
 
-1. **Bound the wording use.** Locate the expression and read as far as the question or decision that gives it its meaning. An example of what one person did can supply evidence in a question about the team or its practice. Keep the requested subject and reach in view.
+1. **Bound the wording use.** Locate the expression and read as far as the question or decision that gives it its meaning. What one member did can supply evidence about the team. Which other contributions and arrangements does the claimed result require? Check how the members could supply those contributions together before attributing the capability to the team.
 2. **Recover the grammatical commitment.** Identify who or what is said to have taught, trained, learned, changed, produced, inferred, or acquired something. Grammar foregrounds a claim but does not fill missing causal participants or evidence.
 3. **Name the changed subject.** State whether the current claim concerns a named holder's capability, an episteme, a model and parameters, a probability distribution, a representation relation, an organization or population, a product, a Work occurrence, or another exact subject.
 4. **Separate Work, Method, and result.** Name inquiry, teaching, practice, training, optimization, inference, experiment, data acquisition, assessment, publication, or cultural-continuation Work only when it is current. Keep its performer, Method, inputs, and dated occurrence separate from the result attributed to another subject.
@@ -141,7 +141,7 @@ Passive and active grammar can also shift attention without changing ontology. �
 
 Constructivism and constructionism remain source-local theories and Method families. Constructionism shares the learner-side construction emphasis and adds a design commitment to making something public or shareable. This commitment guides FPF Method and evidence design. A model, program, explanation, dance, diagram, or other external construction can expose distinctions and Methods for inspection.
 
-The construction does not prove capability, authorship, independent use, transfer, or retention. Examine what the participant chose and performed in the construction, with the help then available. It can supply the needed evidence if it already exercises the claimed work under the relevant conditions. Use an adequate earlier performance or a further task for the capability, transfer or retention question still open. Reciting a poem or reproducing a pattern may establish a narrow remembered performance; it is not automatically action-guiding capability in a new situation.
+The construction does not prove capability, authorship, independent use, transfer, or retention. First reconstruct what the task left the participant to discover. Could someone meet the stated criterion by following the supplied material without making that discovery? If so, success alone leaves their part in it open. Examine what the participant chose and performed in the construction, including what they did before the relevant help arrived. It can supply the needed evidence if it already exercises the claimed work under the relevant conditions. Use an adequate earlier performance or a further task for the capability, transfer or retention question still open. Reciting a poem or reproducing a pattern may establish a narrow remembered performance; it is not automatically action-guiding capability in a new situation.
 
 An FPF pattern is an action-guiding episteme. In a named cultural case it can also be a retained, transmitted, selected, or reconstructed cultural variant under `C.36`. It is not the universal atomic unit of knowledge, a “meme” kind, the holder's internal state, or the holder's capability merely because it was copied or published.
 
@@ -192,7 +192,7 @@ Independent diagnosis of a changed pump configuration is a different representat
 
 An organization publishes a “lessons learned” report. This establishes an available episteme. A supported claim that a new variant entered an institutional memory may finish at that narrower result.
 
-To establish that people changed their practice, compare what they actually did under the relevant conditions. For a duty to use the changed Method, identify whom the rule binds and how it took effect. Establish an assignment if the duty depends on it (A.2.8). A team can also change how it works on its own initiative. Recover selection, retention or operating consequences only for the cultural claim that uses them. Publication alone does not establish changed enacted practice.
+To establish that the organization changed its practice, compare how it actually carried out comparable work under the relevant conditions. For a claim about particular members, establish what changed in their own work. For a duty to use the changed Method, identify whom the rule binds and how it took effect. Establish an assignment if the duty depends on it (A.2.8). A team can also change how it works on its own initiative. Recover selection, retention or operating consequences only for the cultural claim that uses them. Publication alone does not establish changed enacted practice.
 
 ### E.10.LRN:6 - Bias Annotation
 

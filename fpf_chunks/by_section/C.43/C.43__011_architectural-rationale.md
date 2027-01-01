@@ -6,12 +6,12 @@ section_id: "C.43:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:10 — Architectural Rationale"
-line_start: 111570
-line_end: 111579
+line_start: 112334
+line_end: 112343
 dependencies:
   - "A.12"
   - "C.11"

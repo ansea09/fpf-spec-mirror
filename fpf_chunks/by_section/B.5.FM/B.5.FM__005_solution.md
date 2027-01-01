@@ -6,12 +6,12 @@ section_id: "B.5.FM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:4 — Solution"
-line_start: 55343
-line_end: 55440
+line_start: 55592
+line_end: 55689
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -70,7 +70,7 @@ When a relation appears absent, distinguish the following outcomes:
 
 An empty position in a diagram establishes none of these outcomes by itself. If adapting a scheme changes a relation's meaning, state that change and reconsider the conclusions that depend on it.
 
-Compare plausible answers when that can reveal what is at stake. A difference that affects later work gives a reason to inquire. For a guarantee, a rule or a bound may show that one action works in every admissible situation. If the recipient can choose as they learn more, group cases by what they can distinguish at each choice. Try one action per group and check that they can still finish in every case. Repeat at the next choice after each possible reply or silence ([C.43 §4.2](https://fpf.tools/C.43:4.2)). For a decision based on risk or expected outcome, apply the agreed measure. State what would help settle an open choice in the participant’s terms. A construction or a bound may help in a later inquiry or suggest a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
+Compare plausible answers when that can reveal what is at stake. A difference that affects later work gives a reason to inquire. For a guarantee, a rule or a bound may show that one action works in every admissible situation. If the recipient can choose as they learn more, group cases by what they can distinguish at each choice. Try one action per group and check that they can still finish in every case. After allowing for every possible reply or silence, regroup all the resulting cases by what the next decision maker can tell in time ([C.43 §4.2](https://fpf.tools/C.43:4.2)). Include paths that could be told apart earlier if the difference will no longer be available. If no common instruction works in a group, reconsider the earlier choices or the information they leave. For a decision based on risk or expected outcome, apply the agreed measure. State what would help settle an open choice in the participant’s terms. A construction or a bound may help in a later inquiry or suggest a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
 
 Use the answer or continue constructing the model it needs. A specialist or AI may supply the relation, the correspondence or just the calculation.
 
@@ -80,7 +80,7 @@ Use the answer or continue constructing the model it needs. A specialist or AI m
 
 Look for something you can work with that lets you investigate that relation. You might prepare a physical analogue, construct a table of possible moves, or use one description to find out what another says.
 
-**Finding a use for something you already have.** From its construction, instructions or a demonstration, find an operation, an input you could supply and a change or distinction you could observe. [Work out what to expect](https://fpf.tools/C.39.INV:4.2) or compare what you observe with and without the operation in a permitted trial. Look in reports of other work for steps where people have to estimate that effect, design for it or do without it ([C.40.NU §4.2](https://fpf.tools/C.40.NU:4.2)). Propose what you could learn about their subject and try the comparison below.
+**Finding a use for something you already have.** From its construction, instructions or a demonstration, find an operation, an input you could supply and a change or distinction you could observe. [Work out what to expect](https://fpf.tools/C.39.INV:4.2) or compare what you observe with and without the operation in a permitted trial. Look in reports of other work for steps that require estimating that effect, designing for it or doing without it ([C.40.NU §4.2](https://fpf.tools/C.40.NU:4.2)). Propose what you could learn about their subject and try the comparison below.
 
 **Make the connection in the direction you need.** Work back from the conclusion about the subject to what you would have to observe, calculate or prove on the model. Work forward from what you can actually prepare and do on it. Explain how to read the result as a claim about the subject. Then establish what would make that claim true, and with what accuracy. Agreeing on the reading lets you state even a prediction that will turn out wrong.
 

@@ -6,12 +6,12 @@ section_id: "A.6.REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:4 — Solution"
-line_start: 19500
-line_end: 19748
+line_start: 19659
+line_end: 19907
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -198,7 +198,7 @@ When the same participants can enter more than one occurrence, the direct patter
 | A transformation occurrence rather than its producing work contributes to identity | participant identities together with that transformation occurrence determine occurrence identity, but only when the direct transformation and relation patterns include it in the relation occurrence-identity rule |
 | The relation kind uses another domain identity rule | the discriminator supplied by its subject pattern |
 
-When a relation occurrence is a constructed result under its direct construction rule, recover each constructing `U.System` through A.13 and let A.15.1 independently admit the performed construction Work.
+For a count alone (§4.2.1), apply the construction rule within each history. Vary who could have performed the construction and with which inputs subject to that rule and the evidence. A construction has to qualify in the history where you count its result. A bound common to all the histories can hold while the constructor’s identity remains open. For an account identifying a particular performed construction, recover each constructing `U.System` through A.13 and let A.15.1 independently admit the performed construction Work.
 
 Add F.6 only when the occurrence-identity explanation or a later receiving claim expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 establishes that Work-assignment link and identifies neither the assignment nor the performer. A short explanation may omit an unused assignment identifier.
 

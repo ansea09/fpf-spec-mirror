@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:7 — Conformance Checklist"
-line_start: 18954
-line_end: 18959
+line_start: 19089
+line_end: 19094
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

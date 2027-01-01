@@ -6,18 +6,23 @@ section_id: "A.6.RSIG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:5 — Archetypal Grounding"
-line_start: 16910
-line_end: 17015
+line_start: 17017
+line_end: 17122
 dependencies:
   - "A.6"
   - "A.6.P"
   - "E.10"
   - "F.18"
 keywords:
+  - "API access"
+  - "carrier"
+  - "description-recognition signature"
+  - "method applicability"
+  - "promise"
 ---
 
 ### A.6.RSIG:5 - Archetypal Grounding
@@ -82,7 +87,7 @@ Recognition repair:
 
 Suppose an automated deployment tool has to check what counts as acceptance of the request. In one API edition the service issues a job identifier only after accepting the request. In another it issues one on receipt, even for a request it later rejects. Both manuals use the same path. On the manual page the edition selector directs the tool's maintainer to the right clause. A search result quotes just the path and the response. Does the tool still have the edition from the request or the service configuration? If so, look up that edition. Otherwise recover how the service selects the edition, including any default. If both editions remain possible, that identifier alone cannot establish acceptance. [Restore the missing cue where it is needed](https://fpf.tools/A.6.RSIG:4.1).
 
-Use the applicable API clause to find what counts as accepting a request. Compare the responses possible after acceptance with those possible without it, including a rejection after receipt. Before inferring acceptance, establish that this response concerns this request and rules out every possible history in which it was not accepted. If the work depends on a running deployment, [include a test of that use](https://fpf.tools/SYSE.2:4.0). For a past request, check what happened on that occasion. For a new trial, use the clause to find when and how to invoke the operation. Check permission, run the authorised test and examine its result.
+Use the applicable API clause to find what counts as accepting a request. Compare the responses possible after acceptance with those possible without it, including a rejection after receipt. Before inferring acceptance, establish that this response concerns this request and rules out every possible history in which it was not accepted. For a claim about a running deployment, check the evidence for that installation. When designing acceptance tests for the installation, [include a test of that use](https://fpf.tools/SYSE.2:4.0). For a past request, check what happened on that occasion. For a new trial, use the clause to find when and how to invoke the operation. Check permission, run the authorised test and examine its result.
 
 #### A.6.RSIG:5.3 - Episteme-side worked recognition repair: method-description applicability
 

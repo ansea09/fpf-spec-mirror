@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SelectorMechanism.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
-line_start: 44937
-line_end: 45317
+line_start: 45145
+line_end: 45525
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -232,7 +232,7 @@ Two selections may use the same comparison return (A.19.CPM §5.1). For each sel
 
    The selection application binds binary CPM applications separately and supplies `ComparisonResultSlot` only as the union of their justified outputs. If two comparisons both report “left wins”, read each result with its own pair. A union containing those words once cannot identify the two winners. The kernel MUST NOT perform normalization (UNM), indicatorization (UINDM), scoring (USCM), folding (ULSAM), comparison (CPM), batch-result fabrication, or missing-pair completion inside `Select`. If a scalar “overall score” is desired, it must be declared upstream as an admissible scoring or comparator choice, not invented inside selection.
 
-   **Are we choosing one member or a combination?** When the result depends on several members, derive eligible combinations before selection. Trace each required use to the contributions it needs. Try a member or group that supplies one and add partners to cover what remains. Check shared resources, compatibility and the means to recognise the occasion and call on the members in time. If you must reserve a resource before you can tell which use will arise, look for one reservation that permits completion in every case still possible. At each later choice check again with what the person or system deciding then can know. Failure of one combination leaves the others open. A better member in isolation can duplicate a contribution already available. To discard a member from every combination on grounds of substitution, show how to replace it in every relevant combination while preserving eligibility and the required comparison. Must we preserve the best value, a way to attain it or [every winning combination by identity](https://fpf.tools/C.18:4.4.3)? [Compare the resulting alternatives](https://fpf.tools/C.18:4.4.1) on that basis.
+   **Are we choosing one member or a combination?** When the result depends on several members, derive eligible combinations before selection. Trace each required use to the contributions it needs. Try a member or group that supplies one and add partners to cover what remains. Check shared resources, compatibility and the means to recognise the occasion and call on the members in time. If you must reserve a resource before you can tell which use will arise, look for one reservation that permits completion in every case still possible. At each later choice, bring together the cases the chooser still cannot distinguish in time. Can the participants follow rules on that evidence that work together in every case? Failure of one combination leaves the others open. A better member in isolation can duplicate a contribution already available. To discard members on grounds of substitution, try to rebuild each relevant combination from the members that will remain. Preserve eligibility, the required comparison and any later choices promised from the same preparation. When removing one member at a time, repeat the argument on the remaining set. Two members can each replace the other and neither may have a replacement if both go. Must we preserve the best value, a way to attain it or [every winning combination by identity](https://fpf.tools/C.18:4.4.3)? [Compare the resulting alternatives](https://fpf.tools/C.18:4.4.1) on that basis.
 
    **Do the results settle the selection?** If any one eligible nondominated candidate will do, look for one whose eligibility and freedom from dominance you can establish in every jointly possible outcome. The set of such outcomes must be nonempty. To return just one through `Select`, the declared criteria must also determine which one (§4.1, Law 1). For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
 

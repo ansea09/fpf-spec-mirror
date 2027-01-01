@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.10.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
-line_start: 150293
-line_end: 150635
+line_start: 151242
+line_end: 151584
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -55,7 +55,7 @@ Evidence can support a selection decision and still leave a question of fulfilme
 
 **Primary EntityOfConcern.** One status-use relation connects an admitted bearer and an admitted target, which may be the same governed object, with one local status value, one ClaimScope/use scope, one validity window and one intended receiving use. F.10 does not define or create the target and does not turn a display, source, list membership, approval act, evaluation rule, result, or evidence item into the status-use relation.
 
-**First useful move.** Ask what decision or report the status must support. Which object and conditions does the governing rule cover? Recover the result needed for that target, then interpret the local status for that use. A request for the meaning of a displayed label can finish with its source-local definition (F.0.1).
+**First useful move.** Ask what decision or report the status must support. Which object has the status (the bearer)? What does it concern (the target), and under which conditions? Recover any result needed for that target, then interpret the local status for that bearer and use. A request for the meaning of a displayed label can finish with its source-local definition (F.0.1).
 
 Recover the rule application and result when they are used. Identify dated evaluation Work separately only when that history is current and independently admitted under A.13/A.15.1.
 
@@ -124,7 +124,7 @@ A local status value is designated through an exact F.17 `SchemeSenseCell`:
 <EffectiveReferenceScheme, LocalExpression, LocalSenseClaim>
 ```
 
-An F.18 NameCard may govern its selected public designation. An F.17 row may collect one or more cells for a named unification use; one-cell rows are valid. Neither the cell, card, row, spelling, nor family membership applies the value to a target.
+An F.18 NameCard may govern its selected public designation. An F.17 row may collect one or more cells for a named unification use; one-cell rows are valid. To assign the value to a bearer with respect to a target, recover the rule and the facts it requires. The designation and its place in a family or row alone cannot settle that judgement.
 
 One `StatusUseRelation` candidate names:
 
@@ -150,7 +150,7 @@ StatusUseRelation:
   NotCarried:
 ```
 
-For an F.10-family status, `StatusUseRelation(B,T,V,G,W,U)` obtains only when: `B` and `T` resolve to admitted governed objects; exact cell `V` has the required F.10 family/local sense under its effective ReferenceScheme; the family-specific source and any direct result/evaluation basis support applying `V` to `T`; `G` and `W` bound that application; and `U` is the named intended use without a stronger inference.
+For an F.10-family status, `StatusUseRelation(B,T,V,G,W,U)` obtains only when: `B` and `T` resolve to admitted governed objects; exact cell `V` has the required F.10 family/local sense under its effective ReferenceScheme; the family-specific source and any direct result/evaluation basis support assigning `B` the status `V` with respect to `T` under the governing rule; `G` and `W` bound that application; and `U` is the named intended use without a stronger inference.
 
 Apply the rule that assigns the value. If it states only prerequisites, find what else settles the assignment. When deciding facts are missing, withhold the verdict that depends on them. Report what is established and what remains to be checked. Use `Pending` or `Inconclusive` only when the rule for that value applies. If the rule makes submission of a record part of the promise, check delivery of that record separately from the event it was meant to document.
 
@@ -165,7 +165,7 @@ A distinct C.2.1 status-assertion episteme states affirmative or negative polari
 Use this order:
 
 1. identify what the recipient must establish or decide and use the governing clause or question to select the target and the scope of the assertion;
-2. recover the target's identity and direct governor;
+2. identify the object whose status is at issue (the bearer) and what the status concerns (the target). When these differ, recover the rule and facts connecting this bearer to this target. Could a different bearer have another status for the same target? Identify the target’s own governing rule.
 3. recover any measurement, formal, causal, conformance, diagnostic, comparison, acceptance, clause evaluation, gate, assurance, permission, or decision result under its own pattern;
 4. identify the C.2.1 episteme that states that result;
 5. resolve the local status expression to its exact F.17 cell and F.10 family;
@@ -309,7 +309,7 @@ F.10 addresses five recurring biases:
 * **family/bridge explanation bias:** a family edge, shared spelling, row, Card, or Bridge replaces the exact interpretation relation and rule; and
 * **system-role drift:** an evidence, status, standard, or clause use is treated as proof that its bearer is a `U.System`, has a local system-role classification, or holds a system-role assignment.
 
-Recover the target and direct result. What rule assigns a status to that target? Apply it before relying on a display or using the status for another purpose.
+Which object has the status and what does it concern? If the bearer and target differ, check what connects them. Apply the rule for assigning that status to this bearer with respect to this target, using any direct result it requires, before relying on the display or considering another use (§§4.2–4.3).
 
 None of those use facts establishes System admission, a local system-role classification, or an assignment. Recover System admission and any local system-role classification separately. If an assignment is claimed, identify its obtaining occurrence and declared species, with the independently admitted System as holder.
 
@@ -339,7 +339,7 @@ None of those use facts establishes System admission, a local system-role classi
 | `Validated -> approved -> compliant` | One label carries evidence, standard, clause, and release status. | Split the target/result/status occurrences; add exact Bridge, interpretation relation, evaluation work, and rule only where current. |
 | Approved method means SLO satisfied | Design approval becomes runtime result. | Keep MethodDescription approval, method enactment, runtime result, and clause evaluation separate. |
 | Evidence status as domain result | `Measured`, `Corroborated`, or `Refuted` replaces measurement, proof, causal, or diagnostic result. | Recover the direct result and result episteme first; evidence status only classifies evidential standing for the named use. |
-| Status defines target | A `Ready` or `Approved` row is treated as constituting a service, method, clause, person/team state, or product. | Recover target identity under its direct governor before status application. |
+| Status defines target | A `Ready` or `Approved` row is treated as constituting a service, method, clause, state of a performer, or product. | Recover target identity under its direct governor before status application. |
 | Status badge or list membership as use | Display, list, or row membership is treated as source, status application, gate passage, or reliance. | Recover assertion/source and the separate actual receiving-use relation. |
 | Clause-less compliance | *Compliant* is asserted without an exact clause, target, rule, scope, conditions, and window. | Recover the clause and direct evaluation result. |
 | Bridge-free roll-up | A dashboard aggregates local labels as global synonyms. | Establish the rule by which the component results support the displayed conclusion and check its conditions. Use F.9 when a separate correspondence between local meanings is needed. |
@@ -350,7 +350,7 @@ None of those use facts establishes System admission, a local system-role classi
 
 ### F.10:9 - Consequences
 
-F.10 requires relation recovery before status can be relied on. The user names exact target/result, local value, scheme, scope, window, source, rule, and use so the status label does not stand in for any of them.
+F.10 requires relation recovery before status can be relied on. The user identifies the bearer, the target and any required direct result, local value, scheme, scope, window, source, rule and use so the status label does not stand in for any of them.
 
 Teams can compare statuses across disciplines, explain why a status was asserted or rejected, locate bridge/interpretation loss, and stop a display from becoming target truth, permission, assurance, gate passage, or work evidence.
 
@@ -358,7 +358,7 @@ The extra work is obtaining each consumed domain result from its subject pattern
 
 ### F.10:10 - Rationale
 
-Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when target, direct result, local sense, scope/window, source, evaluation rule, and intended/actual use stay visible.
+Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when the bearer, target, any required direct result, local sense, scope, window, source, governing rule and intended or actual use stay visible.
 
 The three status families—`EvidenceStatus`, `StandardStatus`, and `ClauseStatus`—support quick recognition without constituting a common result algebra.
 

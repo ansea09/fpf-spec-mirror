@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:5 — Archetypal Grounding"
-line_start: 23361
-line_end: 23566
+line_start: 23522
+line_end: 23727
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -162,11 +162,11 @@ Compare replacing part A alone with replacing part B alone. The count stays at o
 
 Now stay with one part at the same scale and switch from its place in an assembly to its part in supplying power. Which assembly contains it? Which other parts could lose power without it? The starting object stays the same and the relation determines which connections to follow.
 
-**Could I follow the choices and still miss the argument?** A finite decision tree shows which choices can follow which. Each fork belongs to one decision maker who knows the branch reached. There are no chance events. All preferences are known and each person strictly ranks the distinct outcomes.
+**Could I follow the choices and still miss the argument?** A finite decision tree shows which choices can follow which. Each fork belongs to one decision maker who knows the branch reached. There are no chance events. All preferences are known and each decision maker has a strict ranking of the distinct outcomes. If a committee decides, establish what ordering governs its choice. The rankings of the individual members alone need not settle that question.
 
-To trace a recorded performance, follow the choices forward from the root. To recommend the first choice, suppose each person will choose the alternative with the outcome they prefer, taking subsequent choices into account. What outcome could the first decision maker expect on a branch they passed over? The record of the performance can leave that question open even when it shows exactly the choice you would recommend.
+To trace a recorded performance, follow the choices forward from the root. To recommend the first choice, suppose each decision maker will choose an alternative that gives their preferred outcome, taking subsequent choices into account. What outcome could the first decision maker expect on a branch they passed over? The record of the performance can leave that question open even when it shows exactly the choice you would recommend.
 
-Where can you already compare the outcomes? At the last decisions. At each one, carry the outcome preferred by the person choosing there back to the preceding fork. Once you have an outcome for each alternative at that fork, compare them using *that* decision maker’s preferences. Continue to the root. If several choices give the preferred outcome, keep them all when the question calls for all the choices.
+Where can you already compare the outcomes? At the last decisions. At each one, carry the outcome preferred by whoever chooses there back to the preceding fork. Once you have an outcome for each alternative at that fork, compare them using *that* decision maker’s preferences. Continue to the root. If several choices give the preferred outcome, keep them all when the question calls for all the choices.
 
 A serial record can preserve the whole tree of alternatives and outcomes while omitting who chooses at each fork. Try assigning a fork to someone with different preferences. Would the recommendation at the root change? Drawing the same record again cannot settle who chooses. When the tree already identifies each decision maker, “Work back from the last choices. At each fork use the preferences of whoever chooses there” can be enough. Now relax the assumption that each player knows which fork they have reached. For each player, group the forks they cannot tell apart. Which actions, if any, are recommended at every fork in the group? If none is, the player cannot follow the recommendation throughout that group. Find a way to distinguish the forks in time or reconsider what the players can achieve with the information they have.
 

@@ -6,12 +6,12 @@ section_id: "C.41.UA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:5 — Archetypal Grounding"
-line_start: 109849
-line_end: 109876
+line_start: 110569
+line_end: 110596
 dependencies:
   - "A.10"
   - "A.15.1"

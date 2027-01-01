@@ -6,12 +6,12 @@ section_id: "C.44.AR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.AR/C.44.AR__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.AR — Evaluate Attentional Reliability in Work"
   - "C.44.AR:11 — SoTA-Echoing"
-line_start: 113047
-line_end: 113054
+line_start: 113818
+line_end: 113825
 dependencies:
   - "C.25"
   - "C.32.ACE"

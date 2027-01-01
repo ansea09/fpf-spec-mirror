@@ -6,12 +6,12 @@ section_id: "C.40.OCN:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:11 — SoTA-Echoing"
-line_start: 106108
-line_end: 106117
+line_start: 106818
+line_end: 106827
 dependencies:
   - "A.15.9"
   - "C.11"

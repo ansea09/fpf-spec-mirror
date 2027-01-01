@@ -6,12 +6,12 @@ section_id: "F.12:7"
 section_title: "Evaluation shapes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__008_evaluation-shapes.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:7 — Evaluation shapes"
-line_start: 151062
-line_end: 151095
+line_start: 152011
+line_end: 152046
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -60,6 +60,8 @@ For a share of elapsed time, take the positive duration in scope as denominator.
 Include all covered time even when no delivery Work took place. Match any such Work to the period it served. For an account of evaluation Work identify the evaluator and the observations used. For the exact A.6.1 application bind the inputs in scope to the declared result ([§9.1](https://fpf.tools/F.12:9.1)).
 
 If the observation model already concerns the promised characteristic, there is no proxy relation. If synthetic probes measure a different characteristic, identify the rule relating it to the promised characteristic, such as access from a user’s location. State which regions or degradations the probes leave uncovered and how that limits use of their evidence. Without a defining or testing rule return `missing-governor`. If the rule exists, apply it and limit the verdict to what the probe evidence supports.
+
+**What do successful probes tell us about time lost?** Suppose each of finitely many spot checks establishes availability at that instant for the service in question. If changes are unrestricted, the service could be down for nearly the whole period and still pass every check. Look for a constraint on outages. If independent evidence limits unavailability to at most $k$ intervals in one continuous period, mark the confirmed instants of availability. The gaps run from the start to the first check, between checks and from the last check to the end. With no checks the whole period is one gap. A continuous outage cannot straddle a confirmed instant of availability. Even several outages in one gap can use at most its length. Add the lengths of the $k$ longest gaps, or all gaps if there are fewer. If the sum fits an inclusive allowance for total downtime, the time limit is met. A larger sum alone leaves the actual duration open. Could earlier reports, change records or a limit on how long an outage can last settle the decision? Apply a promise about the share of successful **checks** to those checks directly.
 
 #### F.12:7.2 - Latency percentile
 

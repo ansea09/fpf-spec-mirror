@@ -6,12 +6,12 @@ section_id: "C.39.RP:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__012_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:10 — Rationale"
-line_start: 102396
-line_end: 102401
+line_start: 103049
+line_end: 103054
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.14.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
-line_start: 151572
-line_end: 151911
+line_start: 152523
+line_end: 152862
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -197,7 +197,7 @@ Local-sense reuse does not imply sameness with another local sense; row reuse do
 
 #### F.14:7.3 - Use relations among system-role kinds before hybrid kinds
 
-If the use requires assignments to several kinds together, recover the A.2.7 bundle condition and its holder-allocation rule. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
+Start with the contributions the job needs together. Which can one holder supply, how many different holders are needed and when? For assignments to several kinds together, recover the bundle condition and allocation rule in A.2.7 §4.5. If several independent judgements by holders of the same kind are due, retain that number and the independence condition in the receiving rule. Listing the kind once loses that distinction. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
 
 When checking actual assignments against one of these rules, identify their occurrences under A.2.1 and any applicable A.2.5 currentness condition. Use F.6 only when the receiving claim separately says that dated Work was performed under one of those assignments. When an assignment to one system-role kind may satisfy a condition written for another, use A.2.7:4.2 to establish in which direction and for which use that substitution holds. The relation expression assigns no system and does not become a new kind by name.
 
@@ -238,7 +238,7 @@ existingDesignationOrLocalExpression(v, u) is sufficient and no more burdensome 
   -> keep it. Use F.8 for the comparison and resolve exact cells for any separate semantic test.
 ```
 
-An obtaining `systemRoleKindBundleRelation(K1, K2)` does not by itself establish a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
+For a bundle involving `K1` and `K2`, take the set of kinds together with the rule for admitting assignments jointly (A.2.7 §4.5). Requiring one holder for both and requiring different holders give different rules for that same set. Neither arrangement by itself establishes a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
 
 ```text
 statusVariant(S, windowOrValue)
@@ -307,7 +307,7 @@ Result:
 
 A plant team uses `Operator` for one local system-role kind. An access-control team uses `Operator` for one permission grouping. Recover both independently under their direct patterns; neither spelling nor organizational proximity makes them one value.
 
-Where readers encounter both meanings, follow the instructions they will use before deciding to keep both names. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same person qualifies, check that each instruction leads to its own rule. Try changing one assignment if the other rules permit. Keep both names in their local uses if they still make the required distinctions and cost no more over the combined uses, counting shared costs once (§4). Otherwise apply F.8 to the choices still open. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
+Where readers encounter both meanings, follow the instructions they will use before deciding to keep both names. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same agent qualifies for both, check that each instruction leads to its own rule. Try changing one assignment if the other rules permit. Keep both names in their local uses if they still make the required distinctions and cost no more over the combined uses, counting shared costs once (§4). Otherwise apply F.8 to the choices still open. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
 
 A Bridge, NameCard, cell, or row imports no access permission as `U.SystemRoleAssignment`, capability, authority, or performed Work. Publish an F.17 row only when the public or durable reuse threshold independently holds.
 

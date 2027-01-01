@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.IE.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
-line_start: 96172
-line_end: 96342
+line_start: 96741
+line_end: 96919
 dependencies:
   - "B.5.MR"
   - "C.36.RP"
@@ -39,7 +39,7 @@ Two source models can look the same in every editable view. Does it matter which
 
 ### C.37.MM.IE:3 - Forces
 
-People want the freedom to try a setting without committing to it. They may also want an earlier trial to influence the next revision. Keeping every trial costs space and may disclose choices. Discarding a distinction may foreclose work nobody has asked for yet.
+Users want the freedom to try a setting without committing to it. They may also want an earlier trial to influence the next revision. Keeping every trial costs space and may disclose choices. Discarding a distinction may foreclose work nobody has asked for yet.
 
 ### C.37.MM.IE:4 - Solution
 
@@ -70,6 +70,8 @@ Can the settings [combine freely](https://fpf.tools/C.31:4.1.1)? Asking for each
 
 The promise requires these comparisons because the final settings agree. Conversely, exchange adjacent requests on different choices until each choice has its own run. Keep only its last request. Insert selections of the initial values for untouched choices. Every sequence is now equivalent to setting all choices once in a fixed order. Only the start and final settings matter.
 
+**Can the authors supply their commands independently?** Suppose each author supplies the rule for setting one choice. They may install any combination of the offered rules, then keep those rules throughout the edits. The rules use only the current model and the request. Check that every offered rule always makes a permitted edit with the right settings and passes tests 1 and 2. Apply test 3 to each pair of rules for different choices. If every author offers at least one rule, these tests are necessary since each rule and each such pair could be installed. They suffice because every installation now meets all three laws. What if editors can [switch rules between edits](https://fpf.tools/C.37.MM.IE:4.3)?
+
 **To construct an editor**, choose one complete list of settings as a reference. Imagine switching a model to that list. Call the result its partner. Switching back must restore the model, by comparison with doing nothing. Starting at the reference and switching out and back proves the converse. Thus at every list the models must pair one to one with the reference models. Each edit must leave the partner unchanged. Switching to the reference after the edit must give the same source model as switching there directly. This follows by comparing the two paths from the same start.
 
 For finite sets, start a group at each reference model. Give it one member at every other list, using every model exactly once. With unrestricted edits, equal counts at every list suffice: match by position in any fixed ordering at each list. With restrictions, try the following.
@@ -82,11 +84,15 @@ On a request use the member of the same group at the new settings. No trip throu
 
 #### C.37.MM.IE:4.3 - Preserve the work after any further revision
 
-Suppose there are finitely many source models, choices and values. Which opportunities for work does each model give each person? Account for rights, capabilities and deadlines. If several tasks must remain possible together, check them together. The editor may see more than the person who must act. Hold fixed what that person can tell in time. Is there a permitted way to proceed that works across all the models still possible for them? [Check later choices](https://fpf.tools/NOT.5:4.4) with what they can learn by then. The test below assumes we can now specify the opportunities at each model. If they depend on which replies the editor will give, test the editing procedure and the way people do the work together. The record considered below guides the editor alone. If someone uses it to do the work, include its contribution in the model.
+Suppose there are finitely many source models, choices and values. Which opportunities for work does each model give each participant? Account for rights, capabilities and deadlines. If several tasks must remain possible together, check them together. The editor may see more than the participant who must act. Hold fixed what that participant can tell in time. Is there a permitted way to proceed that works across all the models still possible for them? [Check later choices](https://fpf.tools/NOT.5:4.4) with what they can learn by then. The test below assumes we can now specify the opportunities at each model. If they depend on which replies the editor will give, test the editing procedure and the way the participants do the work together. The record considered below guides the editor alone. If someone uses it to do the work, include its contribution in the model.
 
 **What would you have to promise at the start?** Draw up a table with one row for each complete list of settings. At the initial settings enter the starting model’s full set of opportunities within the agreed scope. For each other row try each distinct set offered by a model at those settings. Check that the required work is possible in every row where it is due. If a start comes with further restrictions on its table, count it as covered only by a table meeting those restrictions. Different starts can require different tables.
 
 A successful editor determines such a table at the start. Request all the settings in a row to find its entry. Every other route there must give the same opportunities. After any first edit, all rows are still within reach. Prepending that edit to the requests for a row makes no difference to the promised entry. Thus **a change can alter the work available now but must preserve the entire table for later**.
+
+**Can the next editor choose afresh?** Suppose every model can be a start. For each model and request, anyone taking over can use any reply on offer there, however we reached that model. No separate record guides the edits. Check first that every request has a reply and every reply meets the terms of the edit. Join each model to every model any offered reply can produce, including replies that change the settings. Follow links in either direction to form groups. Within each group, compare the opportunities at each list of settings. They must agree wherever the settings agree. For exact restoration require just one source model there.
+
+Why check even a link that works only one way? From either end we can ask for any list of settings. Every continuation from the destination is also possible after taking that step from the origin. So if the promise holds, the tables at both ends must be identical. This equality carries along the links in either direction. Conversely, edits never leave their group. Agreement there gives the promised return for every sequence. Check any further restrictions on each start’s table as well. To design **one** editor that can choose its replies, use the following less restrictive tests.
 
 **Can the model itself tell the editor enough?** For each model choose a table that covers it as a start and matches the opportunities at its own settings. For every request from every model, find a permitted result with the requested settings and the same table. Try other assignments if a request fails. If successful, fix one such reply for each model and request. Each reply preserves the table, which proves sufficiency through any number of edits. Conversely, an editor using just the current model and request must make the same future choices there however it got there. Its tables give just such an assignment.
 
@@ -133,6 +139,8 @@ The only installed commands work as follows. Changing the border preserves the t
 
 Start in portrait without a border. Add a border and then switch to landscape: the block changes. Switch first and add the border afterwards: the original block remains. The print settings agree. The office cannot promise the same source. By [§4.2](https://fpf.tools/C.37.MM.IE:4.2) the commands force two members at the same settings into one group. If the office installs a command that also preserves the block on bordered pages and can choose it instead, it can form one group per block. All eight sources now have a place.
 
+What if each drafter may use either of two orientation commands on every change? One always preserves the block. The other always exchanges the blocks when the orientation changes. Both leave the source alone on reselection. With the border command unchanged, either installation on its own restores the source. But switch to landscape with one command and back with the other. The portrait now has the other title block. To let drafters change tools freely, [check the replies together](https://fpf.tools/C.37.MM.IE:4.3).
+
 #### C.37.MM.IE:5.2 - What must survive a switch to a summary?
 
 A maintenance planner can set a job sheet to detailed or summary form. There are two detailed layouts and just one summary. The summary generator discards the layout. From the summary the planner can restore either detailed layout. The editor can always leave the current sheet unchanged.
@@ -178,7 +186,7 @@ A view specifies what someone can read or change. The source can carry distincti
 
 ### C.37.MM.IE:11 - SoTA-Echoing
 
-Here a *lens* in bidirectional programming pairs an operation for reading a view from a source with an operation for updating the source given a requested view. C.29 uses *mathematical lens* more broadly. A calculation on a representation can answer a question without giving anyone a way to edit the source through it. The [constant complement account of lenses](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8) explains why an editor that forgets overwritten settings can retain a stable partner. [Foster, Pardillo-Laursen and Zeyda, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) give the independence laws for separate views. For exact restoration by an editor using just the current source and request, check them together with readback, reselection and overwriting for each choice (§4.2). When the permitted changes are given instead, §4.2 works back to compatible groups. Checking each view alone costs less but misses a conflict forced by the other edits.
+Here a *lens* in bidirectional programming pairs an operation for reading a view from a source with an operation for updating the source given a requested view. C.29 uses *mathematical lens* more broadly. A calculation on a representation can answer a question without giving anyone a way to edit the source through it. The [constant complement account of lenses](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8) explains why an editor that forgets overwritten settings can retain a stable partner. [Foster, Pardillo-Laursen and Zeyda, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) give the independence laws for separate views. For exact restoration by an editor using just the current source and request, check them together with readback, reselection and overwriting for each choice (§4.2). When the permitted changes are given instead, §4.2 works back to compatible groups. Checking each view alone costs less but misses a conflict forced by the other edits. With separate authors we apply the same laws to the commands they can install together. If each editor may choose a command afresh, §4.3 derives a test for all the offered replies from the right to continue any edit. It can reject an offer even when every fixed installation works (§5.1). Reconsider that test if the available commands depend on earlier choices.
 
 [Matsuda, Nguyen and Wang](https://mengwangoxf.github.io/Papers/ESOP26.pdf#page=2) allow partly specified updates to express what the user cares to change. Establish what is left open before requiring any value to stay fixed. Even a fully specified choice can leave several sources. When exact restoration would impose unnecessary restrictions, §§4.3–4.4 derive what to retain from the promised work. They require an account of opportunities and legal replies that a comparison of displayed values alone cannot supply.
 

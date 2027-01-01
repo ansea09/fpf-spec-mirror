@@ -6,12 +6,12 @@ section_id: "C.46:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:10 — Architectural Rationale"
-line_start: 113575
-line_end: 113578
+line_start: 114388
+line_end: 114391
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"
@@ -22,5 +22,5 @@ keywords:
 
 ### C.46:10 - Architectural Rationale
 
-Place the comparison at the decision it is to inform. Looking forward from the recipient’s present situation preserves what was learnt. Looking forward from before the first difference includes the work that produced that situation and the people who might never reach it. The two answers meet when you decide where to put the next contribution: before someone must choose, at their request, or in the work that follows. Moving it can change both what people can do and who will figure in the next comparison.
+Place the comparison at the decision it is to inform. Looking forward from the recipient’s present situation preserves what was learnt. Looking forward from before the first difference includes the work that produced that situation and those who might never reach it. The two answers meet when you decide where to put the next contribution: before someone must choose, at their request, or in the work that follows. Moving it can change both what each participant can do and who will figure in the next comparison.
 

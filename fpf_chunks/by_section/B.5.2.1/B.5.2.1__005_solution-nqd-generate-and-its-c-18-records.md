@@ -6,12 +6,12 @@ section_id: "B.5.2.1:4"
 section_title: "Solution — NQD-Generate and its C.18 records"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__005_solution-nqd-generate-and-its-c-18-records.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:4 — Solution — NQD-Generate and its C.18 records"
-line_start: 57414
-line_end: 57461
+line_start: 57667
+line_end: 57714
 dependencies:
   - "A.17"
   - "A.18"
@@ -55,7 +55,7 @@ The coordinate entries cite the constituted results used. For an addition score,
 **What must the grid preserve?** An archive can retain a disagreement about a trial even after it loses a particular explanation. Decide which of the following the next investigator needs. Use the predictions for the *same* trial under the *same* conditions. For the calculation, take a finite nonempty set of rivals with one definite prediction each for every trial in view.
 
 * **Substitute any member of a cell for another.** Group rivals by their complete lists of predictions. Two rivals in one cell must agree on every trial if the cell alone must supply the prediction for either. A disagreement identifies the trial that defeats the grouping. Agreement throughout suffices for this use.
-* **Keep each prediction available on each trial.** Suppose a positive number of distinct rivals will be kept from each occupied cell. The numbers are fixed, with free choice within and across cells. For a given trial and prediction, try filling each cell entirely with rivals that predict something else. If every cell can be filled, that prediction can vanish. If even one cell has too few alternatives, the prediction must survive. Repeat for every prediction required on each trial.
+* **Keep each prediction available on each trial.** Suppose a positive number of distinct rivals will be kept from each occupied cell. The numbers are fixed, with free choice within and across cells. For a given trial and prediction, try filling each cell entirely with rivals that predict something else. If every cell can be filled, that prediction can vanish. If even one cell has too few alternatives, the prediction must survive. Repeat for every prediction required on each trial. If one account must fit a whole series, use each rival’s list of predictions for that series as one outcome and repeat the filling test with those outcomes. Where some combinations of trials cannot be run together, use the series that can occur. A different survivor for each reading may leave no survivor for the series.
 * **Keep the possibility of finding a disagreement.** For a trial on which the rivals differ, list for each cell the predictions that **alone** could fill its places. If a prediction appears on every list, the archive could look unanimous. Otherwise unanimity is impossible. A common prediction would have to fill every cell. This determines whether every permitted selection still leaves a disagreement on that trial ([§10.1](https://fpf.tools/B.5.2.1:10.1)).
 
 These tests concern predictions the retained candidates can still supply. To set the quotas, [work back from each loss to the groups that could prevent it](https://fpf.tools/C.19:4.0). If the policy restricts combinations, ask whether a permitted choice can actually realize the loss. If a rival allows several outcomes, establish what would distinguish the accounts before treating a shared observation as agreement. A question about *which rival* made a prediction, why it did so or how to vary its mechanism can require more than the predictions.

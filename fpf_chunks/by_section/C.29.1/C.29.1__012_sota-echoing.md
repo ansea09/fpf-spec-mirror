@@ -6,12 +6,12 @@ section_id: "C.29.1:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:11 — SoTA-Echoing"
-line_start: 80760
-line_end: 80787
+line_start: 81197
+line_end: 81225
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -44,6 +44,7 @@ The working problem is reuse of mathematical consequences across accounts at a c
 | [Blais, p. 3](https://www.cs.cmu.edu/~eblais/papers/TestingJuntas.pdf#page=3) on finding a relevant coordinate. [Haghtalab et al., §§II–III](https://arxiv.org/pdf/1710.04101#page=2) on verifying paths. [Dürr et al.](https://arxiv.org/abs/2404.17214) on queries under weight uncertainty. | Finding a condition that matters in one comparison leaves open whether observing it suffices whatever the answer. | §4.4 combines halving with bounds for fixed costs and uncertain availability. Uncertain costs require a separate argument. |
 | A. Constantinescu, D. Ghinea, R. Wattenhofer and F. Westermann, [*Convex Consensus with Asynchronous Fallback*](https://drops.dagstuhl.de/storage/00lipics/lipics-vol319-disc2024/LIPIcs.DISC.2024.15/LIPIcs.DISC.2024.15.pdf#page=6), §§2–3. S. Javdani et al., [*Near Optimal Bayesian Active Learning for Decision Making*](https://proceedings.mlr.press/v33/javdani14.html), pp. 431–434. | A minimal family with empty intersection gives a witness against one common choice. Overlapping decision regions explain why identifying the case can require more tests than deciding how to act. | **Adapt** these arguments in §4.4.3. One recipient acts on one batch. The counts for permitted recommendations and the effect of advance notice follow from the assumptions there. The distributed agreement protocol and the Bayesian cost comparison have different objectives. |
 | X. Rival and L. Mauborgne, [*The Trace Partitioning Abstract Domain*](https://www.di.ens.fr/~rival/papers/toplas07.pdf#page=16), §4. A. Gyárfás, [*Combinatorics of Intervals*](https://citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf#page=6), Theorem 2.1 (Gallai). | Keeping cases separate before computing bounds can preserve a conclusion lost by merging. A full account for every case may cost more than the decision needs. | **Adapt** the separation of traces to reports about the same cases. **Use** the interval transversal theorem for the minimum in §4.5.1. The derivation of the intervals relies on the additive limit and the specified report form. |
+| M. Nilsson Jacobi and O. Görnerup, [*A Dual Eigenvector Condition for Strong Lumpability of Markov Chains*](https://arxiv.org/pdf/0710.1986#page=1), Theorem 1. B. C. Geiger and C. Temmel, [*Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability*](https://doi.org/10.1239/jap/1421763331), Definition 2, p. 1118. | One transition law for groups may have to work for every starting distribution. For a particular starting distribution the observed groups can follow a Markov law even when this fails for arbitrary starts. | **Use** the transition sums in §4.4. **Adapt** the preceding split procedure to those sums when the original groups must remain distinguishable. Check separately what can be observed. The exact prediction here is a probability distribution over groups under one fixed law. |
 
 Connect these obligations to the intended answer. Construct the map, compare operations and availability, establish independence or coverage, and return the consequence. The reservation, route, thermal and rational-setting constructions derive their claims from their stated premises. The cited sources supply reusable mathematical lines, not evidence that a physical or organizational application satisfies those premises.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.2.DA.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
-line_start: 116632
-line_end: 116910
+line_start: 117455
+line_end: 117733
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -141,7 +141,7 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 
 #### E.2.DA:4.5 - Evidence and coordinate separation
 
-Follow the practitioner’s work from its ordinary entry to the result requested. Using the stated preparation, trace each needed inference to the wording, a source available then or an operation the practitioner already knows. Exclude the very move the passage undertakes to teach from that preparation. Where did you have to supply it from experience? If another reading fits, try it and check the grounds for choosing between them. Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
+Follow the practitioner’s work from its ordinary entry to the result requested. Using the stated preparation, trace each needed inference to the wording, a source available then or an operation the practitioner already knows. Exclude the very move the passage undertakes to teach from that preparation. Where did you have to supply it from experience? If another reading fits, try it and check the grounds for choosing between them. When the use involves developing or adapting a method, start before the writer chose the model or the procedure. Can the practitioner find the relations to model and devise a way of getting the promised result? Try changing one of the grounds for that choice. Where a formula still checks a proposal, could the practitioner also work out how to make one (§4.4, P2, P3 and P7, C.47 §4.3)? Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
 
 | Distinction | Use |
 |---|---|
@@ -271,7 +271,7 @@ The bias is bounded by the object-under-improvement declaration. `E.2.DA` does n
 | `E.23` | Describes repeated improvement after values or proposal rows exist. |
 | `E.13` | Governs pragmatic utility and proxy-to-value alignment when Pillar values, corpus indicators, review result, or projection evidence become substitutes for realized FPF value. |
 | `E.10`, `A.6.P`, `C.2.P`, `C.16.Q`, `F.18` | Govern local precision and naming repair. |
-| `F.19` | Supplies the connected precise-language reading, repair, and local revalidation; E.2.DA evaluates its FPF-level Pillar effect. |
+| `F.19` | Supplies the connected reading, repair and verification of the meaning and uses affected by the change; E.2.DA evaluates its FPF-level Pillar effect. |
 | `E.11`, `E.17` | Govern entry, projection, publication, description, and expanded entry-disambiguation uses that may affect Pillar adequacy. |
 | `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | Govern OEE, NQD, pool, selected-set, parity, and refresh semantics when those semantics are claimed. |
 | `C.29`, `C.16`, `A.17`, `A.18`, `A.19` | Govern mathematical-lens, characteristic, scale, measurement, and characteristic-space admissibility when those claims are being made. |

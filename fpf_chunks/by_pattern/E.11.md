@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 128390
-line_end: 129217
+line_start: 129282
+line_end: 130117
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -28,8 +28,8 @@ dependencies:
   - "F.18"
   - "G.11"
 keywords:
+  - "can they reach it in time for that decision?"
   - "query cues"
-  - "status and relevant dependencies support the choice"
 ---
 
 ## E.11 - First-Practical Entry and Pattern-Use Discoverability Discipline
@@ -89,7 +89,7 @@ Use this distribution:
 | Pattern title | Compact recognition of the working question, discriminating result or familiar method, authored under E.8 §4.1.5. | A complete applicability decision, pattern definition or substitute for the Solution. |
 | Framework Readme | Public first-entry situations and practical first results; the FPF Readme renders the entries declared in `E.4.FPF`, while a DPF or LPF Readme renders its product's own declared entries. | Pattern authority, the key-and-form declaration, full methods, conformance doctrine, or project-instance fields. |
 | `<name of the explained whole> Architectural Reference` | Full public account of the language's purpose, constituents and connections, shared conditions, architectural reasons, sources, alternatives and limits, with worked explanation under E.11.DSG. | A second scenario catalogue, replacement pattern body, or compulsory reading stage before a known direct pattern. |
-| Table of Contents | Search-oriented overview. Every pattern row exposes its PatternID and title plus at least one working-question locator: a `Use when` cue, query phrase, or discriminating keyword. State any domain or local PatternID prefix discipline that affects lookup. Add admission state or dependencies when either can change the reader's choice. | Public first-entry explanation, a prescribed use sequence, or durable pattern semantics. |
+| Table of Contents | Search-oriented overview. Every pattern row exposes its PatternID and title plus at least one working-question locator: a `Use when` cue, query phrase, or discriminating keyword. State any domain or local PatternID prefix discipline that affects lookup. Use `Status` as defined for this edition (E.11.PFP §4.2). Point to any limits on reliance or dependencies that could change which pattern to open or what to check first. | Public first-entry explanation, a prescribed use sequence, or durable pattern semantics. |
 | Pattern `Problem frame` | High-precision local recognition for that pattern's own `EntityOfConcern`, first action, result, and non-use boundary. | A related-pattern fanout list or package-placement rationale. |
 | Worked entry comparison in E.11 or another expanded case | Longer entry disambiguation only when README, ToC, and local recognition are insufficient. | A tutorial obligation for every pattern or a replacement pattern body. |
 | Retrieval cues and projections | Compact finding aids that point to the direct pattern and state what they cannot decide. | Evidence, gate, authorization, final interpretation, or shadow authority. |
@@ -387,7 +387,7 @@ For a selected card, also compare the same truthful entry without its mantra. Th
 
 First trace the dependency from the wording through `Start with` to the direct pattern and first result or blocker. Use the published key to locate any needed expansion. If that route breaks, identify what else the entry makes available before concluding that the result is out of reach. For the separate comparison of actual use (§4.1), look for evidence of the first choice and what readers recovered and could explain. Assess unprompted return after the intended delay or interruption **before** a request for a paraphrase or rehearsal of navigation. Otherwise match rehearsal in both conditions and qualify the result. Check the recovered reasoning against the direct pattern.
 
-A short slogan that loses a choice-changing distinction fails, and a form-valid card that provides no mnemonic gain returns to ordinary-entry or locator form.
+A short slogan that loses a choice-changing distinction fails. If the ordinary entry or locator serves just as well, use it. Keep the connected explanation available in either form (E.11.PFP §4.7.2). If the benefit to recall is still in doubt, show which parts of the reasoning the reminder brings together and where readers can recover them without it. You can publish that explanation and its long mantra while the case for choosing a Practical-Use Card remains open (§4.1).
 
 
 When an entry needs the optional exact expansion because a promise, ambiguity, or named reliance cannot otherwise remain truthful, use this conceptual view over the already published values:
@@ -451,7 +451,7 @@ If direct reading suffices, [start again from the work](https://fpf.tools/E.11:4
 
 **How will a local question lead to a synthesis?** Use the words and objects of the practice. Give practitioners two ways in, through a difficulty they can describe before choosing a method and through a method they already use. Put the connection in the passage the practitioner or agent actually retrieves.
 
-* What can the local method settle? Compare the local result with what the next person still needs to know or do. If something is missing, trace that step to a condition the local method leaves open. Try changing the condition while keeping the local answer fixed. Would the practitioner have to act or justify the result differently? Name the sign of that difficulty while a choice is still possible.
+* What can the local method settle? Compare the local result with what the next participant still needs to know or do and by when. If something is missing, trace that step to a condition the local method leaves open. Try changing the condition while keeping the local answer fixed. Would the practitioner have to act or justify the result differently? Name the sign of that difficulty while a choice is still possible. When the task is to explain a mathematical method in ordinary language, try giving its conditions in the reader’s words. Can the reader now devise a proposal, or only check one? For the change in reasoning this can call for, see C.47 §4.3.
 * Link that question directly to the shared reasoning in the pattern or the connected account. Identify which local objects, relations and operations play which roles there. Show how to obtain the inputs locally. A familiar word can refer to a different thing.
 * Bring the result back. What choice does it change here? What evidence or capability must this practice still supply? If the local result suffices, let the inquiry end there.
 
@@ -474,7 +474,7 @@ ToC and lexical-query phrases remain finding aids, not alternate names, semantic
 
 
 
-When more than one selectable entry remains plausible, compare four things: recognizable-situation fit, difference among first results or exact public blockers, direct pattern, and stop or return condition. Keep the comparison in conversation for ordinary bounded use. Open the most promising direct pattern before constructing a project candidate.
+When several entries look promising, compare what each assumes about your situation, the first result it could give you or what would block it, where to find the reasoning and when to stop or reconsider. Ordinary discussion can settle that choice. If the question concerns how the contributions work together, the Architectural Reference may already give you the answer (§4.5.1). Before using a pattern to develop a proposal for a project, open that pattern and check what it requires and supplies.
 
 In the optional forms below, `claimGraph` carries the episteme's complete asserted content, including the reasons and qualifications that change what it says. The scheme designation resolves under C.2.1:4.2.6 to the rules actually governing that account. It can select another episteme's effective scheme or exact content defining those rules; a reference to a document alone does not choose between them.
 
@@ -535,6 +535,10 @@ Several plausible entries alone do not make this record current. The named relia
 
 ##### E.11:4.6.1 - Compare the information the reader actually receives
 
+**What becomes easier to find, for whom?** Take a reader’s question and identify the result they need. Which description, method or connection would help them? Where could they encounter it with the access, language and time they have? What would let them recognise it there? Keep what they are looking for distinct from the title, index, link or other aid you propose to change.
+
+To judge discoverability, trace what a particular aid makes available at that choice. What could the reader reasonably miss or mistake for the answer? Could that change if you kept the method and changed only the aid? A heading that helps a newcomer can make a familiar method harder to find again. Give the grounds for each claim about the readers and conditions it covers (§4.6.3). If you need a quality assessment, decide which property to assess and whether several have to be judged together (C.25).
+
 Compare the material each reading operation exposes. Discovery, browsing, distinguishing neighbours, re-finding a known method and using it with others can depend on different information.
 
 Keep these comparisons distinct:
@@ -542,7 +546,7 @@ Keep these comparisons distinct:
 | Visible material | What the comparison can establish |
 | --- | --- |
 | Titles alone | Whether the headings expose a plausible working question and distinguish candidates at this first encounter. |
-| Complete ToC rows | Whether titles together with keywords, query cues, status and relevant dependencies support the choice. |
+| Complete ToC rows | Whether titles, keywords, query cues, status and relevant dependencies help readers choose what to open. Can they recognise any restriction that changes that first choice? If a condition matters only when relying on the method, can they reach it in time for that decision? |
 | Full bodies or search windows | What the available passages let this reader recover; the result includes any body explanation actually supplied. |
 | Indexed or retrieved fragments | What the consuming system can find and show from the fields and context it actually receives. |
 
@@ -552,9 +556,9 @@ For titles alone, withhold fuller cues and the intended answer. For AI retrieval
 
 **What survives retrieval?** If the passage promises a method, start there with only the preparation and access the reader has. Follow its connections. Can the reader still establish and use the [distinction that changes the work](https://fpf.tools/E.8:4.2.1.1)? A search can return the right equation without the means to obtain its inputs. A pointer suffices for discovery if the reader can recognise where to go.
 
-For a synthesis (§4.5.1), withhold its name. Can a local difficulty or familiar method lead to the shared argument and back to a warranted choice? Try a second practice. Compare what each can now find with what was available before.
+For a synthesis (§4.5.1), withhold its name. Which entries do readers need? Start from a difficulty practitioners can describe before choosing a method. Also start from a method they already use, in this field or another. From what each practitioner could recognise then, trace a route to the shared argument and back to a warranted choice. Compare with the earlier routes. Try another practice where a change in vocabulary, access or local grounds could break the connection. For a claim covering several practices, show why the routes work with the cues and means available in each.
 
-For each reading the words and practice allow, work out which passage the task warrants opening and why. If different choices are needed, show where the entry supplies the deciding fact or a way to find it in time (§4.6.2). If it supplies neither and no common start suffices, repair the entry. Use evidence of actual reading to establish which interpretation someone adopted or what they discovered. One agent’s response establishes that result under the observed conditions. Could readers find and use the search advice? Could they find the needed contribution by that method? Judge these separately (§4.6.3).
+For each reading the words and practice allow, work out which passage the task warrants opening and why. If different choices are needed, show how readers can use what they already know or find the deciding fact in time (§4.6.2). If no such route or common start suffices, repair the entry or state what else the reader needs. Use evidence of actual reading to establish which interpretation someone adopted or what they discovered. One agent’s response shows what that agent returned. What in the work distinguishes a discovery from an answer already known or supplied? Could readers find and use the search advice? Could they find the needed contribution by that method? Judge these separately (§4.6.3).
 
 
 
@@ -582,7 +586,7 @@ First decide from the work what a useful passage must let the reader distinguish
 
 **1. Can the reader get and use the recommended search method?** From the ordinary starting place, how would someone meet the advice before needing the words it helps them find (A.15.11:4.3)? In this Library the README question “What if I don’t know what to search for?” leads to *Choose what to read* in *Using FPF Library* and to E.11.FIND, *Find a Pattern for Your Work*. F.1:4.4 helps locate the sources. Look separately for the encounter and the work the advice enables. Can readers turn the difficulty into a first move, tell when a hit answers a neighbouring question, change course for a reason or justify stopping? Match the choices to what the advice supplies.
 
-**Was the search itself part of the handover?** Keep the immediate job, access and help the same. Change only what the recipient must be able to do afterwards. Compare solving this case, repeating the work under the same conditions, handling a changed case and finding a method on unfamiliar ground. Asking explicitly for search guidance can reveal whether readers can locate it. It also tells them to look. Keep such requests separate from occasions when they had to recognise the need. Look for the first use that mattered, even after the first subject answer. Readers may get all they need from a short entry. To claim a successful transfer, follow the next person’s work with the help they actually retained.
+**Was the search itself part of the handover?** Keep the immediate job, access and help the same. Change only what the recipient must be able to do afterwards. Compare solving this case, repeating the work under the same conditions, handling a changed case and finding a method on unfamiliar ground. Asking explicitly for search guidance can reveal whether readers can locate it. It also tells them to look. Keep such requests separate from occasions when they had to recognise the need. Look for the first use that mattered, even after the first subject answer. Readers may get all they need from a short entry. To claim a successful transfer, follow the recipient’s work with the help and access they actually retained.
 
 To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Try one move for all the jobs that still look alike, including the pair. Can the reader still finish after each possible response, delay or silence, choosing at each step with what they will know then (E.11.FIND §4.5)? If a distinction is needed, show how to get it in time. If every affordable way to proceed leaves some group without a common move in time, there is no guarantee for the whole task. This can happen even when each pair has a move in common. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
 
@@ -600,9 +604,13 @@ Count work after a first plausible answer too. What could the reader decide then
 
 Set the finish by the claim. For **finding**, the reader can point to a place and say what it offers for this job. Check that against the source. If the job needs several contributions, count a complete find only when the reader can locate and recognise every part of at least one sufficient combination and how they fit. Keep partial finds visible. One sufficient alternative will do unless the job calls for more. Finding it doesn’t establish discovery of another particular pattern. For **access to an argument**, recover the decisive step with its conditions. For **use**, follow the result into the work (E.11.PUA). A justified stop when the source is unavailable can show good search judgement without a find.
 
+**What work has become possible?** Start with work worth doing, even if no one considered it before. Is the claim that it can now be done in a particular case or that the team can now promise it across a range of cases? Compare that same task with and without the change, from the same starting resources, deadline and other commitments. Include the effort of searching, learning, coordinating and changing over. Show how the team could now meet those terms in time. If an earlier search failed, what could the team still have done then, even without searching? To establish a new possibility, rule out every earlier way of meeting the same terms. A limit common to all the old ways may suffice (C.11.CRC §4).
+
+Check which jobs the team can undertake **together**. When someone else is free to choose later, what can the team promise before learning that choice? Look for one preparation from which the team can meet each permitted request with the information it will have in time (E.11.PUR §4.3). A team can gain the ability to accept both jobs or to offer a later choice even if it could already do each job separately. To claim growth without loss, show why every offer the team could make before is still possible, including offers it never made. Can it still offer the same combinations and leave the same choices open on the same terms?
+
 **How often, and at what cost?** Define the eligible first occasions from the work, including those on which nobody searched. Set aside jobs where a known answer suffices unless you are studying unnecessary search. Decide beforehand what counts as enough and what costly error must be avoided (E.22:4.0).
 
-* **Method.** Of all first occasions needing search at the ordinary entry, on how many did readers encounter the advice in time? On how many did they also make the warranted moves within the allowance? Distinguish the two counts. When given the method, how often could readers carry it out? To decide whether to recommend it, compare what people can find, costly mistakes and effort with their best practical alternative on comparable work. Opening the instructions or copying every step is no measure of that gain.
+* **Method.** Of all first occasions needing search at the ordinary entry, on how many did readers encounter the advice in time? On how many did they also make the warranted moves within the allowance? Distinguish the two counts. When given the method, how often could readers carry it out? To decide whether to recommend it, compare what the intended users can find, costly mistakes and effort with their best practical alternative on comparable work. Opening the instructions or copying every step is no measure of that gain.
 * **Findability.** Of all comparable first occasions assigned with the method supplied, on how many did readers make the required find by that method within the allowance? If the method accounts for only part of a combination, distinguish that part from a complete find by mixed means. Give the confirmed uses and the finds among them. Show uncertain uses separately. When even membership is uncertain, the rate among confirmed uses need not be the rate among all actual uses. Those who discovered the guidance unaided are a selected group too. Count finds by other means separately and report adequate answers by any means, counting each occasion once.
 
 Give counts with their denominators, including misses and known refusals. For a fixed group with some outcomes unknown, give the range from counting none to counting all of those as successes. With no eligible occasion there is no rate. A published link establishes a route, not an encounter. Keep prompts after a miss, prior knowledge and re-finding separate from first discovery. Include the cost of learning the method in deciding whether to offer it, even if the search allowance starts afterwards. Judge the whole journey from the same readers’ actual paths. Multiplying rates from different groups can hide the very readers who never started.
@@ -613,7 +621,7 @@ Give counts with their denominators, including misses and known refusals. For a 
 
 Replay one public entry first from its recognizable situation, practical question, first useful result or blocker, direct pattern or plausible set, boundary and any walkthrough it uses. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
 
-Recheck the smallest affected entry slice when its recognizable situation, question, first result or blocker, direct `Solution`, selection condition, stop, return, or true consumer changes, or when use evidence shows a recurrent wrong turn. When a note about a new edition serves as an entry, compare the earlier and current explanations of the same work. Tell readers which inference, choice or operation changed and where they can recover its grounds. If only the way of explaining it changed, identify the step the revised account helps them follow. Recheck exact result and basis fields only when the changed entry uses them. Use `G.11` for edition, telemetry, currentness-window, and decay orchestration; E.11 supplies the entry-specific values and change conditions that orchestration inspects.
+Recheck the smallest affected entry slice when its recognizable situation, question, first result or blocker, direct `Solution`, selection condition, stop, return, or true consumer changes, or when use evidence shows a recurrent wrong turn. When a note about a new edition serves as an entry, compare the earlier and current explanations of the same work. Set the illustrations aside. What could readers work out, devise or justify with their previous knowledge in each edition? Tell them which inference, choice or operation changed and where they can recover its grounds. If only the way of explaining it changed, identify the step the revised account helps them follow. Recheck exact result and basis fields only when the changed entry uses them. Use `G.11` for edition, telemetry, currentness-window, and decay orchestration; E.11 supplies the entry-specific values and change conditions that orchestration inspects.
 
 ### E.11:5 - Archetypal Grounding
 
@@ -655,7 +663,7 @@ Now hold the list of results fixed. One designer needs to tell reviewers what an
 
 If one entry mixes architecture, diagrams, evidence, dashboard use and commitment, recover the choice first. Use `ARCHITECTURE` for structural design, `WORKING-DOCUMENTS` and E.17/C.30.AD for description and display. Use `OPTION-COMPARISON` when evidence or commitment distinguishes alternatives, with A.10/B.3/A.21 where applicable. Preserve dependencies that change where to begin. Keep search phrases available in the ToC or retrieval.
 
-Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Delete the duplicate when readers starting from each of its questions can still reach the corresponding help in time (§4.5.1).
+Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Before deleting the duplicate, account for each use it serves. Can readers still reach the corresponding help in time from every starting question and recover any conditions they need before acting? Remove the entry when these uses are preserved (§4.5.1).
 
 
 
@@ -731,7 +739,7 @@ A team says, “Adding review capacity for two sprints will double backlog reduc
 
 Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For the backlog, compare the expected fall per sprint with and without the added capacity, using the same counting rule. Count completions and other departures. Subtract new arrivals, reopened reviews and other entries, counting each addition or removal once. Check that there is a positive reduction rate to double. For those two sprints check when each approval is needed and how many reviews can finish, allowing for work already under way, preparation and any shared resources (C.27 §4.1). For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
 
-Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle where the claim or its required grounds depend on several contributors together; `C.26.3` for viability diagnosis and selected boundary regulation.
+Which part of the claim is still open? Use `A.3.3` for a reusable transition law or a model of the dynamics. Use `B.1.4` when order, timing or coverage changes the combined result and `B.1.6` to combine demands on resources. For a bounded comparison of two profiles see `A.19.CPM`. For a benchmark report others must be able to reproduce, use `G.9` to establish comparable conditions. For a quality claim, would one Characteristic on its Scale settle the question? If the claim or its grounds depend on several contributors together, state how they combine (`C.25`). Use `C.26.3` when protecting a function under disturbance requires meeting several limits together. You may need to assess viability, choose how to regulate the boundary or both.
 
 `C.24` addresses call planning for an already fixed action. A relied-on causal effect belongs to `C.28`, not to the fact that the rate changed.
 

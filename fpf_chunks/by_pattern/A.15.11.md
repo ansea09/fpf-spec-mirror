@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.11.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
-line_start: 38428
-line_end: 38712
+line_start: 38610
+line_end: 38894
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -119,7 +119,7 @@ Suppose the performer knows the fixed rule for issuing cues. The sources togethe
 
 **Design the signal.** Suppose only two possibilities remain before the signal, with different answers. Link them. The signal has to be the same in both. When only one possibility gives “no” and all the rest give “yes”, link each “yes” to that “no”. Any other signal would reveal “yes”. Reverse the answers as needed. For a single common signal, also link situations the issuer cannot distinguish in time. Follow the links through overlaps. A prompt required anywhere along a chain must reach the whole chain. If it is forbidden elsewhere on that chain, change the occasion or the help.
 
-More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If people see different parts of a message, only the part seen by the performer making the check must match across that pair. Choose one permitted message for each situation the issuer can distinguish. Check all the pairs together, comparing just the parts each performer would see.
+More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If recipients see different parts of a message, only the part seen by the performer making the check must match across that pair. Choose one permitted message for each situation the issuer can distinguish. Check all the pairs together, comparing just the parts each performer would see.
 
 An open answer can still become much more likely. The cue can even supply the idea of making the comparison. Would the performer still have to invent what to vary or how to observe the difference (§5.2)? If needed, [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
 
@@ -223,7 +223,7 @@ For an artificial performer, the corresponding next contribution must be selecte
 
 A laboratory's existing handover requires the recipient to know which sample each result concerns. A short execution check asks the producer to check that the identifiers on the result and specimen record uniquely identify the same sample before transfer. The action for an unresolved match is to recover that correspondence before using the result; a tick without that comparison supplies no assurance.
 
-The identifier check can pass while the recipient cannot use the result because its unit or measurement condition is unclear. The handover therefore leaves room to name a concern outside the listed checks and obtain the relevant explanation. B.5.PI helps develop the question if neither person can yet state it.
+The identifier check can pass while the recipient cannot use the result because its unit or measurement condition is unclear. The handover therefore leaves room to name a concern outside the listed checks and obtain the relevant explanation. B.5.PI helps develop the question if neither the producer nor the recipient can yet state it.
 
 The checklist remains useful for its selected condition; it is not enlarged into a claim that every possible problem has been excluded.
 

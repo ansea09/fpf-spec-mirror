@@ -6,12 +6,12 @@ section_id: "A.3.4.P:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4.P/A.3.4.P__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
   - "A.3.4.P:2 — Problem"
-line_start: 15600
-line_end: 15610
+line_start: 15703
+line_end: 15713
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -42,18 +42,6 @@ dependencies:
   - "E.8"
   - "F.19"
 keywords:
-  - "actual subject facts"
-  - "and continuity rule"
-  - "and other neighboring claims through exact governors"
-  - "and routing flow structure"
-  - "boundary"
-  - "distinguishing performed-work or other direct actor-side claims from differently typed influence sources"
-  - "evidence"
-  - "method"
-  - "publication"
-  - "representation"
-  - "transformation ontic precision restoration. Repairs change-situation wording by grounding any actual U.Transformation in its changed referent"
-  - "work"
 ---
 
 ### A.3.4.P:2 - Problem

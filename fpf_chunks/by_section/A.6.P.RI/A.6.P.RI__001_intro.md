@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:intro — Intro"
-line_start: 25344
-line_end: 25349
+line_start: 25513
+line_end: 25518
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

@@ -6,12 +6,12 @@ section_id: "C.40.OC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:4 — Solution"
-line_start: 106434
-line_end: 106583
+line_start: 107144
+line_end: 107293
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -36,7 +36,7 @@ If those boundaries are missing, use `C.40.OI` and return only after they are ad
 
 #### C.40.OC:4.2 - Select characteristics for findings, comparisons and decisions
 
-Identify any quantities the inquiry is to establish or a rule calls for reporting. Use adequate readings already available where permitted, and carry out any measurement expressly prescribed. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace an actual or intended result to the first step that would use it. While keeping the reported or predicted success the same, vary when the result arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
+Identify any quantities the inquiry is to establish or a rule calls for reporting. Use adequate readings already available where permitted, and carry out any measurement expressly prescribed. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace an actual or intended result to the first step that would use it. While keeping the reported or predicted success the same, vary when the result arrives, who receives it and what the recipient could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
 
 **Which readings would suffice?** Work with the situations that can actually arise. Include relations between parts where their separate readings leave the whole undetermined. Count what the recipient already knows and what else they can learn in time for the required answer or decision. For each possible report, including missing readings, which situations could still look alike to that recipient?
 
@@ -90,7 +90,7 @@ Keep four coordinate families visible:
 
 State required authority separately as a condition for proceeding. Include the time, fees or other resources needed to obtain or maintain permission when they matter, without treating permission itself as a consumed quantity.
 
-**Which losses could a summary hide?** For any proposed score, ask what improvement could offset a loss on another characteristic. Would the people whose interests are at stake accept that exchange? Test each protected condition on the underlying readings. Keep it separate unless the result reported already settles it on every compatible combination (§§4.8, 5.2).
+**Which losses could a summary hide?** For any proposed score, ask what improvement could offset a loss on another characteristic. Would the parties whose interests are at stake accept that exchange? Who could agree for each of them? Test each protected condition on the underlying readings. Keep it separate unless the result reported already settles it on every compatible combination (§§4.8, 5.2).
 
 **Can we claim a Pareto improvement?** Compare the same alternatives on all the relevant coordinates. Establish that the new arrangement is at least as good on every one and strictly better on at least one. Incomparability on a coordinate defeats the first condition. Failure to establish a comparison can instead leave the claim open.
 

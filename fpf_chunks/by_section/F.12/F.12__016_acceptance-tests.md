@@ -6,12 +6,12 @@ section_id: "F.12:15"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__016_acceptance-tests.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:15 — Acceptance tests"
-line_start: 151239
-line_end: 151265
+line_start: 152190
+line_end: 152216
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -74,5 +74,5 @@ keywords:
 
 #### F.12:15.3 - Didactic distillation
 
-> “Find the terms that apply. Who was owed what, and when? Start with the cases those terms cover, including any that might be missing from the work log. Ask what would establish the promised act, outcome or continued ability to choose. For a choice left open, check whether one course of preparation could still cover all choices the provider could not yet distinguish, allowing different responses as information arrived (§4). Check an indicator against what it stands for. Apply the agreed rule and see whether the remaining uncertainty could change the verdict. Report the result, its scope and any separate status the rule warrants.”
+> “Find the terms that apply. Who was owed what, and when? Start with the cases those terms cover, including any that might be missing from the work log. Ask what would establish the promised act, outcome or continued ability to choose. For a choice left open, start with what the provider had actually prepared. Throughout the time the right held, could the provider honour every permitted choice, including any obligations on silence, by one rule using what it could tell at each step (§4)? Check an indicator against what it stands for. Apply the agreed rule and see whether the remaining uncertainty could change the verdict. Report the result, its scope and any separate status the rule warrants.”
 

@@ -6,12 +6,12 @@ section_id: "A.22:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:1 — Problem frame"
-line_start: 45971
-line_end: 46019
+line_start: 46193
+line_end: 46241
 dependencies:
   - "A.1"
   - "A.1.1"

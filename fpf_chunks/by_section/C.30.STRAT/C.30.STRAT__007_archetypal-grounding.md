@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:5 — Archetypal Grounding"
-line_start: 83961
-line_end: 83968
+line_start: 84401
+line_end: 84408
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,6 +67,6 @@ keywords:
 | Template element | `U.System` illustration | `U.Episteme` illustration |
 | --- | --- | --- |
 | Source-label cue | A neural-network source says an `expert block` sits above a `router layer`. | A publication note says a `cache layer` keeps a diagram or view current. |
-| Recovery result | Check what ‘above’ means in that source before inferring any routing direction. Learn which operation chooses the receiving submodel for a particular token. Under a top-one routing rule, compare the router’s scores for that token: the admitted submodel with the highest score receives it, subject to the stated tie and capacity rules. | Identify the revision in question from the work the diagram will support. A past installation may call for the revision used then, even if the source has since changed. Compare that revision with the one from which the cache entry was generated. For the question at hand, trace a connection from the source to the diagram. Check its participants, direction and any condition on its use. Use an intact copy of the right revision when every connection the answer depends on can be read this way. |
+| Recovery result | Check what ‘above’ means in that source before inferring any routing direction. Learn which operation chooses the receiving submodel for a particular token. For top-one routing, use the scores and tie rule to find the preferred expert. Check the other tokens competing for its capacity and the admission rule. On overflow, does the token go to another expert, wait or pass through a residual connection without that expert’s contribution? | Identify the revision in question from the work the diagram will support. A past installation may call for the revision used then, even if the source has since changed. Compare that revision with the one from which the cache entry was generated. For the question at hand, trace a connection from the source to the diagram. Check its participants, direction and any condition on its use. Use an intact copy of the right revision when every connection the answer depends on can be read this way. |
 | Next move | Use `A.6.M`, `A.6.F`, E.18, C.30.TFS-REL, G.5, or C.11 only for the recovered claim. | Use the episteme/publication route in C.30.STRAT:4.2, or A.19.SPR, A.3.3, C.27.TA, or C.27 only for the recovered claim. |
 

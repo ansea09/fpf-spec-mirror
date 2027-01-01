@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CHR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
-line_start: 42727
-line_end: 43306
+line_start: 42929
+line_end: 43508
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -328,7 +328,7 @@ select (SelectorMechanism)
 
 Take the next developer’s task and try to do it with what they will receive. If a decision is still open, find the rule or need that would guide it. Work backwards through the calculation, holding fixed the information that will reach the developer in time. Vary an omitted input or solve for combinations giving the reported value. Keep only combinations possible in the work. Check the configuration history and the developer’s access if you need to establish who chose the rule or who could still recover an input.
 
-For an exact answer, look for two admissible cases that require different answers. Follow both through the actual operations. Find the first place where everything still available to the recipient agrees, including what they can recover elsewhere. Later calculation on that information alone cannot separate the cases. That locates the loss for this pair. To identify the first loss for the question, show that every earlier stage determines the answer across the admitted range (C.29.1:4.4). Checking just the preceding stage suffices if it follows from each earlier one. An independent source could have restored a lost distinction. Change what passes the affected step or secure another source in time. If any acceptable action will do, collect all cases still possible at the time of choice. For each case work out which actions would serve. Keep only actions that serve in every case. Even if each pair has an action in common, the whole group may have none.
+For an exact answer, look for two admissible cases that require different answers. Follow both through the actual operations. Find the first place where everything still available to the recipient agrees, including what they can recover elsewhere. Later calculation on that information alone cannot separate the cases. That locates the loss for this pair. To identify the first loss for the question, show that every earlier stage determines the answer across the admitted range (C.29.1:4.4). Checking just the preceding stage suffices if it follows from each earlier one. An independent source could have restored a lost distinction. Change what passes the affected step or secure another source in time. If any acceptable action will do, collect all cases still possible at the time of choice. For each case work out which actions would serve. Keep only actions that serve in every case. Even if each pair has an action in common, the whole group may have none. To locate a loss through merging cases, take one case defeating each action and trace those cases together through the operations. At what step could they all look alike to the chooser? A restriction on the response rule can also defeat a guarantee even if each group still has a suitable action. For a first loss across the task, check that at every earlier step the chooser could implement one rule in time that gives a suitable action in each group then possible (A.15.7 §4.2, A.2.2 §2.1).
 
 **Example of selecting a method.** On two workloads a method takes `a` and `b` minutes. Tomorrow only the second workload will matter. Can this method beat a rival taking three minutes on it? Suppose the developer receives only the indicated result. Consider three alternative losses.
 

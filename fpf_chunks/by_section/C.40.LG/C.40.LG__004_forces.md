@@ -6,12 +6,12 @@ section_id: "C.40.LG:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:3 — Forces"
-line_start: 108669
-line_end: 108675
+line_start: 109385
+line_end: 109391
 dependencies:
   - "C.40"
   - "C.40.JD"

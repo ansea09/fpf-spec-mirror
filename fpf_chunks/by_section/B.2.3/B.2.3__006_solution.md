@@ -6,12 +6,12 @@ section_id: "B.2.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:4 — Solution"
-line_start: 50390
-line_end: 50452
+line_start: 50627
+line_end: 50689
 dependencies:
   - "A.1"
   - "A.10"
@@ -48,7 +48,7 @@ If one account lacks a premise, see what another establishes about the same subj
 
 If the current account suffices, give the inference. If the commission requires a unified account, preserve the claims and the inferences that connect them under one effective interpretation. A consulted source can supply a premise without becoming a constituent. To decide whether the result is a different episteme, compare the three participants below. Failure to derive a conclusion tells you where to work, but only a change to the interpreted claim content, subject or effective reference scheme changes identity under this criterion.
 
-**What must a shorter account retain?** For each revision in scope, apply the same change to accounts that agree on everything retained. If their answers can now differ, a reader of the shorter account would receive identical inputs for different conclusions. Recover the first distinction on which those conclusions depend. For a change of control this can be who could observe what and which rule they had authority to change ([C.40 §4.2.3](https://fpf.tools/C.40:4.2.3)). To establish sufficiency, show how to obtain the required answers from what remains under every allowed revision, including combinations of changes. An account of what happened earlier still needs evidence of the rule and observations then in use ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)).
+**What must a shorter account retain?** Compare explanations that would give the reader the same summary and the same other information in time. For each proposed revision in scope, check where it is possible. If deciding that is part of the task, a difference already matters. Where the same change applies, make it in each account. If the required conclusions then differ on the same available information, a reader cannot recover them from that information alone. Recover the first distinction on which those conclusions depend. For a change of control this can be who could observe what and which rule they had authority to change ([C.40 §4.2.3](https://fpf.tools/C.40:4.2.3)). To establish sufficiency, show how to obtain the required answers from what remains under every allowed revision, including combinations of changes. An account of what happened earlier still needs evidence of the rule and observations then in use ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)).
 
 To develop a method from the achievements of several schools, use C.39.SMS. An account combining their claims can still leave the practitioner without that method.
 

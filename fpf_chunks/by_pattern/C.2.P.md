@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.P.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
-line_start: 59431
-line_end: 59961
+line_start: 59698
+line_end: 60228
 dependencies:
   - "A.10"
   - "A.15"
@@ -232,7 +232,7 @@ Recover the source expression and the selected episteme. Add the publication occ
 
 **What did “checked against the original” establish?** Start with the premise the recipient needs. What could still be wrong if the reported check succeeded? Recover the actual comparison (A.10 §§4.2–4.3). Whose choices determined the inputs and rule? Who implemented the rule and who ran the comparison (A.15 §4)? From the inputs and operations, did the check cover signs, interpreted quantities or claims? To credit a decision, find what the decision maker used (A.10 §4.6). State just the check you can establish.
 
-**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Compare the readings at the first step that gives different answers or depends on different grounds. For a decision, trace the difference to a condition in the rule and request the missing fact or comparison from the source. For a report, check what the source actually says about the requested fact. For a threshold on a difference, hold the known term fixed and solve the inequality for the missing term. Asking which side it falls on can suffice. If every reading warrants the same action, the ambiguity can remain open for that choice. Reporting the original value or explaining a past choice may still require a return to the source.
+**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Compare the readings at the first step that gives different answers or depends on different grounds. For a decision, try the same action under every remaining reading. One action warranted throughout can settle a request for any acceptable action. If a choice is to remain open, can the chooser still recognise and take each promised option when the time comes, after the same preparation? For a report, check what the source actually says about the requested fact. Where readings differ in a way that still matters, trace the difference to the condition in the rule. For a threshold on a difference, hold a known term fixed and solve the inequality for the missing term. If both vary, try moving them together as their source permits. A shared error may cancel. To settle that threshold alone, ask which side the difference falls on if both sides remain possible. Count equality on the side the rule specifies. Reporting the original value or explaining a past choice may still require a return to the source.
 
 For the inspection decision, see §5.3. There the heading determines whether a second reading matters. Even then a bound can suffice.
 
@@ -320,7 +320,7 @@ Apply the direct pattern as soon as its contribution is clear. Resolve any remai
 When this pattern is applicable, do not restart from word taste. Keep any `E.10` cue or routing result as input and recover source-expression clarification, FPF-governed use, current episteme-publication relation set, use disposition, and remaining reader use.
 
 #### C.2.P:4.3 - Current Preferred Vocabulary
-Use `PublicationUnit` when the reader inspects a bounded unit inside a publication. A person or an AI agent can perform that inspection.
+Use `PublicationUnit` when the reader inspects a bounded unit inside a publication. For example, a person, an AI agent or a review team can perform that inspection.
 Do not use it for UI behavior, carrier behavior, front-end behavior, file identity, dashboard behavior, or export behavior; use `A.7`, specific carrier or front-end wording, or the applicable named FPF pattern instead.
 
 Use the current cluster names directly: `PublicationUnit Stability Discipline`, `Local Head Restoration`, and `PublicationUnit Primary-Subject Discipline`.

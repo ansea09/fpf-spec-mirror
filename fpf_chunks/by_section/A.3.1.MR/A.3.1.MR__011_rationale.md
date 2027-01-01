@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__011_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:10 — Rationale"
-line_start: 11715
-line_end: 11720
+line_start: 11817
+line_end: 11822
 dependencies:
   - "A.10"
   - "A.13"

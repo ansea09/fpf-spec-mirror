@@ -6,12 +6,12 @@ section_id: "F.13:6"
 section_title: "Solution — Continuity"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__007_solution-continuity.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:6 — Solution — Continuity"
-line_start: 151332
-line_end: 151361
+line_start: 152283
+line_end: 152312
 dependencies:
   - "F.1"
   - "F.17"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.13:6 - Solution — Continuity
 
-For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, try what each would let the reader infer or do then. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
+For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, check which can go together across the passages the reader needs. Where an earlier definition settled a use throughout a chapter, carry that same reading into the later steps. Allow a change of sense where the source supports it. Try what the reader could infer or do then under each surviving interpretation. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
 
 #### F.13:6.1 - Continuity relations (normative meanings)
 

@@ -6,12 +6,12 @@ section_id: "E.5.2:4"
 section_title: "Solution - Keep meaning portable while choosing a useful expression"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2/E.5.2__005_solution-keep-meaning-portable-while-choosing-a-useful-expression.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.5.2 — Notational Independence"
   - "E.5.2:4 — Solution - Keep meaning portable while choosing a useful expression"
-line_start: 121224
-line_end: 121258
+line_start: 122065
+line_end: 122099
 dependencies:
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
@@ -37,7 +37,7 @@ keywords:
 
    First check that the display, its conventions and the other information available to the recipient fit at least one possible situation. If they conflict, resolve the conflict before relying on the display. For a value or a yes-or-no decision, start with the answer the recipient needs. Could two situations consistent with everything the recipient gets yield the same display and different answers to that question? If so, locate the missing information or limit the use. A display can determine whether a limit was exceeded even when it gives only a range for the value. To rely on it, show that every value still possible gives the same decision. Count any independent information used in that argument among the prerequisites.
 
-   The recipient may instead need any one acceptable choice. The display can support a choice that works in every situation still possible, even when the complete lists of acceptable choices differ. Check which explanations, records or tests are required before choosing and which can follow. To guarantee the result on this information, cross out any choice that fails in a situation the recipient cannot rule out. For a choice with later steps, try continuing after every permitted outcome, using only what the next person could tell then. While the outcomes still look alike, keep looking for a step that works for all of them. If there is no common choice, look for an observation the recipient could obtain in time. Group cases by what they could then tell, including a late or missing reply where possible. Try one choice per group. At each later choice regroup all the paths still possible by what the person acting then can tell. Paths that a previous participant could distinguish may now require one common response. Check the choices together through completion ([C.39.SMS.MP §4.2](https://fpf.tools/C.39.SMS.MP:4.2)).
+   The recipient may instead need any one acceptable choice. The display can support a choice that works in every situation still possible, even when the complete lists of acceptable choices differ. Check which explanations, records or tests are required before choosing and which can follow. To guarantee the result on this information, cross out any choice that fails in a situation the recipient cannot rule out. For a choice with later steps, try continuing after every permitted outcome, using only what the next decision maker could tell then. While the outcomes still look alike, keep looking for a step that works for all of them. If there is no common choice, look for an observation the recipient could obtain in time. Group cases by what they could then tell, including a late or missing reply where possible. Try one choice per group. At each later choice regroup all the paths still possible by what the agent choosing then can tell. Paths that a previous participant could distinguish may now require one common response. Check the choices together through completion ([C.39.SMS.MP §4.2](https://fpf.tools/C.39.SMS.MP:4.2)).
 
    Show how the intended reader obtains the determined answer or makes the supported choice with the preparation and resources available. Use A.6.3.RT.OE when the expression needs to support a calculation, comparison or edit. Use B.5.MR to compare models when the substitution also changes what they say is possible about the same subject.
 

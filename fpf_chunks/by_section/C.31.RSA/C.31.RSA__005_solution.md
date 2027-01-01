@@ -6,12 +6,12 @@ section_id: "C.31.RSA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:4 — Solution"
-line_start: 86770
-line_end: 86916
+line_start: 87243
+line_end: 87391
 dependencies:
   - "A.10"
   - "A.19"
@@ -51,7 +51,7 @@ For a proposed reuse, follow the recipient’s task to the step the contribution
 For one version across a nonempty family look for a version known to serve every member. Rule out that promise when every candidate fails somewhere. In between, try an unresolved combination that could save or eliminate a remaining candidate. If the version may vary, identify what stays common and when the permitted choice can be made. The person or system making it needs one workable choice across the deliveries it still cannot distinguish. Check shared commitments together. Keep the narrower uses even when the family claim fails (§5.1).
 
 1. **Follow the same required result through the instances.** Use the available products, configurations, instructions, test and approval material, or actual work records to recover what supplies that result, what it receives, and the conditions of each connection. C.30.ASV helps recover the selected structure; C.32.MWA.PP:4.1 and :4.4 help trace performance and provision when those relations matter. Compare the relation or way of doing.
-2. **Explain the differences that matter.** Which obligation, input, environment or local arrangement accounts for each difference? Where a step differs, try one delivery’s procedure in the other setting. If it fails, compare what it requires with what the performer had, could do and had to deliver. If both ways could work, check who chose and why. For competing explanations, find where they predict different work or results. Look there in a contrasting delivery, a work record, the provider’s account or a trial. A new trial may settle feasibility while leaving the original choice open. Preserve independently established reuse while investigating a difference.
+2. **Explain the differences that matter.** Which obligation, input, environment or local arrangement accounts for each difference? Where a step differs, try one delivery’s procedure in the other setting. If it fails, compare what it requires with what the performer had, could do and had to deliver. Where the original choice matters, establish who chose and why, even if only one procedure could succeed. For each competing explanation trace what it requires of the instructions, resources and work before delivery. Compare with the dated records or the provider’s account. The same operations and result can follow from an independent design or a supplied rule. Look for the proposed source and for evidence of its use before that choice (§4.0). Try a contrasting delivery or trial for a remaining question it can answer. A new trial may settle feasibility while leaving the original choice open. Preserve independently established reuse while investigating a difference.
 3. **State the reusable rule and its permitted variation.** Try the same contribution in the next delivery. If a choice has to vary, find what each delivery allows. For deliveries still indistinguishable at that choice, look for one option they all permit (§4.0). Try using the differences you can detect in time to choose between options. Check the proposal back at the first site. Identify the shared steps, which values or operations may vary and under what conditions each variant can supply the result. For a claim about all deliveries check the full range (§4.0). A necessary customer-specific approval or local adaptation may remain bespoke. A repeated workaround may instead expose a missing parameter, interface condition or Method step. Actual substitution, evidence validity and assurance claims retain their subject rules; resemblance between instances does not establish those claims.
 4. **Choose the next sufficient result.** The shared rule, its permitted changes and the remaining local work may finish the account. When considering a repair under :4.5, trace its consequences through an affected delivery, including who would take on the work moved elsewhere. C.32 can use the proposed change as a candidate. Record a relocation as accomplished when it has taken effect.
 5. **Count when a count or share matters.** Select the population, unit and reuse test from the question (§§4.1–4.4). For a threshold, bound the result across the possible classifications. If both bounds settle the comparison in the same way, that answers the threshold question (§5.2). Keep any separate requirement to document the cases. If the comparison remains open, tighten the bounds or resolve the cases that could change it. Counted uses, valid evidence reuse and the ability to share a Method across deliveries require different grounds.
@@ -147,6 +147,8 @@ RSA is useful because it points to relocation and repair actions:
 | Bespoke residue protects necessary local variation. | Keep it as a bounded exception with its use conditions and the limits on relying on it. |
 
 Where would the work of accommodating a variation move, who would do it and what would that change for the recipient?
+
+**What could we share when each user needs a different answer?** Trace the answers back to material prepared separately for each user. Do the preparations start from the same data? If so, try storing those data once. What work could we move to each request or do on the result that comes back? Derive how each user would still obtain an acceptable answer ([CMP.3 §4.2](https://fpf.tools/CMP.3:4.2)). Check which version each request would reach, who may see it and whether the shared supplier can serve the requests together in time. Compare storage and updates for the separate preparations with storage, transfers and work per request under the proposed arrangement across the intended range of use ([C.31.ASAP §4.3](https://fpf.tools/C.31.ASAP:4.3)).
 
 After a relocation or reuse move, ask what got worse:
 

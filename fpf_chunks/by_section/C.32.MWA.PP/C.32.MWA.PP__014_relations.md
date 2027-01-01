@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__014_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:12 — Relations"
-line_start: 92416
-line_end: 92445
+line_start: 92935
+line_end: 92964
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -49,5 +49,5 @@ C.36 and C.36.RP supply the cultural-practice questions alongside the applicable
 
 A research Method for explaining how a Method architecture differentiated may supply that account and a separate causal-use result. C.28 governs any causal conclusion consumed. C.32.MWA.PP consumes only the reliance allowed by the verdict and keeps its own decision authority.
 
-When you need a mathematical model, start with what the participants can choose, tell apart and do together. For example, to assign jobs to slots (§4.7.1), determine who can perform which job in which period. Use an edge for an eligible pair only after checking qualifications, access, timing and any dependence on other assignments. The matching calculation assumes that competition for distinct slots is the only remaining interaction. If two slots would both need exclusive use of a rig at once, resolve that conflict first. Check an assignment against the people, equipment and times it requires. If it fails, check the pairings and shared constraints against the work again. Where the matching model still applies, try reassigning along the paths in §4.7.1. If that search exposes jobs competing for too few slots, try changing a permission or adding a slot that could relieve that shortage. More generally, follow the construction or counterexample back to the operations in the work. Check which assumptions carry over and whether the change it suggests actually restores the missing result. Where a question remains, use C.29 to choose or adapt the representation and check what the mathematical result or counterexample warrants for the arrangement.
+When you need a mathematical model, start with what the participants can choose, tell apart and do together. For example, to assign jobs to slots (§4.7.1), determine who can perform which job in which period. Use an edge for an eligible pair only after checking qualifications, access, timing and any dependence on other assignments. The matching calculation assumes that competition for distinct slots is the only remaining interaction. If two slots would both need exclusive use of a rig at once, resolve that conflict first. Check an assignment against the performers, equipment and times it requires. If it fails, check the pairings and shared constraints against the work again. Where the matching model still applies, try reassigning along the paths in §4.7.1. If that search exposes jobs competing for too few slots, try changing a permission or adding a slot that could relieve that shortage. More generally, follow the construction or counterexample back to the operations in the work. Check which assumptions carry over and whether the change it suggests actually restores the missing result. Where a question remains, use C.29 to choose or adapt the representation and check what the mathematical result or counterexample warrants for the arrangement.
 

@@ -6,12 +6,12 @@ section_id: "C.44.AR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.AR/C.44.AR__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.AR — Evaluate Attentional Reliability in Work"
   - "C.44.AR:1 — Problem frame"
-line_start: 112872
-line_end: 112883
+line_start: 113641
+line_end: 113652
 dependencies:
   - "C.25"
   - "C.32.ACE"
@@ -31,5 +31,5 @@ Use this method to decide what to entrust to an agent, how to equip the agent or
 
 Express a claim about this [architecture characteristic](https://fpf.tools/C.32.ACS:4.2) as [a Q-Bundle](https://fpf.tools/C.44.AR:4.4) when several measures or provisions matter together. A change that helps an agent resist distractions can make that agent slower to notice a real change of goal. Measuring either alone can favour a design you could not use. The question concerns the agent, not how consistently a test scores the same performance.
 
-If someone needs help **now**, [help them redirect attention](https://fpf.tools/C.44.RG:4) first. If one reading under known conditions settles the practical question, [use that reading](https://fpf.tools/C.25:4.1). Do not turn a local improvement into a general test of a person.
+If someone needs help **now**, [help them redirect attention](https://fpf.tools/C.44.RG:4) first. If one reading under known conditions settles the practical question, [use that reading](https://fpf.tools/C.25:4.1). Limit the assessment to the capability the work calls for and the conditions the evidence covers. A local improvement may leave performance on other work open.
 

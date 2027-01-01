@@ -6,12 +6,12 @@ section_id: "C.16.Q:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:4 — Solution"
-line_start: 67848
-line_end: 68213
+line_start: 68203
+line_end: 68568
 dependencies:
   - "A.10"
   - "A.16"
@@ -57,7 +57,7 @@ Inspect quality wording when its sense, bearer, comparison or consequence is unc
 6. **State the supported interpretation.** Use ordinary language when it suffices. For a known endpoint use its form. To keep rival readings inspectable in the transitional form use one ascription per represented reading (§4.1). Add result, evidence, grounding or cross-local references only for independently established relations used by that reading.
 7. **Apply conditions for a further use.** A clarified quality statement can contribute to a decision, evidence claim or other result. Establish the connection to that result under its own rule.
 
-**Can we compare the versions for the work people do now?** Follow that work to what the recipient needs from each version. Recover the criteria in force today and check whether meeting them would suffice for that use. Where possible, compare both versions on that use under the same criteria. For coverage, take each required question in turn. Hold the recipient’s prior knowledge, help and time available fixed. Derive an answer from each version using only the premises and operations available by then. A derivation establishes a way to answer. Two situations that fit everything available and require different answers show that no such answer is guaranteed. Failure to find a derivation leaves that open. If the recipient must still be free to choose the question later, check that one preparation leaves all the promised answers within reach. Retain newly answerable questions and losses separately. A higher count can conceal the loss of a required answer. If the intended use or criteria have changed since the earlier assessment, check which earlier findings still answer today’s questions. Where results are missing, compare only the part the evidence covers or establish bounds on what the missing answers could change.
+**Can we compare the versions for the work the recipient needs to do now?** Follow that work to what the recipient needs from each version. Recover the criteria in force today and check whether meeting them would suffice for that use. Where possible, compare both versions on that use under the same criteria. For coverage, take each required question in turn. Hold the recipient’s prior knowledge, help and time available fixed. Derive an answer from each version using only the premises and operations available by then. A derivation establishes a way to answer on those grounds. Does the wording also license a mistaken conclusion? For an exact answer, two situations that fit everything available at the time and require different answers defeat the guarantee. If any suitable recommendation will do, try ruling out each proposal in turn with a situation that still fits. One proposal the recipient can justify and use throughout may suffice even when the exact facts remain in doubt. Failure to find a way leaves its existence open. If the recipient must still be free to choose the question later, check that one preparation leaves all the promised answers within reach. Retain newly answerable questions and losses separately. A higher count can conceal the loss of a required answer. If the intended use or criteria have changed since the earlier assessment, check which earlier findings still answer today’s questions. Where results are missing, compare only the part the evidence covers or establish bounds on what the missing answers could change.
 
 #### C.16.Q:4.1 - Transitional repair frame: quality-sense interpretation anchored by `qualityTermAscription(...)`
 
@@ -117,7 +117,7 @@ For a use whose quality meaning remains consequentially ambiguous, “X has qual
 `QualitySense` is a slot value inside the transitional repair form; it is not a replacement for the endpoint FPF pattern or explicit endpoint source reference. The sense token refines the intended quality sense while the endpoint source, applicable pattern, or EntityOfConcern remains explicit.
 
 **Separation note.**
-`evaluatorRef` identifies the person, service or organized body to which the assessment is attributed. State the assessment rule or policy in the `probeOrModelFrameRef` frame. A value can follow from the rule with the assessor unspecified. To say that a service calculated it or a board adopted it, establish the relevant act and, for adoption, the board’s authority. `viewpointRef` designates a `U.Viewpoint` episteme. Its resolution identifies the viewpoint used.
+`evaluatorRef` identifies the party credited with the assessment, for example a specialist, a software agent, a service provider or a board. State the assessment rule or policy in the `probeOrModelFrameRef` frame. A value can follow from the rule with the assessor unspecified. To say that a service calculated it or a board adopted it, establish the relevant act and, for adoption, the board’s authority. `viewpointRef` designates a `U.Viewpoint` episteme. Its resolution identifies the viewpoint used.
 
 The checked bearer, any dated assessment work, the resulting claim episteme, witness carriers, an A.10 evidence-provenance path, and an optional `EpistemeEmpiricalGroundingRelation` remain independently governed. A filled `qualityTermAscription(...)` may refer to each, but record completion, a result label, or stored witnesses makes none of the neighboring relations obtain.
 

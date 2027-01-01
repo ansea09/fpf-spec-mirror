@@ -6,19 +6,16 @@ section_id: "A.7.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:4 — Solution"
-line_start: 30870
-line_end: 30937
+line_start: 31040
+line_end: 31107
 dependencies:
-  - "A.11"
   - "A.7"
-  - "A.7.1"
   - "A.7.2"
   - "A.7.CP"
-  - "A.8"
   - "C.19.2"
   - "E.24"
   - "E.24.UK"
@@ -85,11 +82,11 @@ These are method-result dispositions, not new U-kinds. Each names the affected u
 
 #### A.7.1:4.5 - Decide whether the working account is enough
 
-A working account is sufficient when admitted direct kinds and relations warrant the conclusion or move you owe, with the required grounds and guarantee, under every construction still in play. When you owe one move, that same move must work throughout. When you owe a choice of moves, establish which options must remain available and check that they do. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
+Check that at least one construction fits the established facts and applicable rules. If none does, revisit the conflicting premises. Otherwise a working account is sufficient when admitted direct kinds and relations warrant the conclusion or move you owe, with the required grounds and guarantee, under every construction still in play. For a move due now, find one that works across every construction you cannot yet distinguish. If you are to provide a procedure, follow the choices to their deadlines. What can each participant tell apart by then? Find rules that work together on that information (A.7.2 §4.1, step 4). For any choice that must remain open, keep all promised options available from the same preparation until the decision can guide the work. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
 
 Save the ontology result when reuse, dispute, consequence, automation or cross-pattern change makes persistence valuable.
 
-Admission of a proposed framework pattern or U-kind follows E.24 or E.24.UK respectively; a local distinction follows its subject rule. Persistence alone opens no new-kind admission. If a needed predicate or kind remains unadmitted, return the missing governor or affected blocked claim; rely on it only after the applicable positive admission.
+Apply the subject rule to a local distinction. For rules that several patterns would have to define together, use E.24 to decide whether a durable ontic is needed. For a proposed public U-kind use E.24.UK. Admission or refresh of the pattern that teaches the method is a separate decision under E.19. Persistence alone opens no new-kind admission. If a needed predicate or kind remains unadmitted, return the missing governor or affected blocked claim; rely on it only after the applicable positive admission.
 
 #### A.7.1:4.6 - Reopen and teach without premature structure admission
 

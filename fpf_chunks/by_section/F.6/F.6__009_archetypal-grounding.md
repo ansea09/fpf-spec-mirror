@@ -6,12 +6,12 @@ section_id: "F.6:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__009_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:7 — Archetypal Grounding"
-line_start: 148567
-line_end: 148623
+line_start: 149514
+line_end: 149570
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -92,7 +92,7 @@ A safety engineer or tool System can separately hold a covering safety-analysis 
 
 An access directory says Alice has `DB-Admin`. That entry describes an access or policy relation under its own scheme; the entry alone does not establish an `ApproverSystemRole` assignment.
 
-To attribute the approval, establish Alice’s contribution under A.13 and the approval Work under A.15.1. Which appointment covered that release and was in force throughout the work attributed to her? Trace her undertaking and performance of this approval to that same appointment (§4.2). The directory entry may support a separate authorization claim.
+Suppose the question is whether Alice approved a particular release under an appointment to approve releases in that scope. The appointment rule distinguishes the holder, the approver kind and the release scope. One appointment lasts as long as that rule holds without interruption for the same participants. To attribute the approval, establish Alice’s contribution under A.13 and the approval Work under A.15.1. Which appointment covered that release and was in force throughout the work attributed to her? Trace her undertaking and performance of this approval to that same appointment (§4.2). The directory entry may support a separate authorization claim.
 
 #### F.6:7.6 - Distributed Performers and Child Work
 

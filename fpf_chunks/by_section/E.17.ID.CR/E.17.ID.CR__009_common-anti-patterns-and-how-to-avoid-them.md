@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 136044
-line_end: 136056
+line_start: 136957
+line_end: 136969
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -30,10 +30,13 @@ dependencies:
   - "B.5.2.0"
   - "C.11"
   - "C.2.2a"
+  - "C.3.1"
+  - "C.3.3"
   - "E.14"
   - "E.17.AUD.LHR"
   - "E.17.AUD.OOTD"
   - "E.17.EFP"
+  - "F.0.2"
   - "F.9"
   - "F.9.1"
 keywords:
@@ -49,6 +52,6 @@ keywords:
 | **Viewing capture** | Same-entity restatement or representation-shift work is pulled into interpretation on the strength of improved readability alone. | Name the base source relation or representation work first and identify any additional contrast derived from source claims under a common criterion. Apply §4.1.1 to that contrast even if preparing the representation is the main task. |
 | **Explanation-face laundering** | Interpretation language is used to avoid explicit `E.17.EFP` class and bounded-use review. | If face class or bounded connective prose is primary, stay with `E.17.EFP`. |
 | **Gentle-tone advisory overread** | A calm explanatory tone can conceal an unsupported recommendation, assurance or gate claim. | State the applicable use limit and recover the grounds required by that stronger claim when it is requested. |
-| **EntityOfConcern shift** | A changed target is mislabeled as interpretation because the prose still sounds comparative. | Apply `OntologicalReframing` or `A.6.4` once continuity witnesses or changed target govern the claim. |
+| **EntityOfConcern shift** | A changed target is mislabeled as interpretation because the prose still sounds comparative. | Apply the subject’s identity rule to the two designations. What would change if they identified different things? Use `A.6.4` for the proposed inference across subjects. If identity is undecided, use only conclusions you can justify across the remaining readings. |
 | **Interface neutrality fiction** | A guided or contrastive aid pretends to be audience-neutral while steering blocked downstream use. | Make `targetUserModel`, `interactionMode`, and `contrastiveQuestion` explicit and keep the non-bounded use forbidden. |
 

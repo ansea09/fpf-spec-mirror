@@ -6,12 +6,12 @@ section_id: "F.19:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__005_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:3 — Forces"
-line_start: 155019
-line_end: 155030
+line_start: 155970
+line_end: 155982
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -38,6 +38,7 @@ keywords:
 |---|---|
 | Plain wording vs technical meaning | Shorter prose helps only if object kinds, relations, uses, claim boundaries, and action-changing detail survive. |
 | Local truth vs useful contribution | A clause can be true and type-compatible while answering no live question and displacing the positive path. |
+| Familiar language and unfamiliar reasoning | A natural paraphrase can hide how the mathematician found a solution. Teaching the mathematics can in turn displace the practitioner’s way of finding the first move. |
 | Explicitness vs ordinary recovery | Missing operands and referents can make a puzzle, but repeating every complement or formal identity makes ordinary prose harder to think with. |
 | Guarding vs invented foils | A grounded warning or non-use boundary can prevent harm; an imaginable but unsupported mistake creates noise and teaches defensive style. |
 | Enumeration vs governing message | Lists can encode required membership or alternatives; accumulation can also replace the proposition or postpone the action. |

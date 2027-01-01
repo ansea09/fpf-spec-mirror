@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.FT.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
-line_start: 12697
-line_end: 12955
+line_start: 12799
+line_end: 13057
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -132,7 +132,7 @@ A finding for one holder in the observed conditions can support a local decision
 
 Start with one result the receiving participant needs. What distinctions among inputs can change that decision? Take a receiving input. Which original cases, if any, could it represent? Trace how each job produces or records the information. Does the time on one form mean dispatch and on the other receipt? Check the instructions and the events that produce the entries. When several readings still fit, take each in turn. Recover the required answer under each interpretation. Does the new form preserve the distinctions needed at the decision, including what happens at a limit? Establish that the correspondence covers all the receiving cases in the claim.
 
-**When the Method produces a model, what must the next practitioner be able to do with it?** Test each use separately. Keep what the model and available supporting material show fixed. Which histories are still possible? Follow the work into its next step, including [which earlier effect informs a later action](https://fpf.tools/C.43:4.1.1). Can the practitioner give one answer that works for all those histories? If several answers are allowed, check them across the whole group. If none works, the material alone cannot support the decision. Find a distinction the practitioner can recover in time and repeat the comparison. If you cannot obtain it, retain the limitation for that use while keeping any independently supported use ([§5](https://fpf.tools/A.3.1.FT:5)).
+**When the Method produces a model, what must the next practitioner be able to do with it?** Start with each use in its own right. Which uses must the practitioner be able to make together? If two rely on the same earlier choice, hold that choice fixed across them. If someone may choose the use later, try every promised use from the same preparation ([A.3.1 §4.8](https://fpf.tools/A.3.1:4.8)). Keep what the model and available supporting material show fixed. Which histories are still possible? Follow the work into its next step, including [which earlier effect informs a later action](https://fpf.tools/C.43:4.1.1). Can the practitioner give one answer that works for all those histories? If several answers are allowed, check them across the whole group. If none works, the material alone cannot support the decision. Find a distinction the practitioner can recover in time and repeat the comparison. If you cannot obtain it, retain the limitation for that use while keeping any independently supported use ([§5](https://fpf.tools/A.3.1.FT:5)).
 
 For a fixed comparison rule, require the new comparison to give the same verdict on every corresponding input. A change of scale can preserve the verdict if it takes the values and the limit together and preserves their order and equality. Include any loss of precision. If the same available reading can require opposite decisions, that reading alone cannot implement the rule. Look for other information the performer can obtain in time. If the new conditions admit cases outside the correspondence, establish the verdicts there separately (§4.4.1).
 

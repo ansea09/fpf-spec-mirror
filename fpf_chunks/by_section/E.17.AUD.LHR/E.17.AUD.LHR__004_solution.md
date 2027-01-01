@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__004_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:3 — Solution"
-line_start: 136462
-line_end: 136544
+line_start: 137375
+line_end: 137457
 dependencies:
   - "A.10"
   - "A.15"
@@ -108,7 +108,7 @@ Use this order when one local lexical head is carrying too much:
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
 5. restore any action or question the phrase carries. Read the claim with the clarified name in place. If the sentence still attributes a different action or relation from the one its grounds support, correct what it says about the named subject too (§5.2).
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;
-7. Read through the decision. Settle the interpretation separately from the claim it expresses.
+7. Follow the repaired meaning to the conclusion or action the reader needs, including any later change it governs. If a change of subject or question still goes unexplained, return to the passage as a whole (E.17.AUD.OOTD §4.1). Settle the interpretation separately from the claim it expresses.
 
 A qualifier can suffice when it recovers the intended meaning from the evidence and context.
 Treat this order as one local repair aid, not as a canonical flow.

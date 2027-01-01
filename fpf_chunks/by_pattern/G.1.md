@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
-line_start: 156419
-line_end: 156893
+line_start: 157373
+line_end: 157847
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -66,7 +66,7 @@ keywords:
 **Start here when.** You are authoring a reusable generator, selector, or set-result scaffold rather than a one-off plan, one-off comparison, or tool-specific method recipe. For a single declaration of agreed members, use G.5:4.4b directly.
 
 
-**Neighboring FPF patterns.** Use `G.2` for the local SoTA set, `G.5` for governed set-return selection, `G.10` for shipping surfaces, `G.11` for refresh wiring, and `F.17` when the result must also land on a human-facing UTS surface.
+**Neighboring FPF patterns.** Use `G.2` to gather candidates and `E.8 §11` to establish which solutions are currently undominated for the intended use. Use `G.5` for governed set-return selection, `G.10` for shipping surfaces, `G.11` for refresh wiring, and `F.17` when the result must also land on a human-facing UTS surface.
 
 **Use another pattern when.** For a one-off governed comparison, use `A.19.CPM` to compare an admitted profile pair under an explicit comparator, with `G.0` for comparison legality; use `G.5` for a shortlist. For project alignment, use `A.15`. When authoring a kit, establish which declarations and results each card needs from the others before choosing tools to implement it.
 
@@ -75,7 +75,7 @@ keywords:
 You are authoring a **CG‑Frame** and want a **repeatable scaffold** that connects:
 
 * a declared **scope anchor** (`CG‑FrameContext`, `entityOfConcern`, governing spec refs),
-* a **local SoTA set** (scoped and provenance‑anchored),
+* a **local harvest** (`SoTA_Set` in G.2, with scope and provenance, distinct from a judgement about the current front under E.8 §11),
 * a **variant pool** (candidate ideas / decision options / method variants),
 * a **selector or declaration result** in the form the recipient needs, such as a shortlist or a set agreed for joint use,
 * **publication‑ready bindings** into Part‑F artefacts (UTS rows, Name Cards, RSCR tests, worked examples),
@@ -169,7 +169,7 @@ GCoreLinkageManifest := ⟨
 **Core artefact:** `CGFrameReadyGeneratorKit := ⟨M1, M2, M3, M4, M5, M6⟩`, where each `Mi` is a **card** with an explicit I/O surface and stable identifiers.
 `CGKitId` identifies the versioned **kit manifest** (`CG‑Kit@CG‑Frame`) that lists the six card ids and the minimal wiring pins needed to treat the chassis as a reusable unit (this is **not** a shipping pack; shipping remains governed by `G.10`).
 
-Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. To find what the kit can fix across jobs, take an input to the inclusion rule, selection or comparison and vary it within the agreed scope. Try a change that could reverse a verdict or undermine its grounds. Repeat for inputs that can change together. Trace each consequential difference to the source that could establish it. A rule or bound for the whole range can let you dispense with a local observation. Identify what has to be supplied afresh and any choice left to the user. Group the jobs by what that user can tell when they must commit. In each group, compare what would qualify on each job. If one alternative suffices, look for one they may use in all those jobs. If the kit must give the exact set, check for a difference in membership. Where a distinction is needed, show who can obtain it in time, which card carries it and how it affects selection. If it cannot be made, state what the kit can still deliver. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
+Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. To find what the kit can fix across jobs, take an input to the inclusion rule, selection or comparison and vary it within the agreed scope. Try a change that could reverse a verdict or undermine its grounds. Repeat for inputs that can change together. Trace each consequential difference to the source that could establish it. A rule or bound for the whole range can let you dispense with a local observation. Identify what has to be supplied afresh and any choice left to the user. Group the jobs by what that user can tell when they must commit. In each group, compare what would qualify on each job. If one alternative suffices, look for one they may use in all those jobs. If the kit must give the exact set, check for a difference in membership. Now go back to when candidates have to be prepared. Which requests can still arrive after that preparation? For a short complete inventory, list for each group the candidates that work throughout it. Use what the selector will be able to distinguish at that later choice. If preparing a different pool can change what the selector learns or what still qualifies, work out the groups and lists for each proposed preparation. To supply one answer when only the prepared pool is available, prepare a pool containing at least one candidate from every such list. A missed list leaves the selector without an answer. If the selector can identify the right list and find a prepared member in time, that member works for the group. If the selections are linked, check that one permitted selection rule can supply a suitable member in every group. To leave the selector every eligible choice, prepare every option due on any request still possible. At the later choice, can the selector tell for each option whether it is eligible? If two jobs still look alike but differ on this point, having the option ready cannot by itself supply that distinction. In either case, check that the same generation plan can supply the pool in time and that preparing it leaves the promised options usable. Where a distinction is needed, show who can obtain it in time, which card carries it and how it affects selection. If it cannot be made, state what the kit can still deliver. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
 
 The chassis inventories the cards and their connections so readers can view them together. The specifications it cites define CN, CG, CHR, CAL and selection semantics.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MP.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
-line_start: 95456
-line_end: 95714
+line_start: 96025
+line_end: 96283
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -77,7 +77,7 @@ The opposite failure declares one canonical Method representation for every user
 
 C.37 completes representation selection for one receiver and action. Use that complete result directly for one use. The profile below is needed only when several different uses must remain connected: recover common referents, correspondence, omitted claims and change dependencies without promoting co-use into identity or conformance.
 
-To build the profile, start with the current MethodDescription or candidate account. Follow who prepares, performs, supports, assesses or changes the work. Look for an earlier decision whose result another participant or that same person will need later. Compare the ways the result can reach them and the grounds they will need at that point. For each receiver/action pair, recover its subject results and complete the applicable `C.37` selection. Then relate the uses through shared source claims, unlike omissions, edition relations, correspondences and keep-separate decisions.
+To build the profile, start with the current MethodDescription or candidate account. Follow who prepares, performs, supports, assesses or changes the work. Look for an earlier decision whose result the same participant or another will need later. Compare the ways the result can reach them and the grounds they will need at that point. For each receiver/action pair, recover its subject results and complete the applicable `C.37` selection. Then relate the uses through shared source claims, unlike omissions, edition relations, correspondences and keep-separate decisions.
 
 First establish what follows from each account with its user’s stated preparation (§4.4). Carry out any commissioned trial. For a question about actual use, check existing work before weighing the benefit of another observation against its cost (§4.1, step 8). Retain the complete basis where later profile use needs it, without a second C.37 copy.
 
@@ -134,7 +134,7 @@ To find a claim that matters in two uses, follow what one participant produces t
 5. **Return a usable cross-use result.** Relate the shared claim and its supported interpretation to each affected use row. Preserve useful omissions: a supervisor may need the readiness condition without the operator's detailed steps, provided that omitted detail is not needed for the supervisor's action. Record an unresolved correspondence and name its missing input rather than treating every row as equivalent or unusable.
 6. **Follow a substantive change through the result it changes.** Replace the changed premise in each dependent explanation or calculation. Reconsider the action, result, stop and grounds in each use. A conclusion may still hold for a different reason. Check whether a previously harmless omission now changes another participant’s decision. If decisions must fit together, [check the combinations allowed by what each participant sees](https://fpf.tools/C.32.LCA:4.4). F.0.2.RC:4.4 develops this return when dependency reach is unknown. A.3.1.CC handles a contradicted maintained claim. Revise the affected accounts, repeat the affected comparison and preserve results whose grounds still hold.
 
-**Can we still use an answer already issued?** Trace unfinished work to the instructions now available to each participant. Check the dates of application and any rules for work already begun. Recover what the earlier answer established under the instruction then in force. To use it now, try to satisfy that claim while defeating the one the recipient needs. Allow for changes of subject and time. If this is impossible, the earlier claim suffices. For a positive answer, could the old condition hold while the new one fails? To carry over a known failure, reverse the test. Could the new condition hold where the old one failed? A refusal for lack of evidence may leave the condition itself unknown.
+**Can we still use an answer already issued?** Trace unfinished work to the instructions now available to each participant. Check the dates of application and any rules for work already begun. Recover what the earlier answer established under the instruction then in force. For present use, establish that the old finding and the applicable facts still fit together. Then try to satisfy that finding while defeating the claim the recipient needs. Allow for changes of subject and time. If this is impossible, the earlier claim suffices. For a positive answer, could the old condition hold while the new one fails? To carry over a known failure, reverse the test. Could the new condition hold where the old one failed? A refusal for lack of evidence may leave the condition itself unknown.
 
 If two cases with the same old answer now require opposite answers, compare the inputs on which they differ ([C.37 §4.5](https://fpf.tools/C.37:4.5)). Which of those can the recipient recover in time? Before the inputs disappear, could the producer supply the missing distinction or apply the new rule? An edition number alone cannot separate two cases from the same edition. Preserve the earlier judgement under the rule that applied then.
 

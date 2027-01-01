@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.6.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
-line_start: 148331
-line_end: 148721
+line_start: 149278
+line_end: 149668
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -166,7 +166,7 @@ Two overlapping assignments held by the same System may satisfy all five constra
 
 These facts may be recoverable from an existing execution trace, correspondence, direct observation or another adequate source; no particular record format is required.
 
-Reuse an already established pairing. When it is not established, inspect the point at which the histories would differ: for example, which commission's question the performer undertook and to which commission the resulting review answered. Shared task wording, holder and time alone do not decide that question. If the available facts still cannot distinguish the assignments, leave the attribution unresolved rather than asserting both.
+Reuse an already established pairing. For an open pairing, trace what the performer undertook and did under that appointment. If several appointments fit, compare what the evidence could show about work undertaken under just one, under several, or under a different assignment altogether. Another commission may merely have used the result later. What, if anything, in the available evidence distinguishes those histories? Shared task wording, holder and time alone do not decide that question. If the available facts still cannot distinguish the assignments, leave the attribution unresolved rather than asserting both.
 
 Select the Work occurrence from the contribution the recipient wants attributed. If it is one constituent of a larger job, identify that constituent under A.15.1 and check its assignment. An adequate commission and execution record can link the whole job directly to its assignment. Where the answer depends on contributions to that job, establish which performances composed it and how they supplied its result (B.1.5.EW). A confirmed assignment for a constituent can answer a question about that constituent. Its bearing on the whole depends on that Work-part relation and the contribution the assignment covered.
 
@@ -177,7 +177,7 @@ PerformedUnderAssignmentOccurrenceKey =
   <WorkOccurrenceSlot, SystemRoleAssignmentSlot>
 ```
 
-This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. Extending an open Work interval or later recording its end does not create another attribution occurrence while both participants and the direct relation remain the same. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
+This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. When work continues, check the assignment and the link over the additional time. An interruption in the appointment rules out attribution of the whole interval to it even if the same holder was reappointed. As long as both participants and the direct relation remain the same, continued work or a later record of its end leaves one attribution occurrence. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
 
 An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. If a record is missing, ask whether the work under this assignment would necessarily have left an entry still visible here (A.10 §4.6b). If not, the absence alone cannot rule out this link. Where the facts leave the link open, withhold attribution and state the limit on reliance. If another performer is established, rule this one out only where their contributions are incompatible. Failure of coverage or of the direct link rules the pair out.
 
@@ -327,7 +327,7 @@ A safety engineer or tool System can separately hold a covering safety-analysis 
 
 An access directory says Alice has `DB-Admin`. That entry describes an access or policy relation under its own scheme; the entry alone does not establish an `ApproverSystemRole` assignment.
 
-To attribute the approval, establish Alice’s contribution under A.13 and the approval Work under A.15.1. Which appointment covered that release and was in force throughout the work attributed to her? Trace her undertaking and performance of this approval to that same appointment (§4.2). The directory entry may support a separate authorization claim.
+Suppose the question is whether Alice approved a particular release under an appointment to approve releases in that scope. The appointment rule distinguishes the holder, the approver kind and the release scope. One appointment lasts as long as that rule holds without interruption for the same participants. To attribute the approval, establish Alice’s contribution under A.13 and the approval Work under A.15.1. Which appointment covered that release and was in force throughout the work attributed to her? Trace her undertaking and performance of this approval to that same appointment (§4.2). The directory entry may support a separate authorization claim.
 
 #### F.6:7.6 - Distributed Performers and Child Work
 
@@ -415,7 +415,7 @@ Making a log, status, decision, or evidence item a participant would confuse att
 | W3C [PROV-O](https://www.w3.org/TR/prov-o/), 2013 Recommendation — representation lineage | **Adapt as a representation contrast.** Its qualified association keeps activity, agent, role, and plan separately addressable. | Use the separation when checking reports and provenance. Do not treat a PROV association as an FPF assignment occurrence, its role as a system-role kind, its activity as dated Work, or a provenance record as proof that attribution obtains. | §§4.2, 4.5, and §7.3. Revisit only if the qualified-association meaning used in this contrast changes materially. |
 | [OCEL 2.0 Specification](https://www.ocel-standard.org/2.0/ocel20_specification.pdf), 2023 — event-log stress test | **Adapt as a logging stress test.** Trace the Work and each assignment through the export, including two commissions with the same holder and time. Check which pairings the reader can recover from the events, objects and qualified relations. Could an export with the same entries arise if a second commission only reused the result? Seek any missing distinction at the source (§7.2). | Use the separation, not the log's identities as the world-side ontology. An event is not thereby FPF Work, a qualifier is not thereby an assignment or system-role kind, and a row does not establish that attribution obtains. | §§4.2, 7.2, and 7.3. Revisit only if the event/object/qualified-relation structure used by this test changes materially. |
 
-gUFO is the current comparator because it directly addresses the classification–relational-aspect–occurrence separation at issue; PROV-O and OCEL answer narrower representation and logging questions and therefore serve as lineage and stress tests. A new edition number, publication status, or harmless wording change does not reopen the comparison. A material change to a distinction used above, or a competitor that offers a better direct Work–assignment attribution solution with at least the same exactness, readability, and use cost, reopens only the affected row and F.6 loci.
+gUFO is the current comparator because it directly addresses the classification–relational-aspect–occurrence separation at issue; PROV-O and OCEL answer narrower representation and logging questions and therefore serve as lineage and stress tests. A new edition number, publication status, or harmless wording change does not reopen the comparison. A material change to a distinction used above, or a competitor that offers a better direct Work–assignment attribution solution with at least the same exactness and readability at no greater cost of use, reopens only the affected row and F.6 loci.
 
 **When to revisit the comparison.** If A.2.1 or A.6.5 changes how an assignment species declares slot domains or how an occurrence supplies participant values, revisit §§4.3, 5, 7.1, and 9. If A.6.REL changes relation obtaining or occurrence identity, revisit §§4.1–4.2, 5, 7, and 9. If A.13 changes the actual-performer or obtaining-assignment basis, or A.15.1 changes Work admission, revisit the affected attribution conditions, examples, and checks. If a better direct Work–assignment solution changes the source decision, revisit §13 and only the solution or examples that depend on it. Wording or publication changes that leave these meanings intact require no refresh.
 

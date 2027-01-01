@@ -6,12 +6,12 @@ section_id: "C.36.MC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:intro — Intro"
-line_start: 114266
-line_end: 114272
+line_start: 115089
+line_end: 115095
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -27,5 +27,5 @@ keywords:
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Primary working result:** an account of how a way of working arose, spread, changed or disappeared in a particular practice. It can establish what people or technical agents took from others and what they worked out for themselves, or show which histories the evidence still allows. When deciding the future of the practice, use that account to judge whether to continue, revise, branch, replace or stop. Either question can remain open while the other is settled.
+> **Primary working result:** an account of how a way of working arose, spread, changed or disappeared in a particular practice. It can establish what the participants took from others and what they worked out for themselves, or show which histories the evidence still allows. When deciding the future of the practice, use that account to judge whether to continue, revise, branch, replace or stop. Either question can remain open while the other is settled.
 

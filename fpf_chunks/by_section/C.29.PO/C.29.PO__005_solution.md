@@ -6,12 +6,12 @@ section_id: "C.29.PO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:4 — Solution"
-line_start: 81831
-line_end: 81994
+line_start: 82269
+line_end: 82432
 dependencies:
   - "A.18"
   - "A.19"
@@ -96,7 +96,7 @@ If neither passing set contains the other, take one exception in each direction.
 
 **How could I discover an implication?** Take the cases in which A holds. Try to make B fail while keeping A and the rules of the domain. One such case refutes “every A is B”. To establish the implication, rule out all such cases, for instance by deriving what A forces under the rules (§4.2.4). When you can only ask about assignments, try forcing every member with B into use. Suppose a service will only say whether it can assign a distinct member of one fixed finite collection to each place on a list. Each place calls for one feature, requests may repeat and there are no further constraints. If the collection is empty, the count is zero. Otherwise, where repeated places are allowed up to the size of the collection, ask for one B place and increase the request until it fails or reaches that size. A failed request for one gives a maximum of zero. With a known upper limit you can halve the remaining range instead. Take the largest feasible number of B places. If you know it equals the collection size, every member has B. If the service accepts lists one place longer, try to fill those places **and one A place**. All members with B must already serve the B places. So an extra A fits exactly when the exception exists. Try the reverse direction too. Reuse can defeat this inference. With a limit on list length you may be able to [answer every permitted request](https://fpf.tools/C.29.1:4.4.1.3) and still lack the comparison needed to build the scale.
 
-**What does a single scale let us do?** With nested passing sets, sort the places from most demanding to least. At position i, at least i members must pass its test since every earlier place also requires someone who passes it. This suffices. At most i − 1 have been used, leaving a suitable member free. To carry out the assignment, [obtain access to the eligible members](https://fpf.tools/C.29.1:4.4.1.3) and take any such free member at each step, or have the service make the assignment. With incomparable tests that choice can take the only member needed later.
+**What does a single scale let us do?** With nested passing sets, sort the places from most demanding to least. At position i, at least i members must pass its test. The earlier places need distinct members that also pass it, and we need one more here. This suffices. At most i − 1 have been used, leaving a suitable member free. To carry out the assignment, [obtain access to the eligible members](https://fpf.tools/C.29.1:4.4.1.3) and take any such free member at each step, or have the service make the assignment. With incomparable tests that choice can take the only member needed later.
 
 **Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite totally ordered scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.B.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
-line_start: 17091
-line_end: 17988
+line_start: 17198
+line_end: 18095
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -278,7 +278,7 @@ Keep that predicate distinct from the episteme carrying the claim.
 
 **Intent.** State one atomic deontic claim. A generic prescription states what one policy or other normative episteme requires; it does not create an individual duty bearer or commitment occurrence. A claim that one actual System or separately governed party has that duty instead cites one separately obtaining A.2.8 `U.Commitment`. When a sentence sounds permissive, use §4.5; only its **Grant or norm** row enters D. Writing the `D-*` sentence alone neither institutes a relation nor establishes compliance.
 
-**Adjudication.** For a generic prescription, inspect the normative source, its applicable rule content, scope, and current edition. For an individual duty, apply A.2.8 to the separately obtaining commitment and its actual basis. The wording alone establishes neither obtaining nor compliance.
+**Adjudication.** For a generic prescription, inspect the normative source, its applicable rule content, scope, and current edition. To decide whether a party owes a duty, apply [A.2.8 §4.5](https://fpf.tools/A.2.8:4.5) to the proposed undertaking and its instituting conditions. Until the commitment has been identified, state the question or finding about an independently identified subject. Which condition failed or is still unknown? The individual-duty D form below asserts that the duty obtains and requires its actual basis. The wording alone establishes neither obtaining nor compliance.
 
 **Canonical form.** First choose the route. A generic D claim names the normative episteme and the rule content being stated, without inventing an individual bearer.
 

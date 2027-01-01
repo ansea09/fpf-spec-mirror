@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.3.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
-line_start: 157436
-line_end: 157914
+line_start: 158392
+line_end: 158870
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -182,7 +182,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-**What should count as one observation?** Trace one request, attempt or exposure from the point at which it qualifies for the measurement. Follow it even if no one can yet judge the result. Check when the result can be judged. Match the events to the same occasion under the counting rule, even if one order produces several attempts or one operation serves several orders. Trace how people or instruments would record it, including a possible interruption or retry. This can reveal both missing occasions and duplicate records. Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](https://fpf.tools/C.16:5.3.1) for the chosen quantity.
+**What should count as one observation?** Trace one request, attempt or exposure from the point at which it qualifies for the measurement. Follow it even if no one can yet judge the result. Check when the result can be judged. Match the events to the same occasion under the counting rule, even if one order produces several attempts or one operation serves several orders. Trace who or what would record it and how, including a possible interruption or retry. This can reveal both missing occasions and duplicate records. Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](https://fpf.tools/C.16:5.3.1) for the chosen quantity.
 
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
@@ -271,7 +271,7 @@ Represent the distinctions needed by the measurement. A scale type may be combin
 * **Cyclic:** state the period and principal interval. Recover from the use whether the direction matters and whether complete turns count. For two readings in the same half-open principal interval and a forward move of less than one turn, subtract the start from the finish and add one period if the difference is negative. To measure a reverse move of less than one turn, exchange the readings and use the same calculation for its length. For shortest separation take the smaller of the forward distance and its complement to one period. The end readings alone leave any extra turns unknown.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**
-First identify the relation people can establish in the work. Trace how the measurement represents it and how a program encodes that value. If distinct objects have the same reading, identify what the observation still lets you distinguish about them. Distinct identifiers alone cannot restore a distinction the measurement lost. To use their order, establish how they were assigned. When a numeric encoding or embedding is used for convenience or tooling, CHR MUST publish the following information.
+First identify the relation the practitioner can establish in the work. Trace how the measurement represents it and how a program encodes that value. If distinct objects have the same reading, identify what the observation still lets you distinguish about them. Distinct identifiers alone cannot restore a distinction the measurement lost. To use their order, establish how they were assigned. When a numeric encoding or embedding is used for convenience or tooling, CHR MUST publish the following information.
 
 * Which relations the encoding lets a user recover and under what changes (the invariants), such as order alone, ratios, neighbourhoods in a topology or the cyclic order across the end of a period.
 * Which operations the user cannot justify with these codes.
@@ -281,7 +281,7 @@ Use the codes only for operations justified by those relations. A claim to stron
 
 **Can we still compare two groups on an ordinal scale?** Take two nonempty groups graded by the same rule on a finite, totally ordered scale. Suppose any common strictly increasing numerical coding is allowed. At each grade above the lowest, compare the fractions of each group reaching at least that grade. If A’s fraction is never smaller and is larger for at least one mark, A has the higher mean code under every allowed coding. This is first-order stochastic dominance. If all fractions agree, the distributions agree. If the leads change sides, the ranking by mean code depends on the coding.
 
-**Why these counts suffice.** Start everyone at the lowest code. For each step up add the gap between successive codes to everyone who reached that step. In a group mean that addition contributes the gap times the fraction who reached it. Every gap is positive. This proves the first comparison. Where the leads change sides, keep the other gaps fixed and increase the gap at a mark favouring A until A leads overall. Do the same from the original coding at a mark favouring B. Both rankings are possible. With further restrictions on the gaps, use only the permitted changes. None of these comparisons measures how much better anyone is.
+**Why these counts suffice.** Give every graded item the lowest code to start with. At each step up, add the gap between successive codes to the running value for every item that reached that step. In the mean this contributes the gap times the fraction of items that reached it. Every gap is positive. This proves the first comparison. Where the leads change sides, keep the other gaps fixed and increase the gap at a mark favouring A until A leads overall. Do the same from the original coding at a mark favouring B. Both rankings are possible. With further restrictions on the gaps, use only the permitted changes. None of these comparisons measures the size of a quality difference. To report this ordinal comparison, give the fractions reaching the marks and the ordering they support. Here we varied hypothetical codes to find out whether the order can change. To report an actual score, establish a scoring rule with its own grounds (A.18 §4.2, E.17 CC-MVPK-4).
 
 **S6 — Publish legality + guard surfaces (Guard Macros + LegalityMatrix).**
 CHR publishes a `CHR.LegalityMatrix` and a `CHR.Guards` surface that downstream operators can reference.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RO.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
-line_start: 101304
-line_end: 101574
+line_start: 101945
+line_end: 102215
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -100,7 +100,7 @@ For an empirical expectation give the observations and conditions for repetition
 
 Use the grounds for the requested range. If a consequential doubt remains, ask what would distinguish the alternatives. Try an input on which their results differ, or check the premise on which the conclusion depends. If the evidence falls short, state what it still supports and where the uncertainty matters. Demonstrate where readers need it and conduct commissioned trials. Calculation under a physical model gives a setting, bound or prediction. For actual delivery obtain evidence of what was delivered in the run.
 
-**Can I tell when to act here?** When a distinction matters, look for two possible situations that call for different actions or different grounds for the same action. How does the new source of information represent the difference? Check the rule that reads the evidence against what can actually occur, including the possible reasons for an absent observation. Then find an action available here and establish what it changes. Check the reading and the ability to act on it separately ([§5.3](https://fpf.tools/C.39.RO:5.3)).
+**Can I tell when to act here?** For a prescribed answer, look for two possible situations that require different answers or different grounds for the same answer. If several actions could serve, apply §4.3 to all the situations you cannot yet distinguish. Every pair may share an action while all together share none. How does the new source of information represent the difference? Check the rule that reads the evidence against what can actually occur, including the possible reasons for an absent observation. Then find an action available here and establish what it changes. Check the reading and the ability to act on it separately ([§5.3](https://fpf.tools/C.39.RO:5.3)).
 
 Would the result serve? Repair the dependent step or restrict its use when a premise fails (§5.3). One failure may leave other attempts open. To exclude a family find what defeats **every** member. A worked case can reveal a defect. A general conclusion needs its argument or empirical grounds.
 
@@ -120,7 +120,7 @@ If a setting still works at the next position, what could prevent keeping it? Th
 
 When does a separate check on every pair suffice? Take a finite group of positions. Each admits a nonempty interval on the same ordered set of available settings. Each interval excludes settings below it and settings above it. The exclusions from below are nested, as are those from above. Choose a position excluding the most from below and one excluding the most from above, comparing by inclusion. A setting that works at both works everywhere. If one position supplies both limits, any setting that works there suffices. For arbitrary sets check the whole intersection. See [§5.1](https://fpf.tools/C.39.RO:5.1) for both kinds of choice and [C.40 §4.8.3](https://fpf.tools/C.40:4.8.3) for search weights.
 
-**How few switching opportunities can we arrange in advance?** Suppose we can leave an opportunity unused. Choose one schedule of gaps for all the runs. Count the opportunities provided, even on runs that use fewer. Take a finite list of possible runs with the same positions and available gaps. The settings and switches we choose do not affect which settings will work later, which adjustments will be available or what reports we will receive. We can act on [what we have learned by each choice](https://fpf.tools/C.43:4.6) and remember it.
+**How few switching opportunities can we arrange in advance?** Suppose we can leave an opportunity unused. Choose one schedule of gaps for all the runs. Count the opportunities provided, even on runs that use fewer. Take a finite list of possible runs with the same positions and available gaps. The settings and switches we choose do not affect which settings will work later, which adjustments will be available or what reports we will receive. At each choice, the agent deciding can use [all the information available for earlier choices](https://fpf.tools/C.43:4.6) as well as the new reports received in time. If the role passes to another agent, establish what reaches that agent before relying on this assumption.
 
 At the start of a group, put together the runs we cannot yet tell apart. For each such set, keep the settings that work on **every run in it throughout the group**. We must pick one of these settings and can do so independently for each set. As we extend the group, keep using the information available at its start. To act on a later report, we need a new opportunity.
 

@@ -6,12 +6,12 @@ section_id: "A.6.M:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:5 — Archetypal Grounding"
-line_start: 28053
-line_end: 28064
+line_start: 28223
+line_end: 28234
 dependencies:
   - "A.10"
   - "A.20"

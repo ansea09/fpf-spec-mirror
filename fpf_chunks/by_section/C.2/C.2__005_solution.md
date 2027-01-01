@@ -6,12 +6,12 @@ section_id: "C.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:4 — Solution"
-line_start: 58321
-line_end: 58379
+line_start: 58578
+line_end: 58636
 dependencies:
   - "A.1"
   - "A.10"
@@ -89,7 +89,7 @@ A limited complementary source need not weaken existing grounds. Reconsider affe
 
 **What if a premise changes?** Find each inference that used it. Follow the effect into each use, keeping the grounds of each alternative together ([B.5.RR §4.3](https://fpf.tools/B.5.RR:4.3)). A conclusion can survive on different grounds.
 
-**Which grounds must travel with the conclusion?** Start with what the recipient must be able to produce. If a change only withdraws support, cross out every argument that needs a lost premise, including all uses of a shared source. For each request, group the changes the recipient cannot distinguish in time. Can they still give one answer warranted throughout that group? If they must also give reasons, a proof by cases can work. Establish that the cases exhaust the possibilities and show how the answer follows in each. If they must produce a particular kind of evidence, find an eligible item they can select and supply throughout the group. The proof by cases may still stand when no such item exists. To find which source to check or which reports to retain, use [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). If a change introduces contrary evidence, reconsider the force of the surviving arguments too.
+**Which grounds must travel with the conclusion?** Start with what the recipient must be able to produce. If a change only withdraws support, cross out every argument that needs a lost premise, including all uses of a shared source. For each request, group the changes the recipient cannot distinguish in time. Can they still give one answer warranted throughout that group? If they must also give reasons, a proof by cases can work. Establish that the cases exhaust the possibilities and show how the answer follows in each. If they must produce evidence, what can they obtain and supply by the deadline? To hand over one existing report now, cross out any report unavailable or invalid in a case still possible on their information. They must be able to identify and deliver a survivor. With none left, a proof that every case has a valid report cannot secure that handover. If a check or observation is allowed, try one they can make throughout the group. Regroup all possible histories by what the agent choosing next can still distinguish in time, allowing for an inconclusive result or no reply where possible. Can they supply the required evidence in each group, perhaps after further checks? Different findings can call for different evidence. If a branch runs out of time or means, try a different plan. To choose what to retain, [keep what will let the recipient serve any of the groups](https://fpf.tools/C.40.OP:4.4.1). For withdrawals identified before handover, or for deciding which uncertain sources to check under the conditions given there, use [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). If a change introduces contrary evidence, reconsider the force of the surviving arguments too.
 
 Γ respects holon identities and boundaries. Assess permission to act and the value of further inquiry separately.
 

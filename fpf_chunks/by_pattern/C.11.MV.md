@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.MV.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
-line_start: 65823
-line_end: 66118
+line_start: 66128
+line_end: 66423
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -133,7 +133,7 @@ This also makes stopping constructive. A `stop` can protect scarce Work or avoid
 
 What does the extra operation protect against? Recover the instructions in force. Which actions do they require, which may a performer omit and when must work stop? Check what the performer actually did separately. A successful run can show that an action was possible. Repetition of that action need never reveal whether the performer was free to omit it. [Which choices can the record establish](https://fpf.tools/A.3.1.WT:4.4)? To estimate how often the method is used, establish the population and period in question. [Which cases could be missing from the records?](https://fpf.tools/RMP.5:4.2.1)
 
-Take the condition that the extra operation would establish. Where else could it already be assured? Check the scope, reliability and duration of that assurance. Does it still apply when the next participant acts? Where it does, try the less demanding method with the means available. Check that the recipient still gets the result and protection needed in time and that the method complies with the applicable rules. Keep any separate duty to perform the operation. Who must choose the method? Group the jobs by what that person can tell before committing. For a guarantee on every job, if any job in a group requires the extra operation, allow for it throughout unless the chooser can separate the jobs in time. For a risk limit, check the proposed rule at the promised scope (§4.1, step 8). If neither method works, consider another arrangement or a stop.
+Take the condition that the extra operation would establish. Where else could it already be assured? Check the scope, reliability and duration of that assurance. Does it still apply when the next participant acts? Where it does, try the less demanding method with the means available. Check that the recipient still gets the result and protection needed in time and that the method complies with the applicable rules. Keep any separate duty to perform the operation. Who must choose the method? Group the jobs by what the chooser can tell before committing. For a guarantee on every job, if any job in a group requires the extra operation, allow for it throughout unless the chooser can separate the jobs in time. For a risk limit, check the proposed rule at the promised scope (§4.1, step 8). If neither method works, consider another arrangement or a stop.
 
 Compare the resulting course with using the more demanding method throughout and with the other feasible alternatives (§4.1, steps 5–8). Which uses actually release a scarce resource? When and by whom could it be used? Against each alternative, what extra work does it take to tell the situations apart, switch methods and keep both available? Deduct its cost where the comparison uses a common scale. Compare any remaining burdens separately. Test any proposed change to a safeguard under §4.5. See §5.3 for the decision with and without an assurance at the source.
 

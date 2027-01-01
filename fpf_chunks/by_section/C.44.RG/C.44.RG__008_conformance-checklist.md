@@ -6,12 +6,12 @@ section_id: "C.44.RG:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.RG/C.44.RG__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.RG — Redirect Attention When Work Drifts from the Goal"
   - "C.44.RG:7 — Conformance Checklist"
-line_start: 112824
-line_end: 112832
+line_start: 113593
+line_end: 113601
 dependencies:
   - "A.6.CO"
   - "C.43"

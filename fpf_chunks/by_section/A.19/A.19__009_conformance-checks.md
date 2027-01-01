@@ -6,12 +6,12 @@ section_id: "A.19:6"
 section_title: "Conformance checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__009_conformance-checks.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:6 — Conformance checks"
-line_start: 40910
-line_end: 40941
+line_start: 41106
+line_end: 41137
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,14 +50,14 @@ keywords:
 
 ### A.19:6 - Conformance checks
 
-Start with the use for which the space was chosen. When a space is commissioned to support a decision or explanation, establish which distinctions that use requires and why the retained coordinates and relations preserve the answer over the required domain. A sufficient bound can justify the answer for every reachable configuration even if the exact set of possibilities is unknown. A claimed exception requires a configuration that can occur under the stated conditions. If the commission supplies the space and asks only for an evaluation, apply its declared predicate and conditions.
+Start with the use for which the space was chosen. When a space is commissioned to support a decision or explanation, establish which distinctions the coordinates and relations must preserve. Can the recipient recover the required answer and grounds within the intended domain? For a guaranteed action, check the choice for each group still indistinguishable on the available readings and other timely information (§0). A sufficient bound can justify the answer for every reachable configuration even if the exact set of possibilities is unknown. A claimed exception requires a configuration that can occur under the stated conditions. If the commission supplies the space and asks only for an evaluation, apply its declared predicate and conditions.
 
 **Base declaration**
 
 1. The ordered basis names every slot's Characteristic, Scale, admissible value set, position, and subject/input signature.
 2. A complete point contains one Coordinate from each Scale. Missing, censored, unknown, and inapplicable inputs remain separate observation or evaluation statuses.
 3. No order, topology, distance, normalization, indicator, aggregation, or comparison is implied. Any one that is present is named explicitly.
-4. When a `CharacteristicSpacePredicate` is present, its input variable, domain, Coordinate projection, Boolean expression, cut or band, composition, and polarity are recoverable. A binary comparison remains separate.
+4. When a `CharacteristicSpacePredicate` is present, its input variable, domain, Coordinate projection, Boolean expression, cut or band, composition, and polarity are recoverable. A binary comparison remains separate. When commissioning the test for a use, establish which relation it answers there. If it certifies only a guarantee, what follows from a refusal? If someone must act on a pass, how can they choose a way in time (§5.1.8)?
 5. The declaration contains no hidden evaluation result, gate decision, evidence relation, publication object, or permission to act.
 
 **Triggered additions**

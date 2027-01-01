@@ -6,12 +6,12 @@ section_id: "E.11.FIND:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:intro — Intro"
-line_start: 129218
-line_end: 129223
+line_start: 130118
+line_end: 130123
 dependencies:
   - "B.5.PI"
   - "E.11"

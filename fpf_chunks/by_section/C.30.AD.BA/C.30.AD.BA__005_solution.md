@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:2 — Solution"
-line_start: 83280
-line_end: 83451
+line_start: 83718
+line_end: 83889
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 
 **Which structures matter?** Take a use of the built asset and the effect it requires in each operating mode. Trace the actions that would produce or prevent that effect. For each action, locate what must pass, what must stay apart, the space needed and who or what controls the action. Trace each transfer to its connections, each separation to what keeps the parts or flows apart, each use of space to the clearances it needs and each control action to what can carry it out. Try changing one relation while keeping the available descriptions true. If that could change the verdict, seek a description or observation that constrains the relation too (§2.1).
 
-Distinguish a choice of design for each mode from a single design that must support them all. For a common design, keep the fixed parts the same. For an allowed switch, work back from the time the new mode has to be ready. Include time to detect the need, act and complete the transition. Check when the person or controller able and entitled to switch can recognise the need. Trace the required performance through the transition itself. Modes that look identical at the last time to act need a common admissible response ([C.43 §4.2](https://fpf.tools/C.43:4.2)).
+Distinguish a choice of design for each mode from a single design that must support them all. For a common design, keep the fixed parts the same. For an allowed switch, work back from the time the new mode has to be ready. Include time to detect the need, act and complete the transition. Who detects the need, who can authorize a switch and who can make it? Where these roles are separate, include what has to reach each participant and when. Trace the required performance through the transition itself. For an installed asset, which configurations still fit the evidence? Establish that these cover the actual one. At each commitment, group the possible modes and configurations by what the participant making that choice can then tell apart. Can the participants each choose one response per group, act together and still meet the duties through every remaining change of mode ([C.43 §4.2](https://fpf.tools/C.43:4.2))?
 
 Name the asset and the selected A.22 structures. Recover subject-relation occurrences for claims about actual relations. For a proposed arrangement keep the corresponding candidate content. Cite an obtaining `ArchitectureRelation` only when its C.30 predicate holds. Otherwise retain the required, desired, expected, candidate, negative or unresolved content in a bounded `ArchitectureClaim`.
 

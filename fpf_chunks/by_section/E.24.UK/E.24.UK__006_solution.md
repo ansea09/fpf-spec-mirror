@@ -6,12 +6,12 @@ section_id: "E.24.UK:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:4 — Solution"
-line_start: 145217
-line_end: 145504
+line_start: 146152
+line_end: 146439
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -286,14 +286,14 @@ The PatternID locates the applicable rule content. C.3 states the membership and
 
 Use this conversion guide when a source ontology, schema, standard, class hierarchy, or top-level ontology uses words such as type, class, category, object type, entity type, kind, or subtype. BFO-style, ISO-style, OWL/RDF, database-schema, programming-language, and discipline-local type systems are source ontologies or representation regimes; they do not become FPF `U.*` names by translation.
 
-First recover the source construct by value. Follow a use of the term through a source rule, query or worked case. Change one feature of a candidate in thought. Trace whether the source would now exclude the candidate, reject an encoding or disallow an operation on it. Check that reading against the applicable source definitions and exceptions (F.0.1). Recover the following distinctions where they matter.
+First recover the source construct by value. Follow a use of the term through a source rule, query or worked case. Try changing one feature of a candidate in thought. If the source couples features, compare admissible combinations. Hold the others fixed only where the rules permit it. Trace whether the source would now exclude the candidate, reject an encoding or disallow an operation on it. Check that reading against the applicable source definitions and exceptions (F.0.1). Recover the following distinctions where they matter.
 
 - source name and source ontology or schema;
 - source identity rule, membership rule, extent rule, or recognition rule;
 - source relations such as is-a, part-of, realizes, participates-in, depends-on, or equivalent local relations;
 - intended source use: classification, query, modeling, exchange, validation, reasoning, implementation, or documentation.
 
-Recover what the receiving practitioner must decide from those source distinctions. For a question about membership, test which individuals satisfy the criterion in each practice. For a question about composition, establish which constituents form a whole of the specified kind. For a question about models at different levels of abstraction, fix the inquiry and identify what each model allows or rules out. A source hierarchy may combine several relations. Map each one used in the inference and give the grounds for any conclusion that crosses them. One local classification needs only its applicable criterion and facts.
+Recover what the receiving practitioner must decide from those source distinctions. For a question about membership, identify the individuals compared and where both criteria apply. If membership here is meant to warrant membership there, take any qualifying individual here and show why it must satisfy the other criterion there. Look for one that fails it. Check the reverse separately when needed. Where an individual has several permitted counterparts, establish which must qualify for the intended inference. For a question about composition, establish which constituents form a whole of the specified kind. For a question about models at different levels of abstraction, fix the inquiry and identify what each model allows or rules out. A source hierarchy may combine several relations. Map each one used in the inference and give the grounds for any conclusion that crosses them. One local classification needs only its applicable criterion and facts.
 
 Select the FPF object for each contribution the receiving work needs:
 

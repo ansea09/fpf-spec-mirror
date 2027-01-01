@@ -6,12 +6,12 @@ section_id: "C.39.INV:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:6 — Bias‑Annotation"
-line_start: 98439
-line_end: 98446
+line_start: 99028
+line_end: 99035
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.39.INV:6 - Bias‑Annotation
 
-The question “What do successful cases have in common?” favours effects that survived to be recorded. Go back to a point where work could have stopped before anyone recorded it. How would you have known it was there? Use what the people doing the work could know at that point. A later observer may already have the missing connection.
+The question “What do successful cases have in common?” favours effects that survived to be recorded. Go back to a point where work could have stopped before anyone recorded it. How would you have known it was there? Use what each performer could know at that point. A later observer may already have the missing connection.
 
 A solution supplied as an example can suggest both a principle and an arrangement. To look for a different principle, set the solution aside and recover the original obstacle. Suppose you cannot get the effect the example relies on. Trace the first loss to a choice you could change earlier, or look for a different effect that could serve the same purpose (§§4.1–4.3). What would now make success possible?
 

@@ -6,12 +6,12 @@ section_id: "C.29.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:5 — Archetypal Grounding"
-line_start: 80446
-line_end: 80674
+line_start: 80883
+line_end: 81111
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.29.1:5 - Archetypal Grounding
 
-Which distinction changes the answer? In §§5.1–5.4 follow an operation from one representation to another and back. In §§5.5–5.11 try changing who can report what, which question will be asked or what the next person can still recover. Each conclusion depends on the stated conditions of the work.
+Which distinction changes the answer? In §§5.1–5.4 follow an operation from one representation to another and back. In §§5.5–5.11 try changing who can report what, which question will be asked or what the next user can still recover. Each conclusion depends on the stated conditions of the work.
 
 #### C.29.1:5.1 - Transfer a reservation update to available stock
 
@@ -236,7 +236,7 @@ Suppose instead that the editor must nominate one example of A before learning w
 
 **How far do we have to count?** A reviewer may ask for one or two successes after at most one individual withdrawal. The notice identifies the group and whether we lost a success. Record zero, one, two or “three or more” for each group. After the withdrawal subtract the loss and cap the remaining counts at two everywhere. Compare two with three successes before the notice. Losing one success from either leaves only the latter group able to supply two.
 
-**What if one supplier can withdraw all its records?** The reviewer now needs to see two surviving records, each originally supplied by just one supplier. Take one from each of three suppliers if available. Two records cannot guarantee two survivors. With only two suppliers we need two from each, since either may have to supply both. Check what can be lost together before applying the [cap in §4.4.2](https://fpf.tools/C.29.1:4.4.2).
+**What if one supplier can withdraw all its records?** The reviewer now needs to see two surviving records, each originally supplied by just one supplier. The notice identifies the withdrawn supplier, if any, and we can retrieve the others in time. Take one from each of three suppliers if available. Two records cannot guarantee two survivors. With only two suppliers we need two from each, since either may have to supply both. Check what can be lost together before applying the [cap in §4.4.2](https://fpf.tools/C.29.1:4.4.2).
 
 **Must we learn both grades?** A gate may allow a trial with restrictions or block it (A.21 §4.6). Suppose exactly one of two checks blocks it and the other permits it with restrictions. We must give the worst remaining grade after either check is dropped. Reading either grade tells us both. We cannot apply the lower bound in [§4.4.2](https://fpf.tools/C.29.1:4.4.2) that needs all grades to be at their lowest together.
 

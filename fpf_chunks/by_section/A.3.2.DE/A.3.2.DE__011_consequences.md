@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__011_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:9 — Consequences"
-line_start: 13973
-line_end: 13978
+line_start: 14075
+line_end: 14080
 dependencies:
   - "A.3.2"
   - "C.37"

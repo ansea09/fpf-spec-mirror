@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 128973
-line_end: 129114
+line_start: 129873
+line_end: 130014
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -29,8 +29,8 @@ dependencies:
   - "F.18"
   - "G.11"
 keywords:
+  - "can they reach it in time for that decision?"
   - "query cues"
-  - "status and relevant dependencies support the choice"
 ---
 
 ### E.11:5 - Archetypal Grounding
@@ -73,7 +73,7 @@ Now hold the list of results fixed. One designer needs to tell reviewers what an
 
 If one entry mixes architecture, diagrams, evidence, dashboard use and commitment, recover the choice first. Use `ARCHITECTURE` for structural design, `WORKING-DOCUMENTS` and E.17/C.30.AD for description and display. Use `OPTION-COMPARISON` when evidence or commitment distinguishes alternatives, with A.10/B.3/A.21 where applicable. Preserve dependencies that change where to begin. Keep search phrases available in the ToC or retrieval.
 
-Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Delete the duplicate when readers starting from each of its questions can still reach the corresponding help in time (§4.5.1).
+Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Before deleting the duplicate, account for each use it serves. Can readers still reach the corresponding help in time from every starting question and recover any conditions they need before acting? Remove the entry when these uses are preserved (§4.5.1).
 
 
 
@@ -149,7 +149,7 @@ A team says, “Adding review capacity for two sprints will double backlog reduc
 
 Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For the backlog, compare the expected fall per sprint with and without the added capacity, using the same counting rule. Count completions and other departures. Subtract new arrivals, reopened reviews and other entries, counting each addition or removal once. Check that there is a positive reduction rate to double. For those two sprints check when each approval is needed and how many reviews can finish, allowing for work already under way, preparation and any shared resources (C.27 §4.1). For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
 
-Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle where the claim or its required grounds depend on several contributors together; `C.26.3` for viability diagnosis and selected boundary regulation.
+Which part of the claim is still open? Use `A.3.3` for a reusable transition law or a model of the dynamics. Use `B.1.4` when order, timing or coverage changes the combined result and `B.1.6` to combine demands on resources. For a bounded comparison of two profiles see `A.19.CPM`. For a benchmark report others must be able to reproduce, use `G.9` to establish comparable conditions. For a quality claim, would one Characteristic on its Scale settle the question? If the claim or its grounds depend on several contributors together, state how they combine (`C.25`). Use `C.26.3` when protecting a function under disturbance requires meeting several limits together. You may need to assess viability, choose how to regulate the boundary or both.
 
 `C.24` addresses call planning for an already fixed action. A relied-on causal effect belongs to `C.28`, not to the fact that the rate changed.
 

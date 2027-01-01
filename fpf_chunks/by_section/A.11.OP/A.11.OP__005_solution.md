@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 32800
-line_end: 32873
+line_start: 32974
+line_end: 33047
 dependencies:
   - "A.10"
   - "A.11"
@@ -64,7 +64,7 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 
 **Test the step and then the rule.** Compare the work with and without the step on the occasion in question. Check how far any earlier result still serves each affected use (C.19.2). For example, a stored calculation can settle a design choice while an agreement to repeat the calculation independently still calls for work. Establish what the agreement covers (§4.4).
 
-For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, work back from the loss to an earlier sign. Check that the performer can learn of it and act in time even without the step. Skipping an inspection can remove the only warning of the defect. If cases remain indistinguishable, look for protection the performer can provide across all of them. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
+For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Could the same signs available to the performer before the choice occur both where it is safe to omit the step and where omission would cause that loss? If so, work back from the loss to an earlier sign. Check that the performer can learn of it and act in time even without the step. Skipping an inspection can remove the only warning of the defect. For a guarantee, group the occasions by what the performer can tell in time. In each group consider both performing and omitting the step. Keep each alternative that works throughout the group, including time for the remaining work. If both work, that test alone leaves the choice open. If only performance works, require it there. If only omission works, requiring the step would defeat the guarantee. If neither works, seek another protection or an earlier distinction. Where choices interact, check the rules together (A.7.2 §4.1, step 4).
 
 Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? Before making several steps optional, check the omissions that would then be allowed together. Two steps may each replace the other. If the result requires one of them, require a sufficient alternative and check who can provide it. Keep a common means where repetition or comparison itself requires one. C.42 §4.1 develops the change across all affected uses.
 

@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:3 — Forces"
-line_start: 21919
-line_end: 21928
+line_start: 22080
+line_end: 22089
 dependencies:
   - "A.15"
   - "A.20"
@@ -35,7 +35,7 @@ keywords:
 | Force | Tension |
 | --- | --- |
 | Reader economy vs source relation | Readers need short, useful renderings, but shortness must not erase the source-bearing side or its limits. |
-| Ordinary use vs exact reuse or reliance | Independent transfer requires the exact branch; other reuse or reliance opens it when endpoint or construction identity matters. Add evidence or assurance only to the extent required by that use. |
+| Ordinary use vs exact reuse or reliance | Independent transfer of the source-to-result comparison requires the exact branch; other reuse or reliance opens it when endpoint or construction identity matters. Add evidence or assurance only to the extent required by that use. |
 | Helpfulness vs non-admissible authority interpretation | A reader may propose the same short account for orientation and for a decision requiring evidence, a Bridge or substitution claim, approval, or execution authority. Those uses need their own support. |
 | Coarsening-chain reuse vs provenance reset | Reusing one coarsened rendering to make another saves effort, but it must not reset source path, loss envelope, uncertainty, or reopen duty. |
 

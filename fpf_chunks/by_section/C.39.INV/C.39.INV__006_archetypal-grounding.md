@@ -6,12 +6,12 @@ section_id: "C.39.INV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:5 — Archetypal Grounding"
-line_start: 98415
-line_end: 98438
+line_start: 99004
+line_end: 99027
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -37,7 +37,7 @@ keywords:
 
 Consider a scheduled export. [Healthchecks.io can create a check on the first signal](https://healthchecks.io/docs/autoprovisioning/). A job that never starts would never create its own check that way. Arrange a separate check from the order for the export. Try a first run that sends nothing. Who will notice and still have time and permission to repeat it (§4.3)?
 
-The last success on record may be yesterday’s. A test item sent today reaches the destination and tells us how long it took to pass through. Today’s ordered batch could still be missing. Ask the recipient to check what arrived against the order and confirm receipt of a usable batch. If the order is withdrawn, tell the person holding time for a repeat. If a request for a repeat can go missing, examine a proposal to resend the batch unless the operator receives a release in time. Suppose only the confirmation goes missing. If a repeat could duplicate work, could the recipient recognise both copies by a reference unique to that batch and use just one? If the order restricts retransmission, what could the operator learn about delivery or withdrawal of the order in time to decide whether to send again (§4.3.1)?
+The last success on record may be yesterday’s. A test item sent today reaches the destination and tells us how long it took to pass through. Today’s ordered batch could still be missing. Ask the recipient to check what arrived against the order and confirm receipt of a usable batch. If the order is withdrawn, tell whoever is holding time for a repeat. If a request for a repeat can go missing, examine a proposal to resend the batch unless the operator receives a release in time. Suppose only the confirmation goes missing. If a repeat could duplicate work, could the recipient recognise both copies by a reference unique to that batch and use just one? If the order restricts retransmission, what could the operator learn about delivery or withdrawal of the order in time to decide whether to send again (§4.3.1)?
 
 Now take a team that has promised a partner an analysis. When they make the agreement, the helper sets aside time for a check and any repair. Suppose the helper can release that time upon learning that the partner can use the analysis without the reserved help. A reply saying “We can use it” could refer to either of two analyses and could assume that help is still available. Give each delivery its own reference and ask the partner to return it with a statement of whether they can use the analysis without the reserved help. If one appointment covers both, the helper keeps it until they can establish for each analysis that the partner can use it without the reserved help or that the obligation has ended. Could two checks still compete for the same helper if only one analysis failed? Yes, if confirmation of the other one never arrived (§4.3).
 

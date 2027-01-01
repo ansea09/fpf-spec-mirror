@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.QM.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
-line_start: 11981
-line_end: 12171
+line_start: 12083
+line_end: 12273
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -102,7 +102,7 @@ Several difficulties can occur together. Follow each finding to the decision it 
 
 ##### A.3.1.QM:4.1.1 - Can the performer realize the answer?
 
-**Which way does the argument run?** If every permitted performance gives a solution of the equations, proving that the equations have no solution rules out performance under those assumptions. A solution may still have no permitted realization. To try to build one, trace each quantity back through the formulation to its observation, assumption or setting. For a setting, match the value to an available control and check who can set it on the information available by then. Try allocating any total among the people or operations on their actual schedules. Put back the units, indivisible operations, shared equipment and permissions that the calculation left open. Work out what the resulting actions do to the original subject. Check the required effect and tolerance there.
+**Which way does the argument run?** If every permitted performance gives a solution of the equations, proving that the equations have no solution rules out performance under those assumptions. A solution may still have no permitted realization. To try to build one, trace each quantity back through the formulation to its observation, assumption or setting. For a setting, match the value to an available control and check who can set it on the information available by then. Try allocating any total to the operations and performers involved. Check the allocation against their actual schedules. Put back the units, indivisible operations, shared equipment and permissions that the calculation left open. Work out what the resulting actions do to the original subject. Check the required effect and tolerance there.
 
 For example, two qualified workers have three hours each and separate stations. Three inspections are ready. Each needs one worker at one station for two hours without a handover. Six worker-hours cover the total, yet each worker can finish only ⌊3/2⌋ = 1 inspection. A third qualified worker with two hours and another station would suffice. If handovers are allowed, check their duration and conditions before dividing the work.
 

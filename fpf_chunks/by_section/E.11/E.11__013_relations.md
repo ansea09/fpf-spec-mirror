@@ -6,12 +6,12 @@ section_id: "E.11:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:12 — Relations"
-line_start: 129208
-line_end: 129215
+line_start: 130108
+line_end: 130115
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -29,8 +29,8 @@ dependencies:
   - "F.18"
   - "G.11"
 keywords:
+  - "can they reach it in time for that decision?"
   - "query cues"
-  - "status and relevant dependencies support the choice"
 ---
 
 ### E.11:12 - Relations

@@ -6,12 +6,12 @@ section_id: "C.43.CT:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:2 — Problem"
-line_start: 111832
-line_end: 111835
+line_start: 112597
+line_end: 112600
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"
@@ -24,5 +24,5 @@ keywords:
 
 ### C.43.CT:2 - Problem
 
-**When can we release the old means of control?** The process, the regulators and the people directing them can all be in the middle of different operations. The incoming controller may see the same measurement in two situations that demand opposite actions because of what is already on the way. Releasing too early can leave nobody able to correct in time. Retaining both controllers can apply the correction twice.
+**When can we release the old means of control?** The process, the regulators and the agents directing them can all be in the middle of different operations. The incoming controller may see the same measurement in two situations that demand opposite actions because of what is already on the way. Releasing too early can leave nobody able to correct in time. Retaining both controllers can apply the correction twice.
 

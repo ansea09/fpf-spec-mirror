@@ -6,12 +6,12 @@ section_id: "C.44:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:5 — Archetypal Grounding"
-line_start: 112337
-line_end: 112428
+line_start: 113106
+line_end: 113197
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -97,7 +97,7 @@ From the original list, “For those same cases, add the owners” marks a move 
 
 Start with the aligned schedule in [C.43 §5.7](https://fpf.tools/C.43:5.7). Reads occur every 100 ms and commands every 200 ms, both starting at zero. The next command acts immediately and can use a simultaneous read. The change persists. Suppose a retry in another task now displaces one read. Lose the read at 100 and a change just after zero still gets a response at 200. Lose the read at 200 instead. A change just after 100 waits for the read at 300 and the command at 400. With this second gap a change strictly between 100 and 150 ms misses the 250 ms deadline. At 150 ms it just meets it. Either omission makes a gap of 200 ms. Only the second costs a command opportunity for changes in that range. Protect the read at 200 if the 250 ms limit must hold (§4.5).
 
-**Example of channels that cover each other.** A reminder must arrive by minute eight. In one operating mode X delivers between minutes six and eight and Y between eight and ten. In the other mode they swap. Either can be late, yet the two together suffice. Taking the later times could put both deliveries at minute ten, which neither mode permits. Keep the modes separate. When changing the observer, check which combinations of delays become possible. Here a dispatcher can spare the second interruption if the first delivery has already reached the person who must act. Which evidence of that arrival could the dispatcher obtain before suppressing the second notice (§4.5)?
+**Example of channels that cover each other.** A reminder must arrive by minute eight. In one operating mode X delivers between minutes six and eight and Y between eight and ten. In the other mode they swap. Either can be late, yet the two together suffice. Taking the later times could put both deliveries at minute ten, which neither mode permits. Keep the modes separate. When changing the observer, check which combinations of delays become possible. Here a dispatcher can spare the second interruption if the first delivery has already reached the agent that must act. Which evidence of that arrival could the dispatcher obtain before suppressing the second notice (§4.5)?
 
 #### C.44:5.4 - Which mix of work would favour selective reminders?
 

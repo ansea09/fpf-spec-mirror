@@ -6,12 +6,12 @@ section_id: "B.5.TU:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:10 — Architectural Rationale"
-line_start: 55979
-line_end: 55986
+line_start: 56228
+line_end: 56235
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"

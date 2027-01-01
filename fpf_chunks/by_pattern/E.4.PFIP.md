@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.PFIP.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.4.PFIP — Principle-Framework Publication Integration and Preservation"
-line_start: 120713
-line_end: 121020
+line_start: 121552
+line_end: 121861
 dependencies:
   - "C.2.1"
   - "C.33"
@@ -45,7 +45,7 @@ The primary reader is a framework maintainer or integrator preparing one candida
 
 **Begin here.** Identify the edition and the publication question. For incorporation of a named contribution, follow its meaning into the expressions and receiving uses on which that conclusion depends. For predecessor preservation, compare the expressions whose continuity is claimed. For a full edition these sets cover the candidate, all accepted contributions and its predecessor under the declared publication use.
 
-For incorporation, report what reached the intended reader, with what meaning and use, and what failed to reach them or remains unresolved (§4.2). For predecessor preservation the conclusion names losses, repairs, accepted content changes or retirements, unexpected additions, blockers, and unresolved correspondences or content decisions. Keep the complete comparison checkable. Ordinary retained content needs no positive prose row.
+For incorporation, report what the intended reader can recover from the assembled edition, what it means and enables, and what is missing or unresolved (§4.2). For predecessor preservation the conclusion names losses, repairs, accepted content changes or retirements, unexpected additions, blockers, and unresolved correspondences or content decisions. Keep the complete comparison checkable. Ordinary retained content needs no positive prose row.
 
 A maintainer can incorporate an accepted change while preserving unrelated predecessor content and assess a changed form while distinguishing the form, carrier, edition, and content.
 
@@ -114,9 +114,11 @@ For the commissioned comparison, identify the following inputs. A full edition u
 
 Complete the accepted input set for the declared assembly or comparison. Start from the decisions that established what to include, amend or leave out. Trace each accepted change to its sources and each contribution you propose to include back to those decisions. One decision may cover only part of a file.
 
+For predecessor preservation, establish the extent of the earlier publication for the commissioned use independently of the list of changes. Start from what was issued to each audience, including material they could consult separately. Which earlier expressions have no counterpart even proposed for them? Check for a decision about each missing form and account for its content (§4.4). If the evidence cannot establish which expressions the publication included, state the limit on the comparison.
+
 If one source contribution changes a public entry, required input, result, field meaning, action order, stop, return, or another consumed interface, either include the affected public entries and direct consumers in this candidate or leave that contribution out until they can be updated with it. To find them, trace what changed to the tasks that use it and to the people or systems performing them. Follow the earlier instructions for those tasks, including summaries and examples that relied on the former rule without citing it (E.8 §4.1.2).
 
-For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, take each starting point the declared use covers. Wherever the predecessor gave someone with that preparation a way to do the work, show how the candidate still does so with the information and help available in time. A different route can suffice. To establish a loss of that ability, rule out the available alternatives from the same start. Check separately whether the candidate now licenses an error the predecessor excluded. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
+For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, take each starting point the declared use covers. Wherever the predecessor gave someone with that preparation a way to do the work, show how the candidate still does so with the information and help available in time. A different route can suffice. If one agent serves several roles, what information can it carry between them? At each choice use only what the participants making it can obtain and retain in time. Which cases must each treat alike? Check that their choices work together throughout those cases. If they must be able to choose between forms independently, include the resulting combinations. To establish a loss of that ability, rule out the available alternatives from the same start. Check separately whether the candidate now licenses an error the predecessor excluded. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
 
 Before assigning a receiving passage, recover the content architecture that makes that receiver appropriate. Method placement and architectural-account placement answer different questions.
 

@@ -6,12 +6,12 @@ section_id: "C.28:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:5 — Archetypal Grounding"
-line_start: 77814
-line_end: 77929
+line_start: 78225
+line_end: 78340
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,7 +72,7 @@ keywords:
 
 **Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A. Comparing teams that finished after method A with teams that finished without it could change who enters the comparison (§4.3).
 
-**When could a warning change the work?** One choice is whether to make a forecast available during planning. Another is what to do on receiving it. A person already expecting a warning may have changed the proposal. For the first question recover the work eligible before that expectation, including proposals later withdrawn. For the second, establish what still lay within the recipient’s power when the warning arrived. If a forecast may have prompted revision, keep the earlier proposal, the grounds for the forecast, what reached the chooser, their reasons and the revision when the question requires them. These can establish that the warning informed the choice. To establish its effect, derive or bound the outcome under the alternative procedure (§4.8).
+**When could a warning change the work?** One choice is whether to make a forecast available during planning. Another is what to do on receiving it. An agent already expecting a warning may have changed the proposal. For the first question recover the work eligible before that expectation, including proposals later withdrawn. For the second, establish what still lay within the recipient’s power when the warning arrived. If a forecast may have prompted revision, keep the earlier proposal, the grounds for the forecast, what reached the chooser, their reasons and the revision when the question requires them. These can establish that the warning informed the choice. To establish its effect, derive or bound the outcome under the alternative procedure (§4.8).
 
 **Can the apparent advantage reverse?** Suppose we know what each of two procedures A and B would achieve for a population of ten equally weighted jobs. Eight would finish under each. Seven would succeed under A and six under B. Of those that finish, A has the higher fraction of successes. What about the jobs that would finish either way?
 

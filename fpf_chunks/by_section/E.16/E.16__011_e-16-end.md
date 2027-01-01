@@ -6,12 +6,12 @@ section_id: "E.16:End"
 section_title: "E.16:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__011_e-16-end.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:End — E.16:End"
-line_start: 132750
-line_end: 132751
+line_start: 133660
+line_end: 133661
 dependencies:
   - "A.10"
   - "A.13"
@@ -27,7 +27,6 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.24"
-  - "C.9"
   - "E.10"
   - "E.18"
   - "E.8"

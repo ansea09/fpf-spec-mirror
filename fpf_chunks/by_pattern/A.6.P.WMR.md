@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.P.WMR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
-line_start: 25540
-line_end: 26030
+line_start: 25709
+line_end: 26199
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -249,7 +249,7 @@ What can the recipient do with this result? Applying a description, accepting an
 - if a condition continued to hold, state that condition over its required extent; attribute its maintenance to Work only through the applicable maintenance predicate and its facts;
 - if an entity first began to exist, or that is the question, open A.15.PROD's entity-inception branch;
 - if one operation application returned a value, state only its A.6.1 result binding;
-- for a measurement, identify what was measured, the values attributed to it and the information needed to interpret them, including uncertainty where material. For a comparison, diagnosis or evaluation identify the C.2.1 episteme and the basis for that judgement. If you have a verdict, trace the decision rule to its source. To infer the rule from measurements and verdicts alone, establish which rules and other grounds could have applied. Keep every explanation that could yield all the observed verdicts. Allow for errors unless correct application is established ([§5.1](https://fpf.tools/A.6.P.WMR:5.1))?
+- for a measurement, identify what was measured, the values attributed to it and the information needed to interpret them, including uncertainty where material. For a comparison, diagnosis or evaluation identify the C.2.1 episteme and the basis for that judgement. If you have a verdict, trace the decision rule to its source. To infer the rule from measurements and verdicts alone, establish which rules and other grounds could have applied. Keep every explanation that could yield all the observed verdicts. Allow for errors unless correct application is established ([§5.1](https://fpf.tools/A.6.P.WMR:5.1)). If no explanation fits, revisit the readings, the range of rules and the assumed conditions of application. If several fit, compare what each would decide on the case at hand. They can settle that decision together while leaving open which rule was used.
 - if an entity was delivered or transferred, use the direct delivery or transfer occurrence;
 - if the question concerns fulfilment of a promise, use A.2.3's specified outcome and acceptance conditions;
 - if the claim is a downstream effect, apply the pattern whose Solution answers that effect-relation question;
@@ -275,7 +275,7 @@ Several uses can draw on the same description without producing it again. A.6.1 
 
 A source that knows the answers can report the distinct row of answers or an agreed name for it. Check that the report can be made, kept and interpreted in time. With limited observations at the source or other information available later, [compare the cases that could still look alike](https://fpf.tools/C.29.1:4.4). When replacing several sources [try the permitted changes together](https://fpf.tools/A.6:4.7.1). Preserve any separate need to examine the evidence or establish participation.
 
-For a finite, known list of yes or no tests of the same known quantity against upper limits, compare the sets of values they admit. Use this shortcut if those sets are nested. If neither of two sets contains the other, retain the answers as above. A strict upper bound rules out equality where the inclusive one allows it. If the quantity cannot take a value at that boundary, the two tests admit the same values. Keep the tightest limit met or record that none was met. Every limit looser than the reported one was met, every tighter one missed. When an answer can be inconclusive, the tightest confirmed limit alone may leave you unable to distinguish failure from uncertainty at a tighter limit ([§5.7](https://fpf.tools/A.6.P.WMR:5.7)).
+For a finite, known list of yes or no tests of the same known quantity against upper limits, compare the sets of values they admit. Use this shortcut if those sets are nested. If neither of two sets contains the other, retain the answers as above. A strict upper bound rules out equality where the inclusive one allows it. If the quantity cannot take a value at that boundary, the two tests admit the same values. Keep the tightest limit met or record that none was met. Every limit looser than the reported one was met, every tighter one missed. When an answer can be inconclusive, the tightest confirmed limit alone may leave you unable to distinguish failure from uncertainty at a tighter limit ([§5.7](https://fpf.tools/A.6.P.WMR:5.7)). Keep the finite list of nested tests. Suppose the same nonempty set of possible values of the quantity applies to all of them. Confirm a limit if all fit, reject it if none fit and leave it open otherwise. Keep the tightest confirmed limit and the loosest rejected one, recording an absent limit on either side. Every looser test than a confirmed one includes all the possible values. Every tighter test than a rejected one excludes them all. Equivalent tests agree. All remaining tests must therefore be open. If the evidence or verdict rule varies between tests, return to the separate answers.
 
 **Joint work and project results use the same subject meanings.** For jointly necessary work parts, A.15.PROD:4.5 uses their independently established A.15.1 composite Work as identity-closing Work. A.15.6:4.1 adds the qualifications for an actual project. A plan, a shared document or several contributors does not establish either whole. Once the whole and its effects satisfy the production claim, its produced entity has the same result meaning as for another Work occurrence.
 

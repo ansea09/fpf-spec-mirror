@@ -6,12 +6,12 @@ section_id: "C.39.MF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:4 — Solution"
-line_start: 101628
-line_end: 101668
+line_start: 102269
+line_end: 102309
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -29,7 +29,7 @@ Start with what someone needs to do next and what is missing (C.39). If C.39 or 
 
 **What can we keep?** Recover the idea behind the procedure. Work through how each step could produce what the user needs. Try carrying it out first with adequate time, information and tools, then with what the user will actually have. For each choice in the procedure, trace which distinctions the description and the user’s assumed skills let the user find and combine in time without the author. Could the same display at the actual scale of work fit situations that require different choices? Include what else the user can obtain by then. Try changing the representation while keeping those distinctions and the operation. If that works, keep it among the alternatives. If the idea itself cannot deliver even under the intended conditions, try changing how you intend to help. If the result itself needs revising, take the alternatives to those affected and to whoever can change any promise. When changes cannot be made separately, test them together and limit the diagnosis accordingly.
 
-Follow each proposal through to use. What would happen with a rival contribution in its place, keeping the other contributions we can count on? If the result still falls short or the work still takes too much time or effort, trace what prevents the improvement. Try a change that addresses the obstacles together or compare combinations of changes. Include the present arrangement where admissible. Compare attainable effects and full burdens (`C.11`). Where diagnoses call for different changes, find the earliest consequence on which their predictions differ. [Can you observe it before committing?](https://fpf.tools/C.39.WI:4.4.1) If the distinction will come too late, work back from the result in each case you must cover. What would waiting put out of reach first? Consider securing access now or starting work needed across the cases. Test the same proposed first move across all the cases you cannot yet tell apart. Keep it for a guarantee only if you can continue in each, choosing differently later only on information you will have in time. If no proposal works, identify the obstacle and check which alternatives it rules out. Say what remains open. Keep the dependencies of the chosen contribution, the alternatives and what would reopen the choice.
+Follow each proposal through to use. What would happen with a rival contribution in its place, keeping the other contributions we can count on? If the result still falls short or the work still takes too much time or effort, trace what prevents the improvement. Try a change that addresses the obstacles together or compare combinations of changes. Include the present arrangement where admissible. Compare attainable effects and full burdens (`C.11`). Where diagnoses call for different changes, find the earliest consequence on which their predictions differ. [Can you observe it before committing?](https://fpf.tools/C.39.WI:4.4.1) If the distinction will come too late, work back from the result in each case you must cover. What would waiting put out of reach first? Consider securing access now or starting work needed across the cases. Test the same proposed first move across all the cases you cannot yet tell apart. For a guarantee, find a way to continue in each. At every later choice, group the possible histories afresh by what the agent deciding then could learn in time. Can these agents carry out one plan together? If no proposal works, identify the obstacle and check which alternatives it rules out. Say what remains open. Keep the dependencies of the chosen contribution, the alternatives and what would reopen the choice.
 
 #### C.39.MF:4.1 - Decide what to change and which exclusions to reconsider
 

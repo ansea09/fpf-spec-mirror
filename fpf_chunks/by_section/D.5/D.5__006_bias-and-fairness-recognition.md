@@ -6,12 +6,12 @@ section_id: "D.5:3"
 section_title: "Bias and Fairness Recognition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__006_bias-and-fairness-recognition.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:3 — Bias and Fairness Recognition"
-line_start: 115751
-line_end: 115799
+line_start: 116574
+line_end: 116622
 dependencies:
   - "A.10"
   - "B.3"
@@ -63,7 +63,7 @@ Use a fuller `BiasAuditReport@Context` when the receiving decision needs to insp
 
 A concrete indication of harm, a missing basis for an intended claim, or an applicable assurance rule or agreement can make further investigation necessary before that use. Identify the finding needed and who can obtain it. Carry out required checks. For optional inquiry, compare its attainable contribution with its full cost and delay, using `C.11.DUA` if the comparison is unresolved. If the needed basis remains unavailable, state which intended claim remains unsupported and give any feasible narrower use, mitigation, or stop with its conditions.
 
-When exposure, repetition, automation, publication or a change of population affects the consequences, check whether the available examination still supports this use. Choose optional work by what it could add to the finding, decision or its grounds. For a disputed safeguard or record, use `C.11.DUA` to identify the hazard, the grounds for the threshold, how much protection the measure offers, whether it is feasible and who bears the burden. Identify any rule or agreement in force and who can amend it.
+When exposure, repetition, automation, publication or a change of population affects the consequences, check whether the available examination still supports this use. Trace each change to the first decision it could affect. Who can spot that change while there is time to correct the decision? Arrange for the grounds in question to reach them then. Follow a proposed correction through the affected work again, including the decisions taken before the correction (§5, D.4 §2.1.1). Choose optional work by what it could add to the finding, decision or its grounds. For a disputed safeguard or record, use `C.11.DUA` to identify the hazard, the grounds for the threshold, how much protection the measure offers, whether it is feasible and who bears the burden. Identify any rule or agreement in force and who can amend it.
 
 #### D.5:3.2 - Bias Concern Taxonomy
 

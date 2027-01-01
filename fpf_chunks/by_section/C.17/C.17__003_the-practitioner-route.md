@@ -6,12 +6,12 @@ section_id: "C.17:1"
 section_title: "The practitioner route"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__003_the-practitioner-route.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:1 — The practitioner route"
-line_start: 68620
-line_end: 68645
+line_start: 68975
+line_end: 69000
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -53,7 +53,7 @@ keywords:
 
 #### C.17:1.1 - Qualitative first move
 
-Name the bearer and the judgement the reader needs. For novelty, identify a reference set and the supported difference. When you can choose the comparison basis, ask where an earlier instance would count against the novelty claim. Follow the feature or operation in question to people who could have used it and records that would show it, even under another name. Compare the nearest matches you can find (§4.1). Try using one in place of the proposal. What could the recipient still do, and what would become possible or be lost? An inventory can answer a question about its entries. A claim extending beyond it needs grounds that an omitted comparator or a distinction lost by the representation cannot overturn the conclusion. For usefulness, name the objective and the evidence for the practical effect. For eligibility, check the applicable must-criteria. What remains unknown? State the limits of each conclusion. When several judgements are due, give each on its own grounds. A supported difference and a useful effect can stand while eligibility remains open. See §9.1 for the three comparisons and the further grounds for a numerical Novelty value or a dated assessment.
+Name the bearer and the judgement the reader needs. For novelty, identify a reference set and the supported difference. When you can choose the comparison basis, ask where an earlier instance would count against the novelty claim. Follow the feature or operation in question to work in which it could have appeared. Look for records that would show it, even under another name. Compare the nearest matches you can find (§4.1). Try using one in place of the proposal. What could the recipient still do, and what would become possible or be lost? An inventory can answer a question about its entries. A claim extending beyond it needs grounds that an omitted comparator or a distinction lost by the representation cannot overturn the conclusion. For usefulness, name the objective and the evidence for the practical effect. For eligibility, check the applicable must-criteria. What remains unknown? State the limits of each conclusion. When several judgements are due, give each on its own grounds. A supported difference and a useful effect can stand while eligibility remains open. See §9.1 for the three comparisons and the further grounds for a numerical Novelty value or a dated assessment.
 
 #### C.17:1.2 - Obtain a coordinate or compare profiles
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.USCM.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
-line_start: 44063
-line_end: 44371
+line_start: 44267
+line_end: 44579
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -74,7 +74,11 @@ Engineering teams often need to convert an admitted (indicator or NCV) profile i
 
 For the evaluated bearer and intended comparison, recover the input profile, criteria, evidence and applicable editions (§4.1, Audit). Check `ScoreEligibility` against `CG-Spec.SCP`, CSLC and the effective evidence policy. Apply the declared `Score` rule on the admitted branch. Keep normalization explicit. Gate decisions, publication and telemetry remain separate.
 
-Scoring-method semantics remain outside the suite core. To propose a rule, compare outcomes the recipient could get under the stated conditions. Apply any agreed rules for judging them. Where those rules leave the order open, trace what each outcome would enable or cost. If the use needs a trade-off, find whose preferences govern it. Show them the consequences and ask which they prefer and why if their priorities are unclear. Where no trade-off is justified, retain the separate dimensions. For a target on a scale with meaningful differences, try equal misses on opposite sides. If equal misses always cause the same loss and loss increases strictly with the size of the miss, try the absolute deviation from target, preferring smaller values. This represents the order of losses. To estimate their amounts or allow for different costs in the two directions, find the loss rule or leave those costs open and keep the direction explicit. Test the order even on changes that must occur together (A.17, A17-R7). The selected `ScoringMethodDescription` supplies the rule; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
+Scoring-method semantics remain outside the suite core. To propose a rule, compare outcomes the recipient could get under the stated conditions. Apply any agreed rules for judging them. Where those rules leave the order open, trace what each outcome would enable or cost. If the use needs a trade-off, find whose preferences govern it. Show them the consequences and ask which they prefer and why if their priorities are unclear. Where no trade-off is justified, retain the separate dimensions. For a target on a scale with meaningful differences, try equal misses on opposite sides. If equal misses always cause the same loss and loss increases strictly with the size of the miss, try the absolute deviation from target, preferring smaller values. This represents the order of losses. To estimate their amounts or allow for different costs in the two directions, find the loss rule or leave those costs open and keep the direction explicit. Test the order even on changes that must occur together (A.17, A17-R7).
+
+**Can we build scores for that order?** Suppose the possible profiles are finite and we know, for every pair, whether the first is at least as good as the second. Check that each is at least as good as itself and that the relation is transitive. Both properties are necessary for an exact representation by scores compared component by component. To see why they suffice, use each possible profile in turn as a benchmark. At design time give a profile a mark for each benchmark it meets or exceeds. If A is at least as good as B, transitivity gives A every mark B has. Conversely B has its own mark, so any profile with all B’s marks is at least as good as B. With an admissible table of these scores, look up one profile at a time. Compare the resulting vectors under the declared rule (A.19.CPM §4.2). If all pairs are comparable, the sets of marks are nested and the number of marks gives an ordinal score. An incomparable pair rules out an exact representation by ordinary numerical order on one score. A missing judgement leaves the premise open.
+
+The selected `ScoringMethodDescription` supplies the rule; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
 
 #### A.19.USCM:4.1 - Operation declaration
 

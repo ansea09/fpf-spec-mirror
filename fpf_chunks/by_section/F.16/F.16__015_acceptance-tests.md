@@ -6,12 +6,12 @@ section_id: "F.16:14"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__015_acceptance-tests.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:14 — Acceptance tests"
-line_start: 152668
-line_end: 152690
+line_start: 153619
+line_end: 153641
 dependencies:
   - "A.10"
   - "A.15"
@@ -68,6 +68,6 @@ keywords:
 * **RSCR-F16-E02 (relation change).** A changed relation updates dependent conclusions and limits, not unrelated parts of the page.
 * **RSCR-F16-E03 (sense split).** A changed local claim leaves no ambiguous F.17 address or table entry.
 * **RSCR-F16-E04 (window change).** If the cadence or population changes, check what follows for the evaluation window, eligible cases and coverage. More frequent observation can improve coverage under the same weekly promise.
-* **RSCR-F16-E05 (plain-language guard).** Repairing ontology does not replace readable sentences with avoidable symbolic or bureaucratic language.
+* **RSCR-F16-E05 (plain-language guard).** After changing the concepts or their expression, check that the reasoning is still clear in the practitioner’s language. For a reusable method, set aside the story and any choices it supplies. Can the practitioner still find the operation, justify it and revise it when a premise changes (§5, C.47)? Explain any necessary notation in the terms of that work.
 * **RSCR-F16-E06 (choice).** Withhold the particular solution and the author's choice of inputs. Starting with the information the practitioner had, what in the explanation would guide that choice? If the lesson promises only execution with supplied inputs, assess that operation on its own terms.
 

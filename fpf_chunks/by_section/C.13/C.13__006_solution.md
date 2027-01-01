@@ -6,12 +6,12 @@ section_id: "C.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:4 — Solution"
-line_start: 66164
-line_end: 66243
+line_start: 66469
+line_end: 66550
 dependencies:
   - "A.1"
   - "A.14"
@@ -36,6 +36,8 @@ Choose the form by the relation you need to explain. Use `sum` for an assembly, 
 **Which sources belong to the assembly?** Trace the required characteristic back to how the proposed constituents combine. For a system, follow the contribution to the connections the assembly rule requires. For an episteme, identify the content incorporated under its composition rule. The same conclusion may rely on material that remains outside that content ([§5.3](https://fpf.tools/C.13:5.3)). Hold those constituents fixed and vary a connection. If this changes the result, recover the connection on which the result depends. Then hold the result fixed. Could a source outside the assembly supply the same contribution? If so, identify what the construction rule requires of the source itself for inclusion. Establish whether those relations obtain. Even when every way of achieving the result uses the same source, it could supply all of them from outside ([§5.1](https://fpf.tools/C.13:5.1)).
 
 Apply the identity rule separately to the whole and to any constituent that must continue through a change. When the whole itself must fit into a larger assembly, check whether the proposed connections there preserve what constitutes this whole here ([A.1 §4.2.1](https://fpf.tools/A.1:4.2.1)).
+
+**Do two branches share a part?** Follow each assembly down to what it incorporates. Where two descriptions name the same kind of part, use its identity rule to tell whether the assemblies share one part or each has its own. For a shared part, keep both connections. If its two uses can coincide, can it serve both at once? Even separate parts may rely on one outside supplier. If the identification is uncertain, carry each possibility through the use that depends on it. A breakdown into disjoint parts is appropriate only where the rule warrants that separation.
 
 | Form | Practical reading | Facts required before the trace is truthful | What the form does not establish |
 | --- | --- | --- | --- |

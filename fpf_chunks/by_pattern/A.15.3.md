@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.3.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
-line_start: 35476
-line_end: 35840
+line_start: 35652
+line_end: 36016
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -62,7 +62,7 @@ keywords:
 1. Identify the `U.WorkPlan` episteme and the future performance being planned. Keep the WorkPlan's already identified present EntityOfConcern unchanged.
 2. Open the declaration that will be used later and choose one member it defines. Verify that the declaration's own pattern states both what that member means and what must hold for actual use.
 3. Record the declaration episteme, its local member designator, and the planned value or designation. Do not substitute a description, record, form field, or matching label.
-4. Apply the member's ValueKind, designation rule, and semantic cardinality. Check rows for the same use together. Resolve conflicts before relying on the choice. For alternatives, identify what determines the selection and when. Conditions that determine an earlier action must be decidable then. Pin editions where they matter. State prohibitions, exclusions, and completeness as separate plan claims; omission is not prohibition.
+4. Apply the member's ValueKind, designation rule, and semantic cardinality. Check rows for the same use together. Resolve conflicts before relying on the choice. For alternatives, identify what determines the selection and when. At each earlier decision, work out which action the selector can justify across all cases still alike to them. Establish the particular condition then if the rule requires it (§4.2). Pin editions where they matter. State prohibitions, exclusions, and completeness as separate plan claims; omission is not prohibition.
 5. When a later question requires comparison, establish each claimed relation participant or operation binding independently. Identify a dated Work under A.15.1 only when that occurrence claim is needed. Compare actual with planned under the applicable policy, preserving the plan as the baseline.
 
 **Ordinary use.** For a single choice one row may suffice. Give the declaration episteme, member designator, planned value or designation and any condition on its use. The declaration's own pattern must already define the member and its later actual-use rule.
@@ -171,15 +171,15 @@ SlotFillingsPlanItem:
 
 Read the designation rule from the selected member instead of copying it into the plan. An A.6.5 member uses its `refMode`; an A.6.1 member uses its `bindingDesignationRule`. A ByRef value must use the concrete reference kind required there and resolve to the declared ValueKind. A generic `Ref`, `SpecRef`, stored token, or merely compatible value does not pass.
 
-Use the selected member's semantic cardinality. For a single-valued member, conditions and a resolution rule must make at most one planned value effective for one intended use. A required choice also needs a value when due. Use conditions and a selection rule available by then. Row order alone supplies neither priority nor exclusivity. A multivalued member keeps the declaration's set, sequence, multiset, repetition, and ordering semantics. If the declaration and cited policy do not decide the needed cardinality, return `missing-governor` for the member cardinality or selection policy.
+Use the selected member's semantic cardinality. For a single-valued member, conditions and a resolution rule must make at most one planned value effective for one intended use. A required choice also needs a value when due. Work back to each earlier commitment. For every situation still possible on the information the selector can obtain together by then, find which commitments let the selector finish under the rule. Keep a commitment only if it works throughout that group and leaves each promised later choice available from the same preparation. A rule that requires identifying the applicable row calls for that further distinction. A rule requiring only the same value in every case can sometimes be applied by cases without it (§4.5). Row order alone supplies neither priority nor exclusivity. A multivalued member keeps the declaration's set, sequence, multiset, repetition, and ordering semantics. If the declaration and cited policy do not decide the needed cardinality, return `missing-governor` for the member cardinality or selection policy.
 
 Omitting a row leaves that planned filling unstated by this item. It does not say the value or later participant is absent. Prohibition, exclusion, required absence, and closed-world completeness remain separate plan claims with their own applicability and polarity rules.
 
 `intendedPerformanceDesignator` names the future use being planned. The enclosing WorkPlan keeps its already identified present EntityOfConcern under C.2.1 and A.15.2.
 
-**Could I use a different value under the same plan?** Start with the alternatives and constraints in the [WorkPlan](https://fpf.tools/A.15.2:4.4). Follow the selection rule up to the point when the value is due. For a proposed substitution, hold the plan fixed. Try the substitute with the other choices still available under the plan. Establish who can choose it, by when and under which rule. Work back from its use to the last chance to secure each prerequisite and check what earlier commitments still permit. If both robots qualify but one needed a booking yesterday for use today, permission to choose today can leave only one available. If the rule already determines the value, uncertainty about the facts gives no discretion. For the alternatives that must remain open, [derive the entry conditions](https://fpf.tools/A.15.5:4.2) if necessary. [Apply the criterion to the particular plan item](https://fpf.tools/A.15.5:4.1) to find out which substitutions meet it ([§5.1](https://fpf.tools/A.15.3:5.1)).
+**Could I use a different value under the same plan?** Start with the alternatives and constraints in the [WorkPlan](https://fpf.tools/A.15.2:4.4). Follow the selection rule up to the point when the value is due. For a proposed substitution, hold the plan fixed. Try the substitute with the other choices still available under the plan. Establish who can choose it, by when and under which rule. Work back from its use. When could we secure each prerequisite? Can we still arrange them together under the commitments already made? If both robots qualify but one needed a booking yesterday for use today, permission to choose today can leave only one available. If the rule already determines the value, uncertainty about the facts gives no discretion. For the alternatives that must remain open, [derive the entry conditions](https://fpf.tools/A.15.5:4.2) if necessary. [Apply the criterion to the particular plan item](https://fpf.tools/A.15.5:4.1) to find out which substitutions meet it ([§5.1](https://fpf.tools/A.15.3:5.1)).
 
-Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. If the choice depends on readiness, state that condition. Specify how and when to establish each condition under its own rule. Cite the independently established results when relying on them to make or explain the choice.
+Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. If the choice depends on readiness, state that condition. Where the plan or the terms require a particular condition to be established, specify how and when to establish it under its own rule. Where only the value is needed, show how to select it even if the applicable row remains uncertain. Cite the independently established results when relying on them to make or explain the choice.
 
 When a baseline or comparison policy selects a planned value or judges a match, identify its kind, defining pattern, applicable episteme, conditions and reference scheme. A generic `PolicyRef` or shared label supplies no policy. Pin a declaration or value when another resolution could change the planned meaning, and make the reference and pin agree. Such a pin identifies the selected episteme; it asserts historical continuity only when the C.2.1 `EpistemeEditionRelation` is separately established.
 

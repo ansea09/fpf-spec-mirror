@@ -6,12 +6,12 @@ section_id: "A.15.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:5 — Archetypal Grounding"
-line_start: 36792
-line_end: 36843
+line_start: 36972
+line_end: 37023
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -73,7 +73,7 @@ In each example assume the finite effort qualifies as project Work under §4.1, 
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
-* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before anyone suggested how to proceed. Check the help already available. A completed exercise that named the Method can leave that choice untested.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before any suggestion of how to proceed reached them. Check what the task and the help already available might have supplied. A completed exercise that named the Method can leave that choice untested.
 * **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
 **Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which of these does the recipient need, and how would it bear on any decision they must make?

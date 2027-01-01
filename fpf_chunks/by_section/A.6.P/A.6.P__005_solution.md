@@ -6,12 +6,12 @@ section_id: "A.6.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:4 — Solution"
-line_start: 24840
-line_end: 25147
+line_start: 25009
+line_end: 25316
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -124,7 +124,7 @@ One `SlotKind` names one participant meaning locally inside one `RelationSignatu
 | semantic predicate and applicability | Under which condition and qualifications does the direct relation obtain for those participants? | direct relation pattern |
 | `RelationSignature` declaration | Which relation semantics and typed participant declarations are reusable? | `A.6.0` |
 | declaration-local `SlotSpec` | Which participant meaning, participant `ValueKind`, and receiving-episteme designation mode are declared for typed reuse? | `A.6.5` |
-| relation-participant designation | Which value or governed reference in a receiving episteme denotes one actual participant? | `C.2.1`, with `A.6.5` only when a compatible `SlotSpec` is current |
+| relation-participant designation | Which value or governed reference in a receiving episteme identifies the entity meant under this participant meaning? | `C.2.1`, with `A.6.5` only when a compatible `SlotSpec` is current |
 | relational assertion | Which episteme affirms or denies the direct predicate, or carries another claim-family modality? | `C.2.1` plus the direct claim pattern |
 | relation-occurrence description episteme | Which episteme describes one already individuated occurrence? | `C.2.1` |
 | individuated relation occurrence | Which obtaining occurrence does a later claim or direct relation compare, qualify, nest, or reference? | direct relation pattern with `A.6.REL` |

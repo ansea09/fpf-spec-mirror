@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:12 — Relations"
-line_start: 91416
-line_end: 91421
+line_start: 91913
+line_end: 91918
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -23,5 +23,5 @@ keywords:
 
 * [C.31 §4.1.1](https://fpf.tools/C.31:4.1.1) and [C.31.IA §4.4](https://fpf.tools/C.31.IA:4.4) distinguish preserving all acceptable combinations from preserving the ones promised. Use those results when building offers.
 * For a shared explanation in a pattern language, [E.8.ML §4.3.1](https://fpf.tools/E.8.ML:4.3.1) asks what each reader can still learn. For decisions about the publications themselves, compare the [proposed arrangements](https://fpf.tools/E.4.PFAD:4.1.1).
-* To compare an optional change with [continuing without it](https://fpf.tools/C.11.DUA:4.2.1), include the effort the change would require from the people receiving the advice.
+* To compare an optional change with [continuing without it](https://fpf.tools/C.11.DUA:4.2.1), include the effort the change would require from those receiving the advice.
 

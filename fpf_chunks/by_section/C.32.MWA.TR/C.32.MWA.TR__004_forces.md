@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:3 — Forces"
-line_start: 92468
-line_end: 92474
+line_start: 92987
+line_end: 92993
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"
@@ -24,5 +24,5 @@ keywords:
 - The work that costs most to keep may also be the only occasion to learn when to intervene.
 - A reviewer can make an independent ruling on a referral without being able to find the case independently.
 - A right to take work back can last longer than the departing supplier's ability to help.
-- Keeping more work can occupy the person who would have to put it right.
+- Keeping more work can tie up the very capacity needed to put it right.
 

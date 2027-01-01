@@ -6,12 +6,12 @@ section_id: "B.5.MPC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:11 — SoTA-Echoing"
-line_start: 53910
-line_end: 53945
+line_start: 54151
+line_end: 54190
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -56,6 +56,10 @@ Mathematical preservation does not establish the physical account. Use a less el
 Horsman and colleagues compare abstract evolution with preparation, physical evolution and interpretation. **Adopt and adapt** this construction in :4.5. Abstract refinement and a successful software trace remain useful alternatives for their own questions, but leave input range, material exclusivity or physical result reading open when those are the unresolved connection. [Source, §§VI–VIII](https://arxiv.org/abs/1309.7979).
 
 This is an account of physical computation, not a universal criterion established for every use. Reconsider the selected realization when its operations or observation rules change; reuse it when the receiving conditions remain supported.
+
+**Which errors can the interface exclude?**
+
+[Krisper, Iber, Rauter and Kreiner, §6](https://doi.org/10.1145/3147704.3147715) use explicit quantity types in signatures and explain where generic intermediate results can still occur. In §4.5 we also distinguish the operations the quantities enter. The compiler can reject an exchange of distinct types even on an unexecuted branch. The types alone leave open whether the device still uses the origin assumed when a value was encoded. Reconsider that check when the source or the command mode changes.
 
 **When should notation be changed during the reasoning?**
 

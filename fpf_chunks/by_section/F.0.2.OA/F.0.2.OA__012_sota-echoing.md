@@ -6,12 +6,12 @@ section_id: "F.0.2.OA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.OA/F.0.2.OA__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.0.2.OA — Build a Shared Ontology from Different Accounts"
   - "F.0.2.OA:11 — SoTA-Echoing"
-line_start: 146369
-line_end: 146380
+line_start: 147316
+line_end: 147327
 dependencies:
   - "A.6.REL"
   - "C.39.SC"
@@ -30,7 +30,7 @@ keywords:
 
 **Which rules belong together?** We **adapt** the use of competency questions and neighbouring concepts in [Shimizu, Hammar and Hitzler, §§3.5–3.6](https://hammar.dev/downloads/shimizu2023modular.pdf) and the option of keeping local interpretations linked in [Kutz, Mossakowski and Codescu, §§3–5](https://www.inf.unibz.it/~okutz/resources/shapes.pdf). We **adapt** the distinction in [Botoeva and colleagues, §§5–6](https://arxiv.org/pdf/1804.07805#page=25) between preserving interpretations of a vocabulary and preserving answers to specified queries. For the latter, name the questions before deciding which distinctions to retain. A grouping suggested by the questions may still admit incompatible choices inside it. Our additional step in §§4.4–4.6 is to find which contributions one description can cover for **the questions the recipient has to answer** by looking for a completion that separates two contributions, then to recover the subject relation behind the difference. This gives up a claim to unrestricted reuse. Reconsider the boundary when a new question can tell two previously interchangeable answers apart.
 
-**Can we reuse two successful translations in succession?** We **adapt** the need for a common intermediate interpretation in [Zimmermann and Euzenat, definitions 24–26](https://exmo.inria.fr/files/publications/zimmermann2006b.pdf#page=10). Checking each transfer alone leaves open whether the work allows one reading at their meeting point. Section 4.7 makes the author carry that reading through every use that needs it. Reopen the choice if a new use forces a different reading. A shared term alone cannot settle it.
+**Can we reuse two successful translations in succession?** We **adapt** the need for a common intermediate interpretation in [Zimmermann and Euzenat, definitions 24–26](https://exmo.inria.fr/files/publications/zimmermann2006b.pdf#page=10). Checking each transfer alone leaves open whether the work allows one reading at their meeting point. In §4.7 we carry each possible reading through every use that needs it. We also check what follows where the proposed line of argument fails. Reopen the choice if a new use forces a different reading. A shared term alone cannot settle it.
 
 **How much agreement suffices?** We **adopt** the distinction between existence and uniqueness of a common realisation from [DOL 1.0, Definition 11](https://www.omg.org/spec/DOL/1.0/PDF#page=91) and **adapt** the join tree result of [Beeri, Fagin, Maier and Yannakakis](https://cse.unl.edu/~choueiry/Documents/jacm83a.pdf) to the explicit choices in §4.5. For that case the construction replaces a search across all combinations. If the sources can impose another condition across branches, restore it and reconsider the tree. For an actual federated query we **adopt** the scope limit on blank node labels in [SPARQL 1.1 Federated Query, end of §4](https://www.w3.org/TR/sparql11-federated-query/). Section 4.4 asks who can still compare the participants. A new way of recognising them across replies can change where the comparison can take place.
 

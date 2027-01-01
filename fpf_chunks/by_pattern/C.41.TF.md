@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.TF.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
-line_start: 109414
-line_end: 109587
+line_start: 110134
+line_end: 110307
 dependencies:
   - "C.37"
   - "C.41"
@@ -79,7 +79,7 @@ When a report starts with planning, keep the proposed action, expected consequen
 
 **Which time belongs in the answer?** Distinguish the time a change was expected, the time it occurred, the time someone observed the condition and the time they made the entry. Did the recipient ask whether the condition had ever held by a deadline, held at that instant or held throughout a period? Ask what could have happened between observations. If the condition can lapse, a later negative need not rule out earlier success. A later success need not establish timely completion.
 
-For a condition initially absent that persists once achieved, a negative observation followed by a positive one places the change after the first observation and no later than the second. For a deadline that allows completion at that instant, a positive observation by then suffices. A negative observation at or after it rules out success. For a deadline strictly between the observations, could the change have occurred either by the deadline or later? Let the user report the supported bounds and what remains unresolved. When the result matters, arrange to observe the change or recover evidence of it from the work ([§5](https://fpf.tools/C.41.TF:5)).
+For a condition initially absent that persists once achieved, a negative observation followed by a positive one places the change after the first observation and no later than the second. For a deadline that allows completion at that instant, a positive observation by then suffices. A negative observation at or after it rules out success. For a deadline strictly between the observations, could the change have occurred either by the deadline or later? Let the user report the supported bounds and what remains unresolved. Where the bounds leave the timing in doubt, check whether the rules of the work or other evidence exclude one side of the deadline. For a future occasion, arrange to preserve the needed distinction while it can still be observed ([§5](https://fpf.tools/C.41.TF:5)).
 
 Include only the times, editions, performers and grounds that matter to a receiving use. Ask what someone could still recover from a spoken exchange and which grounds must remain available afterwards.
 
@@ -99,7 +99,7 @@ Before combining actions in one control, find out what entering an answer does i
 
 One answer can contribute to several decisions. Follow each use from the answer to what the recipient must do. Where an outline would hide one connection, expose it with a cross-reference or relation table.
 
-Where the answer form is in doubt, follow the permitted entries through the transformation above. Include a supported negative and an unresolved answer where needed. What may the recipient conclude, explain or do from each? Trace any difficulty back to the rule for the job, the way the form expresses it or how users reach it. Return a missing answer distinction to the template, a question about the wrong condition to selection, and an inaccessible observation to C.41.OF. If actual interpretation matters, use evidence from comparable work. Where a difficulty remains unexplained, ask an intended user to recover the question and explain any next action from the entry. Filling an entry together can reveal a missing instruction. To judge unaided use, look for work before help or, if needed, a further independent attempt. Compare the repair’s benefit with preparation, answering and maintenance effort.
+Where the answer form is in doubt, follow the permitted entries through the transformation above. Include a supported negative and an unresolved answer where needed. What may the recipient conclude, explain or do from each? Trace any difficulty back to the rule for the job, the way the form expresses it or how users reach it. Return a missing answer distinction to the template, a question about the wrong condition to selection, and an inaccessible observation to C.41.OF. If actual interpretation matters, use evidence from comparable work. If it still matters how users read the entry now, ask an intended user to recover the question and explain any next action it calls for. For an earlier reading, seek evidence from the original occasion. Filling an entry together can reveal a missing instruction. To judge unaided use, look for work before help or, if needed, a further independent attempt. Compare the repair’s benefit with preparation, answering and maintenance effort.
 
 When transfer changes the speaker or recipient, recover relative references through [FPF A.6.P.RI](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a6pri---recover-agent-relative-references-for-action). What will each term refer to for the next user? Check the question's associations after the change even when its words are unchanged (§5).
 

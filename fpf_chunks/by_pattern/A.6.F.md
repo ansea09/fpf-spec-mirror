@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.F.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.F — Function and Functional Precision Restoration (RPR-FUNCTION)"
-line_start: 27329
-line_end: 27748
+line_start: 27499
+line_end: 27918
 dependencies:
   - "A.10"
   - "A.15"
@@ -121,7 +121,7 @@ A.6.F is an A.6.P RPR specialization for function-like wording. It does not mint
 
 #### A.6.F:4.1 - Trigger rule
 
-For a claim that a part contributes to the functioning of a whole, start with how someone uses or could use what the whole provides. If the outcome that matters is unclear, try varying what is available or when. Find out which difference would matter to the people affected and why. For a stated target, take it from the design or terms in question. Locate where the whole has to deliver that result. What has to reach that point, or remain true there, for the whole to perform? Follow the possible sources and supports back through the arrangement. Then follow what the part supplies, does or holds in place to the point where another part or the user can use it. State how their arrangement makes that possible in the operating mode at issue. This can explain a capability before anyone exercises it. An observed interaction can also explain an effect outside the part's intended use.
+For a claim that a part contributes to the functioning of a whole, start with how someone uses or could use what the whole provides. If the outcome that matters is unclear, try varying what is available or when. Follow the change into the work of each recipient and of others affected. What would it enable or prevent? Where priorities affect the choice, whose priorities count? Find out what matters to those participants and why. For a stated target, take it from the design or terms in question. Locate where the whole has to deliver that result. What has to reach that point, or remain true there, for the whole to perform? Follow the possible sources and supports back through the arrangement. Then follow what the part supplies, does or holds in place to the point where another part or the user can use it. State how their arrangement makes that possible in the operating mode at issue. This can explain a capability before anyone exercises it. An observed interaction can also explain an effect outside the part's intended use.
 
 What conclusion is due? The design can settle what the part was meant to do. For a particular performance, use evidence that distinguishes the paths that matter to the answer. When the evidence establishes delivery of the service, different accounts of the active bearer may still fit it. To judge what losing or replacing the part would change, start with the use and criterion in the question. Follow each feasible arrangement to its recipients. Service may move to another whole, and a substitute can displace work promised to someone else. Include changeover time and common dependencies where they affect the comparison. Use C.11.CRC for the change in configuration. Use B.1.5.RS when changing a constituent Method or its implementation could alter what its encompassing uses receive. An actual contribution can have a capable substitute.
 
@@ -289,7 +289,7 @@ Compare what each operation requires with what the proposed arrangement would su
 
 Functional architecture is the `FunctionalStructure` case of `ArchitectureOf@Context`: the declared organization used to relate one selected functional structure to independently established claims about required behavior or effects, capabilities, functional dependencies, and constraints that a holon is to realize, before or alongside allocation to modules, local system-role kinds or assignments, work, evidence, control relations, selected transformation-flow structures, or mathematical descriptions of those structures. Under C.30.ASV, the view is an `ArchitectureStructuralView` episteme whose `EntityOfConcern` is that selected structure; it does not define a functional-element individual. A `FunctionalStructureViewUse` may cite `FunctionalElementClaim` epistemes and other separately established values needed by the use.
 
-What must the reader establish or do with this view? Trace the required behavior or effect to the claims about the structure that support the reader’s conclusion or choice. Try omitting a reference to one of those claims or to a value it uses. Could the remaining description fit arrangements requiring different answers or actions? Could it leave the same answer without the grounds the reader needs? Try the proposed omissions together. Two references might each be dispensable only while the other is present. Cite what the reader needs to recover, and identify any missing grounds (C.30.ASV §4.6).
+What must the reader establish or do with this view? Trace the required behavior or effect to the claims about the structure that support the reader’s conclusion or choice. Try omitting a reference to one of those claims or to a value it uses. Given the rest of the view and whatever else the reader can use in time, which arrangements could they still face? Do all give the same required answer? If they have to choose a course of action that will work, show how to find one that works across that entire group (A.15.7 §4.2). If a choice is reserved for later, keep every promised option available from the same preparation until that choice can guide the work. Can whoever is entitled to choose still do so in time? Can the reader still obtain the grounds they need? Try the proposed omissions together. Two references might each be dispensable only while the other is present. Cite what the reader needs to recover, and identify any missing grounds (C.30.ASV §4.6).
 
 ```text
 Functional architecture shorthand:

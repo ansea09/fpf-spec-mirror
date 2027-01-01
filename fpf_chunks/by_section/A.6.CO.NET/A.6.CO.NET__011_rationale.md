@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__011_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:10 — Rationale"
-line_start: 18765
-line_end: 18768
+line_start: 18900
+line_end: 18903
 dependencies:
   - "A.6.C"
   - "A.6.CO"

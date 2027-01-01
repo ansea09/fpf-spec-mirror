@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:9 — Consequences"
-line_start: 18761
-line_end: 18764
+line_start: 18896
+line_end: 18899
 dependencies:
   - "A.6.C"
   - "A.6.CO"

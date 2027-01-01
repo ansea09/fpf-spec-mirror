@@ -6,12 +6,12 @@ section_id: "B.5.2.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:4 — Solution"
-line_start: 57167
-line_end: 57239
+line_start: 57420
+line_end: 57492
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -72,7 +72,7 @@ Identify the question from what the inquiry asks someone to explain:
 
 Resolve the terms against their intended referents and interpretation. These three elements identify the question together. A change of wording, notation or publication preserves it when those elements retain their meaning. Two questions differ when a change in any element changes what an explanation must answer. A list of rival hypotheses helps compare answers; it need not exhaust the possible answers and does not identify the question by itself.
 
-**What did the report leave unexplained?** Recover the demand from the person or practice commissioning the inquiry. The reporter and the eventual user may be different people. Hold the reported result fixed. Could the underlying work have gone differently? Hold the work fixed. Could selection or measurement have produced a different report? Explanations of the work, of what was reported and of a recurring pattern across occasions can require different grounds.
+**What did the report leave unexplained?** Recover the demand from the commission and the work it serves. Who reported the result? Who will use the explanation? What can each establish from what they receive? Hold the reported result fixed. Could the underlying work have gone differently? Hold the work fixed. Could selection or measurement have produced a different report? Explanations of the work, of what was reported and of a recurring pattern across occasions can require different grounds.
 
 For a forecast, recover the proposal and conditions it concerned. Did reporting it change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? A difference between forecast and outcome can arise even if the forecast was sound for the original proposal. Decide whether to explain the predicted consequence, the revision or what actually followed. Keep their connection when that is what the inquiry asks about.
 

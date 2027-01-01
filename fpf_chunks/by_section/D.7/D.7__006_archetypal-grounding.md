@@ -6,12 +6,12 @@ section_id: "D.7:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:5 — Archetypal Grounding"
-line_start: 116289
-line_end: 116328
+line_start: 117112
+line_end: 117151
 dependencies:
   - "C.32.LCA"
   - "C.43"

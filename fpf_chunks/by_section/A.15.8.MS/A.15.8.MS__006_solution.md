@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:4 — Solution"
-line_start: 37648
-line_end: 37737
+line_start: 37830
+line_end: 37919
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -70,7 +70,7 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 
    Only if dated selection Work is asserted, identify the selecting System through A.13, independently admit that Work through A.15.1 with its Method enactment, and establish any claimed direct participation or operation binding. F.6 applies afterward when assignment-bound attribution is needed.
 10. **Keep editions and reliance accounts separate.** When a curated Method Base is used, maintain its C.2.1 edition account. Add a named-use episteme when a receiving decision needs that separate focus and its claims about the Systems, Work, capabilities or relations relied on. Use C.13 if the recipient needs the construction explained. Keep a trace when that use calls for one. Publication and actual access remain separate results.
-11. **Establish coverage and carry out the task probes the work requires.** Cover the materially different mandatory tasks and the conditions in which they can be needed together. One applicable rule, bound or group of observations may settle several. For a gap that matters, identify what observation, calculation or rule could settle the claim. If a trial is warranted, set its criterion and conditions before it starts. If a new performance is part of the order, carry it out even when existing grounds settle the design question.
+11. **Establish coverage and carry out the task probes the work requires.** Cover the materially different mandatory tasks and the conditions in which they can be needed together. One applicable rule, bound or group of observations may settle several. Suppose you need to bar a choice whenever any prerequisite is missing. Check how every route to that choice enforces the prerequisites. In each combination, look for an omission that would block the choice on its own in that same task and setting. Show from the rule that adding the others cannot restore the choice. Where no such comparison is available, check the combination directly (C.41.QC §4.2). To claim that a user actually stopped, trace that decision separately. For a gap that matters, identify what observation, calculation or rule could settle the claim. If a trial is warranted, set its criterion and conditions before it starts. If a new performance is part of the order, carry it out even when existing grounds settle the design question.
 
     For a simple case, observing the user performing the task can be enough. Identify a dated task Work only when the receiving claim needs that occurrence; then supply A.13 and independent A.15.1 admission, with F.6 only for needed assignment-bound attribution.
 

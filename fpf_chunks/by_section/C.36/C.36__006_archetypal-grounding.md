@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 94945
-line_end: 95049
+line_start: 95514
+line_end: 95618
 dependencies:
   - "A.1"
   - "A.10"
@@ -73,7 +73,7 @@ Now suppose all twelve leaders can already bring players in silently, and a rehe
 
 The count of six was consistent with all three accounts. To choose an intervention, establish which part of the practice the successors need, how it could reach them and what they would still have to supply. For a claim about the effect of a change, compare what the successors achieved with what they could have achieved under the earlier arrangement.
 
-For a practice that changes as it spreads, trace a variant from what was available to what people actually took up and passed on. Which new work would change your account of transmission?
+For a practice that changes as it spreads, trace a variant from what was available to what participants actually took up and passed on. Which new work would change your account of transmission?
 
 #### C.36:5.1 - Engineering Product Family
 
@@ -158,7 +158,7 @@ To teach the choice of partner, let a successor see the demonstrations and the a
 
 A reviewer explains when to seek new sources (C.39.SMS §5.1). Each new author sees one review and writes another. Half see such an explanation and half include one themselves. All could be repeating what they saw or all could be doing the reverse. Neither increasing nor decreasing exposure promises an improvement on those figures alone (§4.2). If those responses hold, raising exposure to three quarters would produce explanations in three quarters or one quarter of the reviews respectively.
 
-Can we expect explanations in at least three fifths of the new reviews? For the earlier overlap `t` in §4.2, the response rates were `2t` and `1−2t`. At the proposed exposure the expected share is `1/4 + t`. With the rates fixed, it suffices to establish whether at least 35% of all authors both saw and supplied an explanation. If each new review instead becomes equally likely to serve as the next model, repetition carries the difference in starting shares forward. Reversal preserves its size but reverses its sign at every step.
+Can we expect explanations in at least three fifths of the new reviews? For the earlier overlap `t` in §4.2, the response rates were `2t` and `1−2t`. At the proposed exposure the expected share is `1/4 + t`. With the rates fixed, it suffices to establish whether at least 35% of all authors both saw and supplied an explanation. If each author draws uniformly from the preceding reviews, compare two starting shares. With exact repetition, the difference between the expected shares stays the same. With reversal, it keeps its size and changes sign at every step. To tell whether any explanation will survive, check who gets the same review (§4.2).
 
 An author may learn to explain the choice while a specialist does the searching. To study independent action, look for comparable work with and without a need for a new source, keeping access comparable. Establish who decided to seek new sources and who searched before any prompt. If that evidence is missing and matters, observe those choices before offering help (E.23.CDI §4.2.2).
 

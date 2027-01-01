@@ -6,12 +6,12 @@ section_id: "C.43.CT:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:10 — Architectural Rationale"
-line_start: 111991
-line_end: 111994
+line_start: 112756
+line_end: 112759
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

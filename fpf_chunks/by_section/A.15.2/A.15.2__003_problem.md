@@ -6,12 +6,12 @@ section_id: "A.15.2:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:2 — Problem"
-line_start: 35181
-line_end: 35188
+line_start: 35357
+line_end: 35364
 dependencies:
   - "A.10"
   - "A.15"

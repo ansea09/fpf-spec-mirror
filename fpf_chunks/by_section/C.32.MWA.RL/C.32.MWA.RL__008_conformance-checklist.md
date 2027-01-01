@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:7 — Conformance Checklist"
-line_start: 91387
-line_end: 91393
+line_start: 91884
+line_end: 91890
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -23,6 +23,6 @@ keywords:
 
 * What useful difference could each offer make, for whom and from when?
 * Could the participants carry on under all the terms left open, including earlier commitments?
-* Which other first moves did you consider? Show what ruled any of them out, or compare what the people concerned could achieve after each. Include the effects of the first move on later work.
+* Which other first moves did you consider? Show what ruled any of them out, or compare what those affected could achieve after each. Include the effects of the first move on later work.
 * If you claim an optimum, which plans does your argument cover? What could change the choice?
 

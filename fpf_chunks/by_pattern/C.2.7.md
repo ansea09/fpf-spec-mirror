@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.7.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
-line_start: 61782
-line_end: 61976
+line_start: 62049
+line_end: 62243
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -206,7 +206,7 @@ Before inferring one factor from another give the relation and the code or model
 A symbolic account can still be unclear (C.2.4), leave a choice open (C.2.5) or require acknowledgement by an operator (C.2.6).
 
 #### C.2.7:17.3 - Bridge reminder
-When a representation changes across practices, take each distinction the receiving work relies on. Interpret the source and its counterpart under their respective conventions. Could two situations that require different answers or responses now look the same to the recipient? Even if the signals remain distinct, follow each interpretation to what the recipient would conclude or do (§4.1). For alarm codes, compare what the two decoders report and which check each instruction calls for. For a shift card, use the code list in force for the receiving shift. Follow `R2` through that list. Does it identify the intended crew (§13.2)? For a claim about what draws attention, look first for evidence of what recipients noticed with that display in comparable work. If this still matters and remains open, observe what they notice before prompting them. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
+When a representation changes across practices, take each distinction the receiving work relies on. Interpret the source and its counterpart under their respective conventions. For an exact answer, could two situations requiring different answers now look the same to the recipient? To guarantee an acceptable action, group all situations that still look alike at the time of choice. Cross out any action that fails in one of them. Even if each pair shares an action, different pairs may share different actions. Can the recipient pick a survivor in time for each group ([C.40.OC §4](https://fpf.tools/C.40.OC:4))? Follow each interpretation to what the recipient would conclude or do (§4.1). For alarm codes, compare what the two decoders report and which check each instruction calls for. For a shift card, use the code list in force for the receiving shift. Follow `R2` through that list. Does it identify the intended crew (§13.2)? For a claim about what draws attention, look first for evidence of what recipients noticed with that display in comparable work. If this still matters and remains open, observe what they notice before prompting them. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
 
 ### C.2.7:18 - Review Matrix and Extension Tests
 

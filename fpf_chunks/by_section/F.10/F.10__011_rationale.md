@@ -6,12 +6,12 @@ section_id: "F.10:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__011_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:10 — Rationale"
-line_start: 150608
-line_end: 150615
+line_start: 151557
+line_end: 151564
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -44,7 +44,7 @@ keywords:
 
 ### F.10:10 - Rationale
 
-Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when target, direct result, local sense, scope/window, source, evaluation rule, and intended/actual use stay visible.
+Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when the bearer, target, any required direct result, local sense, scope, window, source, governing rule and intended or actual use stay visible.
 
 The three status families—`EvidenceStatus`, `StandardStatus`, and `ClauseStatus`—support quick recognition without constituting a common result algebra.
 

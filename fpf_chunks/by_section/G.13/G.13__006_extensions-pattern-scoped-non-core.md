@@ -6,12 +6,12 @@ section_id: "G.13:5"
 section_title: "Extensions (pattern‑scoped; non‑core)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__006_extensions-pattern-scoped-non-core.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:5 — Extensions (pattern‑scoped; non‑core)"
-line_start: 162411
-line_end: 162480
+line_start: 163369
+line_end: 163438
 dependencies:
   - "A.18"
   - "A.19"
@@ -92,7 +92,7 @@ Use `GPatternExtension` blocks with stable **PatternScopeId**s for provider- and
 
 **Notes (wiring-only):**
 
-* A search by similarity can suggest records worth examining. Establish the relation from the sources independently of the proposed matches. Compare its conditions with the rule. A pair that meets one criterion but fails the other disproves equivalence. A derivation in both directions over the intended range settles it. For observed performance, compare the matches with independent judgements. Include cases on the same topic that differ in the claim, its direction or the conditions of use. To estimate omissions when the relation and rule leave them open, use an existing suitable sample or take one from the source collection without using the search results. Judge relevance from the records, then check which relevant ones the search missed. Limit the finding to the cases examined unless you can justify extending it. Give the transformation and the grounds for using it for this relation. Cite that method and its edition with the applicable `ScaleEmbeddingSpec` and `NormalizationMethod` references. For sensitivity to evidence, hold the claim fixed and vary its support enough to change the warranted conclusion. Trace what reaches the rule in each case. If the inputs are identical and no one verdict is acceptable in both cases, the rule cannot guarantee a correct answer. Where the inputs differ, follow both through the rule and compare its conclusions with what the evidence warrants. For actual responses or unaided discovery, use evidence of performance (§12).
+* A search by similarity can suggest records worth examining. Establish the relation from the sources independently of the proposed matches. Compare its conditions with the rule. A pair that meets one criterion but fails the other disproves equivalence. A derivation in both directions over the intended range settles it. For observed performance, compare the matches with independent judgements. Include cases on the same topic that differ in the claim, its direction or the conditions of use. To estimate omissions when the relation and rule leave them open, use an existing suitable sample or take one from the source collection without using the search results. Judge relevance from the records, then check which relevant ones the search missed. Limit the finding to the cases examined unless you can justify extending it. Give the transformation and the grounds for using it for this relation. Cite that method and its edition with the applicable `ScaleEmbeddingSpec` and `NormalizationMethod` references. For sensitivity to evidence, hold the claim fixed. Can an admissible change in its support alter the warranted verdict? If so, use that contrast. Otherwise give the grounds for stability or identify what still prevents a comparison. For the comparison you can make, trace what reaches the rule in each case. If the inputs are identical and no one verdict is acceptable in both cases, the rule cannot guarantee a correct answer. Where several verdicts may be acceptable, look at all cases giving that input. Which verdicts would be sound throughout? Different pairs may have different answers in common. For a proposed rule, check the verdict it actually prescribes against the whole group. Where the inputs differ, follow both through the rule and compare its conclusions with what the evidence warrants. For actual responses or unaided discovery, use evidence of performance (§12).
 
 #### G.13:5.3 - `G.13:Ext.EntityResolutionAndAliasDocking`
 

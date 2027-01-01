@@ -6,12 +6,12 @@ section_id: "A.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:4 — Solution"
-line_start: 6093
-line_end: 6198
+line_start: 6189
+line_end: 6294
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -52,7 +52,7 @@ When the holder and assigned kind exhaust the participants, establish what selec
 
 #### A.2.1:4.2 - A Stronger Species Retains Its Real Participants
 
-Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Use the appointment or installation rule to find the difference. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](https://fpf.tools/A.2.1:5.3) and [5.5](https://fpf.tools/A.2.1:5.5)).
+Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Now follow the same holder in the same role through a change of commission, position or installation. Would the previous assignment still cover the next act? Check what the appointment or installation rule keeps in force. If the assignment follows the commission, replacing the commission changes the assignment even when the duties continue without a break. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](https://fpf.tools/A.2.1:5.3) and [5.5](https://fpf.tools/A.2.1:5.5)).
 
 The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Find what brings the assignment into force under the appointment or installation rule. Where a record is involved, check how the entry is made. Could someone correct it without a new assignment, or could the assignment end before the entry changes? Check separately whether making that entry helps constitute the assignment.
 

@@ -6,12 +6,12 @@ section_id: "C.40.JD:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:12 — Relations"
-line_start: 108645
-line_end: 108648
+line_start: 109361
+line_end: 109364
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

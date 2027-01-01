@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.H.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
-line_start: 30137
-line_end: 30456
+line_start: 30307
+line_end: 30626
 dependencies:
   - "A.1"
   - "A.10"
@@ -138,7 +138,7 @@ Return the applicable results together. A missing rule for one claim can leave a
 2. the next action for each remaining measurement, evidence-use, episteme, publication, Method, plan, Work, production, or completion question: apply the named rule when its entry holds, or stop when no such question remains;
 3. an A.6.RCD `missing-governor[...]` result naming the participants, proposed predicate, affected use, and absent definition, applicability, or occurrence-identity rule. Name a future pattern or declaration need only when one is identifiable.
 
-When evidence cannot yet select among several readings, keep the candidate objects, discriminating questions, and affected receiving use explicit in ordinary prose. Under an already known rule, missing case facts leave the claim unknown; contrary facts can support a negative result. Neither is a missing-governor result. An ordinary shared note may hold the alternatives, keeping each separately recoverable. Its contents may supply claims or grounds, but its presence alone establishes no whole, relation occurrence, identity, coverage, assurance result, or new kind.
+When evidence cannot yet select among several readings, keep the candidate objects, discriminating questions, and affected receiving use explicit in ordinary prose. With a known rule, check what the available facts still allow. If at least one arrangement fits, apply the rule across the possible arrangements. They may all establish coverage, all rule it out, or leave it open (§4.5). The same test applies to a claim about the whole or its parts. If none fits, revisit the rule and the facts. A gap in the facts differs from a missing rule. An ordinary shared note may hold the alternatives, keeping each separately recoverable. Its contents may supply claims or grounds, but its presence alone establishes no whole, relation occurrence, identity, coverage, assurance result, or new kind.
 
 #### A.6.H:4.2 - Recover objects and relations
 

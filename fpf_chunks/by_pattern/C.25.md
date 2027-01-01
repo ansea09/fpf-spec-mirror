@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.25.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
-line_start: 73915
-line_end: 74327
+line_start: 74276
+line_end: 74688
 dependencies:
   - "A.15"
   - "A.18"
@@ -326,7 +326,7 @@ Start with what the recipient needs to decide. Identify what is to have the qual
 
 #### C.25:16.2 - For assessors
 
-Hold the supplied claim true. Can the recipient still fail? Look for different configurations, windows or requests behind the figures. Find out which combination was actually used. Apply §20 to the resulting account.
+Hold the supplied claim true. Can the recipient still fail? Look for different configurations, windows or requests behind the figures. To challenge a guarantee, work out whether any such combination is allowed and can cause the failure. To assess a past result, check what the records establish about the combinations used. Do the bounds in §19.3 already settle it? Trace individual requests when their identity or the remaining uncertainty matters. Apply §20 to the resulting account.
 
 
 #### C.25:16.3 - For gate designers and assurance leads

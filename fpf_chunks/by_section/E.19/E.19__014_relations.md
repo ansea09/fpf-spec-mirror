@@ -6,12 +6,12 @@ section_id: "E.19:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__014_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:12 — Relations"
-line_start: 140674
-line_end: 140710
+line_start: 141595
+line_end: 141631
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -45,7 +45,7 @@ keywords:
 * **Builds on:**
 
   * `E.8` (authoring conventions; canonical section order; SoTA-Echoing authoring requirements)
-  * `F.19` (common whole-span precise-language repair, plausible-intended-reader guard test, coordination and list contribution, and local semantic reread after wording change)
+  * `F.19` (common whole-span precise-language repair, plausible-intended-reader guard test, coordination and list contribution, and the check of a wording change in context and through the uses it affects)
   * `E.10` (compact lexical cues and exact FPF routing)
   * `E.10.ARCH` (deep-only ontological recovery architecture after `F.19` and `E.10` leave an unresolved FPF object or relation)
   * `E.9` (design rationale records for changes that affect semantics)

@@ -6,12 +6,12 @@ section_id: "C.45:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:1 — Problem frame"
-line_start: 113069
-line_end: 113076
+line_start: 113840
+line_end: 113847
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -37,7 +37,7 @@ keywords:
 
 **What will this sign lead someone to do?** You can explain a term perfectly, yet an engineer doing good work under another reading may never see a reason to change course. You may have recorded every answer a colleague gave and still find that the work goes wrong without them. Or you may have noticed something you cannot yet name, let alone show someone else.
 
-Follow the familiar reading until the person would say “done”. What would make them think again? **How could they come across it while doing what the sign suggests?** Your colleague may have been the one who noticed when to interrupt. If you have no familiar reading to follow, keep the first hint of a difference. What might it change?
+Follow the familiar reading until the recipient would stop. What would make them think again? **How could they come across it while doing what the sign suggests?** Your colleague may have been the one who noticed when to interrupt. If you have no familiar reading to follow, keep the first hint of a difference. What might it change?
 
 Use this method to decide **where and how to intervene** in your own work or in work you help others arrange. You may need a gesture, a different question, practice in making a distinction, a partner who can answer back, or a way to find the next sign when this one fails. If the right question already comes to mind, check access to the answer and ability to act before changing the signs. To settle only what a term means here, a definition may suffice.
 

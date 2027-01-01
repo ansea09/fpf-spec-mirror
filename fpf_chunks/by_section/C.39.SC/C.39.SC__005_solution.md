@@ -6,12 +6,12 @@ section_id: "C.39.SC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:4 — Solution"
-line_start: 98741
-line_end: 98842
+line_start: 99330
+line_end: 99435
 dependencies:
   - "A.17"
   - "A.18"
@@ -26,13 +26,17 @@ keywords:
 
 *What am I following, from where, and to answer what question? What could look the same here yet change the answer or how I obtain it? Find the distinction. Follow what changes and keep what still holds. Where could I carry on as before and go wrong? Show the turn there. On returning, what can I bring back?*
 
-Start just before the first move in doubt. Say what you want to bring out of it and what would entitle you to use that result. Try to continue from the position you had before the move. Compare with what you can establish at the new one. Where the two differ, recover the change that made the difference. You can do this in thought, with a colleague or with a record.
+If you know where the doubt arose, start just before the first move in doubt. Otherwise, where did you have enough to go on? What could you then leave out or take for granted? Try changing which things go together while keeping what let you go on. Could that affect your grounds, how you obtain the result or what you can do next? If so, find the first move that depends on the difference (§4.1). If the old grounds suffice, keep them. Say what you want from the move and what would entitle you to use that result. Try to continue from the position you had before the move. Compare with what you can establish at the new one. Where the two differ, recover the change that made the difference. You can do this in thought, with a colleague or with a record.
 
 #### C.39.SC:4.1 - Find the distinction you have yet to make
 
 What is your **position in the reasoning**? Recover the question still open, the subject and participants, the relation you are following and in which direction, the cases in reach and the assumptions of this branch. What are you taking as given? How are you generating answers and what would settle the question? These last choices identify your present *mode of reasoning*. To establish a [habit across tasks](https://fpf.tools/C.39.PAR:4) you need further evidence.
 
 Hold the distinctions you have used so far fixed. Try to change a conclusion you owe, a reason for it or an operation you have to repeat. Work back from what could defeat it. Try changing **which things go together** while keeping each separate collection the same (§5.1). If one change forces another, test them together. Use the constraints of the subject to rule out impossible combinations.
+
+**How would I find the other structure?** Suppose you have followed one relation as far as it takes you. Which property of the participants or other things you reached would settle the next step? Try to change it while leaving what you followed intact. What arrangement could bring about that change? Trace what each participant needs, supplies or prevents there. Check in the work what connects those participants to the ones you started with (§4.3).
+
+In [reasoning across structures](https://fpf.tools/C.39:4.3.5), try keeping each separate finding and varying which participants or occurrences correspond. If that alone changes the answer, the separate findings cannot settle it. Establish the correspondence where the participants can still be identified, or derive what holds under every match the work permits. If no match is possible, check the accounts and your assumption about what connects them. You can follow the relations directly even when there is no scale to compare positions on (§4.2).
 
 If the evidence still permits two accounts with different answers, compare them. Where do they first differ in what the next operation needs? Ask what would let you tell them apart. Try checking the relation directly. Depending on the question and the evidence, you may be able to establish whether a combination was possible (§5.1) or whether it actually occurred, without identifying every participant. Keep that much if it suffices. Try again with the new distinction held fixed. If it cannot be established, give the separate conclusions or find what still follows either way.
 
@@ -118,7 +122,7 @@ What if the number of successive inferences matters? Take the premises as depth 
 
 **Which questions must I resume?** A return through a relation may include more than the starting members ([C.39 §4.3.5](https://fpf.tools/C.39:4.3.5)). Recover the starting question and the assumptions that still apply there. If each interruption served only the enclosing question and all others can wait, resume the most recent one first. If several questions used the same ground, follow its change to each of them. Does it remove a reason, change the answer, or open a previously rejected option? Which decision could become irreversible first (§5.3)?
 
-**Before losing access,** which premises might you withdraw later? Try the revision with just the reasoning you plan to retain. A short proof can settle the question now but omit the only route that will survive. For each possible withdrawal look for a derivation that uses none of the premises it would remove. That route may be deeper than any you needed today. Which of its grounds could you establish now but lose the means to establish later? Keep them or secure another way to reach the conclusion.
+**Before losing access,** which premises might you withdraw later? Try the revision with just the reasoning you plan to retain. A short proof can settle the question now but omit the only route that will survive. For each possible withdrawal look for a derivation that uses none of the premises it would remove. That route may be deeper than any you needed today. Which of its grounds could you establish now but lose the means to establish later? For the withdrawals you have to withstand, can you preserve enough evidence before you know which one will occur? Try keeping the grounds for the chosen derivations together. If they compete for time, space or permission, try another combination. Group the withdrawals the recipient cannot tell apart when justification is due. Within each group, can the recipient still find and use one argument sound throughout, perhaps by considering the alternatives in turn? If the withdrawals must be identified individually, check which ones the surviving evidence reveals ([C.37 §4.1](https://fpf.tools/C.37:4.1)). If they need the original reasoning too, retain what identifies it.
 
 When all checks must pass, stopping at the first failure can leave you without the grounds for a revised verdict. Which checks would still matter if the failed one were waived (§5.3)? [Choose the order and number of runs](https://fpf.tools/C.39.MC:4.4.1) according to which checks can be dropped together, whether results are repeatable and whether an earlier report can guide the next run. For a later question about **why** an answer held, keep the grounds for it as well as the verdict.
 

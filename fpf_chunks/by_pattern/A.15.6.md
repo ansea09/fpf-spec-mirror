@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.6.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
-line_start: 36483
-line_end: 36956
+line_start: 36661
+line_end: 37136
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -162,8 +162,8 @@ Proceed by logical dependency, not by a compulsory Work sequence:
 2. recover the result or use that makes the decision matter. For a systemic project question, A.1.STM first follows intended receiving changes at the operating time, including a possible future use, and traces how the system contributes. Where that contribution depends on the system acting as a part, identify the larger whole and how its parts function together. A non-system or non-project question retains its own subject and grounds;
 3. compare candidate subjects for the current decision. Distinguish the common product SoI from a local system-in-hand, including an organization being engineered. Distinct usable product supplies can have their own SoIs under A.1.STM:4.1; a separate organizational project retains the product-use basis. Then investigate construction and creation using that basis. Keep functioning, behaviour, interaction, causal participation, intended Work, actual Work, and Method enactment under their own governors;
 4. compare materially different solution forms, which may be Systems, Methods, epistemes, arrangements, or combinations;
-5. designate a project Method-of-interest only when that Method's identity, architecture, comparison, enactment, development, or maintenance is the question; and
-6. recover the Methods and arrangements used to develop it and the other Methods whose change affects the selected problem or solution.
+5. trace the proposed gain to the contribution that would make it possible. Try changing how the work is done, then what supports it. Would changing one Method suffice? Would its users also have to change another Method or the way they combine the two (C.39.MF §4)? Designate a project Method-of-interest only when that Method’s identity, architecture, comparison, enactment, development or maintenance is the question. If the project concerns how Methods work together, identify that relation.
+6. recover the Methods and arrangements for developing the proposed solution, including any Method or combination selected for development. Which other Methods, if changed, would affect the problem or the solution?
 
 Use a view that helps you make or justify the choice while it is still open. Start with the simplest one that suffices.
 
@@ -173,7 +173,9 @@ Use a view that helps you make or justify the choice while it is still open. Sta
 | Solution factory | Which materially different System, Method, episteme, arrangement, or combined candidates should remain, be selected, or be rejected? | A `ChoiceResult` with the current alternatives and the grounds supporting the result; include evidence needs and a reopen condition when the choice or its receiving use requires them. | The result records the choice. Candidate realization, an actual selecting Work occurrence, and any Method claim each need their own grounds. |
 | Factory of factories | Which provider Systems, Methods, capabilities, tools, assignments, organization arrangements, and cultural practices enable or distort the first two views? | One bounded platform or organization-change `ChoiceResult` and its receiving contribution claim. | A platform improvement is not project success without receiving contribution and outside consequence. |
 
-The development lemniscate is a didactic view of recurrent dependency and feedback among these questions. For a mantra or diagram, state whether the order shown is teaching order, logical dependency, Method unfolding, planned Work order, observed Work order, or feedback. Establish each ordering from its own grounds.
+**How do we return from use to the choice of problem?** Take a proposal that meets the agreed test. Follow it into use. Whose difficulty could remain, and what else could someone now attempt? Work back to the effect they need. Would changing how you deliver the solution suffice, or did the comparison leave that effect out? Reconsider the alternatives excluded on that basis. Establish who may change the terms. If the way proposals are found or tested keeps excluding a useful alternative, try changing that work (C.39.MF §4.1). Carry the resulting options back to the decision and check what would change for those affected. A change to the service that helps the team make these choices can itself become the subject of another project.
+
+The development lemniscate illustrates this feedback. For a mantra or diagram, state whether the order shown is teaching order, logical dependency, Method unfolding, planned Work order, observed Work order, or feedback. Establish each ordering from its own grounds.
 
 Return ordinary prose and add a small map when it helps the recipient trace how a choice or its grounds depend on the other choices. The account may be distributed across existing artifacts and may remain partly unresolved. A missing chooser, granularity, current option set, comparison basis, lawful choice result, direct-subject disposition, or receiving decision is a named stop or reroute—not an invitation to fill a project template. A missing performer basis or authority claim leaves only a selected claim that depends on it unresolved. An actual project occurrence enters section 4.1 and receives its identity only as admitted composite `U.Work`.
 
@@ -381,7 +383,7 @@ In each example assume the finite effort qualifies as project Work under §4.1, 
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
-* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before anyone suggested how to proceed. Check the help already available. A completed exercise that named the Method can leave that choice untested.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before any suggestion of how to proceed reached them. Check what the task and the help already available might have supplied. A completed exercise that named the Method can leave that choice untested.
 * **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
 **Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which of these does the recipient need, and how would it bear on any decision they must make?

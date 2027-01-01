@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:7"
 section_title: "Conformance and counterexample replay"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__008_conformance-and-counterexample-replay.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:7 — Conformance and counterexample replay"
-line_start: 22125
-line_end: 22168
+line_start: 22286
+line_end: 22329
 dependencies:
   - "A.15"
   - "A.20"
@@ -39,13 +39,13 @@ Keep checks needed to establish a requested fact, comparison or justification, a
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | **CC-CSC-0 (Ordinary entry).** | The practitioner establishes the present use and its required distinctions, writes a shorter candidate or evaluates the one received, and compares it with the source. Establish material loss, detect unsupported additions or strengthening, and give the supported use and return condition. | Supports authoring and assessment of an existing account. |
-| **CC-CSC-1 (Exact endpoints when material).** | When the candidate must travel independently or content identity changes the receiving use, `X` and `Y` each have recoverable claim content, EntityOfConcern, and effective interpretation rules (`ReferenceScheme`). | Requires an identified claim-bearing episteme even when the source is presented as a set, model, graph or other representation. |
+| **CC-CSC-1 (Exact endpoints when material).** | When the comparison must travel independently (§1) or the receiving use depends on endpoint or construction identity, `X` and `Y` each have recoverable claim content, EntityOfConcern, and effective interpretation rules (`ReferenceScheme`). | Requires an identified claim-bearing episteme even when the source is presented as a set, model, graph or other representation. |
 | **CC-CSC-2 (Exact construction when material).** | The same trigger requires `c : X -> Y` with same EntityOfConcern, claim construction, endpoint-scheme relation, preservation, controlled loss, prohibited strengthening, applicability, and return. | Makes a load-bearing coarsening claim testable without making the formal account the ordinary entrance. |
 | **CC-CSC-3 (Admissible use).** | The ordinary candidate names its present use; `Y` has one stated narrower admissible use. | Keeps convenience from becoming broad authority. |
 | **CC-CSC-4 (Non-admissible use).** | The use boundary is clear. Where a proposed stronger use needs lost distinctions or additional support, its limiting condition remains explicit; express the boundary under `F.19:4`. | Blocks authority laundering. |
 | **CC-CSC-5 (Return).** | For ordinary use, the intended verifier can recover the source directly or through an authorized route under the applicable access and timing conditions. Where the recipient has to initiate a check, the condition is recognizable from what they can know in time to request it (§4.5.1). An exact account resolves to `X`, an established source relation, an authority source or the particular contribution needed by a stronger claim. | Preserves the means of verification for the use at issue. |
 | **CC-CSC-6 (Neighbor separation).** | Work, additional source epistemes, correspondence, representation, mathematical-lens use under C.29, viewpoint/`U.View`, grounding, publication occurrence, form, carrier, audience, and bounded use remain separate and use their own definitions, tests, or methods when current. | Prevents a filled coarsening card from becoming an omnibus ontology. |
-| **CC-CSC-7 (Ordinary economy).** | Ordinary cases return the shorter candidate with the source return required for the receiving use (§4.2, §4.4) after comparison; a separate six-row note is optional. Exact endpoint and construction identity open only when independent transfer or the receiving use makes them material. | Preserves usability without deleting the exact branch. |
+| **CC-CSC-7 (Ordinary economy).** | Ordinary cases return the shorter candidate with the source return required for the receiving use (§4.2, §4.4) after comparison; a separate six-row note is optional. Identify both accounts and the construction for independent reuse of the comparison or when their identity matters to the receiving use (§4.3). | Preserves usability without deleting the exact branch. |
 
 #### A.6.3.CSC:7.2 - Exact reuse or reliance conditions
 
@@ -63,7 +63,7 @@ Keep checks needed to establish a requested fact, comparison or justification, a
 | Case | Required result |
 | --- | --- |
 | Preserve vs retarget | Same EntityOfConcern permits CSC; aggregation into a new proxy subject requires A.6.4. |
-| Ordinary candidate vs exact `Y` | A directly linked local candidate may be useful through the source-to-candidate comparison without a separate card or exact endpoint dossier; it cannot travel independently or support the exact branch until `Y` and `c` are established. |
+| Ordinary candidate vs exact `Y` | A recipient can use the short account for the agreed decision when the comparison supports that use, the retained grounds suffice and any checks or approvals due by then are complete. Keep a way to obtain any further check in time. To pass on the comparison independently, establish `X`, `Y` and `c` under §4.3. |
 | Same vs different scheme | Coarsening can occur within one scheme; material representation-semantic change additionally opens RT, but scheme difference alone establishes neither `c` nor controlled loss. |
 | Candidate vs `U.View` | Coarsened `Y` can be valid under CSC and still fail E.17.0 conformance; a tile or layout is not a View. |
 | Source publication/form/carrier | A publication occurrence may make `X` available; form and carrier express it. None becomes `X`, and changing one does not reidentify unchanged `X`, `Y`, or `c`. |

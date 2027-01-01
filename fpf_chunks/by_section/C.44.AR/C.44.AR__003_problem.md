@@ -6,12 +6,12 @@ section_id: "C.44.AR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.AR/C.44.AR__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.AR — Evaluate Attentional Reliability in Work"
   - "C.44.AR:2 — Problem"
-line_start: 112884
-line_end: 112887
+line_start: 113653
+line_end: 113656
 dependencies:
   - "C.25"
   - "C.32.ACE"

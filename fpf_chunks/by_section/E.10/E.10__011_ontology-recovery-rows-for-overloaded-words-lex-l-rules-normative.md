@@ -6,12 +6,12 @@ section_id: "E.10:9"
 section_title: "Ontology recovery rows for overloaded words (LEX L-rules; normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__011_ontology-recovery-rows-for-overloaded-words-lex-l-rules-normative.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:9 — Ontology recovery rows for overloaded words (LEX L-rules; normative)"
-line_start: 125729
-line_end: 125886
+line_start: 126611
+line_end: 126768
 dependencies:
   - "A.10"
   - "A.15"
@@ -114,7 +114,7 @@ A text **passes** LEX if all answers are **Green**:
 5. **Scheduling hygiene.** No actuals belong in a `U.WorkPlan`. A performed occurrence is admitted as dated `U.Work` from its independent A.13/A.15.1 basis. A complete A.13/A.15.1/F.6 basis is required only when the receiving use additionally claims precise assignment-bound attribution; a missing F.6 link alone does not revoke independently admitted Work; recheck any admission premise invalidated by the same finding under A.15.1:4.1.
 
    Other direct facts, including affected referent, bindings, and resource use, remain separate. A short attribution sentence may omit only an assignment identifier unused by its receiving claim; the underlying occurrence and attribution remain recoverable. An assertion, description, log, or record about the Work is a separate episteme, not the occurrence.
-6. **Cross-local relation.** When the text relates two different local senses, it identifies the exact F.17 cells and cites an F.9 Bridge only if that direct relation obtains under the applicable F.9 relation profile. When a receiving use is current, a separate C.2.1 claim says what action is proposed, its use direction, correspondence rule, tolerated loss, and polarity. That claim does not show that the action occurred.
+6. **Cross-local relation.** When the text relates two different local senses, it identifies the exact F.17 cells and cites an F.9 Bridge only if that direct relation obtains under the applicable F.9 relation profile. For a proposed use, check what the grounds establish (F.9 §4.2). Where they settle suitability, a separate C.2.1 claim affirms or denies that the Bridge suits this action in the stated direction under the correspondence rule and tolerated loss. Otherwise leave suitability open. To establish that the action occurred, examine the work.
 
    For reliance on the bounded-use claim, preserve the A.10 evidence-provenance path for that same use. Ordinary evidence reliance requires the applicable local RelianceDisposition; an actual named assurance claim requires its B.3 result for the same bounded assurance use. Apply **A.6.9 (RPR-XCTX)** when published wording such as “same”, “equivalent”, “align”, or “map” still hides the relation.
 7. **MG-DA ok.** New or refactored tokens pass **§ 7 MG-DA** (anchored head noun; collision check; an enumeration names its closed value set, classified kind, and classification rule; use `U.Characteristic` and `CharacteristicSpace` only when the enumeration is the declared CSLC scale of that exact Characteristic).
@@ -192,7 +192,7 @@ Bare claim-bearing *role* is another guarded head and has no default Tech readin
 
 These words locate a possible ambiguity; they are not prohibited words or interchangeable names. Read the complete claim and recover its subject and use. A field name, a group of people, a governing act, an observation and an arrangement that influences what happens can require different explanations despite sharing the same word.
 
-Apply C.43:4.1.4 when the control meaning remains unresolved. It recovers what is influenced, what is to stay the same or change, the information and means, and the connection to actual action. Operations management can realize this control construction without changing its disciplinary name. Identify who can intervene, on what authority, with which resources and when. Follow the decision to the people who would carry it out. Keep the commitments, incentives and dependencies on others’ work that affect whether they will act. The word *control* alone implies no machine-like actuator, automatic feedback loop or fixed cadence.
+Apply C.43:4.1.4 when the control meaning remains unresolved. It recovers what is influenced, what is to stay the same or change, the information and means, and the connection to actual action. Operations management can realize this control construction without changing its disciplinary name. Identify who can intervene, on what authority, with which resources and when. Follow the decision to those who would carry it out. What reaches each of them in time to act? Keep the commitments, incentives and dependencies on others’ work that affect whether they will act. The word *control* alone implies no machine-like actuator, automatic feedback loop or fixed cadence.
 
 Use the recovered subject directly: C.30.LCA for a control-structure claim, C.32.LCA for constructing its architecture, C.11 for the needed local choice, and the applicable authority, commitment, measurement or evidence rule for those relations. A.6.P helps when a direct relation still cannot be stated. Use F.18 only when a reusable name must be settled after its meaning is known. A translation retains the source meaning, including the difference between checking and influencing; a lexical match alone establishes no equivalence.
 
@@ -202,7 +202,7 @@ Do not force a control interpretation onto a field title or an already clear sen
 
 When a thinking term identifies the subject of a holonic question, name the whole and the relation that the reasoning needs. **System thinking** can consider how Systems are constituted and contribute to larger systems. **Methodological thinking** can consider how reusable Methods are constructed and composed. Reasoning about **performed work** can consider how actual Work occurrences and their parts form a performance history. Use A.1, A.3.1/B.1.5 and A.15.1 for their different construction rules.
 
-These are qualified applications, not exhaustive definitions of the familiar forms of thinking. An “operational” judgement can also concern capacity, commitments and service under OPS.23. Management and strategic reasoning can connect Systems, Methods, Work and Epistemes. Mathematical thinking can compose claim-bearing knowledge and proof Methods while also constructing mathematical objects and operations. Keep an object of a mathematical claim distinct from the Episteme making that claim.
+These are qualified applications, not exhaustive definitions of the familiar forms of thinking. An “operational” judgement can also concern capacity, commitments and service under OPS.23. Management and strategic reasoning can connect Systems, Methods, Work and Epistemes. Mathematical thinking can compose claim-bearing knowledge and proof Methods while also constructing mathematical objects and operations. When the term names a way of thinking, ask who poses the question, who devises a solution and who judges it. How does each do so? Keep the subject and the mathematical model fixed where possible. Does a proposed restatement let someone construct an answer or only recognise one? Which earlier choice would they have to make differently? Use [C.47 §4.2](https://fpf.tools/C.47:4.2) to separate a change of thinking paradigm from a change of notation or model. Keep an object of a mathematical claim distinct from the Episteme making that claim.
 
 Translate the intended subject and operation, not just the adjective. Russian «методологическое мышление» concerns methods and their grounds in this use; English “methodical thinking” can instead mean orderly procedure. “Systematic” does not by itself mean FPF's “system thinking.” For the Work application, “reasoning about performed work” identifies what happened and whose contribution is at issue. Preserve a source's different use when quoting or explaining it.
 

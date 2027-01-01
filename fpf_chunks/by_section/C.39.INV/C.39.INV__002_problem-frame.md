@@ -6,12 +6,12 @@ section_id: "C.39.INV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:1 — Problem frame"
-line_start: 98201
-line_end: 98210
+line_start: 98790
+line_end: 98799
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.39.INV:1 - Problem frame
 
-**Use this when** you can recognise a useful result but cannot see how to produce it. Perhaps every way you know depends on the same thing you lack. Perhaps you found out why someone else succeeded and still cannot do what they did. If you still have to decide what would help, [follow the work with the people involved](https://fpf.tools/C.39.INV:4.1) where possible. Look for a delay, a repeated effort or something they have to undo. What might they gain or lose if it disappeared? If you start with a means and no use in mind, [find an effect it could produce](https://fpf.tools/C.39.INV:4.2) and [look for a use](https://fpf.tools/C.40.NU:4.2).
+**Use this when** you can recognise a useful result but cannot see how to produce it. Perhaps every way you know depends on the same thing you lack. Perhaps you found out why someone else succeeded and still cannot do what they did. If you still have to decide what would help, [follow the work with the participants](https://fpf.tools/C.39.INV:4.1) where possible. Look for a delay, a repeated effort or something they have to undo. What might they gain or lose if it disappeared? If you start with a means and no use in mind, [find an effect it could produce](https://fpf.tools/C.39.INV:4.2) and [look for a use](https://fpf.tools/C.40.NU:4.2).
 
 A way to improve a familiar step can leave every attempt stuck. Which other step could supply its useful effect? Could you change the work so that nobody needs the missing step?
 

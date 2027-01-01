@@ -6,12 +6,12 @@ section_id: "A.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__007_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:4 — Solution"
-line_start: 9601
-line_end: 9746
+line_start: 9699
+line_end: 9844
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -142,7 +142,7 @@ Before a commitment occurrence has been independently identified, express whethe
 
 Use the record to describe the relation. `evidenceClaimRefs` and carriers support reliance; they are not participants or instituting facts unless the identified constitutive rule requires the particular item in that role and the pattern for that subject supplies its test. If adjudication is intended, cite the exact evidence claims, criteria, and carriers. If no adjudication is claimed, do not invent an audit apparatus.
 
-If two duties seem to conflict, compare what each requires or forbids, of whom and when. Try to meet both sets of terms, including any time during which a bearer must refrain from acting. If one performance could serve both, check that each duty allows this. Otherwise work back from the required times. Try allowed overlaps as well as different orders, checking what the bearers can do together with the means available then. To establish infeasibility, rule out every permitted arrangement. When a later use must compare incompatible commitments, keep the commitments unchanged and carry the needed conflict inputs in one local claim:
+To find a conflict, compare what each duty requires or forbids, of whom and when. Which duties draw on the same time, authority or means? Try to meet their terms together, including any time during which a bearer must refrain from acting. If one performance could serve several duties, check that each allows this. Work back from the required times. Try allowed overlaps and different orders. After arranging one performance, count what remains for the others. A plan for each pair can spend the same spare capacity several times. To establish infeasibility, rule out every permitted arrangement. For a guarantee while facts are still coming in, decide which choices can wait and find a course for each bearer on the information they can use in time ([A.2.6 §7.2](https://fpf.tools/A.2.6:7.2)). When a later use must compare incompatible commitments, keep the commitments unchanged and carry the needed conflict inputs in one local claim:
 
 ```text
 CommitmentConflictInputClaim:

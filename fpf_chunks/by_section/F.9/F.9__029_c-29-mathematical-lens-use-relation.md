@@ -6,12 +6,12 @@ section_id: "F.9:27"
 section_title: "C.29 mathematical-lens use relation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__029_c-29-mathematical-lens-use-relation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:27 — C.29 mathematical-lens use relation"
-line_start: 150061
-line_end: 150064
+line_start: 151010
+line_end: 151013
 dependencies:
   - "A.10"
   - "A.13"
@@ -57,5 +57,5 @@ keywords:
 
 ### F.9:27 - C.29 mathematical-lens use relation
 
-If the mathematics is still to be chosen, take the intended inference back to what it depends on in the work and try representing that dependence (C.29 §4.2b). Identify the mathematical object and `LensMappingMode`. When a mathematical-lens use relies on cross-local meaning, first recover an actual F.9 Bridge. Then state the exact bounded-use claim for the lens direction, correspondence rule, and tolerated loss, and recover current reliance. Trace what each part of the representation stands for. Carry out the proposed operation and interpret its result for the recipient. Which distinctions has the representation lost? Where it leaves a condition open, vary it. If the required answer or its necessary grounds change, restore the distinction, obtain the missing grounds elsewhere or narrow the use. For a positive judgement establish why the representation supports the inference over the claimed range. For a claim about actual use, establish who used what and when (A.15.1, and A.1.1 for use of a model in assigned work). A Bridge can make a lens interpretable without making any lens use occur.
+If the mathematics is still to be chosen, take the intended inference back to what it depends on in the work and try representing that dependence (C.29 §4.2b). Identify the mathematical object and `LensMappingMode`. When a mathematical-lens use relies on cross-local meaning, first recover an actual F.9 Bridge. Then state the exact bounded-use claim for the lens direction, correspondence rule, and tolerated loss, and recover current reliance. Trace what each part of the representation stands for. Carry out the proposed operation and interpret its result for the recipient. When the work already has a rule for that step, apply it directly in the field’s terms too. Compare that result with the one you interpreted. Check where the operations are possible and which conclusions or choices must survive in each required direction. Which distinctions has the representation lost? Where it leaves a condition open, vary it. If the required answer or its necessary grounds change, restore the distinction, obtain the missing grounds elsewhere or narrow the use. For a positive judgement establish why the representation supports the inference over the claimed range. For a claim about actual use, establish who used what and when (A.15.1, and A.1.1 for use of a model in assigned work). A Bridge can make a lens interpretable without making any lens use occur.
 

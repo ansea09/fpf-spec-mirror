@@ -6,12 +6,12 @@ section_id: "A.6.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:1 — Problem frame"
-line_start: 20504
-line_end: 20531
+line_start: 20663
+line_end: 20690
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -70,7 +70,7 @@ For each reused operation, point to the argument or result meaning that carries 
 
 Open an actual operation-application binding only when one application has been independently identified and a downstream claim says which value that application used or returned.
 
-Add a dependency manifest only when removing one named provider term or law would make this declaration uninterpretable or prevent law replay; shared wording or a background citation is not a dependency.
+Test the removal of a provider’s term or law under the chosen interpretation [and any proposed removals together](https://fpf.tools/A.6.0:4.5). Add a dependency manifest only where interpretation or law replay depends on the named contribution. Shared wording or a background citation alone establishes no dependency.
 
 What goes wrong if this pattern is missed: implementation behavior, method instructions, evaluation outcomes, and publication metadata enter the declaration as if they were operation laws. A later user cannot tell whether the declaration changed, one realization failed, or only the evidence became stale.
 

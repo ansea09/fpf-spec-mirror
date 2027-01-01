@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.8.ECSPF.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
-line_start: 123183
-line_end: 123447
+line_start: 124051
+line_end: 124315
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -146,7 +146,7 @@ Carry the accepted specification through the pattern in practitioner order. “B
 | Protect a useful result from false improvement | `ProtectedTradeoffSet`. Include `DominanceOrComparisonRule` whenever the accepted specification declares a comparison rule. |
 | Continue, stop, or leave this evaluation | `StatusValueSet`, `StopOrReopenCondition`, `NeighborPatternExitSet`, `E22QuestionFrameUse` when selected, and `E23StartCondition`. |
 
-Express the fields in the Solution in prose or tables. Preserve the accepted `ResultRowShape` and any serialization required by the receiving use. Show how to get from the evidence to a value under the specified rule. For a discrete ordered scale, compare adjacent descriptions. For categories, compare the alternatives that may be confused. Which condition distinguishes them? Trace it to what the evaluator can inspect, derive or observe. For a continuous scale justify a value or interval at the stated resolution and uncertainty. In a trial, account for the help given. Where several answers still fit, show what evidence could settle the question or when to leave it open. Carry the established values and gaps through the status rule.
+Express the fields in the Solution in prose or tables. Preserve the accepted `ResultRowShape` and any serialization required by the receiving use. Show how to get from the evidence to a value under the specified rule. For a discrete ordered scale, compare adjacent descriptions. For categories, compare the alternatives that may be confused. Which condition distinguishes them? Trace it to what the evaluator can inspect, derive or observe. For a continuous scale justify a value or interval at the stated resolution and uncertainty. In a trial, account for the help given. Where several answers still fit, apply the status rule with its provisions for missing evidence. Could any combination still consistent with that evidence change the decision? If the rule already settles it, explain why and report any undetermined values separately. Where a distinction is still needed, show what could settle it or when to leave it open. Preserve every assessment or observation the specification separately requires.
 
 Place each rule where it affects the practitioner’s judgement. Where evaluators might disagree, use a worked comparison at the scale’s own resolution to make the distinguishing evidence easier to recognise.
 

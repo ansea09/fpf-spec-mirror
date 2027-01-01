@@ -6,12 +6,12 @@ section_id: "C.30.ILC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:5 — Archetypal Grounding"
-line_start: 85595
-line_end: 85636
+line_start: 86035
+line_end: 86076
 dependencies:
   - "A.10"
   - "A.22"
@@ -59,7 +59,7 @@ Where the cell can continue after a timeout, check the result of that alternativ
 
 Return to immediate reporting. Now a reply at nine seconds must also be accepted. A report that a reply is missing must be correct when issued. Up to and including second eight the late reply and a missing reply can leave exactly the same observations. No rule using only those observations can report the missing reply in time and avoid reporting the late one as missing. Could the sender supply evidence by second eight that distinguishes these outcomes? Return to [§4](https://fpf.tools/C.30.ILC:4) with the new exchange and its own failure possibilities.
 
-**What remains after the restriction ends?** In a test rig, only one arm may train at a time during start-up. Afterwards both may operate together. Compare repeated trials with and without the start-up restriction, using the same initial controllers, matched jobs and the same later operating rules. Suppose the controllers keep their learned settings. If the cycle times still differ beyond ordinary variation between trials, repeat the comparison after restoring the same settings on both sides. If that removes the difference, investigate the settings as a way the early restriction could affect later performance. Before ruling out the target cycle time, check whether the team can change those settings in operation or reach the target by another permitted route (§4).
+**What remains after the restriction ends?** In a test rig, only one arm may train at a time during start-up. Afterwards both may operate together. Suppose the controllers keep their learned settings. At release, what settings can each arm have reached with and without the restriction? If nothing else can carry an effect forward and the same pairs of settings remain possible, the restriction leaves the same later possibilities under the same conditions (§4). Their frequencies could still differ. To investigate an actual effect on cycle time, compare available records and, where needed, repeated trials with and without the start-up restriction, using the same initial controllers, matched jobs and the same later operating rules. If the cycle times differ beyond ordinary variation between trials, could that difference persist at the same settings? Use what the controllers do and any comparable records first. Restore matching settings and repeat if the comparison could still change the conclusion enough to justify the work or if the trial is due. If matching the settings removes the difference, investigate how the early restriction could have acted through them. Before ruling out the target cycle time, check whether the team can change those settings in operation or reach the target by another permitted route (§4).
 
 An auditor wants to reconstruct who acted. A public reader wants to compare counts. Those purposes are compatible. Ask whether both recipients need the same view of the controller log. Suppose the auditor can identify the operator only from a name in the export, and the publication rule excludes names. A single identical export cannot serve both uses under these conditions. Giving the auditor access to a separate view would let the publisher omit names from the public one. If instead the auditor can already consult the internal log, the proposed extra export may be unnecessary. Return to [§4](https://fpf.tools/C.30.ILC:4). With a single export, including the name for the audit conflicts with omitting it from the publication. If both formats are available, each use is possible alone. With separate views the auditor can identify the operator and the public can compare counts without seeing names.
 

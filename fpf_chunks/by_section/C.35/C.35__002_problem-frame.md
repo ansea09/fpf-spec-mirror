@@ -6,12 +6,12 @@ section_id: "C.35:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:1 — Problem frame"
-line_start: 94312
-line_end: 94428
+line_start: 94845
+line_end: 94961
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -138,7 +138,7 @@ StructuralSynthesisDiscoveryAdequacyNote@Project:
   nextClaimOrRuleRef?:
   receivingClaimKind?:
 ~~~
-Use the longer form for the same four facts and just the further details the recipient needs. For a comparison, use `preservedStructure` for the connections, operations or limits shown to carry over and explain why. In `lostStructure` say what a person could establish or do with the source and can no longer establish or do with the result. Report uncertainty separately (§4). The note’s EntityOfConcern is the result designated by `resultRef`, not the reference value, representation, publication occurrence, form, or carrier used to reach it.
+Use the longer form for the same four facts and just the further details the recipient needs. For a comparison, use `preservedStructure` for the connections, operations or limits shown to carry over and explain why. In `lostStructure` say what the intended recipient could establish or do with the source but loses with the result, given the other information and means available at the time. Report uncertainty separately (§4). The note’s EntityOfConcern is the result designated by `resultRef`, not the reference value, representation, publication occurrence, form, or carrier used to reach it.
 
 When publication detail is relied on, `publicationFormRef`, `publicationOccurrenceRef`, and `presentationCarrierRef` refer to the form, occurrence, and carrier, respectively; omit every one that the receiving use does not need.
 

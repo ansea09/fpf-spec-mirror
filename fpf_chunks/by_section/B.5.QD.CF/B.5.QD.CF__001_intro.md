@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:intro — Intro"
-line_start: 56541
-line_end: 56546
+line_start: 56794
+line_end: 56799
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"

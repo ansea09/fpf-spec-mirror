@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.16.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
-line_start: 132455
-line_end: 132751
+line_start: 133365
+line_end: 133661
 dependencies:
   - "A.10"
   - "A.13"
@@ -26,7 +26,6 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.24"
-  - "C.9"
   - "E.10"
   - "E.18"
   - "E.8"
@@ -57,7 +56,7 @@ keywords:
 A tool can propose a time while a person or a separate authorized scheduling service decides whether to allocate it. In a design, allocate the budget to the kind of holder entrusted with the choice. In an application, establish which System holds that discretion. Preserve personal confirmation at every point where the governing terms require it.
 
 **Builds on:** A.2 / A.2.1 / A.2.5 / A.2.7 / A.15 / A.21; B.3; C.16; E.8; E.10; E.18; F.4; F.6; F.8; F.15; F.17.
-**Coordinates with:** A.13 (Agential Role) and A.17/A.18/A.19/C.16/A.10 for current agency characterization, measurement, and evidence; planned C.9 (Agency Characteristic Profile) only as future consolidation; C.24 (Agent-Tools-CAL) where applicable; G.4, G.5, G.8, G.9, and G.10 (method authoring, selection, and shipping).
+**Coordinates with:** A.13 (Agential Role, §4.3 for the agency profile) and A.17/A.18/A.19/C.16/A.10 for current agency characterization, measurement, and evidence. Use C.24 for call planning. For method authoring, selection and publication see G.4, G.5, G.8, G.9 and G.10.
 
 ### E.16:1 - Problem Frame
 
@@ -91,9 +90,9 @@ A System exercising delegated autonomy must stay within declared safety, risk, r
 
 This RoC **applies whenever** wording about a local system-role kind, Method, or Service claims that a System may perform Work involving unsupervised decision or actuation.
 
-**How much can be left to the performer?** Start with the decisions the performer needs to make. If you are still choosing them, try giving the performer fixed instructions for the proposed task. Vary what could happen before the work is due. Where would the instructions fail? Who could recognise the need to act differently in time? Try leaving that choice to an eligible performer or reserving it for prior approval. [Check who can authorise, limit or withdraw that freedom and when the change could take effect](https://fpf.tools/A.21.AU:4.1). Before granting that freedom, [follow a proposed choice into its consequences and back](https://fpf.tools/C.43:4.1.1). What could the performer commit before anyone else notices? Include the delay until an authorised intervention would take effect and any work it could no longer stop. Combine the consequences of choices that different performers can make together.
+**How much can be left to the performer?** Start with the decisions the performer needs to make. If you are still choosing them, try giving the performer fixed instructions for the proposed task. Vary what could happen before the work is due. Where would the instructions fail? Could another fixed direction work throughout? If action has to vary, who could recognise the difference in time? Try prescribing a response for each distinction they can make. Check that these responses work together through all the permitted outcomes (E.11.FIND §4.5). The budget still covers unsupervised actuation under a fixed rule. For a choice left open, compare entrusting it to an eligible performer with reserving it for prior approval. [Check who can authorise, limit or withdraw that freedom and when the change could take effect](https://fpf.tools/A.21.AU:4.1). Before granting that freedom, [follow a proposed choice into its consequences and back](https://fpf.tools/C.43:4.1.1). What could the performer commit before anyone else notices? Include the delay until an authorised intervention would take effect and any work it could no longer stop. Combine the consequences of choices that different performers can make together.
 
-For a shared spending limit, subtract expenditure and outstanding unavoidable charges from the limit, counting each once. How much more could all holders commit between the last reliable observation and an effective stop? For each holder look at what the system will actually allow per unit of time. Add the upper bounds on continuous rates in common units, or use a tighter bound on the combined rate where a shared limit is enforced. Multiply that rate by an upper bound on the interval, including the wait for the next observation. Start from the time the figures cover, allowing for delayed reporting. If the next report might never arrive, establish what independently limits further commitments before relying on a finite interval. Add an upper bound on the sum of separate one-time commitments over that interval. Set the intervention point early enough to leave that much room. A conservative bound that exceeds the room available calls for a tighter analysis or a different arrangement. An attainable overrun rules out that guarantee.
+For a shared spending limit, deduct expenditure from the limit. Reserve enough of the balance for what earlier commitments could still cost together under the policy (§4, S2). Include charges another party could still trigger even after you stop. Count each charge once. How much more could all holders commit between the last reliable observation and an effective stop? For each holder look at what the system will actually allow per unit of time. Add the upper bounds on continuous rates in common units, or use a tighter bound on the combined rate where a shared limit is enforced. Multiply that rate by an upper bound on the interval, including the wait for the next observation. Start from the time the figures cover, allowing for delayed reporting. If the next report might never arrive, establish what independently limits further commitments before relying on a finite interval. Add an upper bound on the sum of separate one-time commitments over that interval. Set the intervention point early enough to leave that much room. A conservative bound that exceeds the room available calls for a tighter analysis or a different arrangement. An attainable overrun rules out that guarantee.
 
 Where even one permitted action could have an unacceptable effect before intervention, identify the last choice that could prevent it. Reserve that choice for prior approval, limit the action itself or provide an independent stop that can take effect in time. Check that the performer can still deliver what was entrusted to them under the proposed [oversight profile](https://fpf.tools/E.3:6).
 
@@ -334,7 +333,7 @@ At comparable operational effort, the selected line wins only when an action-sen
 
 Use the steps for the result commissioned. A prospective declaration can be completed before the first action. Permission, accounting for Work performed and exercising an override each depend on their own grounds.
 
-1. **Declare or recover the boundary:** when designing a remit, try fixed instructions first. Find which choices need discretion and bound what the performers together could commit before an intervention takes effect (§4, before S1). Name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
+1. **Declare or recover the boundary:** when designing a remit, try fixed instructions first. Where one direction fails, try an alternative or a prescribed response to what the performer can observe. Identify the choices left open and bound what the performers together could commit before an intervention takes effect (§4, before S1). Name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
 2. **Identify the proposed action:** keep an unscheduled budget prospective; use action-bound for a scheduled action, its work-entry claim, real assignments/holders and independent authority. Apply the declared action identity and continuation rule.
 3. **Gate permission.** Check the proposed allocation for incompatible roles, authority for the action, guards and available budget. Secure its share against competing claims at grant or make permission conditional on securing it before use. Recheck material changes.
 4. **Record actual Work:** after independent A.15.1 admission, emit the Work-anchored ledger entry, attribution and actual delta; relate it to prior permission through the policy-supported action match.

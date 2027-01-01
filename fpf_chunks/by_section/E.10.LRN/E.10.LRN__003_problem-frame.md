@@ -6,12 +6,12 @@ section_id: "E.10.LRN:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__003_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:1 — Problem Frame"
-line_start: 126113
-line_end: 126129
+line_start: 126995
+line_end: 127011
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,9 +49,9 @@ keywords:
 
 The same word family is used for different situations:
 
-- a person inquires, notices, remembers, or reorganizes an episteme;
+- an agent investigates a claim or revises an episteme, or a person notices or remembers something;
 - another System performs teaching, coaching, demonstration, or feedback Work;
-- a person acquires a capability for later Work;
+- a person, team or other System acquires a capability for later Work;
 - a computing System performs parameter-estimation or optimization Work using an algorithm and returns a fitted model;
 - an inference Method returns a posterior or approximate distribution;
 - a query policy acquires data or reduces uncertainty;

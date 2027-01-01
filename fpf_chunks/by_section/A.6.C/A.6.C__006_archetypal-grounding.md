@@ -6,12 +6,12 @@ section_id: "A.6.C:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:5 — Archetypal Grounding"
-line_start: 18234
-line_end: 18413
+line_start: 18341
+line_end: 18520
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -199,7 +199,7 @@ A buyer asks for a repair proposal. The supplier counters with an offer to deliv
 
 Now vary the terms the parties adopt. If the buyer can accept a proposal only with an expert opinion, the opinion is a prerequisite for acceptance. If the supplier undertakes to arrange a consultation, it must arrange it even if the buyer can accept the proposal without the opinion. Both clauses can apply together. In neither case need the expert be authorised to accept the proposal for the buyer. And if the parties adopted the counteroffer instead, even an adverse assessment can complete the order for an assessment.
 
-Suppose the expert is to warn the supplier in time to change its plans. An early forecast can discharge that undertaking while the outcome remains unknown. Check what was still open to the supplier when the forecast arrived (§4.1). A warning delivered after the last chance to revise comes too late. Ignoring a timely warning does not make it late.
+Suppose the expert is to warn the supplier in time to change its plans. An early forecast can discharge that undertaking while the outcome remains unknown. Check what was still open to the supplier when the forecast arrived (§4.1). What could the supplier still arrange then? Include time to decide, notify those doing the work and put the new plan into effect. Delivery by the stated date can still be too late for that purpose. A supplier can also ignore a timely warning.
 
 **Which terms should we seek from the expert?** For a new order the buyer requires a proposal with a signed opinion by day 10. Given a signed opinion by day 7, the supplier promises to include it and deliver the proposal within two days of receiving it. Otherwise the supplier remains free to wait. The expert controls when the supplier receives the opinion and whether it is signed. Assume all dates are counted from the same start. Receipt by the supplier of a signed opinion by day 7 suffices. Allow a later or unsigned opinion and the supplier could keep its terms without delivering by day 10. Even a signed opinion on day 8 would leave delivery optional. Check the expert’s ability to meet day 7 before commissioning the work (§4.3.1).
 

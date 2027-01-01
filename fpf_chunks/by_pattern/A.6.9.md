@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.9.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
-line_start: 29425
-line_end: 29788
+line_start: 29595
+line_end: 29958
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -197,7 +197,7 @@ If a Bridge obtains and a use is proposed, judge that use separately:
 * `Equivalence` is symmetric, but `A -> B` and `B -> A` are different use claims.
 * For inclusion, try two cases the broader rule treats alike. One may meet a narrower condition that the other fails. Membership in the narrower class entails membership in the broader. Established exclusion from the broader excludes from the narrower. Missing evidence establishes neither. Use the direction that preserves the inference the action needs, then check the rule, tolerance and reliance for that use.
 * For a broader-to-narrower use, establish the target conditions required by that use. This may require fresh classification, a bounded use restricted to qualifying cases, or refined cells with a separately tested Bridge. Merely changing a profile cannot make an unsupported use safe.
-* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare translating the source result with applying the receiving operation to the translated inputs. Establish that both routes are defined throughout the range claimed. For several possible results, require a counterpart within tolerance for each in the direction of inference. Check both directions for equivalence. For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
+* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare translating the source result with applying the receiving operation to the translated inputs. Establish that both routes are defined throughout the range claimed. To show that each possible source result remains possible, find a receiving counterpart for each within tolerance. To transfer a guarantee by this comparison, start instead with any result the receiving operation can give. Match it to a covered source result and show that the permitted difference preserves the guarantee. For equivalence of possibilities check both directions. Where a participant must select the result, also show how to secure it on the information available at the choice (§4.1 of A.6.S). For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
 
 `CL` may remain optional evidence shorthand: `0` contradicted, `1` weakly comparable, `2` bounded support with counterexamples, `3` matched stated invariants with no current material counterexample. It is neither profile identity nor a suitability threshold.
 

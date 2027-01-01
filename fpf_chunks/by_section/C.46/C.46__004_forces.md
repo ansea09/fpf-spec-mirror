@@ -6,12 +6,12 @@ section_id: "C.46:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:3 — Forces"
-line_start: 113422
-line_end: 113427
+line_start: 114231
+line_end: 114236
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"

@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:4 — Solution"
-line_start: 91293
-line_end: 91347
+line_start: 91790
+line_end: 91844
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -21,7 +21,7 @@ keywords:
 
 ### C.32.MWA.RL:4 - Solution
 
-*Whose work could change first? Trace each offer to what someone could gain or lose, including choices they could no longer make. Work back to what those people need together. Check who could still use the old way. Follow each possible first offer through what we could deliver next. Weigh the loss from waiting against what an early release could cost, including work people would have to do twice. Which offer and continuation serve the people concerned? What could change that choice?*
+*Whose work could change first? Trace each offer to what someone could gain or lose, including choices they could no longer make. Work back to what each recipient needs for that use. What must be available together, and what can arrive earlier or later? Check who could still use the old way. Follow each possible first offer through what we could deliver next. Weigh the loss from waiting against what an early release could cost, including work the recipients or provider would have to repeat. Which offer and continuation serve those affected? What could change that choice?*
 
 #### C.32.MWA.RL:4.1 - Find the first use that matters
 
@@ -29,19 +29,19 @@ Start with the work to be served and the period over which the choice matters. W
 
 If no gain has been identified, take each change in turn. Follow it to a task it could enable or simplify, or to a choice the recipient could make earlier. Try changes together where one supplies what another needs. For each proposed gain find the first occasion when someone could obtain it. Work back to the changes, earlier provisions and actions needed together by then. What has to be delivered, understood, qualified and available for that occasion? Could another contribution supply the same need? Find [sets sufficient for use](https://fpf.tools/C.32.MWA:4.3.1). If a further change is needed before any such use, try including it, supplying the missing contribution temporarily, or delaying the offer.
 
-A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, first work out what the offer already supplies. Trace a first use from the recipients’ starting knowledge, instructions and available help. If the choice still turns on an uncertain fact about use or provision, check existing work and identify [which observation could still change which decision](https://fpf.tools/C.11.DUA:4.2.2). Would a smaller trial reveal the same difficulty for the people concerned while you can still change the offer? Compare what would go untried or unused if you waited for the result.
+A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, first work out what the offer already supplies. Trace a first use from the recipients’ starting knowledge, instructions and available help. If the choice still turns on an uncertain fact about use or provision, check existing work and identify [which observation could still change which decision](https://fpf.tools/C.11.DUA:4.2.2). Would a smaller trial reveal the same difficulty for those affected while you can still change the offer? Compare what would go untried or unused if you waited for the result.
 
 #### C.32.MWA.RL:4.2 - Build the offers and their continuations
 
 Which changes could you issue together, to which recipients, on which dates? Start with the contributions in §4.1. Consider combinations, including larger ones that could save another handover or dispense with a temporary provision. Keep the option of waiting where it is allowed. A release may prepare a later use even when it supplies no gain on its own.
 
-For each offer, trace who would use which version and which earlier work could still return. What other versions, explanations and services must remain available? Can people meet every [obligation during the switch](https://fpf.tools/C.31.IA:4.5)? If a choice belongs to the recipients, allow every exercise of it on the promised terms. Include any support the supplier must arrange before knowing how they will choose. [§5.1](https://fpf.tools/C.32.MWA.RL:5.1) follows a release that changes who can do the work.
+For each offer, trace who would use which version and which earlier work could still return. What other versions, explanations and services must remain available? Can the parties meet every [obligation during the switch](https://fpf.tools/C.31.IA:4.5)? If a choice belongs to the recipients, allow every exercise of it on the promised terms. Include any support the supplier must arrange before knowing how they will choose. [§5.1](https://fpf.tools/C.32.MWA.RL:5.1) follows a release that changes who can do the work.
 
-Carry the consequences forward. What work, means, rights and opportunities would remain? What would people have learnt, or still have to unlearn? Which dates and offers would then be possible? Repeat until all the obligations are covered, including whatever still has to be provided at the end. Reject a first move that admits no such continuation. If none works, find the first missing combination. Could you keep an earlier service, negotiate a different commitment or [redesign the boundary](https://fpf.tools/C.32.MWA.RL:4.5)?
+Carry the consequences forward. What work, means, rights and opportunities would remain? What could each participant now rely on, and which habits or procedures might still have to change? Which dates and offers would then be possible? Repeat until all the obligations are covered, including whatever still has to be provided at the end. Reject a first move that admits no such continuation. If none works, find the first missing combination. Could you keep an earlier service, negotiate a different commitment or [redesign the boundary](https://fpf.tools/C.32.MWA.RL:4.5)?
 
 #### C.32.MWA.RL:4.3 - Choose the first move with the rest of the work in view
 
-**Construct a course of action.** For the finite search assume finitely many dates, offers, preparations, responses and observations. Try the feasible first moves of §4.2. Include the preparations each needs. At each later choice allow a different decision only where the person choosing can distinguish the occasions by then. A change of date, access or uptake can change what they know. Check which occasions can arise under the proposed earlier decisions. Keep one rule for each participant across all the occasions that person could still confuse ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Compare the orders in the different continuations. Which earlier promise would be broken by a reversal? Which new information allows the person choosing to distinguish the cases in time?
+**Construct a course of action.** For the finite search assume finite lists of dates, offers, preparations, responses and observations, and a bound on the number of decisions. Include repeated moves on the same date. Could an offer return for revision without ever reaching a user? If so, [establish what would ensure completion](https://fpf.tools/C.39:4.3.4.17) before promising delivery. Try the feasible first moves of §4.2. Include the preparations each needs. At each later choice allow a different decision only where the participant choosing can distinguish the occasions by then. A change of date, access or uptake can change what they know. Check which occasions can arise under the proposed earlier decisions. Keep one rule for each participant across all the occasions that participant could still confuse ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Compare the orders in the different continuations. Which earlier promise would be broken by a reversal? Which new information lets the decision maker distinguish the cases in time?
 
 For a guarantee, require success after every permitted response, including no reply by the time of a decision if that can happen. With one fully informed chooser and a finite sequence of decisions, work back from the acceptable endings. Keep a move if all its possible outcomes admit a continuation already found. Any such move can be followed by the continuation for the observed outcome. Every successful plan must offer one. With divided information, compare complete sets of instructions if necessary. Two locally successful continuations may require incompatible decisions from someone who cannot tell which to use.
 
@@ -70,7 +70,7 @@ Apply all the limits together within the range of charges under consideration. I
 
 #### C.32.MWA.RL:4.5 - What should we reconsider?
 
-Name the first offer or the reason to wait, the preparation it requires now and what could change the next decision. When new evidence arrives, start from what has already changed for the people doing the work. Removing a publication need not undo what people learnt or the commitments they have made. Reconsider each still open move whose use, cost or feasibility depended on the changed premise. Keep an earlier comparison where the alternatives and their consequences still hold. If nobody can establish which earlier versions remain in use, return to §4.2 before ending support.
+Name the first offer or the reason to wait, the preparation it requires now and what could change the next decision. When new evidence arrives, start from what has already changed for those doing the work. Even after withdrawal, participants may remember what they learnt, have copies they can still use or owe a contribution they promised. Reconsider each still open move whose use, cost or feasibility depended on the changed premise. Keep an earlier comparison where the alternatives and their consequences still hold. If nobody can establish which earlier versions remain in use, return to §4.2 before ending support.
 
-**Would a different boundary pay even if the release works?** Find what forces the delay or repeated work. Which decision or qualification do two changes share? Can we [change the interface](https://fpf.tools/C.31:4.1.1) or [separate the part people need first](https://fpf.tools/C.32.MWA:4.3.1)? Rebuild the offers under the same obligations. Compare the best courses before and after redesign, including its cost, its effect on the first useful date and the work of supporting both versions.
+**Would a different boundary pay even if the release works?** Find what forces the delay or repeated work. Which decision or qualification do two changes share? Can we [change the interface](https://fpf.tools/C.31:4.1.1) or [separate the part recipients need first](https://fpf.tools/C.32.MWA:4.3.1)? Rebuild the offers under the same obligations. Compare the best courses before and after redesign, including its cost, its effect on the first useful date and the work of supporting both versions.
 

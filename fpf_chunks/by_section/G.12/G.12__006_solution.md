@@ -6,12 +6,12 @@ section_id: "G.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:4 — Solution"
-line_start: 161989
-line_end: 162156
+line_start: 162947
+line_end: 163114
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -131,7 +131,7 @@ DashboardSlice := <
 3. Apply A.18 and the A.19/G.0 rules used for comparison, normalization, distance or aggregation. You can count cases in each category. For two nonempty groups graded by the same rule on a finite, totally ordered scale, take each grade in turn and compare the shares reaching at least that grade (G.3 §4.3 S5). Arithmetic on nominal or ordinal codes, such as averaging them as measurements, requires a separately justified scale that supports the operation.
 4. Construct the `DHCRow` and `DashboardSlice` representations. Link each displayed claim to its result and replay basis. Label a reported rate with the population it describes. A filter can change the question the panel answers (§11).
 
-   **Can the view settle a question about a wider population?** Use the basis for extending the result in C.21:4.2. Give the range, estimate or supported bound needed for the question. State which conclusions it settles and what else the reader would need. Retain the assumptions and uncertainty of an estimate. For a definite verdict from incomplete counts, establish that at least one account of the population fits the records. With that account in hand, keep the displayed facts fixed and seek an admissible account that reverses the verdict (C.29.1:4.4). Vary eligibility and outcomes together where the same fact affects both. Two such accounts establish that the view leaves the decision open. To settle it, rule out the opposite verdict. A bound wholly on one side of the threshold can do that. A bound spanning both sides may be too loose. If no account fits, report the conflict. If consistency is still in doubt, say which facts a reader can use independently.
+   **Can the view settle a question about a wider population?** Use the basis for extending the result in C.21:4.2. Give the range, estimate or supported bound needed for the question. State which conclusions it settles and what else the reader would need. Retain the assumptions and uncertainty of an estimate. For a definite verdict from incomplete counts, establish that at least one account of the population fits the records. For a rate, could those records fit an empty eligible population? The rate would then be undefined. Establish a positive denominator or state the condition on the conclusion. Keep the displayed facts fixed and seek an admissible account that gives a different answer under the rule (C.29.1:4.4). Vary eligibility and outcomes together where the same fact affects both. Two such accounts establish that the view leaves the decision open. To settle it, rule out every other possible outcome under the rule, including an unresolved result where the rule allows one. A bound wholly on one side of the threshold can do that. A bound spanning both sides may be too loose. If no account fits, report the conflict. If consistency is still in doubt, say which facts a reader can use independently.
 
 **Stage C — Publish or refresh only when required**
 

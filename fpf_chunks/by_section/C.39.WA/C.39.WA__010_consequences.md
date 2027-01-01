@@ -6,12 +6,12 @@ section_id: "C.39.WA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:9 — Consequences"
-line_start: 100930
-line_end: 100935
+line_start: 101569
+line_end: 101574
 dependencies:
   - "C.20"
   - "C.39.QR"

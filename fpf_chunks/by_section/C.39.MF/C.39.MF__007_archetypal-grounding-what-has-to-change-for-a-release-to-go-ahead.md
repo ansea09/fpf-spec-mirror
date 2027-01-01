@@ -6,12 +6,12 @@ section_id: "C.39.MF:5"
 section_title: "Archetypal Grounding — What has to change for a release to go ahead?"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__007_archetypal-grounding-what-has-to-change-for-a-release-to-go-ahead.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:5 — Archetypal Grounding — What has to change for a release to go ahead?"
-line_start: 101669
-line_end: 101703
+line_start: 102310
+line_end: 102344
 dependencies:
   - "A.15.6"
   - "A.3.1"

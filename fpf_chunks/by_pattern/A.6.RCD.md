@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RCD.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
-line_start: 26031
-line_end: 26454
+line_start: 26200
+line_end: 26623
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -110,7 +110,7 @@ Name the blocked receiving claim and participants. Reuse a current direct predic
 4. **Check the derivation and its use.** Establish that the base claims and selected constructor support the required result and that it answers the named receiving use. Reuse an adequate existing proof or check; add positive or discriminating cases when needed to establish or explain applicability or failure. Keep hidden intermediates, polarity, scope, time, and base-definition editions visible when they change the result.
 5. **Select the lightest disposition.** Choose exactly one of the four dispositions in section 4.3 and stop at its stopping rule.
 6. **Open reusable semantics when the receiving use needs one stable definition.** This can support planned reuse or a reference to the rule; previously observed repetition is unnecessary. Decide whether the rule concerns one subject or is parameterized across subject instances. For one subject, identify a subject-bounded compound-law episteme whose EntityOfConcern is that subject and state the reuse limit. Across subjects, identify the reusable predicate definition itself as EntityOfConcern; that episteme may satisfy A.6.0 U.Signature membership before relation-kind admission, but it is not a RelationSignature.
-7. **Open kind admission only when occurrence semantics are consumed.** A derived kind needs a direct subject settlement with obtaining, applicability, base dependencies, and a non-optional occurrence-identity rule. For a primitive candidate show why the accepted constructions lose a distinction needed in practice. Seek two admissible situations agreeing on all inputs available to these constructions but requiring different conclusions. Every construction determined by these inputs gives the same answer to both. State which inputs and constructors this argument covers and apply §4.3.
+7. **Open kind admission only when occurrence semantics are consumed.** A derived kind needs a direct subject settlement with obtaining, applicability, base dependencies, and a non-optional occurrence-identity rule. For a primitive candidate show why the accepted constructions lose a distinction needed in practice. Seek two admissible situations agreeing on all inputs available to these constructions but requiring different conclusions. Every construction determined by these inputs gives the same answer to both. If the inputs distinguish all the required answers, can you express the answer using the allowed operations? For a finite calculation list every admissible case and participant assignment, every permitted starting predicate and every constructor. Tabulate each predicate’s answer and applicability throughout the list. Keep the participant positions and their types with each table. Apply the constructors to all eligible combinations of tables. For each new table keep one expression that produced it and try the enlarged collection again. This works when there are only finitely many possible typed tables and the tables determine both whether each construction is allowed and its resulting table. A match gives the expression. If no new table appears, even the outermost operation of any longer expression can only combine tables already covered, starting with the predicates on the list. A missing table then rules out every expression in this family. State which inputs and constructors the argument covers and apply §4.3.
 
 When a separate note helps the live decision, use the applicable prompts below:
 

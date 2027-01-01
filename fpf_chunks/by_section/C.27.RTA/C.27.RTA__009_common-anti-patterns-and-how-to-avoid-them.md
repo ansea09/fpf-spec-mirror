@@ -6,12 +6,12 @@ section_id: "C.27.RTA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 77096
-line_end: 77104
+line_start: 77501
+line_end: 77509
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -42,6 +42,6 @@ keywords:
 | --- | --- |
 | Backdate a fact to everyone who appears in its record. | Follow the evidence to each participant and establish what was available by the choice. |
 | Treat the order of the creator network as a calendar. | Establish which particular capability was needed by which operation and when. |
-| Pick a different action for every possible history. | Give each participant the same choice wherever their usable evidence is the same. Check the combined result across all the cases. |
+| Pick a different action for every possible history. | Keep prescribed responses the same wherever the responder has the same information. Check that every promised choice remains open and that the responses work together for all the choices the guarantee covers. |
 | Set a more conspicuous reminder for an outdated intention. | Check what the work now calls for before improving the cue. |
 

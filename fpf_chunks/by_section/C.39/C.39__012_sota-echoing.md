@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 98078
-line_end: 98172
+line_start: 98667
+line_end: 98761
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -32,7 +32,7 @@ keywords:
 ---
 
 ### C.39:11 - SoTA-Echoing
-**What has the expert left for the next person to supply?** [Stacey et al. (2025), §§2.4, 4.4](https://doi.org/10.1017/dsj.2025.9) explain how an explicit procedure connects kinds of knowledge. We adapt that account in §§4.2, 4.3 and 4.5. Recover what lets the user recognise an input as an instance of the required kind and draw the inference. A sequence of activities alone can leave that choice to an expert. We distinguish the Method, its description and the work someone actually did.
+**What has the expert left for the next user of the procedure to supply?** [Stacey et al. (2025), §§2.4, 4.4](https://doi.org/10.1017/dsj.2025.9) explain how an explicit procedure connects kinds of knowledge. We adapt that account in §§4.2, 4.3 and 4.5. Recover what lets the user recognise an input as an instance of the required kind and draw the inference. A sequence of activities alone can leave that choice to an expert. We distinguish the Method, its description and the work someone actually did.
 
 **When can I leave work out?** In incremental builds, [Curtsinger and Barowy, *Riker* (2022), on forward build systems](https://www.usenix.org/system/files/atc22-curtsinger.pdf#page=4), include dependencies on absence. See the [test for a missing input, p. 8 of the PDF](https://www.usenix.org/system/files/atc22-curtsinger.pdf#page=8). Adapt that test in §4.3.4.9 and §5.6. Ask what the last decision relied on finding absent. What would tell me if it appeared? Repeating the work may recover an answer. It may be too late to recover the means of revising it.
 

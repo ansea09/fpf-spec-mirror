@@ -6,12 +6,12 @@ section_id: "G.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:5 — Archetypal Grounding"
-line_start: 158944
-line_end: 159008
+line_start: 159900
+line_end: 159964
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -63,7 +63,7 @@ keywords:
 - A catalyst-search team is choosing among three method families for the same declared `TaskSignature` and `C.22.1` adaptation signature.
 - For each of the first two families the team tests a research setup using the member it would choose for each task. The setups start below the common threshold, with comparable prior exposure, the same check schedule and budget, and the same assistance available in testing and in the intended work. By the first scheduled check, the first setup passes and the second still falls short. The second passes at a later check. On the adjacent tasks the second setup performs better under the same test conditions.
 - The first two pass the gates. The third fails `MinimalEvidence`. The project values passing the first scheduled check and higher performance on adjacent tasks. Under Pareto dominance each eligible family gains on one criterion and loses on the other. This triage keeps both in an unordered `Shortlist`. Record the trade-off in the DRR and SCR. For attribution of transfer to training see C.22.1:8.
-- **Who made that selection?** The same pair might have come from a different rule. Recover the task and adaptation signatures, candidate rows, gate findings, map, policy state and comparisons used in that run (§4.4a). Check which system actually excluded the third candidate and retained the other two. Use its boundary and decision trace to establish its ability to regulate selection under the rule (A.2). Establish the appointment covering that task and period (A.13 and A.2.1) and the work it performed (A.15.1) on their own grounds. Check the actual criteria and candidate bindings (S3, A.19). To credit this selection to that appointment, follow the task instruction to the run (F.6, G.4 §5). Overlapping appointments could cover the same time. The stored shortlist alone establishes none of this and grants no authority to act.
+- **Who made that selection?** The same pair might have come from a different rule. Recover the task and adaptation signatures, candidate rows, gate findings, map, policy state and comparisons used in that run (§4.4a). Who excluded the third candidate? Who retained the other two? Check whether one system made both decisions. For each system credited, use its boundary and decision trace to check its ability to regulate its part under the rule (A.2). Establish the appointment for that task and period (A.13 and A.2.1) and the work performed (A.15.1) on their own grounds. Check the actual criteria and candidate bindings (S3, A.19). To credit a contribution to an appointment, follow the task instruction to the run (F.6, G.4 §5). Overlapping appointments could cover the same time. The stored shortlist alone establishes none of this and grants no authority to act.
 
 **Which declaration completes the work (§4.4d)?**
 

@@ -6,12 +6,12 @@ section_id: "C.3.1:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__007_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:5 — Solution"
-line_start: 62887
-line_end: 62907
+line_start: 63156
+line_end: 63176
 dependencies:
   - "A.1"
   - "A.11"
@@ -47,7 +47,7 @@ keywords:
 1. **Recover each kind before comparing it.** For each kind, state the candidate domain, membership condition, intended member/non-member contrast, and continuity rule. Use practice/source provenance to locate the declaration, not to decide identity.
 2. **Check admissibility first.** Compare only candidates admissible under both aligned declarations and the stated applicability. `not-applicable` forms no C.3.2 judgment.
 3. **Select a branch (§4.1).** For rule entailment try to satisfy the first criterion while violating the second. For membership criteria built from properties with implications and forbidden combinations see [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4). Check that a proposed exception can occur. Failure to find one proves nothing by itself. Use exhaustive evaluation only for a deliberately closed finite domain. State the branch and where it applies.
-4. **Keep observations in their proper role.** A non-exhaustive sample, test run, or extension can support the subkind assertion and expose a counterexample. It cannot close an open-domain obtaining claim.
+4. **Keep observations in their proper role.** Compare the classifications for the same candidate under the aligned declarations. For inclusion alone you can set a candidate aside once you know it fails the narrower criterion or meets the broader one. A confirmed narrower member that fails the broader criterion refutes inclusion. If none was found, which candidates could still be exceptions? Rule those out from the criteria or cover the remaining candidates on the declared closed inventory. Otherwise report the cases examined and leave wider inclusion open.
 5. **Use transitivity within one alignment.** If A implies B at one plant and B implies C at another, where do both implications hold together? Within common applicability inclusion is reflexive and transitive. Mutual inclusion gives classification equivalence. Order the groups if useful, retaining kind identities.
 6. **Separate relation, predicate, and assertion.** Use the readable relation sentence first. Add `R_sub`, a C.2.1 assertion, evidence, or publication only when a named receiver consumes that object.
 7. **Diagnose counterexamples at the rule.** Repair a false relation proposal, incompatible declaration alignment, or missing distinct-kind bridge. Do not edit an extension row to make the order appear true.

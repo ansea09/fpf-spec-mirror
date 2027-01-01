@@ -6,12 +6,12 @@ section_id: "F.2:12"
 section_title: "Reasoning from a source-local meaning"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__013_reasoning-from-a-source-local-meaning.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:12 — Reasoning from a source-local meaning"
-line_start: 147367
-line_end: 147377
+line_start: 148314
+line_end: 148324
 dependencies:
   - "A.11"
   - "A.7"

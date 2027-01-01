@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.10.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
-line_start: 31782
-line_end: 32213
+line_start: 31952
+line_end: 32387
 dependencies:
   - "A.10"
   - "A.13"
@@ -62,6 +62,8 @@ Use this pattern when a source, carrier, result episteme, credential, dashboard,
 **Primary EntityOfConcern.** The relied-on claim and bounded use. A.10 builds a descriptive evidence-provenance path that represents the independently established sources, carriers, work, result epistemes, provenance relations, currentness, and later-use relations needed to judge that use. The path is not a new world-side relation and its edges establish none of the facts they cite.
 
 **First useful move.** Work back from what the recipient needs to establish to the part of the source that bears on it (§4.1). Name the selected claim `C` in episteme `E` and its bounded use `U`. Recover the cited sources, carriers, and direct relations `S`, and currentness `T` when it affects that use. Do these sources support `C`, count against it or leave the question open? Identify what the recipient needs to establish for `U` and what evidence the applicable rules call for. Choose the `RelianceDisposition` on those grounds (§4.5). For a report or display use §4.6b. To establish actual use for a particular result, trace the contribution in §4.6. Name any missing basis.
+
+**Which trial result bears on my claim?** Identify the candidate and the version the claim concerns. If changing or omitting a condition could mask or reveal the difference at issue, follow it into the trial (§4.3). Include combinations that could do so together.
 
 When `C` states a local result `R`, retain the rule that defines or tests `R` and the episteme stating it. Add a dated `U.Work` occurrence only when that Work is itself a current claim. If the account says that Work returned, produced, or obtained a value, name the A.6.1 application binding, one local A.15.PROD claim, or a direct subject relation under its own pattern; otherwise keep the Work and value as separate facts. Mark any missing rule or relation as a gap.
 
@@ -131,6 +133,8 @@ For every cited result, recover its defining or testing rule and identify its re
 
 Relate Work to a returned or produced value only through an A.6.1 application binding, one local A.15.PROD claim, or a direct subject predicate under its own pattern; otherwise show the two facts separately and return the reason-specific non-assertability result if that connection is needed.
 
+**To rely on a trial**, establish what was actually tried and which conditions could affect the inference. For an account of the work, establish who did what, when and by which method. Use the rules of that practice for what to do and observe. What counts as one attempt? Match each result to its attempt and the candidate version then in use. Can all the matches hold together? If no way of matching fits, revisit the records and the rule for counting attempts. If several fit, what follows under all of them? Keep instrument readings, participants’ accounts and the practitioner’s judgements separate. For each, recover the step from observation to the claim, including the conditions under which it holds. If several results have to apply together, check that they cover the same required conditions or establish what warrants combining them across conditions. Report how the grounds for the claim change and what remains open for the recipient (§4.5). For a trial of a Method, see A.3.1.WT §4.1. For performance material see MDPE.9 §§2.3–2.4 and for engineering assurance SYSE.4 §§4.4–4.6.
+
 #### A.10:4.4 - Build a descriptive evidence-provenance path
 
 The minimum A.10 path records only what the bounded use needs:
@@ -151,7 +155,7 @@ Graph nodes retain their admitted kinds. Each edge cites one independently estab
 
 #### A.10:4.5 - Classify bounded reliance
 
-Identify what the recipient would rely on the claim to establish, explain or do. Find which facts would warrant that use. Check the applicable rules and any decision about the evidence to supply. Consider direction and sufficiency of support, currency, relevant rivals and any prescribed assurance together. A current observation can refute the claim. A single observation can also agree with it yet leave too much uncertainty to proceed.
+Identify what the recipient would rely on the claim to establish, explain or do. Find which facts would warrant that use. Check the applicable rules and any decision about the evidence to supply. Consider direction and sufficiency of support, currency, relevant rivals and any prescribed assurance together. To decide whether an observation rules out a claim, establish that the observed situation lies within its scope. What results does the claim allow there? Work back from the observation to the outcomes that could have produced it, allowing for measurement error. If at least one outcome fits the observation and the claim excludes every such outcome, the observation refutes the claim under those assumptions. For a guarantee, ask whether a failure could still occur while every observation cited remains true. To rely on a finite comparison, show how it would reveal any such failure (C.39.QR §4.2).
 
 The seven rows in §4.6b define the closed `RelianceDisposition` set for §4.5. Choose the value that answers the question for this use. Use `pass` only when the evidence suffices for this use and meets the applicable rules for evidence. Use `degrade` only for a named narrower or reversible use that meets both tests on its own grounds. State every applicable limit, even when one suffices to block the intended use. Distinguish reopening a prior decision from identifying what evidence or assurance is needed now. Classify those questions separately if both matter.
 
@@ -263,7 +267,7 @@ The source-side objects and relations identified above remain separate facts, no
 | LLM user or tool user | For each claim you will rely on, follow the grounds you need. For an attribution, compare the subject, conditions and conclusion with the relevant source passage. For the claim itself, check whether those grounds suffice or whether you can establish it independently under its own rule. Keep any unresolved attribution open. A summary can turn a proposed trial into a completed one. Use an unverified pointer only to find a source (§4.6b). |
 | Author of model documentation or data documentation | Which intended-use, evaluation-condition, version, window, limitation, and evidence carriers bound the model documentation or data documentation? |
 
-**Repeated source failure.** When repeated stale, contested or missing-source findings suggest a shared source or display defect, trace how the affected cases reached the recipient, or where they stopped. Work back towards the source through any copying or display. Compare what was available at each stage with what should have arrived by then. If different sources lose the date at the same export, trace the date through the export rule and the available input and output records. Check for differences in format or settings. If the cause is still open, use a dated entry that could distinguish the competing explanations. If the defect is established and correction is needed, repair the affected source relation or display: for example, expose the decision-source reference, add a needed currentness check, preserve claim-to-source correspondence through copying, or show the scope of an attestation. Recheck uses that depended on the repaired source. Repetition does not require each relying user to reconstruct the path manually.
+**Repeated source failure.** When repeated stale, contested or missing-source findings suggest a shared source or display defect, trace how the affected cases reached the recipient, or where they stopped. Work back towards the source through any copying or display. Compare what was available at each stage with what should have arrived by then. If different sources lose the date at the same export, trace the date through the export rule and the available input and output records. Check for differences in format or settings. If the cause is still open, look for a step where the explanations predict different records. Seek an entry from that step and time. If the surviving records fit both accounts, leave the cause open unless other evidence settles it. If the defect is established and correction is needed, repair the affected source relation or display: for example, expose the decision-source reference, add a needed currentness check, preserve claim-to-source correspondence through copying, or show the scope of an attestation. Recheck uses that depended on the repaired source. Repetition does not require each relying user to reconstruct the path manually.
 
 Display the claim, recoverable source and carrier references, relying context, and the time/currentness values that affect use. Add a guard only under §4.4's F.19 conditions. A display of source availability must identify that limited claim; approval, permission, gate passage, Work and assurance retain their separate rules.
 
@@ -282,7 +286,7 @@ Add producing or interpreting `U.Work`, each performer's A.13 core, independent 
 
 **Which part of the work does this record establish?** Choose the action or conclusion that depends on the record. Could the same entry be present if the work you rely on had gone differently? Find the observation or rule that distinguishes those possibilities. A narrower claim can suffice when the distinction makes no difference to the intended use.
 
-**Could the report have lost a finding?** Establish which version was examined and what was available to the checker. Compare the original findings with the report as received. Match a finding to the checker, occasion, subject and condition. Check the selection and transmission between the two records. For a conclusion from silence, would every such finding necessarily have appeared in the report received by then? If so, its absence from that report rules out such a finding. If the report could omit it, seek the record from the examination itself. A missing finding still leaves open whether the underlying condition held unless the check was sure to detect and record it.
+**Could the report have lost a finding?** Establish which version was examined and what was available to the checker. Compare the original findings with the report as received. Match a finding to the checker, occasion, subject and condition. Check the selection and transmission between the two records. For a conclusion from silence, would every such finding necessarily have appeared in the report received by then? If so, its absence from that report rules out such a finding. If an omission is possible and the distinction still matters, look for evidence of the finding in the examination record or elsewhere. To rule out the underlying condition from the report’s silence, suppose it held. Trace what could happen from the condition itself through the check, including any way it could go undetected. For each possible finding, follow its recording, selection and delivery. Would some sign of it necessarily have reached the recipient by then? If any sequence could leave the same silence, that silence alone cannot rule it out.
 
 For a check intended to guide repair, [C.41.QC §4.2](https://fpf.tools/C.41.QC:4.2) shows how to establish whether the recipient can act on the findings. To establish an actual correction, check the affected use or obtain other adequate evidence of the result. [Which fault did the checker find, and which did the team remedy?](https://fpf.tools/A.10:5)
 

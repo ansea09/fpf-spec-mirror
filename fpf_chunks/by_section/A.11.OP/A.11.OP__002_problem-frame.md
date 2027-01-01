@@ -6,12 +6,12 @@ section_id: "A.11.OP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:1 — Problem frame"
-line_start: 32748
-line_end: 32779
+line_start: 32922
+line_end: 32953
 dependencies:
   - "A.10"
   - "A.11"
@@ -51,7 +51,7 @@ For a proposed inquiry whose worth is still open, use `C.11.DUA` to compare what
 
 For ordinary use, a short explanation of the decision and what depends on it suffices. Keep a record when another participant needs one.
 
-Even if the immediate decision stays the same or none is due, could omitting the step cost someone a result, the grounds to rely on it, a means of recovery or a later choice? Trace the contribution to the work that needs it and the last time it can help (§4.1).
+Even if the immediate decision stays the same or none is due, could omitting the step cost someone a result, the grounds to rely on it, a means of recovery or a later choice? Trace the contribution to the work that needs it. When could the recipient still obtain it and use it to protect that choice or result (§4.1)?
 
 **What goes wrong if missed.** Steps accumulate because each sounds prudent. They take time from the work they were meant to support. The opposite error removes exploration, deterministic realization, safety evidence, recovery support or a discriminating cue because the next administrative action stays the same.
 

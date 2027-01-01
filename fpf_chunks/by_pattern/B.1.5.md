@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
-line_start: 48143
-line_end: 48577
+line_start: 48378
+line_end: 48812
 dependencies:
   - "A.1"
   - "A.15"
@@ -192,7 +192,7 @@ Before using a first–then or vertical list as Method architecture, make both c
 
 Both answers may be true. A Method can contain an ordered segment while other Methods contribute during the same broader Work. The source's reading order and the fact that several Methods are used together decide neither which Methods are parts of one whole nor whether any level exists.
 
-A functional layer can name a responsibility. Recover the Methods that realize it and the systems that perform them when those relations matter. Several Methods can serve the same layer while belonging to different encompassing Methods. For a proposed model of one Method, check which admissible executions it groups together. It must distinguish those requiring different caller actions, results or grounds for the promised use. If comparing models for refinement, keep the Method and the question fixed under B.5.MR.
+A functional layer can name a responsibility. Recover the Methods that realize it and the systems that perform them when those relations matter. Several Methods can serve the same layer while belonging to different encompassing Methods. For a proposed model of one Method, check which admissible executions it groups together. What else may the caller rely on in time? If the model must suffice alone, use only what it supplies. Check that the remaining possibilities agree on every required result and its specified grounds. If any one suitable action will do, find one the caller can take across all executions still indistinguishable at that decision. If the caller must retain a choice, can the same preparation support each promised option and let the caller exercise it in time (§4.4, B.1.5.RS §§4.1, 4.3)? If comparing models for refinement, keep the Method and the question fixed under B.5.MR.
 
 Then use A.6.RCD. Reuse an existing direct predicate when one already governs the needed claim. Otherwise stop at a local compound claim when it closes this use, or publish a reusable predicate-definition episteme when several uses need the same rule. Continue to a relation-kind candidate only when a named receiver needs stable occurrence semantics that claim content cannot supply; E.24 and E.24.UK decide admission. Naming the link in a claim does not establish admission. An ordinary composition claim needs no new relation occurrence ([§5.1](https://fpf.tools/B.1.5:5.1)).
 

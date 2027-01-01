@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.FM.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
-line_start: 55311
-line_end: 55586
+line_start: 55560
+line_end: 55835
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -33,7 +33,7 @@ keywords:
 
 **Use this when** you need to reason about a situation or formal problem and do not yet know what to use as a model. You may have equations, observations, a device you can experiment with or a useful account of a similar situation. You still have to find out how working with any of them could help you answer your question.
 
-Start from what you hope to learn or do. Work back to the people, things and interactions on which the answer depends. With the facts, rules and means you have, try to reproduce a useful part of that dependence or reason about it (§4.3). Derive a consequence. Try using it to answer the question or locate the next missing contribution. A sketch and a limiting argument may give a first result. You will need enough subject knowledge to propose a connection and judge it.
+Start from what you hope to learn or do. Work back to the participants, objects and interactions on which the answer depends. With the facts, rules and means you have, try to reproduce a useful part of that dependence or reason about it (§4.3). Derive a consequence. Try using it to answer the question or locate the next missing contribution. A sketch and a limiting argument may give a first result. You will need enough subject knowledge to propose a connection and judge it.
 
 “First” means the first usable model for this question. An earlier model, an analogy or a specialist's explanation can supply its starting material. Use an adequate existing model when construction is unnecessary. If an available concept is understood but its correspondence to the situation is missing, B.5.4 supplies that interpretation work. If the required inference needs subject knowledge you cannot recover, obtain that contribution.
 
@@ -101,7 +101,7 @@ When a relation appears absent, distinguish the following outcomes:
 
 An empty position in a diagram establishes none of these outcomes by itself. If adapting a scheme changes a relation's meaning, state that change and reconsider the conclusions that depend on it.
 
-Compare plausible answers when that can reveal what is at stake. A difference that affects later work gives a reason to inquire. For a guarantee, a rule or a bound may show that one action works in every admissible situation. If the recipient can choose as they learn more, group cases by what they can distinguish at each choice. Try one action per group and check that they can still finish in every case. Repeat at the next choice after each possible reply or silence ([C.43 §4.2](https://fpf.tools/C.43:4.2)). For a decision based on risk or expected outcome, apply the agreed measure. State what would help settle an open choice in the participant’s terms. A construction or a bound may help in a later inquiry or suggest a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
+Compare plausible answers when that can reveal what is at stake. A difference that affects later work gives a reason to inquire. For a guarantee, a rule or a bound may show that one action works in every admissible situation. If the recipient can choose as they learn more, group cases by what they can distinguish at each choice. Try one action per group and check that they can still finish in every case. After allowing for every possible reply or silence, regroup all the resulting cases by what the next decision maker can tell in time ([C.43 §4.2](https://fpf.tools/C.43:4.2)). Include paths that could be told apart earlier if the difference will no longer be available. If no common instruction works in a group, reconsider the earlier choices or the information they leave. For a decision based on risk or expected outcome, apply the agreed measure. State what would help settle an open choice in the participant’s terms. A construction or a bound may help in a later inquiry or suggest a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
 
 Use the answer or continue constructing the model it needs. A specialist or AI may supply the relation, the correspondence or just the calculation.
 
@@ -111,7 +111,7 @@ Use the answer or continue constructing the model it needs. A specialist or AI m
 
 Look for something you can work with that lets you investigate that relation. You might prepare a physical analogue, construct a table of possible moves, or use one description to find out what another says.
 
-**Finding a use for something you already have.** From its construction, instructions or a demonstration, find an operation, an input you could supply and a change or distinction you could observe. [Work out what to expect](https://fpf.tools/C.39.INV:4.2) or compare what you observe with and without the operation in a permitted trial. Look in reports of other work for steps where people have to estimate that effect, design for it or do without it ([C.40.NU §4.2](https://fpf.tools/C.40.NU:4.2)). Propose what you could learn about their subject and try the comparison below.
+**Finding a use for something you already have.** From its construction, instructions or a demonstration, find an operation, an input you could supply and a change or distinction you could observe. [Work out what to expect](https://fpf.tools/C.39.INV:4.2) or compare what you observe with and without the operation in a permitted trial. Look in reports of other work for steps that require estimating that effect, designing for it or doing without it ([C.40.NU §4.2](https://fpf.tools/C.40.NU:4.2)). Propose what you could learn about their subject and try the comparison below.
 
 **Make the connection in the direction you need.** Work back from the conclusion about the subject to what you would have to observe, calculate or prove on the model. Work forward from what you can actually prepare and do on it. Explain how to read the result as a claim about the subject. Then establish what would make that claim true, and with what accuracy. Agreeing on the reading lets you state even a prediction that will turn out wrong.
 

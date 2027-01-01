@@ -6,12 +6,12 @@ section_id: "A.22:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__011_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:10 — Rationale"
-line_start: 46438
-line_end: 46445
+line_start: 46660
+line_end: 46667
 dependencies:
   - "A.1"
   - "A.1.1"

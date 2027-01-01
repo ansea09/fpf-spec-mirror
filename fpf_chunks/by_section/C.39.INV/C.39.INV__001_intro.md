@@ -6,12 +6,12 @@ section_id: "C.39.INV:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:intro — Intro"
-line_start: 98195
-line_end: 98200
+line_start: 98784
+line_end: 98789
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

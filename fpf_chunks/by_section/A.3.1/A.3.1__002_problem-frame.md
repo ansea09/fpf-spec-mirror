@@ -6,12 +6,12 @@ section_id: "A.3.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:1 — Problem frame"
-line_start: 10981
-line_end: 11010
+line_start: 11081
+line_end: 11110
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -47,7 +47,7 @@ When observed performances or evidence about performances may show a reusable wa
 
 For reusable-way claims proposed or described in documentary guidance, use `A.3.1.DR` when their source meaning or status needs recovery. Choose by the source's role in the question: a document can contain both guidance and performance evidence.
 
-When you need a new way of working, start from the job. Find out where the performer starts, what they must deliver and what others may need while the work is under way. If the job itself is in question, imagine omitting or changing a step and trace the consequences. Check those consequences against the work and any agreements. Involve the people concerned where their knowledge or choice is needed (§4.1). Construct the way in §4.1, then identify it under this pattern. If a candidate is already supplied, go directly to the identification or comparison the project needs.
+When you need a new way of working, start from the job. Find out where the performer starts, what they must deliver and what others may need while the work is under way. If the job itself is in question, imagine omitting or changing a step and trace the consequences. Check those consequences against the work and any agreements. Involve those whose knowledge or choice the work calls for (§4.1). Construct the way in §4.1, then identify it under this pattern. If a candidate is already supplied, go directly to the identification or comparison the project needs.
 
 Typical moments:
 

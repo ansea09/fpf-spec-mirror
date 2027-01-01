@@ -6,12 +6,12 @@ section_id: "B.1.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:intro — Intro"
-line_start: 47857
-line_end: 47870
+line_start: 48088
+line_end: 48101
 dependencies:
   - "A.14"
   - "A.15.1"
@@ -46,5 +46,5 @@ keywords:
 
 **What goes wrong if missed.** A reader may mistake an ordering for parthood, a planned sequence for performed work, a phase for a new whole, or temporal coverage for evidence currentness.
 
-**What this buys.** Determine what the order already settles and which timing differences matter. Can one additional precedence ensure that a usable alternative is available when needed? Can the person who must choose tell which one to use then (§2.1)? Use the same intervals to distinguish covered time from elapsed span.
+**What this buys.** Determine what the order already settles and which timing differences matter. Can one additional precedence ensure that a usable alternative is available when needed? Can whoever must choose identify a usable alternative in time (§2.1)? Use the same intervals to distinguish covered time from elapsed span.
 

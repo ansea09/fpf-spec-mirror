@@ -6,12 +6,12 @@ section_id: "F.13:15"
 section_title: "Acceptance tests (SCR/RSCR — concept‑level)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__016_acceptance-tests-scr-rscr-concept-level.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:15 — Acceptance tests (SCR/RSCR — concept‑level)"
-line_start: 151546
-line_end: 151563
+line_start: 152497
+line_end: 152514
 dependencies:
   - "F.1"
   - "F.17"
@@ -48,5 +48,5 @@ keywords:
 * **RSCR-F13-E01 (Edition drift audit).** Compare affected earlier/later definitions and naming uses. Stable meaning can support a rename with distinct expression-bearing cells; changed meaning requires the subject-governed revision, replacement, split, merge or retirement before fresh naming settlement.
 * **RSCR‑F13‑E02 (Alias change).** After changing aliases, verify that needed historical read-paths remain usable and the preferred current designation remains clear.
 * **RSCR-F13-E03 (Bridge leak check).** A claimed correspondence between different semantic projections is tested under F.9 only when a current use needs it. Retain exact meanings and an unresolved result when obtaining is unestablished; do not create a Bridge by rewriting a note.
-* **RSCR‑F13‑E04 (Didactic continuity).** For each passage in scope, compare the readings supported by the original edition with those recoverable through the explanation (§8). Keep all and only the supported readings, including unresolved alternatives, and justify any link to later usage. For a claim about actual recognition use evidence from the readers and conditions it covers.
+* **RSCR‑F13‑E04 (Didactic continuity).** For the passages in scope, compare the readings supported by the original edition with those recoverable through the explanation, both in each passage and when used together (§§6, 8). Keep all and only the supported readings, including unresolved alternatives, and justify any link to later usage. For a claim about actual recognition use evidence from the readers and conditions it covers.
 

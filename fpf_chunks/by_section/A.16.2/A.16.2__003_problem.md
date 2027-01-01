@@ -6,12 +6,12 @@ section_id: "A.16.2:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:2 — Problem"
-line_start: 40096
-line_end: 40098
+line_start: 40278
+line_end: 40280
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -34,5 +34,5 @@ keywords:
 ---
 
 ### A.16.2:2 - Problem
-Deleting the claim can hide what people relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
+Deleting the claim can hide what the recipients relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
 

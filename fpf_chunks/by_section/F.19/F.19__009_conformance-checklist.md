@@ -6,12 +6,12 @@ section_id: "F.19:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__009_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:7 — Conformance checklist"
-line_start: 155475
-line_end: 155508
+line_start: 156429
+line_end: 156462
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -38,7 +38,7 @@ These questions guide one connected reading; they do not require separate record
 
 | Check | Criterion |
 |---|---|
-| `CC-F19-1` | The repair starts from the reader’s commissioned use. The selected span includes the words on which the reader’s inference or action depends. A named local wording problem may determine that span directly. |
+| `CC-F19-1` | The repair starts from the reader’s commissioned use. The selected span includes the words on which the reader’s inference or action depends. For a way of reasoning, recover the practitioner’s task and follow the argument before selecting passages. A named local wording problem may determine the passage directly. |
 | `CC-F19-2` | The repair separates apparatus from content by the values named in `KindAndClaimMap`, `ActionGuidingClaimDetails`, and `FlowPosition`; lexical dislike is not enough. Role- and function-shaped wording remains content until the connected reading or, for an unresolved claim, `E.10.ROLE` or `A.6.F` recovers it. |
 | `CC-F19-3` | Establish what each apparent piece of apparatus contributes to the reader’s claim or action before removing or moving it. Restore the meaning of an unresolved expression when that meaning affects the decision to keep it. |
 | `CC-F19-4` | Content-bearing wording remains content; when ordinary reading leaves its meaning unresolved, it is repaired by `E.10`, `E.10.ARCH`, `F.18`, or the specific pattern that defines, constrains, or tests the remaining claim rather than deleted as style. |
@@ -62,7 +62,7 @@ These questions guide one connected reading; they do not require separate record
 | `CC-F19-22` Grounded contribution | Every optional guard, contrast, modifier and coordinated member changes recognition, understanding, evidence, decision, safety, stop, reliance, or action for a plausible intended reader. An illustration helps this reader understand an identifiable step. A negative alternative has an independent local ground and is the smallest clear correction. |
 | `CC-F19-23` Coordination and foregrounding | Readers can tell what claim or action a list serves, which cases it covers and how the items go together. When a list claims to be complete, readers can tell what belongs on it and what rules out further items. Readers can obtain the answers the next step requires with the preparation, information and assistance available then. The relation between examples and the general claim is clear in the chosen order of explanation. Shortening or removing the series preserves that claim, its needed grounds and the distinctions required for use. Coordination and modifiers contribute without postponing the governing message. |
 | `CC-F19-24` Plain result | Reconstruct each required explanation and action from the supplied material and the preparation assumed, including their connection when both are needed. For a claim about what readers actually recovered, check their work. Apply §4.5 for evidence and coverage. Where the reader is to choose how to proceed, check what the wording and available assistance leave for that reader to choose. Keep an adequate passage. If it needs repair, return the repaired text or identify the unresolved meaning. No form or ledger is mandatory. |
-| `CC-F19-25` Local revalidation | Reread changed wording or syntax with the passages on which its meaning depends and check directly affected uses. Reuse an earlier semantic judgement only for unchanged text whose meaning and use remain unaffected. |
+| `CC-F19-25` Check the revised explanation and its uses | Reread changed wording with what gives it meaning. Follow the reasoning from the original question through each dependent use, including in unchanged chapters and instructions issued separately (§4.6). Reuse an earlier semantic judgement only for unchanged text whose meaning and use remain unaffected. |
 | `CC-F19-26` Connected reasoning | Where conclusions share a premise, the reader can recover the connection at each needed use. The wording preserves the choices the method leaves open. A change in the premise leads the reader to reconsider the affected conclusions. |
 | `CC-F19-27` Recover a shift in reasoning | Starting from unmarked prose, can the recipient locate the first operation or inference that calls for a different reading and tell how far it extends? Compare with a change that is already clear. Restore a choice made for the reader and mark any example through the last use of its assumptions. Test which combinations could disappear between two correct statements. |
 

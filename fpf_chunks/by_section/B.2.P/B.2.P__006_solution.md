@@ -6,12 +6,12 @@ section_id: "B.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:4 — Solution"
-line_start: 49922
-line_end: 49998
+line_start: 50157
+line_end: 50233
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ Read the complete natural span with F.19 and E.10's compact cues. If an emergenc
 4. **Subject pattern.** Use the claim recovered in steps 2–3 to enter §4.2. Check that the indicated pattern actually tests the relation needed here, even if the source never calls it emergence.
 5. **Disposition.** Give the supported reading or readings. When several readings lead to the same action, give that result at its warranted scope. If the commission asks which reading was intended, use the source wording, facts or clarification that distinguish the readings. For a first whole use A.1 (§4.3). Open B.2 to compare with an established prior whole. Where the wording joins several supported claims, explain their connection for the requested use.
 
-**What does “only together” assert?** Identify the result and the comparison. Did several parties contribute on this occasion? Could none achieve it separately? Does their combination outperform the best way of working separately? Trace the first claim to actual contributions, including who recognised the occasion and chose the combination ([B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). For the second, take each party separately. From the starting material, time, permissions and outside help allowed by the claim, derive what that party could achieve. A way to succeed alone defeats the claim. To establish it, show what rules out every allowed way for each party and how they can succeed together. For the third, use the same measure for both arrangements. A feasible separate result at least as good as the joint result rules out a strict advantage. A joint result better than an upper bound on all separate results establishes it when higher is better. Improvement over a single attempt leaves the comparison with the best open.
+**What does “only together” assert?** Identify the result and the comparison. Did several parties contribute on this occasion? Could none achieve it separately? Does their combination outperform the best way of working separately? Trace the first claim to what each participant supplied and how the contributions worked together. If the claim credits the participants with recognising the occasion or choosing the combination, check who made those choices ([B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). For the second, take each party separately. From the starting material, time, permissions and outside help allowed by the claim, derive what that party could achieve. A way to succeed alone defeats the claim. To establish it, show what rules out every allowed way for each party and how they can succeed together. Does “only together” mean every named participant is needed? Then take each out in turn. Could the others still succeed, including by changing how they work or using fewer participants where allowed? For the third comparison, use the same measure for both arrangements. A feasible separate result at least as good as the joint result rules out a strict advantage. A joint result better than an upper bound on all separate results establishes it when higher is better. Improvement over a single attempt leaves the comparison with the best open.
 
 If the result is a promise, work back from what must be available together to who can allocate it and on what terms ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). If it depends on independent choices, ask whether the participants could select a working combination on what each could know in time ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). A supplier may have made that choice for them. Keep the wording at the strength of the supported comparison. Retain the source phrase beside the replacement only when that comparison is needed.
 

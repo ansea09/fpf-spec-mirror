@@ -6,12 +6,12 @@ section_id: "E.22:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:4 — Solution"
-line_start: 141838
-line_end: 142126
+line_start: 142763
+line_end: 143051
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -41,7 +41,7 @@ Start from the result the recipient needs. The recipient may need a document to 
 Test any existing or proposed rubric against that use. Could a work which answers a different question earn the same marks on every criterion while omitting a consequence its recipient needs? Compare what the criteria cover with the promised kinds of things, ranges of part–whole composition and levels of model abstraction where they matter. Retain the criteria that distinguish the promised result, whoever wrote them. Add or revise a question when the reviewer is empowered to do so. If the terms prescribe the test, report its finding and identify the further judgement the recipient needs. When an interested party can control the questions, access to sources or communication of findings, apply B.3:4.1 to the independence needed for that judgement.
 
 1. **Choose the object and its extent from the intended use.** Say who needs the answer and what work or decision it will inform. Which part, whole or connection could make the difference under evaluation? Follow that relation until you can identify the version to examine and the conditions a judgement about it must distinguish. An instruction, the Method it describes and the result of performing it can call for different evaluations. If the requested use is unclear, recover it with the recipient or the applicable problem-formulation method.
-2. **Choose the question and criterion.** Say whether the recipient needs floor adequacy, further improvement, a comparison of trade-offs or the effect of applied findings. Reuse the characteristic space and predicate or comparator of an adequate evaluation. If you must devise a criterion, start with what the recipient must do. What would they need from the object being evaluated, and where could their work fail without it? Propose an output that would let the recipient proceed. Try omitting, delaying or changing one contribution you think they depend on. Follow both versions through the work. Turn a difference that matters into a test and try it on both, allowing other ways to achieve the same result on the agreed terms. State the floor or improvement aim and the qualities a proposed repair must preserve.
+2. **Choose the question and criterion.** Say whether the recipient needs floor adequacy, further improvement, a comparison of trade-offs or the effect of applied findings. Reuse the characteristic space and predicate or comparator of an adequate evaluation. If you must devise a criterion, start with what the recipient must do. What would they need from the object being evaluated, and where could their work fail without it? Propose an output that would let the recipient proceed. Try omitting, delaying or changing one contribution you think they depend on. Follow both versions through the work. Turn a difference that matters into a test and try it on both, allowing other ways to achieve the same result on the agreed terms. Where two contributions can replace one another, try losing both. Where one needs the other, try giving them together and vary what connects them (§4.0, step 3). State the floor or improvement aim and the qualities a proposed repair must preserve. Does the commission ask you to reach a standard, seek a worthwhile improvement beyond it or both? For an aim such as handling harder tasks, what further task could the recipient attempt and how could you judge the gain? A long-term aim can guide that choice even when no proposed change would yet reach it.
 3. **Connect the criterion to attainable grounds.** Identify the content, observations or reasoning needed to answer it. Tracing a source contribution into an instruction can establish a coherent construction. For an instruction, derive the result or construct a way to obtain it using only what the reader will have at each step. Where the wording allows different choices, establish which ones support the promised use. An observed application can support a performance claim under the conditions observed. State which answer is required, what the intended reader or performer can supply, and what the candidate must supply. If indispensable grounds are absent, ask for the exact unresolved condition rather than an unsupported pass.
 4. **Specify the useful return.** Name the evaluation's result form and the conclusion it can support. A floor answer identifies sufficiency or the first needed repair; an improvement answer also describes the proposed change, expected gain, protected trade-offs and closure test. State evaluator conditions only when they change the question or admissibility of the answer.
 
@@ -295,7 +295,7 @@ Outside value ref and kind are paired. When the outside value is a relation, rec
 
 `reviewLocationDescriptionRef` describes where the issue was observed in the reviewed object or a report linked to the exact object and conditions. `correctionTargetRef` identifies the exact entity that would change. Keep the observed location distinct from the correction target even when both concern the same object. The row is a faithful typed proposal form of `QualityReviewFindingRow` and one possible member of a `CandidateImprovementProposalPortfolio@Context` set. It describes a proposal. Selection, planning, performed Work, actual Transformation, result binding and proof of improvement each need their own grounds.
 
-For wording, naming, and precision-restoration proposals, `proposedCorrectionDescriptionRef` states the correction and its intended content effect. Apply `F.19` for the ordinary repair and local revalidation. When the changed FPF-governed expression can alter meaning, `KindRestorationCheck` states the live object, kind, relation, slot or use position, claim kind, admissible use, and scope before and after the change. If the proposed repair cannot preserve those values and no accepted decision justifies changing them, the proposal row remains blocking.
+For wording, naming, and precision-restoration proposals, `proposedCorrectionDescriptionRef` states the correction and its intended content effect. Apply `F.19` to the repair. What can the reader now infer or devise, starting from the original problem? Follow each change in the grounds, available operations or remaining choices to the uses it affects, including those in other sections. When the changed FPF-governed expression can alter meaning, `KindRestorationCheck` states the live object, kind, relation, slot or use position, claim kind, admissible use, and scope before and after the change. If the proposed repair cannot preserve those values and no accepted decision justifies changing them, the proposal row remains blocking.
 
 #### E.22:4.5 - Absorption impact values
 
@@ -311,7 +311,7 @@ For wording, naming, and precision-restoration proposals, `proposedCorrectionDes
 | `outsideObjectUnderImprovementEvaluation` | The suggestion belongs under another exact evaluation or pattern. |
 | `notAdmissibleForDeclaredUse` | The suggestion is rejected for the declared purpose and boundary. |
 
-Compare the affected properties on the original and changed object. An applied correction can leave the defect intact. Where the effect remains unknown, state what is missing. Counting accepted suggestions settles neither question.
+Compare the affected properties on the original and changed object under the same conditions of use. When several suggestions were applied together, ask which conclusions concern the combined change. To assess the difference made by one suggestion, compare with a feasible version without it and state what else stays fixed. If one correction relies on another, keep that dependence in the comparison. To establish what the team actually used, trace the suggestion into the work. Another suggestion could have supplied the same remedy. An applied correction can leave the defect intact. Where the effect remains unknown, state what is missing. Counting accepted suggestions settles neither question.
 
 #### E.22:4.6 - OEE and NQD proposal portfolios
 

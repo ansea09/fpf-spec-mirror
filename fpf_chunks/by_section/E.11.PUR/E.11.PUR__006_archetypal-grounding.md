@@ -6,12 +6,12 @@ section_id: "E.11.PUR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:5 — Archetypal Grounding"
-line_start: 130373
-line_end: 130452
+line_start: 131275
+line_end: 131354
 dependencies:
   - "A.10"
   - "A.15"
@@ -70,7 +70,7 @@ If new information makes that check capable of preventing a consequential loss, 
 
 A clinical team needs both terminology repair and evidence review before revising a protocol. Would changing a term alter which studies count? If so, revisit the search or align the scopes before combining results. Here both wordings select the same studies and observations and support the same use of the findings. Neither task needs the other’s result. Both retain their conditions of use in either order.
 
-State an unordered coordination with respect to the two results. Neither is a prerequisite for the other. Available working hours may still determine which pattern can be used first. With a flexible calendar one practitioner can choose either sequence. To schedule the uses concurrently, check that the people, permissions and resources for both are available in the same interval. The local judgement needs no coordination episteme or ordering relation.
+State an unordered coordination with respect to the two results. Neither is a prerequisite for the other. Available working hours may still determine which pattern can be used first. With a flexible calendar one practitioner can choose either sequence. To schedule the uses concurrently, check that the assignments, permissions and resources allow both tasks to proceed together in the available time. Would either occupy a performer or resource the other needs at the same time? The local judgement needs no coordination episteme or ordering relation.
 
 If the later protocol revision becomes a named reliance that needs the coordination replayable, materialize one `PatternUseCoordination@Context` with `orderingMode=unordered` and no ordering relations. Coordinating these two uses establishes neither a lifecycle nor a WorkPlan.
 

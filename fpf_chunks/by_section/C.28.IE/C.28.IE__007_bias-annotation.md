@@ -6,12 +6,12 @@ section_id: "C.28.IE:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:6 — Bias-Annotation"
-line_start: 78802
-line_end: 78805
+line_start: 79221
+line_end: 79224
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"
@@ -23,5 +23,5 @@ keywords:
 
 ### C.28.IE:6 - Bias-Annotation
 
-People who design a repair often have access to both the original indications and the repair history. The investigator may see only the items returned. Conversely the investigator may have access to reports the crew never saw. Reconstruct each person's access at the time they need it. Who has to take an extra reading? Who has to wait? Whose actions will it reveal?
+The designers of a repair may have both the original indications and the repair history. The investigator may see only the items returned, or may have reports those carrying out the repair never received. Reconstruct each participant’s access at the time they need it. Who has to take an extra reading? Who has to wait? Whose actions will it reveal?
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.MR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
-line_start: 66780
-line_end: 67012
+line_start: 67093
+line_end: 67327
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -77,9 +77,11 @@ Name the receiving question. Estimating a value, deciding whether it exceeds a l
 
 Trace the interactions, transformations and sampling that lead to the indication. Use a supplied law, operation, conversion or calibration where it applies. Recover a missing construction (B.5.RC), develop a first model (B.5.FM) or identify the empirical relation still needed.
 
+**What could the recipient get from this measurement?** Follow one possible sample from the instrument to the person or system using it. Which sample, from which source and time, would the reading describe? What would cause it to be saved, combined with others or left out? Include what the recorder uses to make that choice, even if the recipient never sees it. Follow the resulting [record](https://fpf.tools/MMP.16:4.2) through delivery. What could still arrive in time if the sample were missed or a later value replaced it?
+
 **What changed on the way?** Follow the subject from the requested state to its state during measurement, then follow the instrument or observer from that state to the indication. Identify the quantity shared at each connection. For simultaneous interactions solve the relations together (§5.1). For successive stages substitute the result of one into the next. If calibration already relates the final indication to the original state under this procedure, applying the intervening change again would count it twice.
 
-**Could the procedure do part of the work we meant to measure?** If the property concerns a choice, identify the alternatives the participant could still take after each instruction or demonstration. Could the procedure supply the same indication even if someone else made that choice? Trace what the participant could observe before committing, including the preparations for the test. Preserve evidence of [who made the choice](https://fpf.tools/C.26.2:4.3.1) while it is still available. A later attempt can address a different question if the first one changed what the participant could do.
+**Could the procedure do part of the work we meant to measure?** If the property concerns a choice, identify the alternatives the participant could still take after each instruction or demonstration. Could the procedure supply the same indication even if someone else made that choice? Could the participant have produced the same response without making the choice at all? Try following a [cue in the task or its timing](https://fpf.tools/A.15.11:4.3) alone. What trace of the attempt would distinguish that shortcut from the choice you want to assess? Trace what the participant could observe before committing, including the preparations for the test. Preserve evidence of [who made the choice](https://fpf.tools/C.26.2:4.3.1) while it is still available. A later attempt can address a different question if the first one changed what the participant could do.
 
 For a statistical procedure distinguish the expected response from a realized sample. Establish how the probabilities depend on the property and conditions. Estimating or transferring them calls for the relevant subject methods.
 
@@ -99,7 +101,7 @@ Combine relations only after their shared quantities, units, stages and conditio
 
 A direct formula for the sought value is convenient but not required. Keep an implicit relation when solving it needs additional information or when several sought values remain compatible. A computational procedure can express the relation when its steps and interpretation are available.
 
-**How much of the distinction survives?** Take two proposed values of the sought property. Derive the difference they would make to the indication. For a stage with fixed relation `y = a + b x`, subtracting the outputs gives `b Δx`. Along a chain of such stages multiply the slopes. A zero slope erases the distinction along that path. Given a guaranteed error of at most `ε` on each final value, a separation greater than `2ε` keeps the possible reports disjoint. At or below that separation the ranges can overlap. With variable influences, compare the jointly possible indications directly ([C.16.IR §4.2](https://fpf.tools/C.16.IR:4.2)).
+**How much of the distinction survives?** Take two proposed values of the sought property. Derive the difference they would make to the indication. For a stage with fixed relation `y = a + b x`, subtracting the outputs gives `b Δx`. Along a chain of such stages multiply the slopes. A zero slope erases the distinction along that path. If the recipient always gets the final number with an error of at most `ε`, a separation greater than `2ε` keeps the possible reports disjoint. At or below that separation the ranges can overlap. With variable influences, compare the jointly possible indications directly ([C.16.IR §4.2](https://fpf.tools/C.16.IR:4.2)).
 
 For a fraction `p` of a population having a property, split the population into those with and without it. If the corresponding positive response rates are `s` and `f`, their contributions give `q = sp + f(1 − p)`. The slope is `s − f` while the rates stay fixed. Apply this once per stage, matching each rate to the population and time at which the property was assessed. With conditional probabilities this gives the expected fraction. With actual proportions the counts in each group must be possible, and an empty group contributes zero.
 
@@ -200,7 +202,7 @@ The construction can be shared across human, organizational and machine measurem
 ### C.16.MR:7 - Conformance Checklist
 
 - **CC-C16.MR-1 - Sought property.** Subject, Characteristic and target conditions identify what is to be determined.
-- **CC-C16.MR-2 - Indication production.** The procedure's consequential interactions and transformations have relations with recoverable meanings.
+- **CC-C16.MR-2 - Indication production.** Explain how the procedure produces the indication. For an inference from a record, include how the indications enter it and what could reach the recipient in time.
 - **CC-C16.MR-3 - Shared values.** Composed relations agree on units, stages and shared quantities.
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
 - **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.
@@ -241,7 +243,7 @@ Use a direct calibration when it already connects the indication to the requeste
 
 [Dounas-Frazer and Lewandowski (2018), §2](https://arxiv.org/pdf/1805.10334), distinguishes the investigated phenomenon, measuring equipment and their models. **Adapt:** :4.1-:4.2 recover the measurement contribution, while :4.5 preserves the separate model and arrangement repairs. The source studies experimental physics education.
 
-For §5.2 adapt the [Rogan–Gladen correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/) for a binary classification. It uses sensitivity and specificity relative to a particular state. [Knowledge tracing](https://www.educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.2/index.html) separates producing an answer from acquiring a skill. In §§4.2 and 4.4 ask which state the rates describe before correcting for change. Applying a second correction when the first already covers learning would change the answer. Our count argument allows losses too and requires bounds on actual changes. The probabilistic models supply no such guarantees. The balance alone gives no rate of learning.
+For §5.2 adapt the [Rogan–Gladen correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/) for a binary classification. It uses sensitivity and specificity relative to a particular state. In [their account of Bayesian knowledge tracing, §2](https://arxiv.org/html/2401.09456#S2), Shchepakin, Sankaranarayanan and Zimmaro distinguish the probability of a correct response at a given level of proficiency from the probability of learning after feedback. In §§4.2 and 4.4 ask which state the rates describe before correcting for change. Applying a second correction when the first already covers learning would change the answer. Our count argument allows losses too and requires bounds on actual changes. The probabilistic models supply no such guarantees. The balance alone gives no rate of learning.
 
 Track what the procedure changes in the subject and then how the instrument responds. In a circuit this separates loading from indication. In assessment it separates learning during a task from evidence about earlier ability. Use an adequate calibration directly. Reopen the relation when another interaction matters. Use specialist methods for calibration, uncertainty propagation and model identification.
 

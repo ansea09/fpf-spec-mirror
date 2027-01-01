@@ -6,12 +6,12 @@ section_id: "C.36.MC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__009_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:7 — Conformance Checklist"
-line_start: 114595
-line_end: 114613
+line_start: 115418
+line_end: 115436
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.36.MC:7 - Conformance Checklist
 
-- [ ] A C.20 Discipline result is used, or a smaller C.36 practice and population boundary is named without assuming Discipline status or discarding a negative finding.
+- [ ] The practice and population are identified under C.36. A claim that depends on Discipline status uses a C.20 finding. A negative finding remains distinct from a question left open.
 - [ ] The subject's status is preserved: admitted Method, with independently grounded enactment when the cultural claim relies on it, or candidate/observed practice plus identified candidate accounts, source claims, cards, templates, description epistemes, and any relied-on Work facts without Method, `U.MethodDescription`, or enactment inflation.
 - [ ] The tests address the question about the practice, its history or a proposed change. A conclusion that depends on connected relations has grounds for those connections in the same practice.
 - [ ] An existing direct predicate is used when sufficient; otherwise A.6.RCD returns the lightest disposition. Counts and references to particular occurrences use the identity rule of that relation (A.6.REL §4.2).

@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:4 — Solution"
-line_start: 49081
-line_end: 49126
+line_start: 49316
+line_end: 49361
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -36,7 +36,7 @@ keywords:
 
    Follow a proposed use forward. What could each operation consume, delay or undo that another needs? If an effect expires or is destroyed before use, try changing the order. If both orders fail, locate the inputs and outputs that force the interference between production and use. Try separating the interfering effect from the work needed there (C.39.INV §4.4).
 
-   **When can the participants choose a branch?** If they must start before the deciding information arrives, work back from each possible finding to preparations that still allow a satisfactory finish. Keep a common preparation or one the participants can select with their earlier information (C.43 §4.3). Include the time and authority needed to reverse provisional work. When a forecast exposes a conflict, return it while the participants can still change their commitments. Carry the consequences of any earlier commitments into the revision. See the choice before integration in §5.
+   **When can the participants choose a branch?** If they must start before the deciding information arrives, work back from a satisfactory finish to what would have to be ready. Try a feasible preparation. What could each participant learn in time after that start? Find a satisfactory way to finish across all cases still indistinguishable at each choice. Include a missing finding if possible. If a case defeats the proposal, trace what it too would need back to the start. Seek a common preparation or one the participants can select with their earlier information (C.43 §4.3). Test their choices together (A.22.CGUS §4.1.1). For each preparation, take the cases in which the proposed rules select it. Check that it preserves every option promised to the later chooser in those cases, even when the same agent makes both decisions (B.1.5.RS §4.1). If the later chooser might not know which preparation was made, test each promised choice across all the starts they still cannot distinguish. Include the time and authority needed to reverse provisional work. When a forecast exposes a conflict, return it while the participants can still change their commitments. Carry the consequences of any earlier commitments into the revision. See the choice before integration in §5.
 
    To support the whole design, show why its rule covers the admitted variation in inputs, choices and responses. Trace each possible outcome to the condition it secures, the permitted recovery or a declared stop. A stop can satisfy a duty to withhold a decision while leaving a delivery promise unfulfilled. Identify the entry conditions, interfaces, bounds, variations and reidentification rule the caller can rely on.
 5. **Test the positive branch.** Record an obtaining composition only when the whole and parts are identified as Methods and the required `B.1.5` relations are shown to obtain within the bounded claim.

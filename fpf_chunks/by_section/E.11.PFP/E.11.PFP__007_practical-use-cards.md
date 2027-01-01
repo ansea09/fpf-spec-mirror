@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-006"
 section_title: "Practical-Use Cards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__007_practical-use-cards.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-006 — Practical-Use Cards"
-line_start: 130673
-line_end: 130812
+line_start: 131577
+line_end: 131716
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -72,7 +72,7 @@ This profile keeps structural field keys in canonical English. A translation may
 
 A Readme, architectural reference, ToC, pattern-body collection, relation or edition note, and refresh route may be publication units of one framework product when they serve its declared use and edition boundary. Place each unit where its readers can find and use it. A separate file is a carrier choice.
 
-Use `E.4:4.1` to decide an adjacent product boundary from the useful result and its intended use. People may need to use, cite, or change a result as an identified whole, whether it appears inside a collection or through a separate carrier. State its identity, edition or current state, users, use, content boundary, and access route to the extent needed for that use. An established maintainer or maintenance commitment is not a prerequisite; record maintenance and refresh conditions when they are established and change reliance or use.
+Use `E.4:4.1` to decide an adjacent product boundary from the useful result and its intended use. A recipient may need to use, cite, or change a result as an identified whole, whether it appears inside a collection or through a separate carrier. State its identity, edition or current state, users, use, content boundary, and access route to the extent needed for that use. An established maintainer or maintenance commitment is not a prerequisite; record maintenance and refresh conditions when they are established and change reliance or use.
 
 Examples include a source registry, MethodDescription collection, decision-support publication, inquiry evidence package, practitioner guide, pedagogical companion, catalogue, tool reference, access service, or inquiry programme. Their labels do not decide the boundary. Where an independent boundary is useful, point to the exact product edition or state. An annex may carry a declared snapshot or projection with a return to that product. Where ordinary framework use needs the material within the same boundary, include it as a named support publication unit.
 
@@ -162,7 +162,7 @@ When two entries compare models of the same subject for the same inquiry, use B.
 
 A pattern can participate in several profiles, and a profile can draw on several contributions. Describe this structure through the relations that hold.
 
-For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the sets of prescriptions but cannot distinguish profiles with identical sets. To find reusable instructions, take an instruction from one profile and work out what someone following it could do or omit under the other profile. Check its assumptions, the choices it leaves open and the result against what the second profile requires wherever you propose to reuse it. If only some of those choices work, identify the restriction needed. Different prescriptions can admit the same instruction. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
+For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the sets of prescriptions but cannot distinguish profiles with identical sets. To find reusable instructions, take an instruction from one profile and work out what someone following it could do or omit under the other profile. Check its assumptions, the choices it leaves open and the result against what the second profile requires wherever you propose to reuse it. Where you offer a way to act, can the participants follow it together in every situation covered, each deciding on what that participant can tell in time? If only some choices work, identify the restriction needed. Check whether that restriction would take away a choice the second profile promises to leave to someone else. Different prescriptions can admit the same instruction. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
 
 A partial order is reflexive, antisymmetric and transitive. In a lattice each pair also has a least upper bound and a greatest lower bound. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
 

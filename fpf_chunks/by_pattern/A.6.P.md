@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.P.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
-line_start: 24782
-line_end: 25343
+line_start: 24951
+line_end: 25512
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -181,7 +181,7 @@ One `SlotKind` names one participant meaning locally inside one `RelationSignatu
 | semantic predicate and applicability | Under which condition and qualifications does the direct relation obtain for those participants? | direct relation pattern |
 | `RelationSignature` declaration | Which relation semantics and typed participant declarations are reusable? | `A.6.0` |
 | declaration-local `SlotSpec` | Which participant meaning, participant `ValueKind`, and receiving-episteme designation mode are declared for typed reuse? | `A.6.5` |
-| relation-participant designation | Which value or governed reference in a receiving episteme denotes one actual participant? | `C.2.1`, with `A.6.5` only when a compatible `SlotSpec` is current |
+| relation-participant designation | Which value or governed reference in a receiving episteme identifies the entity meant under this participant meaning? | `C.2.1`, with `A.6.5` only when a compatible `SlotSpec` is current |
 | relational assertion | Which episteme affirms or denies the direct predicate, or carries another claim-family modality? | `C.2.1` plus the direct claim pattern |
 | relation-occurrence description episteme | Which episteme describes one already individuated occurrence? | `C.2.1` |
 | individuated relation occurrence | Which obtaining occurrence does a later claim or direct relation compare, qualify, nest, or reference? | direct relation pattern with `A.6.REL` |
@@ -474,7 +474,7 @@ The pattern also favors neutral domain language. Examples span physical assembly
 7. **Designation separation.** A participant designation or occurrence reference remains content of a receiving episteme and neither replaces the referent nor makes the relation obtain.
 8. **Hidden arity and qualifiers.** Every participant or qualifier included in the repair changes predicate satisfaction, applicability, identity, substitution, interpretation, admissible use, witness needs, or the named later claim or operation.
 9. **Occurrence identity when needed.** Apply the direct identity rule when a receiving use needs to identify, reidentify, compare or use an occurrence as a participant. Repeated occurrences with equal participants retain the direct discriminator.
-10. **Construction choice.** When construction is identity-bearing, the pattern defining that construction names the constructor, inputs, construction work or process, and identity contribution; otherwise the repair introduces no constructor.
+10. **Construction choice.** When the relation depends on a construction, the defining pattern specifies the constructor, inputs and work or process needed for it to obtain. Check separately what, if anything, that construction contributes to occurrence identity.
 11. **Object separation.** Direct relation kind, participant meaning, actual participant, declaration, assertion, occurrence description, occurrence, designator, reference, publication, Bridge, and representation remain distinct where present.
 12. **Relation-dependent wording.** The reading resolves to world-side actual participation, an assertion- or description-side designation, or a justified C.3 local kind.
 13. **Polarity.** Check participant order, inverse wording, symmetry and temporal qualification against the direct relation law. Preserve whether the assertion affirms or denies that the predicate holds.
@@ -523,7 +523,7 @@ The problem is ontological before it is lexical. A broad expression is dangerous
 
 FPF therefore begins with relation realism: a relation may obtain independently of an assertion about it. Actual participants retain their independently governed kinds while participating under relation-local meanings. An optional `RelationSignature` makes those meanings reusable as typed declaration content; an assertion or description can designate participants or an already recoverable occurrence; a representation corresponds to the selected object or claim content. None of those adjacent objects substitutes for world-side obtaining or identity.
 
-Construction matters only when the direct ontology makes it identity-bearing. In that case, constructor, inputs, construction work or process, and output identity explain how another occurrence begins. Other relations may obtain without such a constructor. A.6.P therefore uses constructional analysis as a discriminating test rather than as a universal ontology.
+Could the relation hold without this construction? If the direct rule requires it, recover the constructor, inputs and work or process on which the relation depends. Then ask whether repeating that work starts another occurrence. A commitment can require an instituting act and still continue through a later act under its [continuity rule](https://fpf.tools/A.2.8:4.3). Other relations may obtain without such a constructor. A.6.P therefore uses constructional analysis as a discriminating test rather than as a universal ontology.
 
 Progressive elaboration preserves affordability. An engineer can stop at a readable direct fact. Typed declaration, assertion detail, occurrence identity, stable references, descriptions, publications, and representations appear only when a named later claim or operation depends on them. This order also explains why naming comes late: a good name helps designate a recovered distinction but cannot create it.
 

@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:9 — Consequences"
-line_start: 90651
-line_end: 90662
+line_start: 91148
+line_end: 91159
 dependencies:
   - "A.10"
   - "A.12"
@@ -57,7 +57,7 @@ keywords:
 |---|---|
 | Architecture influence can guide synthesis without granting agency. | Actor, Work, changing, and influence relations must be grounded separately. |
 | Exact pair rows can be reused across current network records. | Each reuse must preserve pair, relation occurrence, qualification window, and claim scope. |
-| We can identify alternatives the present division of work may hide and design an organization capable of exploring them. | Explaining an actual design requires evidence of how people made decisions as well as the two structures. |
+| We can identify alternatives the present division of work may hide and design an organization capable of exploring them. | Explaining an actual design requires evidence of how the design decisions were made as well as the two structures. |
 | Changed referent and transformed architecture stay recoverable. | A useful local frame may remain below exact-row assertion when the governor is missing or case facts remain unresolved. |
 | Network recursion remains with E.18.NET. | One pair row cannot stand in for the whole network or its cross-flow relations. |
 | Candidate architectures are checked against source-side production, testing, maintenance, evidence, and evolution arrangements. | Changing the influence-source side can be expensive; an attractive transformed-side candidate may therefore be rejected for the current evolution window. |

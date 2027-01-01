@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.18.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
-line_start: 40411
-line_end: 40587
+line_start: 40593
+line_end: 40769
 dependencies:
   - "A.17"
   - "A.19"
@@ -110,9 +110,9 @@ A mathematical relation can combine quantities into another quantity, as a measu
 
 An evaluation across characteristics can compare alternatives on each characteristic in its own Scale. Under a Pareto rule, an alternative that costs less but has lower reliability can be incomparable with the other. That result answers a dominance question directly. If the evaluation instead calls for a combined Score, the ScoringMethod declares how the inputs determine it, its Scale and its output range. Specify finite bounds when the method or receiving use requires boundedness (A.19.USCM).
 
-**Could recoding ranks reverse a comparison of averages?** For two nonempty groups of ratings on the same finite ordinal Scale, compare the fractions above each cut between successive ranks. Each coded mean equals the lowest code on the Scale plus the sum of the gaps between consecutive codes, each multiplied by the fraction above its cut. If different groups lead at different cuts, widen the gap at either such cut until the group leading there has the higher mean. Every rank stays in order. If one group matches or exceeds the other at every cut, no strictly increasing coding can put its mean below the other. The comparison can thus have an ordinal basis even when the numerical difference does not.
+**Could recoding ranks reverse a comparison of averages?** For two nonempty groups of ratings on the same finite ordinal Scale, compare the fractions above each cut between successive ranks. Build each code from the lowest one by adding the gaps it takes to reach that rank. In the group total, the lowest code counts once per rating. Each gap counts once per rating above its cut. Dividing by the group size gives the lowest code plus the sum of those gaps multiplied by their respective fractions. If different groups lead at different cuts, widen the gap at either such cut until the group leading there has the higher mean. Every rank stays in order. If one group matches or exceeds the other at every cut, no strictly increasing coding can put its mean below the other. The comparison can thus have an ordinal basis even when the numerical difference does not.
 
-**Would the conclusion survive a change of units or origin?** Write the rule in the new values. Under one conversion `y = ax + b`, with `a > 0`, a weighted sum becomes `Σ wᵢ yᵢ = a Σ wᵢ xᵢ + b Σ wᵢ`. For a difference the shift cancels. A mean with weights summing to one converts like a single reading. Two weighted sums with the same total weight keep their order. With different totals, the shift can change it. A ratio of readings generally changes with the origin. Use these facts where the quantity and operation are defined. For a score tied to particular numbers, [convert its inputs back or adapt the rule](https://fpf.tools/C.16:5.6).
+**Would the conclusion survive a change of units or origin?** Write the rule in the new values. Under one conversion `y = ax + b`, with `a > 0`, a weighted sum becomes `Σ wᵢ yᵢ = a Σ wᵢ xᵢ + b Σ wᵢ`. For the difference of two readings the weights are 1 and −1, so the shift cancels. A mean with weights summing to one converts like a single reading. Two weighted sums with the same total weight keep their order. With different totals, the shift can change it. A ratio of readings generally changes with the origin. Use these facts where the quantity and operation are defined. For a score tied to particular numbers, [convert its inputs back or adapt the rule](https://fpf.tools/C.16:5.6).
 
 On the Celsius scale, 30 °C exceeds 20 °C by 10 °C. In kelvins the difference is 10 K. The numerical ratio changes from 30/20 to 303.15/293.15 because the Celsius zero is conventional. A reference to temperature in conversation can concern the quantity or its value. Name the scale when the allowable calculation depends on it. For a partially ordered set of values, say which pairs can be compared. C.29.PO distinguishes a pair known to be incomparable from a comparison still open. An interval or band can contain values that matter differently to the user. Part–whole relations can also order assemblies without measuring them.
 

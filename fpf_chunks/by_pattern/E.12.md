@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.12.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
-line_start: 131329
-line_end: 131495
+line_start: 132237
+line_end: 132403
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -92,7 +92,7 @@ Use this inquiry when the working result gives reason to examine what a passage 
    Distinguish an implicit condition, a missing stated prerequisite and an unavoidable subject question.
 
    Choose the inquirer for this question; profession, competence, assignment and amendment authority remain distinct.
-3. **Compare an alternative for the original use.** Look for an operation the reader already uses on this material. What does it let the reader establish or change? Try to reach the required inference through that operation (EXD.3 §4.1.1). If a new operation is necessary, show how to perform it and when to use it. Make a hidden condition explicit, remove an unnecessary demand or restore a choice the reader was commissioned to make. What could the recipient conclude or do on the earlier grounds? Which of those choices can the new grounds rule out, and which new choices do they justify? Distinguish a change to the wording or help from a change to the work assigned.
+3. **Compare an alternative for the original use.** Look for an operation the reader already uses on this material. What does it let the reader establish or change? Try to reach the required inference through that operation (EXD.3 §4.1.1). For a mathematical explanation try expressing the same model in the reader’s words. With those words and that model, can the reader work backwards from the conditions for a solution to a way of devising one (C.47 §4.3)? If the model omits a distinction the procedure requires, find out how the practitioner can establish it. For an unfamiliar operation, compare teaching it with reaching the same result by familiar means. Teach how and when to use any new operation the reader needs. Make a hidden condition explicit, remove an unnecessary demand or restore a choice the reader was commissioned to make. What could the recipient conclude or do on the earlier grounds? Which of those choices can the new grounds rule out, and which new choices do they justify? Distinguish a change to the wording or help from a change to the work assigned.
 
    Keep the commissioned task, ordinary prerequisites and assurance requirements constant when comparing expressions. If the previous assignment asked for a different result, record that difference and judge the repaired assignment against the original commission. Use F.19 on the connected passage. For a shorter entry, show how to find, justify and adapt the result from the same starting material and preparation. Try a choice the original precluded. Could the shorter entry now justify it? Count the work of retrieving a missing explanation. To establish independent use after instruction, look first for evidence of a later attempt with the aids the work permits. Leave the choice of method open when selecting it is part of the claim.
 
@@ -158,7 +158,7 @@ The bounded inquiry supplies an attainable examination and honest stop. It compl
 
 **Practice question.** Does a reader's missed condition justify rewriting the passage, supplying a stated prerequisite, or retaining a necessary difficulty? The selected line examines one task and the initial attempt, compares a meaning-preserving alternative at the same prerequisites and control conditions, and stops with the supported result.
 
-An expert heuristic review offers a less costly alternative. It can identify likely wording or presentation problems without recruiting a reader, but cannot establish what a reader actually recovered.
+An expert can trace what the passage and the stated preparation allow. A missing premise can be decisive if every available way to reach the answer depends on it. A heuristic review can also suggest where to look for a difficulty. To establish what someone actually recovered, examine evidence from their work.
 
 The [GOV.UK Service Manual's moderated usability-testing guidance](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) supplies the task-observation line: use believable tasks and neutral instructions that do not reveal the route to completion. **Adapt** that discipline to §4.3 steps 1–2 and 4: preserve the public passage, task inputs and initial attempt before explaining.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.P.RI.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
-line_start: 25344
-line_end: 25539
+line_start: 25513
+line_end: 25708
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -30,7 +30,7 @@ keywords:
 
 Use this pattern when an instruction or account depends on who says, reads or acts on it, and copying its words could change the intended object or action. “My left”, “our account”, “here”, “now” and an omitted actor can remain understandable to their originator while becoming ambiguous or misleading for another participant.
 
-The subject is the interpretation and use of such an expression. Find what the expression refers to at the source and what the recipient is to do. Reporting the speaker’s words, reaching the place the speaker meant and following the same rule from another position can require different words (§2). When the recipient must act from their own position, establish the correspondence before deriving the instruction.
+The subject is the interpretation and use of such an expression. Find what the recipient is to do. Which source references does that require you to resolve? Reporting the speaker’s words, reaching the place the speaker meant and following the same rule from another position can require different words (§2). For the same destination, establish how to reach it from the recipient’s position. For the same relative rule, apply it at that position (§4.5).
 
 The first useful result is an interpretable account or instruction for the receiving work, or a specific missing reference or transfer condition. When passing on a report, it can suffice to identify who said what about whom. Another performer may need a different instruction to obtain the same result.
 
@@ -56,7 +56,7 @@ Copied words can refer to a different person, place or occasion for a new recipi
 
 ### A.6.P.RI:4 - Solution
 
-Try passing the words on unchanged. Where the reading could shift, recover the source reference, establish what the recipient must report, achieve or repeat, then derive only the interpretation or instruction that those conditions support.
+Try passing the words on unchanged. Where the reading could shift, establish what the recipient must report, achieve or repeat. Recover the source reference to the extent that task requires, then derive only the interpretation or instruction those conditions support.
 
 #### A.6.P.RI:4.1 - Find the expression whose reference matters
 
@@ -68,7 +68,7 @@ Choose the smallest explicit account that removes the consequential ambiguity. A
 
 #### A.6.P.RI:4.2 - Recover the source conditions
 
-Establish the source participant and only the conditions needed to interpret the expression. Direction can depend on orientation; “here” can depend on location; “now” on the time of utterance; “our account” on the organization and account relation.
+Establish whose position governs this use (§4.3). Identify the source participant and the original circumstances wherever the required interpretation or attribution depends on them. Direction can depend on orientation; “here” can depend on location; “now” on the time of utterance; “our account” on the organization and account relation.
 
 C.2.1 supplies the distinction between the content and the rules used to designate its objects and interpret its expressions. Use the available records, communication setting or the participant's clarification to recover those values. A timestamp or sender field helps only if it identifies the relevant occurrence or speaker.
 
@@ -83,7 +83,7 @@ Ask what the recipient is being asked to do with the source. For example:
 - obtain the same external result through the recipient's own action; or
 - apply the same relative rule afresh to the recipient.
 
-Compare what two people taking turns would have to say or do under the same instruction. The occasion may change as well as the person. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
+Compare what two participants taking turns would have to say or do under the same instruction. What changes with the participant, what changes with the occasion, and what depends on both? For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same participant resumes work.
 
 A change of performer can also change how to achieve the same result. For example, to move a crate one metre to the speaker's left, a performer facing the speaker may have to move it to their own right. “Repeat the movement to your own left” can reverse the displacement.
 
@@ -195,7 +195,7 @@ An interpreter can resolve a reference from the earlier situation, evidence abou
 
 ### A.6.P.RI:11 - SoTA-Echoing
 
-The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. The method recovers the source reference, distinguishes the job of reporting the speaker’s meaning from the jobs of achieving an outcome or repeating a relative rule, and locates the recipient in the account. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
+The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. First distinguish reporting what the speaker meant, achieving an outcome and repeating a relative rule. Then recover the source reference and the recipient’s position to the extent that the chosen task requires. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 

@@ -6,12 +6,12 @@ section_id: "C.39.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:4 — Solution"
-line_start: 102794
-line_end: 102945
+line_start: 103447
+line_end: 103604
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -26,7 +26,7 @@ keywords:
 
 **What are we still trying to make possible?** Start from what the recipient needs to establish, explain or do next. Try it with what you already have. Trace any change to the first step or conclusion it affects and keep what still holds (§4.3). Check whether you come to a fact you can no longer count on, a choice you cannot make or an action you cannot carry out. If so, find who can establish the fact, make the choice or restore the means to act. Check what you can still learn before access ends (§4.4.1).
 
-A Method may be sound, its description too thin to use and the means to carry it out about to change. Ask which of these matters to the next result. One step can supply what a later step needs or use up the only opportunity to obtain it. Trace those changes back to the choices that produced the Method and forward to the people who will use it. Use [C.39](https://fpf.tools/C.39:4.1) when you need to devise a missing way to get the result. Stop when an existing answer supplies all the recipient needs.
+A Method may be sound, its description too thin to use and the means to carry it out about to change. Ask which of these matters to the next result. One step can supply what a later step needs or use up the only opportunity to obtain it. Trace those changes back to the choices that produced the Method and forward to those who will use it. Use [C.39](https://fpf.tools/C.39:4.1) when you need to devise a missing way to get the result. Stop when an existing answer supplies all the recipient needs.
 
 #### C.39.MC:4.1 - Find the Missing Method-Architecture Result
 
@@ -57,14 +57,16 @@ Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and bou
    If Work is blocked by a missing performer, support, or continuation-state relation, use A.15.8's actual-Work configuration branch before returning to choice. An assistant's recommendation is input to that choice.
 
    Before Work, use the architecture, planning, readiness, or fixed-option decision instead.
-5. **Observe a result before updating its consequences.** An expectation remains an expectation until the result is obtained or independently supported. Use the patterns governing result and Work/evidence claims when those claims matter. Choosing an action, changing a plan, performing Work, and learning a fact remain separate.
+5. **What can you update before the result arrives?** Consider every course of events still possible, including a result arriving too late for the next decision or never arriving if either is possible. If no account fits the evidence, revisit the evidence and assumptions. Otherwise work out the consequences in each case. Carry forward what holds in all of them. Where the next decision depends on which occurred, establish it from the available evidence or find out in time. Keep a prediction distinct from a finding about what happened. Use the patterns governing result and Work/evidence claims when those claims matter. Choosing an action, changing a plan, performing Work, and learning a fact remain separate.
 6. **Reconsider the choice.** After obtaining a result, or before using one that may have gone stale, follow §4.3. Start where the change first matters. Revisit each choice that depended on it, including earlier exclusions. Retain results whose grounds still hold. Stop when the receiving use has its result or you have established what prevents it and what would let you resume.
 
 **Did the order itself change what we can now find out?** Work back from each required finding or decision to the first step that could close access to its evidence. Can you move the observation forward, or decide the next step after the observation? Compare the new demands on the participants, including the time for the answer to reach the next chooser (§4.4.1 and [§5.4](https://fpf.tools/C.39.MC:5.4)). If the existing result still serves within its stated conditions, use it. Record that conclusion when required or when a later use depends on it.
 
 #### C.39.MC:4.3 - Localize a Situation Change
 
-Start with a claim or action that relied on what changed. Work out where the old reasoning or action would now lead. Check where the Method still applies, which alternatives remain, how the parts connect and what constrains their use. Trace any change in resources, capability, assignment, access, permission or authority to the steps that rely on it. Review the evidence for the expected outcome and the risks. Does it still cover the people and circumstances at issue? If someone now values a different outcome, reconsider what to aim for even if the old prediction still holds. Revisit the grounds for proceeding or stopping. Carry out any further checks the applicable rules or commitments prescribe.
+**What belongs in the situation now?** Who would use the next result? Look for a new request, an opportunity to put a result to another use or a change in who relies on it. Try continuing that work with what you can now supply. What must reach them in time? Which other work might lose a resource or a chance to act? A new use can bring a recipient or a dependency into the decision even if every fact in the earlier account still holds. Include what could change the choice or its grounds. Keep the previous boundary where it still suffices. If you are using a formal CGUS, check whether the question, permitted choices and stopping rule still define the same use frame (§4.5).
+
+Start with a claim or action that relied on what changed, or one that matters for the first time. Work out where the old reasoning or action would now lead. Check where the Method still applies, which alternatives remain, how the parts connect and what constrains their use. Trace any change in resources, capability, assignment, access, permission or authority to the steps that rely on it. Review the evidence for the expected outcome and the risks. Does it still cover the participants and circumstances at issue? If someone now values a different outcome, reconsider what to aim for even if the old prediction still holds. Revisit the grounds for proceeding or stopping. Carry out any further checks the applicable rules or commitments prescribe.
 
 | What changed | What to reopen | What is not changed merely by this observation |
 | --- | --- | --- |
@@ -106,6 +108,10 @@ Why can you stop? Each revision you crossed out leaves at least one failure. At 
 **How much must the next developer know?** Give the developer the surviving revisions. For each, today's retained results all pass. A revision outside the list retains a failure. Use one message per distinct possible list. This minimizes the number of distinct messages for deciding qualification under these conditions. The message is fixed before the revision is known, and the developer has no other evidence about the old results. For each revision the same fresh answers passing all its new checks must be possible with any old results. Two different lists disagree about some revision. Choose it and let every fresh check pass. The two verdicts now differ, so the lists cannot share a message. If some combinations are impossible, use the possible histories below.
 
 Under the same conditions, suppose any set of at most k checks may be replaced, including none, and all combinations of old results are possible. Keep the names of the failed checks up to k failures. Once k + 1 fail, you can stop and send “too many failures”. A revision can succeed exactly when it replaces all the failures and the fresh results pass. Distinct failure sets of size at most k give distinct lists. Take one of the two sets that leaves out a failure in the other. Replace exactly its checks and let them all pass. The other set still has a failure. The extra message is needed only if more than k failures are possible.
+
+**Which failures must the developer be able to name?** Return to the fixed checks and possible revisions of steps 1–3, with the same information conditions as for the minimum number of messages. Suppose some revisions also require a list of every failed check whose result they retain. Include today’s rule if that list is due today. Before using the stopping rule above, mark every old check whose result any revision requiring a list would retain, even if that revision already fails on another check. Establish the result of each marked check. Use steps 1–3 for the revisions requiring only a verdict, reusing these results. Send the names of the marked checks that failed, together with the surviving revisions for which only a verdict is due. Once the rule is known, keep from those names just the checks whose results it retains. This gives the required list. Use the fresh results for any new checks.
+
+Why preserve both answers? If two histories disagree on a marked check, choose a rule that requires its result in the list if it failed. The lists differ. If they disagree on whether a revision requiring only a verdict survives, let all its new checks pass. The verdicts differ. Thus one message for each distinct pair of answers that can occur is sufficient and necessary under the information conditions above. To explain or fix a fault, the developer may need further evidence. Establish what they will have to do before discarding it.
 
 **When one change affects several checks**, work with the sets of findings that can be replaced together. A count of failures can conceal whether a single revision could replace them all. Which retained check would still decide the verdict if all the fresh answers were favourable? Check it before access ends if it could still make a difference ([§5.4](https://fpf.tools/C.39.MC:5.4)).
 

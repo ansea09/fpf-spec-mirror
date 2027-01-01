@@ -6,12 +6,12 @@ section_id: "C.41:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__012_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:10 — Architectural Rationale"
-line_start: 109390
-line_end: 109395
+line_start: 110110
+line_end: 110115
 dependencies:
   - "A.3.1"
   - "A.3.2"

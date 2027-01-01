@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:9 — Consequences"
-line_start: 18966
-line_end: 18969
+line_start: 19101
+line_end: 19104
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

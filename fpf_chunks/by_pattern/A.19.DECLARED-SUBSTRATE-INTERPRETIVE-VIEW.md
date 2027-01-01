@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
-line_start: 41945
-line_end: 42317
+line_start: 42147
+line_end: 42519
 dependencies:
   - "A.0"
   - "A.19"
@@ -214,7 +214,7 @@ When declaring one interpretive view, proceed in this order:
 4. **Keep the base source/result recoverable.** Name the active source set, and if the view is over one declared front, archive, shortlist, palette, or other set result drawn from that source, keep that active set result recoverable too.
 5. **Recover derived-view and palette structure when it matters.** If the view depends on one derived tradition or palette reading, state `DerivedViewKind` and `BasePaletteRef`.
 6. **Add the actual qualifiers.** Add `TypedSetViews`, cited spaces, declared map refs, metrics, transition qualifiers, or distortion notes only when the current reading truly depends on them.
-7. **Can the reader recover the answer?** Try the inference using only what the view and its accessible sources supply. Where the display merges inputs, compare the conclusions warranted before that step. If they differ, expose the needed distinction or supply the justified conclusion obtained before the loss. Retain its grounds when the reader needs to check it (§5.1). Check the underlying relation separately. If the proposed view changes the underlying source-to-outcome relation or its distortion, uncertainty or error conditions, identify the different substrate the claim uses. Follow the source-set pattern’s §4.8 for an alternative mapping or for a change to a shared declaration.
+7. **Can the reader recover the answer?** Try the inference using the reader’s stated preparation, the view and the sources they can use together in time. Where the display merges inputs, compare the conclusions warranted before that step. If they differ, expose the needed distinction or, when the reader just needs the result, supply the justified conclusion obtained before the loss. Retain its grounds when the reader needs to check it (§5.1). If discovering the comparison is the reader’s job, work back to what they could consult before anyone suggested it (A.15.10 §4.6). Check the underlying relation separately. If the proposed view changes the underlying source-to-outcome relation or its distortion, uncertainty or error conditions, identify the different substrate the claim uses. Follow the source-set pattern’s §4.8 for an alternative mapping or for a change to a shared declaration.
 8. **Run the boundary check.** If the prose starts changing the EntityOfConcern, minting new generic view law, publishing selected sets, shipping outputs, or deciding policy, apply the pattern that governs that question.
 
 **Incomplete declaration.** Missing base recovery or an unresolved change to the underlying relation prevents the dependent interpretive-view claim. Preserve independently established content and resolve the missing basis. Split out any separate publication or policy decision and apply its governing pattern.

@@ -6,12 +6,12 @@ section_id: "E.22:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__006_worked-slices.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:5 — Worked slices"
-line_start: 142127
-line_end: 142167
+line_start: 143052
+line_end: 143092
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -40,7 +40,7 @@ keywords:
 
 Here the studio practitioner commissions an evaluation for their own decision and can settle its terms with the evaluator. For independent acceptance of someone else’s commission, the reviewer takes the terms from that commission and its authorized changes. The studio has commissioned a `floorEvaluation` of M1. The evaluator still needs to obtain the E.21 result for that use.
 
-Suppose the evaluator observes that M1 explains the justified interval [40,45] ms, qualified editing and the 42.5 ms correction with a 2.5 ms bound. With that qualified interval, a constant correction of 42.5 ms keeps the error within 3 ms for analysis and 8 ms for viewing. To judge M1 as guidance for developing the preparation, trace where a practitioner starting with those tolerances can decide what to ask the engineer, choose a correction and establish its consequences for both uses. The worked arithmetic supplies one part of that judgement. Evaluate each remaining E.21 coordinate on its own grounds. If the interval qualification is unavailable in the receiving studio, obtain that missing basis. Three marker readings alone do not justify the edit.
+Suppose the evaluator observes that M1 explains the justified interval [40,45] ms, qualified editing and the 42.5 ms correction with a 2.5 ms bound. With that qualified interval, a constant correction of 42.5 ms keeps the error within 3 ms for analysis and 8 ms for viewing. To judge M1 as guidance for developing the preparation, trace where a practitioner starting with those tolerances can decide what to ask the engineer, choose a correction and establish its consequences for both uses. The worked arithmetic supplies one part of that judgement. Evaluate each remaining E.21 coordinate on its own grounds. If the receiving studio lacks the interval qualification, identify it as a condition still to establish before relying on the edit there. The three marker readings alone let you calculate the residuals at those markers. An evaluation of the guidance under the supplied premise can still proceed.
 
 If analysis allows at most 2 ms of error, no constant correction can guarantee that accuracy over the full 5 ms offset interval. A correction within 2 ms of one endpoint must miss the other by at least 3 ms. The pattern's instruction to return that dependent use for development remains useful, and the unchanged 8 ms viewing use remains qualified. A request to assess an actually edited recording would need that recording version and evidence about it. Where the receiving question is already the limited calculation under the supplied interval, evaluate that calculation directly. A full E.21 pattern evaluation and another frame add no answer to that calculation.
 

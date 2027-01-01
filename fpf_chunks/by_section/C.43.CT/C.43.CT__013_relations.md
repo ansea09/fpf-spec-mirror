@@ -6,12 +6,12 @@ section_id: "C.43.CT:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:12 — Relations"
-line_start: 112003
-line_end: 112008
+line_start: 112768
+line_end: 112773
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

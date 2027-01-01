@@ -6,12 +6,12 @@ section_id: "D.4:4"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__007_archetypal-grounding-worked-slices.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:4 — Archetypal Grounding (Worked Slices)"
-line_start: 115502
-line_end: 115562
+line_start: 116325
+line_end: 116385
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -63,7 +63,7 @@ Both rankings in the table favour voluntary windows. Visitors prefer them to ful
 
 **What if the parties cannot give us those rankings?** The office now has two ways to arrange a consultation: publish a voluntary window or let a specialist answer a private request. Either can secure an appointment in time. The access policy permits both. Windows spare the requester having to explain the request in advance. A private exchange spares the specialist a public offer. The policy leaves the two burdens incomparable. The privacy terms for one unit rule out publishing even the offer. They permit the private exchange. If these are the only applicable tests and either way of getting a consultation would do, recommend the private exchange. We have not shown that it is better for access. If the unit has yet to answer about publication, leave that option open. Seek its answer if the choice depends on it or consultation is owed.
 
-If the team also promises help throughout a shift, two offers for the same hour may leave a gap. To [test a claim based on the total](https://fpf.tools/E.13:4.5.1), move one offer to overlap another, where the terms allow, without changing the total. An uncovered hour would refute the claim. Match agreed times to the shift, including substitutions after withdrawal. Check the terms for handovers and the time they require. Identify [who can tell in time that the promise will hold](https://fpf.tools/Library.Reference:1.1.10) by checking what each person could learn while there is still time to act. Could a covered shift and one with a gap give the same information? If so, find who could bring the offers together in time or secure cover by the booking rule itself. If a gap remains, seek another assignment, arrange other support or ask the parties to revise the promise.
+If the team also promises help throughout a shift, two offers for the same hour may leave a gap. To [test a claim based on the total](https://fpf.tools/E.13:4.5.1), move one offer to overlap another, where the terms allow, without changing the total. An uncovered hour would refute the claim. Match agreed times to the shift, including substitutions after withdrawal. Check the terms for handovers and the time they require. Identify [who can tell in time that the promise will hold](https://fpf.tools/Library.Reference:1.1.10) by checking what each participant could learn and use while there is still time to act. If a scheduling service combines the offers, who can act on its finding? Could a covered shift and one with a gap give the same information? If so, find who could bring the offers together in time or secure cover by the booking rule itself. If a gap remains, seek another assignment, arrange other support or ask the parties to revise the promise.
 
 **Can the scheduler fill a gap without learning why someone withdrew?** Suppose a scheduler must approve a withdrawal for a medical appointment and refuse it for any other reason. Yet the reason must stay private, even from the scheduler. Telling the scheduler just the verdict would still reveal whether the withdrawal was for a medical appointment.
 
@@ -75,7 +75,7 @@ Suppose the reserve must receive the call by noon. Even without a complaint, the
 
 Suppose the scheduler first learns of a gap at 11:50 and can call immediately. Delivery takes exactly ten minutes. The call reaches the reserve at noon. What if the agreement requires notice **before** noon? No call made on learning of this gap could be timely. [What could we arrange before we know of a gap?](https://fpf.tools/D.7:4.2) One alternative is to agree in advance that the reserve will work the shift alongside whoever turns up. Cover then needs no last-minute call. Would the reserve agree? Who would lose the use of that time, who would pay and what could the reserve learn about the withdrawal? Anyone entitled to contest a refusal still needs a hearing even if the shift is covered.
 
-Return to the rule allowing withdrawal only for a medical appointment. An automated check rejects confirmations from all clinics opened since the last update. The specialist receives the reason privately and can show the confirmation to the authorized lead. The lead can check it and reverse the refusal. With cover already arranged and time to leave, this can still save the appointment. If the first hearing is after the appointment, the same cover and the same reversal come too late. If the lead can reverse only individual refusals, a staff representative could take the exclusion of clinics opened since that update to the people who maintain the rule. Can they find earlier refusals due to the same omission without publishing anyone’s appointments? Which missed appointments could still be rearranged?
+Return to the rule allowing withdrawal only for a medical appointment. An automated check rejects confirmations from all clinics opened since the last update. The specialist receives the reason privately and can show the confirmation to the authorized lead. The lead can check it and reverse the refusal. With cover already arranged and time to leave, this can still save the appointment. If the first hearing is after the appointment, the same cover and the same reversal come too late. If the lead can reverse only individual refusals, a staff representative could take the exclusion of clinics opened since that update to whoever maintains the check. Who can correct the list or change the rule? Who has the authority and the means to find earlier refusals due to the same omission without publishing anyone’s appointments? Which missed appointments could still be rearranged?
 
 If a second team asks only how to find a willing specialist, it can use the same recommendation when the feature is available, the applicable permission covers that use and the affected participants’ privacy and access judgements still support that option. To find someone this way, the team still needs a specialist willing to offer a suitable time. A decision to offer the feature across the organization can authorize making it available to both teams. Each disclosure still depends on the choice or other authority governing that disclosure.
 

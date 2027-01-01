@@ -6,12 +6,12 @@ section_id: "F.15:6"
 section_title: "Objects under check"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__008_objects-under-check.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:6 — Objects under check"
-line_start: 152015
-line_end: 152031
+line_start: 152966
+line_end: 152982
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -67,7 +67,7 @@ F.15 lets a practitioner check the following objects together. Each keeps its ow
 5. F.18 NameCard epistemes, selected Tech/Plain designations, aliases, and lineage;
 6. F.17 UnifiedTermRow epistemes and exact row editions, including admissible one-cell rows;
 7. actual F.9 Bridge occurrences, with Bridge descriptions or Cards referenced separately when current;
-8. status families, values, targets, scopes, windows, source conditions, and uses recovered through F.10 or another applicable status rule;
+8. status families, values, bearers, targets, scopes, windows, source conditions and uses recovered through F.10 or another applicable status rule;
 9. selected bounded-model-use Structures and their separate descriptions only when structural organization changes the checked use;
 10. exact source, evidence, currentness, and publication relation occurrences needed by the result's receiving use.
 

@@ -6,12 +6,12 @@ section_id: "B.1.3:4"
 section_title: "Solution — Terms, operator family, invariant Standard, core rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__005_solution-terms-operator-family-invariant-standard-core-rules.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:4 — Solution — Terms, operator family, invariant Standard, core rules"
-line_start: 47533
-line_end: 47712
+line_start: 47757
+line_end: 47943
 dependencies:
   - "A.1"
   - "A.10"
@@ -216,7 +216,14 @@ Could the sender report just the number withdrawn in each of several classes of 
 * Conversely, if the counts suffice, exchanging two records in a class preserves the answer on every withdrawal. It must also take a minimal loss to a minimal loss. If a proper subset of the exchanged withdrawal defeated support, exchanging back would give a proper subset of the original withdrawal that also defeated support. A change in the family thus exposes a distinction the counts must retain.
 * To find the largest possible classes, put together records that pass the pair test. If the first exchanges with the second and the second with the third, perform those two exchanges followed by the first again. That exchanges the first and third and preserves the family. Thus the classes fit together. No admissible class can cross them.
 
-This shortens the notice for that question only (§5.3). Retain the source account. [Identifying the evidence that still warrants the claim](https://fpf.tools/B.3:4.8) may require names. For restricted withdrawals compare feasible withdrawals with the same counts directly. Intermediate exchanges need no longer be possible. For other sufficient arguments, [find the minimal losses](https://fpf.tools/B.5.RR:4.3.1) when support survives additions, or test the answers themselves under the applicable inference rules.
+This shortens the notice for that question only (§5.3). Retain the source account. [Identifying the evidence that still warrants the claim](https://fpf.tools/B.3:4.8) may require names.
+
+**Could we always name one surviving argument from the counts?** Keep the finite setting above. Assume the counts are our only news of withdrawals, any withdrawal is possible and we know how to build an argument from sufficient records. We must report loss of support or name particular records still sufficient. Apply the exchange test first. If any exchange fails, the counts cannot even settle whether support remains. Otherwise check each class again. Does any minimal loss contain two records from that class?
+
+* If so, withdraw just that loss except for one of the two. Support remains. Now keep the other one instead. The counts agree. Any argument that could be named on those counts would use only records surviving both withdrawals. Those are exactly the records outside the minimal loss. They do not suffice.
+* Otherwise each minimal loss uses at most one record per class. Keep only the classes with zero withdrawals. If these still support the claim, use them to give the argument. If they do not, some minimal loss lies entirely in classes with withdrawals. In that loss exchange each record for an actually withdrawn one in its class. These exchanges can all be made because the classes are distinct. By the exchange test the result is still a minimal loss. The actual withdrawals therefore defeat support. This tells us which records to rely on without learning the other names.
+
+For restricted withdrawals, use **all** the withdrawals still possible on the reported counts. If none fits, check the notice and the restrictions. If every one defeats support, report the loss. A mixture of loss and survival defeats a rule using only those counts. If every one preserves support, set aside every record withdrawn in **any** of them. What remains is exactly what an argument named on those counts can rely on. Can you build one from it? For groups of alternative sources, the remaining records must meet every group. If one of three interchangeable records has been withdrawn, each pair of possible withdrawals has a common survivor but all three together have none. Intermediate exchanges need no longer be possible. For other sufficient arguments, [find the minimal losses](https://fpf.tools/B.5.RR:4.3.1) when support survives additions, or test the answers themselves under the applicable inference rules.
 
 Compare groups directly even when many arguments can support the claim (C.39.SMS §4.4). If you have a complete list of **alternative sufficient arguments**, take the premises of each original argument alone. Can the recipient still justify the conclusion? If every such combination is allowed and support survives additions in both accounts, this test suffices. Every adequate collection contains the premises of at least one of those arguments. A recipient who can use them can still reach the conclusion with the other material present. Otherwise compare conclusions on allowed combinations, including counterevidence. Check both directions for equivalence. When the losses are known, set aside every argument that used a lost premise. Return a surviving argument with its mappings and grounds when you can identify one. With partial information, first establish that at least one withdrawal fits the report (A.10.1 §4.4). Distinguish knowing that some argument survives from knowing which one to present. For the latter, find one that survives every withdrawal still compatible with the report. If none survives in a particular case, work back from the missing points to what the recipient could still establish (§4.4). A correction can also introduce counterevidence or change a rule. Reassess the affected inferences under that change.
 

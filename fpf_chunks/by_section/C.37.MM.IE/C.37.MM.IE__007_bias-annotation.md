@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:6 — Bias-Annotation"
-line_start: 96304
-line_end: 96307
+line_start: 96881
+line_end: 96884
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

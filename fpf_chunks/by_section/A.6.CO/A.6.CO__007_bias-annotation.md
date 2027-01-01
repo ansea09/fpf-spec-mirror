@@ -6,12 +6,12 @@ section_id: "A.6.CO:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO/A.6.CO__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO — Design Cooperation Between Autonomous Agents"
   - "A.6.CO:6 — Bias-Annotation"
-line_start: 18628
-line_end: 18631
+line_start: 18757
+line_end: 18760
 dependencies:
   - "A.2.3"
   - "A.6.C"

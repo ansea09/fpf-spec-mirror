@@ -6,12 +6,12 @@ section_id: "E.11.DSG:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:7 — Conformance Checklist"
-line_start: 131267
-line_end: 131283
+line_start: 132175
+line_end: 132191
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -43,7 +43,7 @@ keywords:
 | `CC-DSG.4` Progressive detail | Date, status, author, evidence, relation, product-series state, warning, and reopen detail appears when it changes identification, reader action, truth, or named reliance. |
 | `CC-DSG.5` Answer discipline | Each returned item is classified and stated separately as an available result of its actual kind and supplying product, a `MethodDescription` reference, direct-source evidence, or a named unavailable result. Its readable contribution or blocker is explicit; maintenance appears only when it changes use, and recommendation, alternative, dependency, compatibility, and co-listing create none of those relations. |
 | `CC-DSG.6` Sufficiency and stronger claims | A sufficient combination meets the result and its criterion inside the stated candidate boundary. A deletion test settles that deletion. Minimality under inclusion covers every proper subset, by comparison or argument. A smallest-size claim covers the other eligible combinations as well. Retain a demonstrated sufficient result and state any open condition when it affects the choice. |
-| `CC-DSG.7` Change and return honesty | A changed supplying contribution reopens the affected answer. Moves and splits return to complete current explanations without losing required Methods or importing public migration history. Unsupported composition claims are corrected. Unavailability limits the claimed route or coverage without erasing the discipline or forbidding a sufficient direct DPF use. |
+| `CC-DSG.7` Change and return honesty | Revisit the affected answer when a contribution changes. Check what still warrants an earlier omission or stop, including where a newly available method could now meet the need. Check that contributions needed together still work together (§4.5). Moves and splits return to complete current explanations without losing required Methods or importing public migration history. Unsupported composition claims are corrected. Unavailability limits the claimed route or coverage without erasing the discipline or forbidding a sufficient direct DPF use. |
 | `CC-DSG.8` Derivative boundary | Expression, translation or other derivative, an established edition-continuity relation, language-specific product, and carrier are distinguished by their actual identity, source, scheme, reader-use, and maintenance facts. |
 | `CC-DSG.9` Plain-language whole passage | Recover the subjects, relations and warranted next step from the full passage in the language of the work, using the stated preparation without having to reconstruct ontology notation. Keep exact triples and relation terms only where they change identification or a stronger claim. |
 | `CC-DSG.10` Current problem-led entry fit | Each problem-led entry starts from a real working question, supports necessary branches or justified stops, lets a prepared reader consult the grounds without working through a lesson, and reflects the intended readers' information need, presentation, availability, and any separately established maintenance fact that changes use. |

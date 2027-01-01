@@ -6,12 +6,12 @@ section_id: "E.13:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__002_use-this-when.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:0 — Use This When"
-line_start: 131502
-line_end: 131527
+line_start: 132410
+line_end: 132435
 dependencies:
   - "A.10"
   - "A.21"
@@ -50,7 +50,7 @@ Look for situations such as these:
 - a model, method, pattern, or system is formally better while users or operators are worse off, or safety, maintainability, learning, or decision quality worsens;
 - an evaluation loop adds apparatus to satisfy the evaluator instead of improving the object of concern.
 
-**First useful move.** If you have only the measure, trace a change in its reading to the decision it could affect and to the work people depend on (§4.1). Establish what they seek from that work, or say what remains unknown. Name the intended value and the measure separately. State how the proxy is used now: measure, target, incentive, gate, release argument, decision driver, reputation signal, repair target, or orientation cue.
+**First useful move.** If you have only the measure, trace a change in its reading to the decision it could affect and to the work it affects (§4.1). Establish who depends on that work and what they need from it, or say what remains unknown. Name the intended value and the measure separately. State how the proxy is used now: measure, target, incentive, gate, release argument, decision driver, reputation signal, repair target, or orientation cue.
 
 **What goes wrong if missed.** The team optimizes the proxy and loses the value. It can produce a better score, cleaner review proof, larger source packet, or more complete record while practical utility gets worse.
 

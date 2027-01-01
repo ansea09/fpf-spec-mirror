@@ -6,12 +6,12 @@ section_id: "B.5.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:5 — Archetypal Grounding"
-line_start: 55702
-line_end: 55745
+line_start: 55951
+line_end: 55994
 dependencies:
   - "B.1"
   - "B.5.FM"

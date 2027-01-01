@@ -6,12 +6,12 @@ section_id: "B.1.6:2"
 section_title: "Solution — separate measurement from aggregation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__005_solution-separate-measurement-from-aggregation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:2 — Solution — separate measurement from aggregation"
-line_start: 49269
-line_end: 49332
+line_start: 49504
+line_end: 49567
 dependencies:
   - "A.1"
   - "A.10"
@@ -49,7 +49,7 @@ First identify whose resource, which use or availability, and what period the qu
 
 When the boundary and units are yours to choose, work back from the question. Which expenditure, stock, peak demand or right to draw matters to the requested account or action? Follow that quantity through the relevant Work, participants and transfers. Select a smaller unit only where its attribution, timing or interaction with another use can change the answer. Try shifting the same total between two users or two periods. If a limit can be met in one arrangement and missed in the other, retain that distinction and any restriction on which demands can occur together. An existing rule for the whole class of jobs can establish coverage without a separate entry for each job.
 
-**What can we still promise?** Begin when a proposal could first affect someone’s plans (C.43 §4.1.1). For each affected use, find who can draw on the resource, how much and when. Follow the proposed and existing uses together. For which periods would they compete? Bring the predicted shortage, the commitments that cause it and the assumptions about sharing back to the people who can still revise the proposal. If a request itself commits capacity, carry that change into the next comparison even if the proposal is later withdrawn.
+**What can we still promise?** Begin when a proposal could first affect someone’s plans (C.43 §4.1.1). For each affected use, find who can draw on the resource, how much and when. Follow the proposed and existing uses together. For which periods would they compete? Bring the predicted shortage, the commitments that cause it and the assumptions about sharing back to whoever can still revise the proposal in time. Check which commitments they have the authority and means to change. If a request itself commits capacity, carry that change into the next comparison even if the proposal is later withdrawn.
 
 For a commission to design an accounting rule, specify the inputs and how they determine the required output across the admitted jobs. Give a computed result when the commission includes applying the rule. An ordinary sentence or table may suffice for either result. Stop when it answers the receiving resource question with the required basis. If an input or relation is unknown, carry the admissible possibilities through the rule. Give a supported answer, including a threshold decision from a sufficient bound, and identify any separately requested quantity or attribution still open.
 

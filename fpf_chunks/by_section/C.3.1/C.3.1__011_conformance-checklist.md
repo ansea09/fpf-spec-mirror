@@ -6,12 +6,12 @@ section_id: "C.3.1:9"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__011_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:9 — Conformance Checklist"
-line_start: 62949
-line_end: 62963
+line_start: 63218
+line_end: 63232
 dependencies:
   - "A.1"
   - "A.11"
@@ -50,7 +50,7 @@ keywords:
 | `CC-C31-2` | Identify ordered participants, applicability, obtaining branch and participant-determined occurrence identity. |
 | `CC-C31-2a` | Distinguish predicate, assertion, evidence, edge, editions and any designator from the relation. |
 | `CC-C31-2b` | Use the preorder under one alignment. For a partial order group mutually included kinds without merging identities. |
-| `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A sample can refute it or support its assertion. |
+| `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A confirmed exception in scope refutes inclusion. Which possible exceptions would a sample miss (§5)? |
 | `CC-C31-4` | Compare only jointly admissible cases. An unresolved possible counterexample leaves inclusion open (§4.1). |
 | `CC-C31-5` | Changes to the scheme or signature require renewed assessment. Neither identifies the relation occurrence. |
 | `CC-C31-6` | Test continuity on the domain, criterion, any contrasting candidates and receiving use. Preserve old judgments under their own editions. |

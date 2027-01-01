@@ -6,12 +6,12 @@ section_id: "C.11.DBR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:4 — Solution"
-line_start: 65284
-line_end: 65344
+line_start: 65571
+line_end: 65637
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -27,13 +27,15 @@ keywords:
 
 ### C.11.DBR:4 - Solution
 
-Recover the reliance, compare the later result, separate affected from preserved uses, and supply the smallest current question that follows. These operations form one reusable preparation Method because the comparison cannot bear on a choice until its reliance and conditions are known. They can return to one another as missing facts emerge; their presentation below does not prescribe a work schedule.
+Recover the reliance, compare the later result, separate affected from preserved uses, and supply the smallest current question that follows. A comparison can settle what to reconsider even when we cannot identify the exact earlier reason. Check what follows on every basis still consistent with the decision and its circumstances (§4.1). As missing facts emerge, revisit the steps that depend on them. The order below is one way to start.
 
 #### C.11.DBR:4.1 - Recover what supported the use
 
+**Which decision could this affect?** If the situation changed while the sources stayed the same, follow what became available, failed or changed hands to the work that could use it or do without it. Which earlier choices counted on its presence or absence? Work back too from the commitments, recommendations and rejected alternatives in scope. What had to be true for each to meet its terms, win the comparison or be ruled out? Look for that condition even under another name ([C.39.QR §4.6](https://fpf.tools/C.39.QR:4.6)). This gives you uses to inspect. Where a source has changed, use A.10.1 to find its uses.
+
 Start with one earlier result, its issuer or chooser and the receiving use now in question. Find the assumption, expected consequence, evidence-use claim, comparison value, constraint or condition on which that use depended. Recover the subject, configuration, horizon and any condition for reconsideration from the decision, calculation, instruction or responsible contributor.
 
-Which premise made an option admissible, supported its preference, promised an outcome or limited its use? Follow the derivation through intermediate judgements. Distinguish the stated reason, what the chooser actually relied on and what would justify the choice today. Use evidence of the original reasoning to establish past reliance. Keep any gap open.
+Which premise made an option admissible, supported its preference, promised an outcome or limited its use? Follow the derivation through intermediate judgements. Distinguish the stated reason, what the chooser actually relied on and what would justify the choice today. Use evidence of the original reasoning to establish past reliance. If several accounts still fit, take each in turn. Would the later finding leave the premise it used sufficient for this decision? Where the accounts exhaust the possibilities and agree on what must be reconsidered, report that common finding for the affected use. Where they differ, look for a record from the earlier choice that would distinguish them. A shared conclusion can leave open which reason the chooser used.
 
 Keep separate grounds separate. A choice of operating arrangement may rely on an expected time saving while a distinct service obligation remains binding. A failure of the saving premise does not establish failure of that obligation. Conversely, if both uses relied on one failed contribution, both belong in the reconsideration.
 
@@ -47,13 +49,17 @@ Recover the claim the decision relied on (§4.1). If it says a property holds in
 
 For a continuing choice, recompute feasibility or preference with the supported changes carried through **all** the alternatives that depend on them. Compare the result with the earlier criterion wherever it still applies. Check any agreement about when to reconsider. Where you need a new criterion, trace the intended use to what the alternatives must enable. Take any unresolved trade-off that matters to whoever can settle it. Keep a new criterion distinct from the one the original chooser used.
 
+**Has someone devised another option?** Suppose you minimize loss and adding options leaves the old ones eligible with unchanged losses. If a best old option exists, keep it as the starting point. Compare it with the eligible new offers, keeping a least-loss option so far. No other old option can beat the old minimum. For all the winners, start with all the old minimizers, add ties at the current minimum and replace the set whenever the minimum falls. For a partial order see [C.18 §4.4.1](https://fpf.tools/C.18:4.4.1).
+
+**Could the offer change the comparison itself?** To predict from observed choices, ask who would still choose each old option. Divide those who chose that option into those who would switch and those who would stay. If both groups have positive weight, the old average lies between their two averages. If the switchers did better on average than the old group as a whole, those who would stay did worse on average. In that case, with the same outcomes and the same relative weights for those who stay, their average differs from the original one. Include any newcomers in the new comparison too. To assess assigning it throughout the same population, check instead what the offer changes about the consequences of that assignment ([C.11 §4.3](https://fpf.tools/C.11:4.3)).
+
 **Before discarding evidence**, consider the revisions the recipient will have to make. Start from the grounds of the earlier choice (§4.1) and any rules for reconsideration. For each condition on which an option depends, vary what could happen to it before the recipient must act. Include changes that can occur together. Which options would remain open, and what evidence could still reach the recipient in time? Group together the courses of events that would leave the recipient with the same information. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. For a guarantee in every case, seek observations that leave each group a common response. When a promise links several responses, test a whole rule against that promise ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)). Preserve any evidence needed for the grounds the recipient must give, even if the same action suffices.
 
 The comparison has three useful outcomes:
 
 | Finding for the named use | What follows |
 | --- | --- |
-| No material difference | Keep the earlier result for its stated use and conditions. A short reason can complete the answer; no new choice or reconsideration meeting is required. |
+| No material difference | Keep the earlier result for its stated use and conditions. A short reason can answer the question. Meet any separate requirement to review or renew the decision. |
 | Material difference | Identify the changed premise. Apply any previously adopted condition that settles the consequence for this use. When a choice remains, identify who can make it and which options remain available. |
 | Comparison unresolved | Name the missing premise, interpretation or alignment and the useful conclusion still available. Consider a smaller answer, an attainable inquiry or a stop through C.11.DUA. |
 

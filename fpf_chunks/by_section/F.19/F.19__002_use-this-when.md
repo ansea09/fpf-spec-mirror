@@ -6,12 +6,12 @@ section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:0 — Use this when"
-line_start: 154962
-line_end: 155001
+line_start: 155913
+line_end: 155952
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -59,7 +59,7 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 
 **What this buys.** The passage puts the supported object, claim, and action where the reader can find them without first working through unnecessary caveats. The rewrite preserves required technical distinctions and removes invented foils, false agency, reference puzzles, and catalogue rhetoric.
 
-**First useful move.** Read the request from the intended reader’s position. What must the reader recognize, understand, decide or do? If you must choose the passage to inspect, follow that question to the words on which the answer depends. Read them with the premises they rely on. Choose words for the work the reader is doing (§4.3, step 7). Keep wording that already lets the reader make the required inference or choice.
+**First useful move.** Read the request from the intended reader’s position. What must the reader recognize, understand, decide or do? Find the words the answer depends on. For a question about reasoning, follow the argument from what practitioners can do before they have an answer to the work they must do with it (§§4 and 4.6). Which passages would they need together? Read the selected passages with the premises they rely on. Choose words for the work the reader is doing (§4.3, step 7). Keep wording that already lets the reader make the required inference or choice.
 
 **Not this pattern when.**
 
@@ -70,5 +70,5 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 - If evocation, rhythm, ambiguity, or parallelism is the declared work of a poem, quotation, ceremonial passage, or other expressive genre, do not flatten it into technical instruction. Apply `F.19` only to the technical claim or action that must remain recoverable.
 - When the meaning and use are clear and only grammar or idiom remains in question, use the applicable language profile.
 
-**Primary EntityOfConcern in plain terms.** One sentence, row, paragraph, list, or small coherent section being repaired into precise plain technical prose.
+**Primary EntityOfConcern in plain terms.** The technical text the reader relies on. A report, explanation or instruction can occupy one sentence or table row. A single argument can run through several chapters.
 

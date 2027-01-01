@@ -6,12 +6,12 @@ section_id: "C.44.RG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.RG/C.44.RG__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.RG — Redirect Attention When Work Drifts from the Goal"
   - "C.44.RG:4 — Solution"
-line_start: 112712
-line_end: 112795
+line_start: 113481
+line_end: 113564
 dependencies:
   - "A.6.CO"
   - "C.43"
@@ -33,11 +33,11 @@ When working for somebody else, distinguish the result they could use from what 
 
 **What is getting the performer’s attention?** If the work is just starting, follow what they choose to examine first. What suggests starting there? Once a watch is in place, take something they keep checking. What do they compare each time? Follow a conclusion they use back to its sources. What do they leave out of the comparison? Could something there change the grounds for acting while everything they check stayed the same? If so, [widen the search](https://fpf.tools/B.5.PI:4.1) to where the difference could show up. Bring what you find back to the decision. If the performer keeps searching, what would already justify acting?
 
-Now suppose the present work succeeds on its own terms. Try to construct two situations in which that success is real. In one you or the person using the result can take that step. In the other, what would still prevent it? Look at who was included, what was compared, when the evidence was obtained, what could still change or what someone else must be able to do with the result. Try removing one premise that the recipient needs but that the reported success does not establish. Keep the situation within the actual possibilities. If another established result supplies the premise, use it.
+Now suppose the present work succeeds on its own terms. Try to construct two situations in which that success is real. In one you or the recipient can take that step. In the other, what would still prevent it? Look at who was included, what was compared, when the evidence was obtained, what could still change or what someone else must be able to do with the result. Try removing one premise that the recipient needs but that the reported success does not establish. Keep the situation within the actual possibilities. If another established result supplies the premise, use it.
 
 If the action is warranted in only one of the two situations, you have found a difference that matters. Even one possible success that leaves someone unable to proceed defeats the inference from success alone. **Follow the missing condition backwards.** Where could someone first discard the means to check it, commit the same resources twice, close the inquiry or let someone else rely on the result? Include choices made in setting up the work. Then follow the work forwards. Which differences will be available to whom by that point? What would the performer do with them? Check the permission to proceed as carefully as the action itself. A useful trial and the last step before an unwarranted release can be the very same test.
 
-When both situations still allow the proposed action, find out what it leaves possible. When any suitable continuation will do, look for the loss of **all** ways of attaining the goal. If someone has the right to choose later, look for the first step that could take away **one** of the promised options. What would that person still be entitled and able to do after that step? A departure from your favourite plan may do neither kind of harm. If the action is adequate under both readings, move on to where they part company. If the work still serves the purpose, leave it alone.
+When both situations still allow the proposed action, find out what it leaves possible. When any suitable continuation will do, look for the loss of **all** ways of attaining the goal. If someone has the right to choose later, look for the first step that could take away **one** of the promised options. After that step, which options would the chooser still have the right to take? Which could they still carry out? A departure from your favourite plan may do neither kind of harm. If the action is adequate under both readings, move on to where they part company. If the work still serves the purpose, leave it alone.
 
 **What has priority in fact?** Look at what the performer goes on to inspect, compare or change when several things compete for attention. A ready total can attract a second calculation while a missing group goes unnoticed. What would direct attention to the group before you knew it was missing? Work back from the people the conclusion concerns to how someone could have entered the count. A person who left before you handed out the forms had no such opportunity. If the aim were to improve the final exercise for those present, staying with their scores might be right.
 
@@ -85,7 +85,7 @@ Different breaks can give the same outward result. Which of them fit the decisio
 
 **Who is watching where attention goes?** If you can recognise the occasion, put the means of detecting a change of focus where you make the choice. If you regularly miss the occasion itself, arrange another way of encountering it. A colleague can sometimes notice a change sooner or compare several contributors' work. Give that colleague legitimate access to the original question, what has changed and evidence that could contradict your account. What would you both miss if you relied on the same summary?
 
-[Divide the work of control](https://fpf.tools/C.43:4.1.5) when it helps. A planning layer can set the reference, limits and resources. A regulating layer can adjust the action while the plan remains in force. A quick intervention can keep a choice open for a slower reconsideration. The same person can perform both functions. Work out separately how often the situation can change, when evidence will be available and when action can take effect.
+[Divide the work of control](https://fpf.tools/C.43:4.1.5) when it helps. A planning layer can set the reference, limits and resources. A regulating layer can adjust the action while the plan remains in force. A quick intervention can keep a choice open for a slower reconsideration. One agent can perform both functions. When different agents do so, what must reach each before it needs to reconsider? Work out separately how often the situation can change, when evidence will be available and when action can take effect.
 
 When an AI agent reports “checking the figures”, you might learn nothing about which people entered the count. If the next step would discard the individual records, decide whether you can wait for another report (§4.2). With permission, ask to see how the agent chose the population before it aggregates. If that is too late, arrange in advance to keep the necessary evidence or to defer reliance on the result. A progress message gives the colleague something to attend to. It gives no direct access to the agent's internal processing.
 

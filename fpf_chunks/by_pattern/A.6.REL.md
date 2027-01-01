@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.REL.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
-line_start: 19443
-line_end: 19923
+line_start: 19602
+line_end: 20082
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -254,7 +254,7 @@ When the same participants can enter more than one occurrence, the direct patter
 | A transformation occurrence rather than its producing work contributes to identity | participant identities together with that transformation occurrence determine occurrence identity, but only when the direct transformation and relation patterns include it in the relation occurrence-identity rule |
 | The relation kind uses another domain identity rule | the discriminator supplied by its subject pattern |
 
-When a relation occurrence is a constructed result under its direct construction rule, recover each constructing `U.System` through A.13 and let A.15.1 independently admit the performed construction Work.
+For a count alone (§4.2.1), apply the construction rule within each history. Vary who could have performed the construction and with which inputs subject to that rule and the evidence. A construction has to qualify in the history where you count its result. A bound common to all the histories can hold while the constructor’s identity remains open. For an account identifying a particular performed construction, recover each constructing `U.System` through A.13 and let A.15.1 independently admit the performed construction Work.
 
 Add F.6 only when the occurrence-identity explanation or a later receiving claim expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 establishes that Work-assignment link and identifies neither the assignment nor the performer. A short explanation may omit an unused assignment identifier.
 
@@ -411,7 +411,7 @@ Representing an assertion or another claim family does not by itself require an 
 6. Every admitted direct or derived relation kind has a direct governing settlement that declares its occurrence-identity rule; ordinary omission of explicit individuation or an occurrence designator does not count as absence of that rule.
 7. Participant-determined identity is used only when the direct ontology establishes that the same participant identities cannot recur in distinct occurrences of that relation kind.
 8. When the same participants can recur, the direct pattern declares the domain discriminator; maximal continuous obtaining interval and constituting work are possible choices only when that pattern includes them in the occurrence-identity rule.
-9. When construction is constitutive, the constructing system, input entities, performed construction work, and identity contribution are named; representation creation is not substituted for construction.
+9. When construction is constitutive, apply its conditions and identity contribution in every history used to establish a count or bound (§4.2.1). For a claim identifying the particular construction, name the constructing system, input entities, performed construction work and identity contribution. Creating a representation alone supplies none of these grounds.
 10. Each object in the relation-object architecture is reidentified under its subject pattern and connected to adjacent objects only by the direct relations stated in section 4.1.
 11. Before asserting or relying on a relation occurrence as another relation's participant, identify it under its direct rule. The receiving assertion's reference remains distinct from that world-side participant.
 12. When the receiving use needs occurrence identity, apply the direct same-versus-new-occurrence rule without first creating a `RelationSignature`. Follow section 4.2 and add a designator or reference only when stable reference is needed.

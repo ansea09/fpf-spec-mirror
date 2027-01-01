@@ -6,12 +6,12 @@ section_id: "C.46:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:11 — SoTA-Echoing"
-line_start: 113579
-line_end: 113604
+line_start: 114392
+line_end: 114417
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"
@@ -42,7 +42,7 @@ Use [RE-AIM’s distinctions](https://re-aim.org/appendix-a/) between individual
 
 For an agreed need [MKT.9](https://fpf.tools/MKT.9:4.3) can help select a suitable variant. Even when the need itself is open, you can [work it out with the recipient](https://fpf.tools/MKT.6:4.2), [arrange the contributions](https://fpf.tools/IS.3:4.4) and [change the practice or its support](https://fpf.tools/IS.7:4.3). [MKT.10](https://fpf.tools/MKT.10:4.3) and MMP.15 can guide the comparison when uptake and reporting change. Use those answers directly if they settle what to do.
 
-The difficulty arises when a condition you can count on for the next decision is itself a possible result of help you are considering withdrawing. Even a sound estimate for the complete offer leaves open which part to keep. And knowing what current recipients can do without further help does not tell you who could make that choice without the introduction. With the same evidence, change what you compare. For the next step keep what the recipient already gained. For the offer, use §4.2 to compare whole alternatives from their common start. Work back in §4.5 to what must reach people before they commit. This can reveal a contribution to retain even when you can drop the service people were being asked to take.
+The difficulty arises when a condition you can count on for the next decision is itself a possible result of help you are considering withdrawing. Even a sound estimate for the complete offer leaves open which part to keep. And knowing what current recipients can do without further help does not tell you who could make that choice without the introduction. With the same evidence, change what you compare. For the next step keep what the recipient already gained. For the offer, use §4.2 to compare whole alternatives from their common start. Work back in §4.5 to what must reach each party before it commits. This can reveal a contribution to retain even when you can drop the service offered.
 
 Start with existing records you may use, unless that would risk losing evidence or delaying help beyond its deadline (§4.5). Reconstructing earlier choices and reaching people outside the service take time and the inquiry can itself change the work. Make required inquiries. For an optional inquiry, weigh what you could learn or change against that cost. Use a simpler comparison if it still establishes the findings you owe, settles the same choice and protects the same options. For the recipient’s present choice you may be able to stop at §4.1. Reopen the comparison if another source can now supply the early contribution, if the invitation changes, or if people who lose an option turn out to be missing.
 

@@ -6,12 +6,12 @@ section_id: "F.15:9"
 section_title: "Static conformance rules for composed material"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__011_static-conformance-rules-for-composed-material.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:9 — Static conformance rules for composed material"
-line_start: 152103
-line_end: 152143
+line_start: 153054
+line_end: 153094
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -86,7 +86,7 @@ For a use through several Bridges, follow F.9:14.7. State the direction of use a
 Use F.9 only for different `<ReferenceScheme, LocalSenseClaim>` projections and one named current correspondence use. Same-projection expression reuse stays with designation; different projections do not themselves establish a relation; when no current correspondence use exists, add no Bridge or bounded-use claim.
 
 **SCR-F15-S14 (Status basis).**
-A status-shaped item resolves through F.10 or another applicable status rule to the exact family and value definitions, target, scope, window, source condition, and intended use. Adjective, time, scale, phase, confidence, row presence, or display label creates no status family, value, assurance, gate decision, or evidence use.
+A status-shaped item resolves through F.10 or another applicable status rule to the exact family and value definitions, bearer, target, scope, window, source condition and intended use. Where bearer and target differ, check the grounds connecting them. Adjective, time, scale, phase, confidence, row presence, or display label creates no status family, value, assurance, gate decision, or evidence use.
 
 **SCR-F15-S15 (System-role-kind relation preservation).**
 Keep each admission substitution, incompatibility, monotonic kind order, residual qualification or joint-admission bundle as an independently identified relation occurrence. Preserve any selected `SystemRoleKindRelationStructure` as a structure. Keep the entry rule that calls for an assignment distinct from a rule allowing a substitute (A.2.7 §4.2). A description or convenient fused name creates neither another system-role kind nor an assignment or performed Work.

@@ -6,12 +6,12 @@ section_id: "F.9.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:intro — Intro"
-line_start: 150082
-line_end: 150103
+line_start: 151031
+line_end: 151052
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -44,7 +44,7 @@ keywords:
 
 **One-line summary.** A bridge stance note is a separate claim-bearing episteme about one exact F.9 bounded-use claim. It may say that the use is best read as a local rename, operationalization, partial analogy, projection, or warning against equivalence. It changes neither the Bridge nor the claim it explains.
 
-**Use this when.** Use F.9.1 after an F.9 Bridge has been shown to obtain and a separate bounded-use claim says what someone proposes to do with that Bridge, in which direction, under which rule, and with what tolerated loss. Add a stance note only when one short interpretive cue will help a reader without replacing those facts.
+**Use this when.** Use F.9.1 after an F.9 Bridge has been shown to obtain and a separate claim affirms or denies that the Bridge suits the proposed action in that direction under the stated rule and tolerated loss (F.9 §4.2). Add a stance note only when one short interpretive cue will help a reader without replacing those facts.
 
 **Start here when.** You already have the Bridge and its bounded-use claim, but a reader may still overread a phrase such as “operationalizes”, “projection”, or “roughly analogous”.
 

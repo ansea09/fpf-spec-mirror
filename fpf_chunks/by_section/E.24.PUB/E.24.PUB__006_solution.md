@@ -6,12 +6,12 @@ section_id: "E.24.PUB:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:4 — Solution"
-line_start: 144794
-line_end: 144995
+line_start: 145729
+line_end: 145930
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -42,7 +42,7 @@ Start with this readable publication statement:
 
 > Publication occurrence `<P>` makes episteme `<E>` available to the audience identified by `<A>` for the use bounded by `<U>`, through expression `<X>` recoverable from carrier `<C>`.
 
-Use that statement to identify a publication occurrence. When designing a publication, start with what each intended group can already use. At a step that needs information, establish what the selected edition adds. Show how to obtain what is still needed from the available claims, conventions and operations. For each group the publication must serve, show how it can do its part with the preparation and help available to it. Where preparation is unknown, state what would suffice and which uses remain unconfirmed. If essential content is missing, identify the gap and seek an additional source or a revision where authorised (§4.2). Where the choice is open, express the available claims and grounds in a form the reader can interpret on a carrier they can reach in time. Follow each needed claim to the point where the recipient will use it. If several claims are needed together, establish how the recipient can recover their connection and the conditions under which they apply. Their sources can remain separate. Test whether a permitted change of carrier, audience or situation could leave the declared publication available while the reader loses a distinction that affects the work. Retain the existing arrangement when it already supports the intended use.
+Use that statement to identify what was available and to whom. To distinguish a particular occurrence when the same publication could have been interrupted, also locate the time in question and establish the uninterrupted period of availability that contains it (§4.1). When designing a publication, start with what each intended group can already use. At a step that needs information, establish what the selected edition adds. Show how to obtain what is still needed from the available claims, conventions and operations. For each group the publication must serve, show how it can do its part with the preparation and help available to it. Where preparation is unknown, state what would suffice and which uses remain unconfirmed. If essential content is missing, identify the gap and seek an additional source or a revision where authorised (§4.2). Where the choice is open, express the available claims and grounds in a form the reader can interpret on a carrier they can reach in time. Follow each needed claim to the point where the recipient will use it. If several claims are needed together, establish how the recipient can recover their connection and the conditions under which they apply. Their sources can remain separate. Test whether a permitted change of carrier, audience or situation could leave the declared publication available while the reader loses a distinction that affects the work. Retain the existing arrangement when it already supports the intended use.
 
 When the selected expression follows reusable form F and that conformance matters, name F separately. For disputed availability, identity or change, recover the predicates below.
 
@@ -194,7 +194,7 @@ Use the smallest statement that supports the current work:
 
 1. **Ordinary use:** name the selected episteme, audience, bounded use, expression and carrier in one sentence; add selected form conformance when needed.
 2. **Changed-object use:** identify the objects that changed and the relations those changes require you to re-evaluate.
-3. **Contested availability:** state the `EpistemePublicationRelation` participants, obtaining evidence, and occurrence identity.
+3. **Contested availability:** identify the `EpistemePublicationRelation` participants and the period at issue. Check the evidence of availability under §4.1, including any gap and restoration that would separate occurrences.
 4. **Contested expression:** open `PublicationExpressionRelation` and the applicable representation, preservation or loss pattern; inspect form conformance when the claim relies on it.
 5. **Contested carrier availability:** open `PublicationExpressionBearingRelation` plus the direct carrier-currentness or access pattern; preserve the fixed or quantified alternatives of the actual availability claim.
 

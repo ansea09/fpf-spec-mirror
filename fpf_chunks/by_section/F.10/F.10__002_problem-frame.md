@@ -6,12 +6,12 @@ section_id: "F.10:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:1 — Problem frame"
-line_start: 150299
-line_end: 150316
+line_start: 151248
+line_end: 151265
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,7 +50,7 @@ Evidence can support a selection decision and still leave a question of fulfilme
 
 **Primary EntityOfConcern.** One status-use relation connects an admitted bearer and an admitted target, which may be the same governed object, with one local status value, one ClaimScope/use scope, one validity window and one intended receiving use. F.10 does not define or create the target and does not turn a display, source, list membership, approval act, evaluation rule, result, or evidence item into the status-use relation.
 
-**First useful move.** Ask what decision or report the status must support. Which object and conditions does the governing rule cover? Recover the result needed for that target, then interpret the local status for that use. A request for the meaning of a displayed label can finish with its source-local definition (F.0.1).
+**First useful move.** Ask what decision or report the status must support. Which object has the status (the bearer)? What does it concern (the target), and under which conditions? Recover any result needed for that target, then interpret the local status for that bearer and use. A request for the meaning of a displayed label can finish with its source-local definition (F.0.1).
 
 Recover the rule application and result when they are used. Identify dated evaluation Work separately only when that history is current and independently admitted under A.13/A.15.1.
 

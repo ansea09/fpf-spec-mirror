@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:1 — Problem frame"
-line_start: 91275
-line_end: 91282
+line_start: 91772
+line_end: 91779
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -21,9 +21,9 @@ keywords:
 
 ### C.32.MWA.RL:1 - Problem frame
 
-Use this when **some people could benefit from a change before the rest is ready**. What should you make available to whom, and when? What could they do with it? What would it take to keep that offer working while you prepare the next one?
+Use this when **some recipients could benefit from a change before the rest is ready**. What should you make available to whom, and when? What could they do with it? What would it take to keep that offer working while you prepare the next one?
 
 You can make a first offer, explain why it is worth making now or waiting, and show how to continue. If the choice turns on a difference you cannot yet establish, find the change in timing, cost or use that would turn it the other way.
 
-If the question is which groups may [adopt changes in either order](https://fpf.tools/C.31.IA:4.2), establish that freedom first. If a single delivery is already fixed, check the conditions for making it. A choice of release contents does not authorize a release. If the problem is [how people will take up a method](https://fpf.tools/A.3.1.MI:4.1), follow the attempt into their work.
+If the question is which groups may [adopt changes in either order](https://fpf.tools/C.31.IA:4.2), establish that freedom first. If a single delivery is already fixed, check the conditions for making it. A choice of release contents does not authorize a release. If the problem is [how recipients will take up a method](https://fpf.tools/A.3.1.MI:4.1), follow the attempt into their work.
 

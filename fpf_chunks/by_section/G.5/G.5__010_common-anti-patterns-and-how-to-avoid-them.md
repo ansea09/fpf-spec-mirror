@@ -6,12 +6,12 @@ section_id: "G.5:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 159076
-line_end: 159110
+line_start: 160032
+line_end: 160066
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -64,7 +64,7 @@ keywords:
 
 * **Anti‑pattern: “Implicit crossings.”**
   *Symptom:* reuse across distinct source-local meanings is claimed from a shared label, Bridge or CL pin, registry row, policy, DRR or SCR line, `GateCrossing`, or `CrossingBundle` without the required relation, use, and reliance facts.
-  *Repair.* Resolve the exact F.17 endpoint senses. Establish the F.9 Bridge. State the separate C.2.1 `<u,d,r,t,polarity>` claim and require the matching A.10 disposition or B.3 assurance branch. Check authorisation and actual selector use separately. Materialize or cite a bundle only when its named downstream use requires that durable package.
+  *Repair.* Resolve the exact F.17 endpoint senses. Establish the F.9 Bridge. State the separate C.2.1 claim affirming or denying that the Bridge is suitable for this use under the specified conditions (`<u,d,r,t,polarity>`, S1) and require the matching A.10 disposition or B.3 assurance branch. Check authorisation and actual selector use separately. Materialize or cite a bundle only when its named downstream use requires that durable package.
 
 
 * **Anti‑pattern: “Hidden scalarisation.”**

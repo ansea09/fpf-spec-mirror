@@ -6,12 +6,12 @@ section_id: "F.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:4 — Solution"
-line_start: 149036
-line_end: 149225
+line_start: 149983
+line_end: 150172
 dependencies:
   - "A.11"
   - "A.15"
@@ -73,7 +73,7 @@ If the expression or use is missing, look at the instruction or citation the nam
 
 **When is a maintained name worth the work?** Compare the same expected uses over the same period. Count the work of settling the name once, learning it for each new reader who needs it, resolving ambiguity at each use, and finding and revising affected uses at each change. Include the cost of moving existing users to a different name. A shared definition can spare many explanations while adding work to keep its references current.
 
-For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. With uncertain frequency compare the savings at the plausible limits. If the choice reverses, identify which frequency would change it. When readers or revisions differ materially, sum their separate contributions. Where people cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, give the separate consequences (C.11.CRC §4) to whoever can settle the priority (C.11 §4.2.4). Saving time gives no authority to publish a term.
+For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. For a positive saving per use, add the setup and revision hours and divide by the hours saved per use. The number of uses must exceed that figure to save time. With fixed total revision hours and known limits on uses, compare the low and high counts because each further use adds the same saving. If revision counts also vary, compare the counts that can occur together. A saving even at the lowest use count and highest revision cost guarantees a saving throughout, whether or not these extremes can occur together. To show that the choice can reverse, find attainable cases on both sides. When readers or revisions differ materially, sum their separate contributions. Where the participants cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, give the separate consequences (C.11.CRC §4) to whoever can settle the priority (C.11 §4.2.4). Saving time gives no authority to publish a term.
 
 Choose the disposition that serves the proposed use.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
-line_start: 146732
-line_end: 147217
+line_start: 147679
+line_end: 148164
 dependencies:
   - "A.10"
   - "A.7"
@@ -132,7 +132,7 @@ After the cut is stable, create an F.17 local-sense cell only for a retained exp
 
 A source cut used to claim SoTA has a stricter role test because source relevance and source currentness do not establish the best-known answer. Use `E.8:11` for the FPF definition of SoTA and its comparison roles. F.1 records the sources’ roles and leaves selection of the best-known line to that comparison. For each contribution of a retained source, record its role in plain wording: **best-known-line candidate**, **serious current rival**, **failure or counterexample evidence**, **official or popular comparator**, **lineage only**, or **identity/currentness only**.
 
-The first three roles can supply answer-changing evidence. An official or popular comparator may stay only when its named defect is necessary to the comparison. Roles are assigned by contribution, not institution: an official standard or widely used practice may instead be a best-known-line candidate when its substantive answer wins against the serious alternatives. Official status, prevalence, maintenance, citation, freshness, or academic praise contributes nothing to that rank. An official catalogue, publisher page, or registry entry may verify the source's identity, edition, publication date, or maintenance state; it establishes neither truth, adequacy, nor SoTA rank.
+The first three roles can supply answer-changing evidence. An official or popular comparator may stay only when its named defect is necessary to the comparison. Roles are assigned by contribution, not institution: an official standard or widely used practice may instead be a best-known-line candidate when its substantive answer could qualify alongside or displace the strongest alternatives (E.8 §11). Official status, prevalence, maintenance, citation, freshness, or academic praise contributes nothing to that rank. An official catalogue, publisher page, or registry entry may verify the source's identity, edition, publication date, or maintenance state; it establishes neither truth, adequacy, nor SoTA rank.
 
 For a SoTA claim, one source suffices only when it is a current critical synthesis that compares the serious alternatives for the named question and the author can state why no known action-changing rival or counterexample remains hidden. Otherwise retain the necessary rival and failure evidence or return an unresolved source gap. A one-source cut alone does not warrant confidence in the answer.
 
@@ -204,7 +204,7 @@ Return to the original question (§4.2, step 1). Check which claims can hold tog
 
 Distinguish an inspected body passage from a title or reference to an inaccessible original. An excerpt can be returned as inspected material with its missing context stated; it cannot supply an uninspected original's omitted conditions. Recover the source and edition as far as access permits, and retain an unresolved edition identity when it affects use. If a source-role judgement turns on a disputed term, use the ordinary F.0.1 source-local reading and return here or to :4.2.
 
-For a candidate FPF Method, retrieve the relevant complete pattern and the conditions needed for its use through the available publication. Material finding supplies that text; E.11.PUR judges a proposed use and E.11.PUA guides application of a selected pattern. A promising fragment can be enough to continue finding while remaining insufficient to perform the Method.
+For a candidate FPF Method, start with the operation that could supply the missing result. Open the relevant passage with its scope and conditions. Could an exception, another use of a term or a missing input change what the recipient can do? Follow the question back to the necessary grounds before relying on the passage. Obtain the complete pattern when the task calls for it or the needed connections span the whole account. If only part is available, report what it supports and any limit that affects the work. Material finding supplies that text; E.11.PUR judges a proposed use and E.11.PUA guides application of a selected pattern. A promising fragment can be enough to continue finding while remaining insufficient to perform the Method.
 
 ##### F.1:4.4.5 - Return useful material, its limits and the next move
 
@@ -217,7 +217,7 @@ Choose the continuation from the receiving need:
 - Use the relevant subject method for truth, applicability, synthesis, reliance or assurance. When the inspected contributions still leave an obtaining way unexplained, C.39 develops that connection or returns its precise gap. For proposed FPF uses, continue with E.11.PUR only when the receiving work requires that judgement.
 - Return the exact missing material or access condition when the next use cannot yet be supplied.
 
-End an optional search when the next use has the material it needs, or no affordable available route could presently change that result. Judge another search by the missing contribution it could supply, not by the availability of more terms or documents. A limited search with no useful hit returns “no useful material found by these routes in this accessible scope”, with the remaining gap. It establishes no claim of universal absence or completeness.
+End an optional search when the next use has the material it needs, or no affordable available route could presently change that result. Judge another search by what it could supply. Work back from the missing conclusion to the premises it needs. One route may reveal how to find a second or supply a condition that makes another finding useful. Assess the cost and possible contribution of the searches together, allowing for what you could decide after the first result. A limited search with no useful hit returns “no useful material found by these routes in this accessible scope”, with the remaining gap. It establishes no claim of universal absence or completeness.
 
 Reopen the affected finding when the question, needed result, source edition or access changes. Reuse a passage whose contribution and conditions still hold. A renamed file or new edition number alone does not require repeating the whole search; a changed relied passage or newly accessible original can. If a search representation changes, check whether it now reaches or hides material needed by the question before changing the received result.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:4 — Solution"
-line_start: 107601
-line_end: 107725
+line_start: 108311
+line_end: 108435
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -34,7 +34,7 @@ keywords:
 
 **What do we want to keep possible, for whom and for how long?** Use the horizon of each opportunity. Separate horizons where the consequences differ. State the protected conditions. What did the opportunity grow out of, what can we rely on today and who could use what it adds? Compare keeping it available with letting it lapse. Which use or opportunity to learn would justify the work and other choices it would displace? Keep that reason with the source of the proposal and the conditions on which it rests.
 
-Work back from the intended use. When could you still recover a missing contribution? Allow for renewal, preparation, permission and delivery. Could the person responsible learn of the need and restore it in time? If so, keeping the means to recover it may suffice. Otherwise consider maintaining readiness or arranging an earlier warning. Check any undertaking for who will maintain or recover it and on what terms. Identify who is to reconsider it, when and on what evidence. If this is still open, propose an occasion before the option could lapse. Leave continuation conditional wherever the required work is still unassigned. A pointer can preserve a reason or a source (§5.2). It can leave access, equipment or competence unavailable.
+Work back from the intended use. When could you still recover a missing contribution? Allow for renewal, preparation, permission and delivery. Could those responsible learn of the need and restore it in time? If so, keeping the means to recover it may suffice. Otherwise consider maintaining readiness or arranging an earlier warning. Check any undertaking for who will maintain or recover it and on what terms. Identify who is to reconsider it, when and on what evidence. If this is still open, propose an occasion before the option could lapse. Leave continuation conditional wherever the required work is still unassigned. A pointer can preserve a reason or a source (§5.2). It can leave access, equipment or competence unavailable.
 
 #### C.40.OP:4.2 - Make each stepping-stone claim testable
 
@@ -50,7 +50,7 @@ For each branch, start where the preceding change leaves you. Which capabilities
 
 In `S_i -> Δ_i -> S_i+1` describe the start, finite change and its result. Charge the transition and assess reversibility and later choices. Credit only the gain over that start. In [C.11.CRC](https://fpf.tools/C.11.CRC) keep results, resources, effects on affected systems and their distribution, and protected conditions on their respective scales with their own directions. Relate horizons and scenarios on common grounds or compare separately.
 
-Check the whole path with [C.40.JF §4.3](https://fpf.tools/C.40.JF:4.3), including timing, shared resources and inherited obligations (§5.1). A path stays conditional where the steps only work separately. Seek missing holders, access, support or implementation through A.15.9.
+Check the whole path with [C.40.JF §4.3](https://fpf.tools/C.40.JF:4.3), including timing, shared resources and inherited obligations (§5.1). If you know only that the steps can work separately, identify what remains to be established about using them together. If one would take away something the other needs and no substitute fits, rule out that path on those terms. Seek missing holders, access, support or implementation through A.15.9.
 
 **Which other work must advance with this step?** Follow the contribution into the activity that will use it. What must that activity supply or learn in return? Find when the participants can still adapt either contribution to the other. When an early result is supposed to guide a later design, identify who can interpret it, the decision they could still change and when they can obtain the grounds for doing so. If that decision will already be fixed, could we move the comparison earlier, defer the decision or preserve a different branch? [Check what each arrangement leaves open](https://fpf.tools/C.40.JF:4.4) (§5.1).
 

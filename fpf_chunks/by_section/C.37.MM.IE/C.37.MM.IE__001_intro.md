@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:intro — Intro"
-line_start: 96172
-line_end: 96177
+line_start: 96741
+line_end: 96746
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

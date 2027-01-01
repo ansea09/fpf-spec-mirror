@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:4"
 section_title: "Solution - comparative review units with bounded comparison, escalation, and boundary rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__005_solution-comparative-review-units-with-bounded-comparison-escalation-and-boundary-rules.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:4 — Solution - comparative review units with bounded comparison, escalation, and boundary rules"
-line_start: 135464
-line_end: 135780
+line_start: 136376
+line_end: 136692
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -30,10 +30,13 @@ dependencies:
   - "B.5.2.0"
   - "C.11"
   - "C.2.2a"
+  - "C.3.1"
+  - "C.3.3"
   - "E.14"
   - "E.17.AUD.LHR"
   - "E.17.AUD.OOTD"
   - "E.17.EFP"
+  - "F.0.2"
   - "F.9"
   - "F.9.1"
 keywords:
@@ -63,7 +66,7 @@ When a source is silent, report the missing coverage. Infer absence only when an
 
 Recover a missing interpretation from the source's definitions or cited basis. Use the subject's comparison Method for the claim being compared: C.16 for measurement conditions, for example, or F.9 when a required semantic correspondence connects distinct local senses. If the correspondence or required fact remains unavailable, split the contrast into what each source establishes and state the exact missing basis for the stronger comparison. Different conditions can themselves be the useful contrast.
 
-If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). Before settling for separate findings, check how they can fit together. Hold the reported facts fixed and try to satisfy them together. If no combination fits, revisit the premises. Otherwise derive what follows across the possible combinations (C.37.MM §4.2). A bound may answer the question even when the exact joint result is missing (§12a). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
+When comparing ways of explaining a method, keep what the reader is given to assess and set aside the author’s worked solution. With the same task and starting knowledge, what can the reader recognise, devise, justify and revise from each account? For mathematical material, try the same reasoning in the other wording. Then try changing how the reader reaches the answer, keeping the same model where possible (C.47 §4). If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). Before settling for separate findings, check how they can fit together. Hold the reported facts fixed and try to satisfy them together. If no combination fits, revisit the premises. Otherwise derive what follows across the possible combinations (C.37.MM §4.2). A bound may answer the question even when the exact joint result is missing (§12a). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
 
 **Derive and bound the result.** State what follows from the aligned claims and show the reason that connects them. For textual emphasis, identify the content or allocation of discussion that warrants the contrast; this alone says nothing about the described alternatives' actual performance.
 
@@ -133,7 +136,7 @@ When one of those fields starts carrying a bridge, evidence, gate, speech-act, c
 - a separate F.9.1 stance note that only clarifies an already constituted F.9 bounded-use claim;
 - explanation-face use discipline, bounded-use boundary, or added-link review on existing faces (`E.17.EFP`);
 - explanatory questions with rival explanations open (`B.5.2.0` or `B.5.2`), and choice among already available actions, probes, or method options (`C.11`);
-- ontology-facing reframing or changed EntityOfConcern (`OntologicalReframing` or `A.6.4`);
+- establishing that two accounts concern the same subject (`C.2.1` and the subject’s identity rule), developing a common interpretation across sources (`F.0.2`) or judging a proposed use across different subjects (`A.6.4`), when the task calls for that result as well as the comparison.
 - policy, gate, adjudication, assurance, or work-facing use (name the claim and use its governing pattern; see `E.17.ID.CR:4.5`).
 
 #### E.17.ID.CR:4.2.a - Working-fit test
@@ -338,7 +341,7 @@ For a fuller reading of a mixed case, read the applicable neighboring pattern wi
 | the same unit still has unstable reviewed-source, comparative-move identification, or outside-work boundary after local repair | `E.17.AUD.OOTD` (`PublicationUnit Primary-Subject Discipline`) |
 | the task is to govern explanation use on existing faces | `E.17.EFP` |
 | the comparison raises an explanatory question with rival explanations still open | `B.5.2.0` or `B.5.2` |
-| the target or ontology is changing and now needs continuity witnesses | `OntologicalReframing` or `A.6.4` |
+| the comparison turns on a change of subject or classification | Identify the subjects independently (`C.2.1`). Compare membership criteria (`C.3.1`). Use `C.3.3` for a needed correspondence between distinct kinds. Use `F.0.2` to develop a shared account and `A.6.4` for an inference across different subjects. |
 | the unit is now used to choose among already available actions, probes, or method options, or to publish the resulting decision record | `C.11` |
 | the unit is now being used for execution, gate, or adjudication consequence | `A.15` for System-Role–Method–Work alignment, `A.15.1` for dated `U.Work`, and `A.21` for a named gate decision under its applicable profile; `A.20` only for a named internal-constraint check in a transformation-flow case; adjudication stays with its defining policy or pattern |
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CN.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
-line_start: 42318
-line_end: 42726
+line_start: 42520
+line_end: 42928
 dependencies:
   - "A.10"
   - "A.19"
@@ -147,7 +147,7 @@ First identify whether the receiving claim or applicable control requires indepe
 
 Recover the relevant holders, Work, edition, grounds and history under A.2.1 and A.2.7. An overlapping appointment can satisfy a non-self-certification rule when different eligible holders did the work. Apply any additional independence rule to the judgement it requires. Who reached it, and could a supplied answer or prior selection have determined it? Grounds and routine calculations may be shared to the extent the rule allows. Separately establish who may issue the disposition and what was actually issued for this edition and scope. An applicable certificate can settle a question about the disposition already issued. A required fact about a participant’s work remains open when the evidence does not establish it.
 
-When no independent-certification claim or control applies, an adequately grounded one-person comparison can remain explicitly uncertified. Its measurement, comparison and reliance requirements still apply.
+When no independent-certification claim or control applies, an adequately grounded comparison made by a single assessor can remain explicitly uncertified. Its measurement, comparison and reliance requirements still apply.
 
 One named registry edition may publish the CN-frame's names, editions, characteristic-space and bearer references, the maintenance assignment, and the deprecation relation. When certification affects the receiving use, it also makes the applicable control, relied-on edition, certification result and supporting references recoverable. Distinguish:
 
@@ -421,7 +421,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 Copy the CN‑Spec block in §4.1. Start with the comparison you need and trace its inputs to their subjects, scales and grounds. Identify the space. Add its defining description when the use requires it, including for normalization or indicator choice (§4.1). For each normalization, recover the configured instance and its validity window. When choosing indicators, keep the policy in the specification and the positions actually selected with the result of applying it (A.19.UINDM). A.19.CHR:4.8.1 shows how both choices enter a comparison of two offers.
 
-To check a shorter account, try changing an omitted fact. Could another calibration reverse the latency ordering (§8.2)? Could a change of the intended comparison require a distinction the chart has lost? If so, keep the fact or a way to recover it.
+To check a shorter account, hold what survives fixed. Vary the omitted facts together over combinations the work permits. Could another calibration reverse the latency ordering (§8.2)? Could another comparison you must still support require a distinction the chart has lost? If so, trace back to what would distinguish those cases and keep enough to recover that difference in time (§4.1).
 
 When producing a `StateAssertion`, an implementation should be able to cite the CN-Spec edition and evidence anchors used, along with any normalization instance and Bridge on which the assertion depends.
 

@@ -6,12 +6,12 @@ section_id: "B.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:4 — Solution"
-line_start: 50812
-line_end: 50900
+line_start: 51049
+line_end: 51137
 dependencies:
   - "A.1"
   - "A.10"
@@ -88,7 +88,7 @@ Trace the observation into the choice made under the applicable rule and the res
 
 **Did a refusal change the next attempt?** Recover what the supervisor learned about the previous attempt, which restriction it returned or lifted and where that intervention took effect. To explain the next proposal, compare it with what the generator would have offered under the previous rule in the same conditions. Use a retained rule and inputs or a justified reconstruction. A fresh run can show what happens now while leaving the cause of the earlier choice open. If its inputs also changed, follow that change back to its source (B.1.5.EW:4.3). A command received after that choice may still matter to the next one. An unchanged proposal may conceal a change in which alternatives the generator can offer. Use C.43:4.1.1 for the control explanation and C.28 to attribute an effect.
 
-A confirmed failure of a condition required by the claim, such as a return to a named supervised holon, rules out that claim for the stated interval. When the answer depends on an unspecified coupling rule, identify the missing rule. If the rule is applicable and a required fact is undecided, identify the information that would settle it. Check the rule’s requirement for a nonempty supervised set before an affirmative assertion. For a claim covering every required occasion, a single established break settles the negative answer even if the evidence for another occasion is missing. To infer a break from a missing record, establish that the exchange would have left a trace still available to you.
+A confirmed failure of a condition required by the claim, such as a return to a named supervised holon, rules out that claim for the stated interval. When the answer depends on an unspecified coupling rule, identify the missing rule. If a required fact is undecided, first ask whether the exchanges could all have taken place together under the rule. Match the observations and returns to their possible recipients, allowing only the sharing and timing the arrangement permits. If at least one history fits the evidence and every such history has a break somewhere, uninterrupted feedback is ruled out. To locate the break, or if the verdict still depends on the missing fact, identify what information would settle that further question. Check the rule’s requirement for a nonempty supervised set before an affirmative assertion. For a claim covering every required occasion, a single established break settles the negative answer even if the evidence for another occasion is missing. To infer a break from a missing record, establish that the exchange would have left a trace still available to you.
 
 Keep the base occurrences and their extent and continuity rules. A communication break can make an interval-qualified feedback assertion fail without ending a supervisor assignment. Reconnection requires current observation, return and coupling facts.
 

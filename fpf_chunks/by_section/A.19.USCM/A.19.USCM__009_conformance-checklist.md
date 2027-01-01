@@ -6,12 +6,12 @@ section_id: "A.19.USCM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__009_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:7 — Conformance Checklist"
-line_start: 44263
-line_end: 44286
+line_start: 44471
+line_end: 44494
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

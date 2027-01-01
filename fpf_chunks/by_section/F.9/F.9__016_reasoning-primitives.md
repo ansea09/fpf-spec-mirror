@@ -6,12 +6,12 @@ section_id: "F.9:14"
 section_title: "Reasoning primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__016_reasoning-primitives.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:14 — Reasoning primitives"
-line_start: 149802
-line_end: 149893
+line_start: 150751
+line_end: 150842
 dependencies:
   - "A.10"
   - "A.13"
@@ -83,12 +83,12 @@ The proposed use, its direction, its rule and tolerated loss, the claim's polari
 Bridge(A,B;P) obtains as b
 and C is a C.2.1 claim with
   EntityOfConcern = b,
-  ClaimGraph designating <u,d,r,t,polarity>,
+  ClaimGraph affirming or denying that b suits use u in direction d under rule r with tolerance t,
   and an effective ReferenceScheme interpreting those designations
-=> C says whether b is suitable for exactly <u,d,r,t>.
+=> C is a bounded-use claim about b for <u,d,r,t> with that polarity.
 ```
 
-Changing `u`, `d`, `r`, or `t` changes `C`; it does not change `b`. Affirmative polarity is not evidence reliance, assurance, authorization, or occurrence.
+Here and in §§14.3–14.5 an affirmative `C` asserts suitability. Try substituting “the transfer was proposed” for “the transfer is suitable”. Even with the same participants, direction, rule, tolerance and affirmative sign, the proposed use can still fail. To judge it, apply §4.2. Changing `u`, `d`, `r`, `t` or polarity changes `C` while `b` can stay fixed. Affirmative polarity is not evidence reliance, assurance, authorization, or occurrence.
 
 #### F.9:14.3 - Ordinary A.10 reliance
 

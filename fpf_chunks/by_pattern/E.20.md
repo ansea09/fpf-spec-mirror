@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.20.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
-line_start: 140713
-line_end: 141110
+line_start: 141634
+line_end: 142031
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -59,7 +59,7 @@ This protocol tells authors how to assign each change to its governing definitio
 
 **Use this when.** Use E.20 when a proposed FPF change introduces or revises mechanism meaning, suite denotation, suite closure, suite conditions, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, public or canonical naming or the denotation of a citeable token.
 
-**First useful move.** Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
+**First useful move.** Start with what a user must be able to obtain. Trace the required use back to the operation, rule, binding or reference that needs to change (§4.1). Check whether the same rules and names would still cover it. Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
 
 **When the change also involves a transformation flow.** Use `E.18` for transformation-flow structure, paths, valuations and crossings, `A.20` for internal step validity, `A.21` for a gate profile application and decision, and `E.20` to assign mechanism meaning to its definition. Open each of the other three only when its own claim is present.
 
@@ -293,7 +293,7 @@ If the change class includes deprecation, supersession, or retirement (E.20:4.1 
 The author SHALL emit typed RSCR triggers through the RSCR subject pattern when a MIP-run changes any of the following:
 
 
-* mechanism signatures,
+* mechanism signatures, laws or other conditions that change which uses or results the declaration admits,
 * suite membership/protocols,
 * planned baseline pins,
 * shared operation-member vocabulary or declaration-local operation, argument, or result designators,
@@ -303,11 +303,11 @@ The author SHALL emit typed RSCR triggers through the RSCR subject pattern when 
 The author SHALL extend the regression envelope over the affected uses:
 
 * reference resolution for changed citeable references;
-* membership set semantics and protocol closure when a suite changes, with compatible conditions and usable handovers for any promised joint use;
+* membership set semantics and protocol closure when a suite changes, including when the declaration a member refers to changes for that use. Trace any newly possible output into the receiving operation under §4.6. Check also whether any result on which the suite relies can no longer be obtained. Recheck compatible conditions and usable handovers for any promised joint use;
 * guard/gate separation when that boundary changes; and
 * the P2W planning-to-work boundary when planned-baseline content changes.
 
-**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
+**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Check what actually changed against the definitions in G.Core §4.3.4. A changed law can require revisiting a comparison even while a plan still names the earlier edition. Report a changed edition pin only if the pin changed. If no kind covers a required cause, refer it to G.Core (§4.3) before issuing that trigger. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
 
 **Recommended manifest contents.** The MIP-run manifest SHOULD list emitted trigger types and changes to the regression envelope as checkable items.
 

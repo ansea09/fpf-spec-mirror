@@ -6,12 +6,12 @@ section_id: "C.40.JD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:1 — Problem frame"
-line_start: 108441
-line_end: 108446
+line_start: 109151
+line_end: 109156
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

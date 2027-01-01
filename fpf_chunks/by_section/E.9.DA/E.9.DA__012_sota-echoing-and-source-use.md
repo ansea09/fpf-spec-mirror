@@ -6,12 +6,12 @@ section_id: "E.9.DA:11"
 section_title: "SoTA-Echoing and source use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9.DA/E.9.DA__012_sota-echoing-and-source-use.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
   - "E.9.DA:11 — SoTA-Echoing and source use"
-line_start: 124273
-line_end: 124285
+line_start: 125153
+line_end: 125165
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -36,5 +36,5 @@ keywords:
 | How should several adequacy dimensions and trade-offs remain visible? | Qin et al., [*A survey on Quality-Diversity optimization: Approaches, applications, and challenges*](https://doi.org/10.1016/j.swevo.2025.102240), *Swarm and Evolutionary Computation* 100 (2026) 102240 — current multi-dimensional optimization overview; MCDA and Pareto practice remain design lineage. | **Adapt only the preserved-dimension lesson.** E.9.DA keeps distinct coordinates, adjacent-value reasons, and visible trade-offs; it does not average them or import a QD archive, algorithm, fitness function, or selection mechanism into DRR review. The effective-floor rule is noncompensatory. | §§4.3–4.5, calibration, Consequences, and `CC-E9DA-8/10/11`. | Qualified on 2026-08-15 for the current overview's quality-plus-diversity separation. Reopen if the selected dimensions no longer lead to distinct repair questions or a better decision-evaluation practice preserves the same distinctions at lower use cost. |
 | What prevents decision-adequacy values from replacing decision usefulness? | Karwowski et al., [*Goodhart's Law in Reinforcement Learning*](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6ad68a54eaa8f9bf6ac698b02ec05048-Abstract-Conference.html), ICLR 2024 — current theoretical and empirical proxy-optimization branch; Goodhart and Campbell remain lineage. | **Adapt.** Treat the ordinal value as an imperfect proxy claim, ask whether an intended value or protected trade-off became worse, and stop value-directed repair when it improves the visible score without strengthening the selected answer or first action. **Reject** all-`5`, `5`-defensible, source-count, or checklist-completion targeting. | Problem failure 9; §§4.4a and 4.7; `CC-E9DA-8/11`; the Goodharted-DRR anti-pattern. | Qualified on 2026-08-15 as a proxy-risk result, not as an assertion that DRR review is reinforcement learning. Reopen if better proxy-risk work changes the early-stop or protected-value answer used here. |
 
-The current-best source set spans empirical decision-document use, rationale-completeness risk, multi-dimensional evaluation, and proxy optimization. ISO/IEC/IEEE 42010 is used as a narrow current-standard reference; the feedback, MCDA, Pareto, Goodhart, and Campbell traditions remain lineage where the current rows or neighbouring FPF patterns carry the present answer. A new publication date, official status, citation count, or popular template does not by itself reopen any row.
+The sources support specific choices about decision records, incomplete rationale, multidimensional evaluation and the risks of optimising a proxy. The comparisons leave open which combination would best support a given review at comparable effort. ISO/IEC/IEEE 42010 is used as a narrow current-standard reference; the feedback, MCDA, Pareto, Goodhart, and Campbell traditions remain lineage where the current rows or neighbouring FPF patterns carry the present answer. A new publication date, official status, citation count, or popular template does not by itself reopen any row.
 

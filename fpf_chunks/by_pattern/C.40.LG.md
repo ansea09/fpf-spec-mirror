@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.LG.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
-line_start: 108651
-line_end: 108839
+line_start: 109367
+line_end: 109555
 dependencies:
   - "C.40"
   - "C.40.JD"
@@ -80,7 +80,7 @@ Take the conflicting demands back to the choice of design. Relax one restriction
 
 A performer may learn to recognise when a familiar design will do, or to generate a design they could not obtain before. To separate their contributions, make the condition known and compare the ways of designing. Then supply the way of designing and compare ways of recognising the condition. If recognition and generation must change together, test their combination. A design tolerant of a wider range can eliminate the need to recognise the condition at all.
 
-**Did the performer recognise a familiar task or learn a new correspondence?** List the correspondences in question and the answers each implies for the demonstrations and a further use. If two agree on all the evidence available yet disagree on that use, the evidence alone cannot settle it. To assess the performer, look for records that separate the predictions. If a further comparison matters, keep the presentation, inputs and available answers alike but vary the pairings in the demonstrations so that they distinguish the correspondences without giving away the further answer. Choose a use where the required decision changes. Then keep the correspondence and vary the cues to familiarity. Compare the combinations too. A familiar cue can help use the demonstrations or lead the performer to disregard them. Check which correspondences prior experience could already supply.
+**Did the performer recognise a familiar task or learn a new correspondence?** List the correspondences in question and the answers each implies for the demonstrations and a further use. If two agree on all the evidence available yet disagree on that use, the evidence alone cannot settle it. To assess the performer, look for records that separate the predictions. If a further comparison matters, take two possible correspondences. Is there a use where they require different decisions? If so, start there. Work back to demonstrations you could prepare for each correspondence. Keep the presentation, inputs and answer choices alike. Look for an input on which the two correspondences give different answers. In each version show the pairing for that version. In each version, can the performer derive the required decision? Could a cue, even the choice of what to demonstrate, supply it without the operation you are studying? If you cannot separate the predictions with these materials, change the comparison or keep the explanation open. Then keep the correspondence and vary the cues to familiarity. Compare the combinations too. A familiar cue can help use the demonstrations or lead the performer to disregard them. Check which correspondences prior experience could already supply.
 
 What changed between decisions? A recurrent network can adapt through its changing state with the same trained weights. Where possible compare retaining the intervening experience with returning to the same prepared start, keeping other information and opportunities alike. A difference can reveal reliance on that experience. It need not identify how the answer was obtained (§5.2).
 
@@ -161,7 +161,7 @@ Now the supplier offers a faster service that reads the proof in time, for a fix
 
 ### C.40.LG:6 - Bias-Annotation
 
-The inventor remembers the hard work of discovering a relation. The recipient sees how easy it is to use. Reconstruct the starting resources for both before deciding where the work has to recur. Include support supplied by people whose work does not appear in the design.
+The inventor remembers the hard work of discovering a relation. The recipient sees how easy it is to use. Reconstruct the starting resources for both before deciding where the work has to recur. Include support missing from the design account. Who supplied it, and would the recipient still have it?
 
 ### C.40.LG:7 - Conformance Checklist
 

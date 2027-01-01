@@ -6,12 +6,12 @@ section_id: "B.5.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:4 — Solution"
-line_start: 55606
-line_end: 55701
+line_start: 55855
+line_end: 55950
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -23,7 +23,7 @@ keywords:
 
 ### B.5.MR:4 - Solution
 
-Begin with the question the models must answer. If you have only one model, try making the intended inference or choice with that model. Look for two cases it admits that would give different answers, or for each available action seek a case where it fails. Where the model leaves the decision open, trace the difference to a fact you could establish or a restriction you could impose. Try specifying it more closely (§4.2.1) or leaving a choice open without losing the inference (§4.2.2). Which designs, executions or other alternatives does each model admit? To refine a model, choose something it leaves open. Show that at least one alternative remains and that every remaining alternative satisfies the earlier assertions under the chosen interpretation. To abstract a model, decide what to leave open and apply the same test with the starting model on the concrete side. The answers tell you whether the difference is strict and which conclusions still hold.
+Begin with the question the models must answer. If you have only one model, try making the intended inference or choice with that model. Hold fixed what the model tells you for this question. Among the possibilities it leaves open, look for two that give different answers. For an action that has to work, consider each proposal in turn. Can you find a possibility in which it fails? Cover all available actions. Different possibilities may defeat different actions. To find what the user still needs, keep fixed also what else they can tell by the time they must decide (§4.2.1). Where the model leaves the decision open, trace the difference to a fact you could establish or a restriction you could impose. Try specifying it more closely (§4.2.1) or leaving a choice open without losing the inference (§4.2.2). Which designs, executions or other alternatives does each model admit? To refine a model, choose something it leaves open. Show that at least one alternative remains and that every remaining alternative satisfies the earlier assertions under the chosen interpretation. To abstract a model, decide what to leave open and apply the same test with the starting model on the concrete side. The answers tell you whether the difference is strict and which conclusions still hold.
 
 #### B.5.MR:4.1 - Recover the assertions and the answers left open
 
@@ -55,7 +55,7 @@ A claim of greater accuracy needs a reference and an error criterion. A bound ca
 
 Choose a value, design decision or permitted performance the next decision needs settled. Obtain grounds for binding it and apply §4.2. An added assertion may already follow. If the new model admits a previously excluded answer or contradicts an earlier assertion, reconsider the claim of refinement.
 
-**What do we need to find out?** Keep the earlier answer fixed. For an exact answer, look for two completions giving different answers to the next question. To choose one action, can you find, for every candidate action, a completion that would defeat it? If so, no action will work throughout, even if each pair of completions allows some common action. Which further assertion would rule out the difficulty? Find out who can establish it for the relevant occasion. If it is a constraint you can impose, check what still qualifies after imposing it. A prescription and evidence of its fulfilment can settle different questions ([§5.1](https://fpf.tools/B.5.MR:5.1)).
+**What do we need to find out?** Keep the earlier answer fixed. For an exact answer, look for two completions giving different answers to the next question. To choose one action, can you find, for every candidate action, a completion that would defeat it? If so, no action will work throughout, even if each pair of completions allows some common action. Could the chooser already distinguish enough of these completions in time? Repeat the test within each group left open by all that information. One action for each group suffices for a single choice if the chooser can use the rule and the actions can be provided together. Where a group still defeats every action, which further assertion would rule out the difficulty? Find out who can establish it for the relevant occasion. If it is a constraint you can impose, check what still qualifies after imposing it. A prescription and evidence of its fulfilment can settle different questions ([§5.1](https://fpf.tools/B.5.MR:5.1)).
 
 **Which restriction would let us offer a method?** Keep the success criterion fixed. Narrowing the range of possible situations can enlarge the choice of methods guaranteed to work (C.39:4.3.5). Restricting what your generator can produce can remove a suitable method.
 

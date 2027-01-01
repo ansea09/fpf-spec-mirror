@@ -6,12 +6,12 @@ section_id: "C.40.LG:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:7 — Conformance Checklist"
-line_start: 108797
-line_end: 108805
+line_start: 109513
+line_end: 109521
 dependencies:
   - "C.40"
   - "C.40.JD"

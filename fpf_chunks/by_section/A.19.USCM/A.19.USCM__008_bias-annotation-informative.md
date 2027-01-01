@@ -6,12 +6,12 @@ section_id: "A.19.USCM:6"
 section_title: "Bias-Annotation — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__008_bias-annotation-informative.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:6 — Bias-Annotation — informative"
-line_start: 44251
-line_end: 44262
+line_start: 44459
+line_end: 44470
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

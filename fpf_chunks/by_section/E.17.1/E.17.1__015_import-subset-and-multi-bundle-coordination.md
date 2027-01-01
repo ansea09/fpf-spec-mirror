@@ -6,12 +6,12 @@ section_id: "E.17.1:14"
 section_title: "Import, Subset, and Multi-Bundle Coordination"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__015_import-subset-and-multi-bundle-coordination.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:14 — Import, Subset, and Multi-Bundle Coordination"
-line_start: 133611
-line_end: 133655
+line_start: 134521
+line_end: 134565
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -47,7 +47,7 @@ A `MultiViewDescribing` use may import only a subset of a bundle's viewpoint ref
 - which viewpoint members are in local use,
 - and whether the omitted members are unused or are intentionally excluded because the local scope does not require them.
 
-To choose a subset, recover the question the descriptions must answer. Compare it with the concerns each viewpoint addresses (§13.1). Try answering with just what a candidate viewpoint requires (E.17.0 §4.8). Could two situations agree on all of it yet require different answers or grounds? Follow the work to the first missing distinction. Which contribution from one part could change what another needs to do? Select viewpoints whose rules together require the claims the recipient needs. A single member may cover a whole service. If the decision depends on how two parts of the service work together, establish that the descriptions can be related under the conditions of that decision. If the catalogue leaves a needed claim uncovered, identify where to obtain it. A commission confined to importing a specified subset ends when its members and provenance are recoverable.
+To choose a subset, recover the question the descriptions must answer. Compare it with the concerns each viewpoint addresses (§13.1). Try answering with what a candidate viewpoint requires and what the recipient can already use (E.17.0 §4.8). Could two situations agree on all of it yet require different answers or grounds? Follow the work to the first missing distinction. Which contribution from one part could change what another needs to do? Select viewpoints whose rules together ensure that recipients can derive the answer on the grounds they will have in time. Where the commission requires an explicit statement in a view, check that requirement separately. For an exact answer on a short, complete list of cases, suppose each viewpoint gives one fixed report per case, available in time. Count reports as different when the reader can tell them apart by then. Suppose readers can combine all these distinctions with what they know and gain no other clue from the combination itself. For each pair needing different answers that the reader cannot already distinguish, list the viewpoints whose reports differ. An empty list exposes a gap in the family. Otherwise retain at least one viewpoint from each list. If you miss a list, that pair still looks alike. If every list is covered, all cases left together have the same answer. To recover it, start with the cases consistent with what the reader already knows. Strike out those whose reports disagree with what they receive. If none remain, check the reports and assumptions. Otherwise use the answer of any remaining case. Make the comparison and the answers available in time, or show another way to obtain the result. With variable reports compare whole combinations that can actually arrive together (E.17.0 §4.6.1). A single member may cover a whole service. If the decision depends on how two parts of the service work together, establish that the descriptions can be related under the conditions of that decision. If the catalogue leaves a needed claim uncovered, identify where to obtain it. A commission confined to importing a specified subset ends when its members and provenance are recoverable.
 
 #### E.17.1:14.2 - Local overlays vs new bundles
 
@@ -70,7 +70,7 @@ Preserve the provenance of every imported `U.ViewpointRef` and resolved P by ide
 
 Identify the P editions or claim subgraphs being compared, the comparison predicate, polarity, scope and participants. Recover how each source interprets the values used by that predicate, then apply its subject method. Different schemes may require a representation or quantity conversion without requiring a semantic Bridge. If the material supports only a lexical or structural contrast (such as members, omissions, order, target criteria or claim-shape differences), state that limited result.
 
-When the comparison or proposed reuse depends on a semantic relation between distinct local senses, resolve their F.17 `SchemeSenseCell` endpoints and establish the F.9 Bridge. State the proposed use separately as one bounded C.2.1 claim about that Bridge with `<u,d,r,t>` and polarity.
+When the comparison or proposed reuse depends on a semantic relation between distinct local senses, resolve their F.17 `SchemeSenseCell` endpoints and establish the F.9 Bridge. Test suitability for the proposed use, direction, rule and tolerated loss (`<u,d,r,t>`, F.9 §4.2). If the grounds settle it, state the affirmative or negative judgement as a separate C.2.1 claim about that Bridge. Otherwise leave suitability open.
 
 For reliance on an affirmative claim, retain the same-use A.10 provenance. Ordinary reliance requires `RelianceDisposition=pass`; when a named assurance claim is current, require its B.3 result with `disposition=supported-for-use` for that bounded use.
 

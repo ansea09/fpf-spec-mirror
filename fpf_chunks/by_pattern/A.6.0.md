@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.0.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
-line_start: 19924
-line_end: 20494
+line_start: 20083
+line_end: 20653
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -208,7 +208,7 @@ Those operation parameters do not become `RelationSignature` SlotSpecs or SlotKi
 
 #### A.6.0:4.5 - Declare dependencies
 
-Trace the justification of a law back through the terms and other laws it uses. Where does this declaration first rely on another for their meaning? Test those sources, including any combinations proposed for removal. Open a `SignatureManifest` only after this test. Add an import when removing one named provider would leave this declaration unable to interpret a required non-local term or unable to replay one of its stated laws; name the provider and the exact required term or law.
+Trace the justification of a law back through the terms and other laws it uses. Where does this declaration first rely on another for their meaning? When several sources could supply a premise, distinguish proposing a declaration from recovering one already used. For a proposal, try an admissible provider for a needed premise. Trace that provider’s own dependencies. If the choices conflict, revisit them. One consistent set that supplies all the premises under SM-1 to SM-4 below suffices to exhibit a proposal. For an existing declaration identify which provider the reference scheme selects. Test removal with the remaining declarations and their meanings fixed, including any combination of removals proposed. Switching to an alternative may require a new declaration (§4.10). Open a `SignatureManifest` only after this test. Add an import when removing one named provider would leave this declaration unable to interpret a required non-local term or unable to replay one of its stated laws; name the provider and the exact required term or law.
 
 Add a provide entry when this declaration introduces a named term or law and one named dependent declaration relies on it. A background citation, similar vocabulary, shared publication, list membership, or convenient replay order is not a dependency.
 
@@ -506,7 +506,7 @@ Keep the shapes and data fixed in each case. Now let the engine disallow only `s
 - **Did.** Favors the four content groups and local mantra. Counter-risk: readers treat the mnemonic order as a required execution order. Mitigation: use A.22.CGUS for a question about continuation conditions; actual execution remains a separate Work or Transformation claim.
 - **Context transport.** Interpret the signature's claims under the effective `ReferenceScheme` and use them within their stated scope. Counter-risk: the same label in another context is treated as equivalent or safely substitutable. Mitigation: when a proposed reuse relates two F.17 local senses, test the direct F.9 predicate and cite a Bridge only when it obtains; state direction, rule, tolerated loss, and polarity in a separate bounded-use claim. Without the needed semantic relation and use claim, do not transport the claim by label alone.
 - **Comparability.** Two declarations do not become comparable because both expose numbers. Counter-risk: numeric appearance hides incompatible characteristics, measurement procedures, units, scales, comparators, or normalization. Mitigation: apply the current A.17/A.18/C.16 characteristic, measurement, and unit-and-scale patterns and A.19.CPM/A.19.UNM comparison and normalization patterns as the case requires, then state the resulting comparison boundary; keep their detailed legality and result-shape rules with those subject patterns.
-- **Register.** Make technical declaration blocks and worked cases readable for their intended use. Counter-risk: a technically correct block remains unusable without private decoding. Mitigation: apply F.19's connected reading and local revalidation. Unpack decisive FPF terms or add an ordinary explanation only when needed to recover the claim or action and its relevant result; preserve the governed object, subject pattern, admissible use, and practical action.
+- **Register.** Make technical declaration blocks and worked cases readable for their intended use. Counter-risk: a technically correct block remains unusable without private decoding. Mitigation: apply F.19’s connected reading. After a change, follow the declaration from the question it serves through each use that depends on it, including unchanged text and separately issued instructions (§4.6 of F.19). Unpack decisive FPF terms or add an ordinary explanation only when needed to recover the claim or action and its relevant result; preserve the governed object, subject pattern, admissible use, and practical action.
 
 Each worked declaration has its own C.2.1 identity, which remains independent of its publication form.
 

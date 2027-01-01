@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.IR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
-line_start: 67013
-line_end: 67273
+line_start: 67328
+line_end: 67598
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -30,9 +30,9 @@ keywords:
 
 ### C.16.IR:1 - Problem frame
 
-Use this pattern when an available measurement relation leaves open what can be inferred from an indication. A loaded voltmeter reading can fit several source voltages. A saturated sensor can establish that a quantity exceeds one threshold while leaving a higher threshold unresolved. A stored counter remainder can correspond to several event counts.
+Use this pattern when an available measurement relation leaves open what you can infer from an indication, a report or the absence of a report. A loaded voltmeter reading can fit several source voltages. A saturated sensor can establish that a quantity exceeds one threshold while leaving a higher threshold unresolved. A stored counter remainder can correspond to several event counts.
 
-**First useful move.** Start with the reported indication. Work back through the procedure to a value that could give it (§4.2). Try changing the value enough to affect the requested answer. Could an unknown offset, the response of the instrument or a change during the measurement still give that same indication? Test both cases against all the stated conditions. Before discarding either case, identify the condition on the subject or procedure that excludes it (§§4.1, 5.4).
+**First useful move.** Start with the evidence available when you need the answer. If you have only a summary or no report, which observations, omissions and delivery outcomes could explain that (§4.2)? Work back through the procedure to a value of the property that fits the evidence. Try changing the value enough to affect the requested answer. Could an unknown offset, the response of the instrument or a change during the measurement still leave you the same evidence? Test both cases against the measurement model and what you know about the subject and procedure. If you are checking a limit, keep possible violations in the comparison. On what independent grounds could you exclude either case (§§4.1, 5.4)?
 
 The Method determines what the indication resolves under the available relation, domain and uncertainty assumptions. Its result can be a value, a compatible range, a settled comparison, two remaining alternatives or an incompatibility among the premises. C.16 supplies the subject, Characteristic, Scale, performed measurement and result meanings. C.16.MR constructs a missing measurement relation.
 
@@ -73,11 +73,15 @@ Recover the relation used to interpret the indication, including the domain of e
 
 Apply a domain restriction only where you can justify it for the subject under the stated conditions. If a mathematical solution falls outside the range, name the condition it violates. If a branch merely looks implausible, inspect the model and the evidence for that restriction (§5.4).
 
+**Which limits may we use to rule out values?** Suppose we have to find out whether the quantity exceeds an agreed maximum. Take the maximum out of the assumptions about the object. Could a higher value have produced the same indication? If so, the reading alone gives no guarantee of conformity. A restriction established independently, such as a limit on what the source can supply, can rule that value out. Trace the grounds for the restriction back to how this source was operating at the time.
+
+The instrument’s measuring interval tells us where we can rely on its stated performance under the specified operating conditions. Could the input have been outside that interval? A mathematical solution there can call the use of the relation into question without being physically impossible. Look for independent evidence of the range or a relation covering the other possibilities, including any saturated response. Until then give the conclusion for the range you can justify and say what remains open.
+
 State whether the receiving question needs a point value, an interval, a threshold verdict, a comparison or a command that will work. Include any evidence or explanation the recipient needs. This selects which remaining differences matter.
 
 #### C.16.IR:4.2 - Construct the jointly compatible cases
 
-Substitute the indication into the relation. Include the domains, calibration and error conditions. For multiple readings identify what is shared, what can change and what constrains the change.
+What reached you? If a report combines or selects readings, first recover which [samples and reporting decisions](https://fpf.tools/C.16.MR:4.2) could have produced it. Keep their links to the source and occasion. With no message by the deadline, which possibilities would have led to a report you would have received and recognised by then? Rule those out. Keep any remaining possibility, including a missed observation or failed delivery. Substitute each compatible set of indications into the measurement relation. Include the domains, calibration and error conditions. For multiple readings identify what is shared, what can change and what constrains the change.
 
 **Was that the original state?** [Work back](https://fpf.tools/C.16.MR:4.2) through the observation and the change to the subject. Which states could have yielded this indication? Which earlier states could have led to those? Carry shared unknowns through both steps. If a calibration already relates this reading to the original state, use it directly.
 
@@ -119,6 +123,10 @@ Use a validated enclosure method when the conclusion depends on retaining every 
 
 For a point value, is it defined and the same in every compatible case? For a threshold, test the condition throughout that set or a sufficient outer bound. First establish that a case exists. To show ambiguity exhibit two feasible cases with the same readings and different answers. A bound crossing the threshold alone leaves that open. A particular reading can settle the question even if another possible reading would leave it open. Before changing the procedure, [check what you could promise for every reading](https://fpf.tools/C.16.RM:4.3). If one more original result could reverse the verdict, could changing just that item make the two histories look alike afterwards? Which difference could we still observe now?
 
+**What measured values would justify acceptance?** Suppose the property must be at most `T`, the corrected measured value is `m` and we have a justified absolute error bound `e` for this use. Start with a compatible case. Even the upper bound `m + e` is within tolerance when `m ≤ T − e`. This gives a sufficient test for guaranteeing conformity. Is it the most permissive one? If every attainable `m` above that cut can come from a value above `T`, adding any such `m` would admit a violation. Otherwise use the tighter information where it applies.
+
+If `m − e > T`, even the lower bound exceeds the maximum. Between these decisions, does the corrected value leave both outcomes possible? If every value from `m − e` through `m + e` is compatible, then for `T − e < m ≤ T + e` the lower endpoint qualifies and the upper one fails. If other evidence restricts the range, return to §4.3. A refusal under a conservative rule can leave conformity open. A standard uncertainty alone gives neither of these guarantees. For a decision under an agreed rule allowing some risk, apply that rule to the measurement result. To report what the property actually was, return to the evidence for its value.
+
 An empty set signals a conflict among readings, model and domain. A failed search can leave consistency open. Check recording, uncertainty and a possible change of subject. After a change of readings, uncertainty, calibration or domain, recover the feasible set. If it is a nonempty subset of the earlier set, the old bounds on the same quantity still hold. Justify them separately for any additional cases. Recalculate when the verdict or requested range needs it. Sensitivity within one branch and ambiguity between branches can require different remedies.
 
 **Can we separate a change of rate from a change of mix?** Ask what the new rates would have produced at the old mix, or price the new mix at the old rates. The choice depends on [whose costs, contributions or savings you are trying to explain](https://fpf.tools/Library.Reference:1.1.9). In either order the quantity to recover is an **intermediate total** `H`. More generally, take totals `A` and `B` and apply just the first change of interest to A on a comparable basis. Then
@@ -149,15 +157,15 @@ What would the success rate be at a different mix? Each observation succeeds or 
 
 **Two populations, both rates at both mixes.** Let `pᵢ` and `qᵢ` be the observed fractions of each kind in the respective populations, all positive. Then a success in the first population of size `N` has weight `(qᵢ/pᵢ)/N` at the second mix. The reverse uses reciprocal ratios. Thus pool equal ratios and keep one count per pool per population. The same counts serve every mixture of these mixes.
 
-With [overlapping counters](https://fpf.tools/C.29.1:4.4.1), unchanged totals can require several exchanges together. For a missing kind with positive target share seek other evidence or bound the missing contribution. To predict a rate at a new load or with other people, justify the transfer separately.
+With [overlapping counters](https://fpf.tools/C.29.1:4.4.1), unchanged totals can require several exchanges together. For a missing kind with positive target share seek other evidence or bound the missing contribution. To predict a rate at a new load or for a different population, justify the transfer separately.
 
 #### C.16.IR:4.5 - Choose the useful return
 
 Return the value, range or comparison with the conditions that support it. Stop when it is sufficient for the intended use. A lower bound can suffice. If the question is whether the readings determine the answer, two compatible histories giving different answers can complete the inquiry. If a decision is still due, check what you can do under either explanation and every other one that fits.
 
-[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? What would distinguish two histories that still fit? When could we still arrange to record it? When could we observe it? To combine readings, establish what stays fixed. Include possible changes in the joint relation. Can we eliminate the unknown change when solving for the quantity of interest? If it still affects the answer, what bounds would suffice (§5.1)? Before repeating a measurement, ask what each possible reading could rule out and whether some reading would still leave the question open (§5.2). For an optional repeat, [compare the gain at each possible first result](https://fpf.tools/C.11.DUA:4.2.2) with the work, delay and opportunities lost.
+[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? What would distinguish two histories that still fit? When could we still arrange to record it? When could we observe it? To combine readings, establish what stays fixed. Include possible changes in the joint relation. Can we eliminate the unknown change when solving for the quantity of interest? If it still affects the answer, what bounds would suffice (§5.1)? Before repeating a measurement, ask what each possible reading could rule out and whether some reading would still leave the question open (§5.2). For a finite choice of tests and outcomes with a limit on the number of tests, [work back from the last opportunity](https://fpf.tools/C.28.CM:4.6.1). Can you choose the next test so that **every** result you might get leaves a way to finish? Try the continuations together. Where the next chooser cannot tell the histories apart in time, the same instruction must serve them all. Group the histories again if an earlier result is no longer available. When one participant observes and another decides, [what report would let the second act](https://fpf.tools/MMP.16:4.5.1)? For a confidence interval, [justify coverage under the stopping rule you use](https://fpf.tools/CMP.9:4.4). For an optional repeat, [compare the gain at each possible first result](https://fpf.tools/C.11.DUA:4.2.2) with the work, delay and opportunities lost.
 
-**Would the distinction change the action?** For each indication take all histories still possible on the operator’s information. Which commands secure the effect in every one of those histories? A command common to all can make the remaining uncertainty immaterial. If there is none, would better information reveal a usable choice, or is the effect unattainable even in a known situation? Check also whether the operator must [remain free to choose the form of command](https://fpf.tools/B.5.MPC.IC:4.2).
+**Would the distinction change the action?** Group histories by everything the operator can distinguish by the decision time. Different indications may leave the operator with the same report or with no report. In each group, which commands secure the effect throughout that group? A command common to all can make the remaining uncertainty immaterial. If there is none, would better information reveal a usable choice, or is the effect unattainable even in a known situation? Check also whether the operator must [remain free to choose the form of command](https://fpf.tools/B.5.MPC.IC:4.2).
 
 For an absolute setting, determine which previous changes it replaces and which reference the device will use. For an increment, recover the state to which the device will add it. For **either** command, what might still change after it finishes and before we need the result? Keep earlier and later contributions together as they can occur in one history. Work back from [the tolerance on the total effect](https://fpf.tools/B.5.MPC.IC:4.4) before choosing what to observe or hold fixed (§5.4). Check any separate obligation to measure or explain what happened.
 
@@ -223,7 +231,7 @@ The set-based branch treats uncertainty as admitted possibilities. Statistical i
 ### C.16.IR:7 - Conformance Checklist
 
 - **CC-C16.IR-1 - Receiving distinction.** The target property, subject conditions and required conclusion are stated.
-- **CC-C16.IR-2 - Joint premises.** Readings, domains, influences, errors and shared-value assumptions enter the available relation with their meanings preserved.
+- **CC-C16.IR-2 - Joint premises.** Connect the available evidence to the indications that could have produced it. Preserve the domains, influences, errors and shared values, including what a selection or an omission can tell us.
 - **CC-C16.IR-3 - Inverse operations.** Elimination or numerical calculation retains the needed branches and tests candidates in the original relations.
 - **CC-C16.IR-4 - Result strength.** Feasible cases, outer bounds, proved emptiness and incomplete computation have distinct interpretations.
 - **CC-C16.IR-5 - Supported answer.** For a unique value or threshold verdict, at least one case fits and every compatible case gives that answer. To show ambiguity, give two feasible cases that fit the same observations but give different answers. Distinguish inconsistent premises from an unfinished calculation (§4.4).
@@ -262,6 +270,8 @@ The same reasoning connects physical measurement, mathematical inverse relations
 Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. A bound on the change between observations can suffice to answer a question about the earlier state (§5.1). A threshold can be settled while the exact value remains open (§5.2).
 
 **Measurement-model contribution.** [JCGM GUM-6:2020, §11.4 and §§13.5–13.6](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes calibration and analysis functions, permits directly estimating an analysis function, and retains implicit measurement models under a stated local-uniqueness assumption. **Adapt** that direction distinction in :4.1–4.3. When uniqueness is unavailable, :4.4 returns the alternatives needed by the question. The document supplies quantitative measurement-model practice.
+
+**Which limit belongs where?** Use the [VIM, §4.7](https://jcgm.bipm.org/vim/en/4.7.html) for the measuring interval. [JCGM 106:2012, §§3.3.4–9 and 7](https://www.bipm.org/documents/20126/2071204/JCGM_106_2012_E.pdf/fe9537d2-e7d7-e146-5abb-2649c3450b25) distinguishes tolerance on the property from acceptance based on measurement and treats conformance probability. Sections 4.1 and 4.4 use that distinction. The guarantee in §4.4 follows from a bound on every possible error, a stronger premise than a probability statement about an interval.
 
 **Computational contribution.** [Affine arithmetic](https://www.ic.unicamp.br/~stolfi/EXPORT/projects/affine-arith/Welcome.html) keeps one variable per source of uncertainty through linear operations. **Adopt** that representation in §4.3 for bounded errors. [JCGM 100:2008 §5.2.4](https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf/cb0ef43f-baa5-11cf-3f85-4dcd86f77bd6?version=1.7#page=34) identifies common influences in uncertainty propagation. The endpoint argument here needs bounds on possible values. Standard uncertainties alone supply no such bounds.
 

@@ -6,12 +6,12 @@ section_id: "A.6.0:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 20414
-line_end: 20426
+line_start: 20573
+line_end: 20585
 dependencies:
   - "A.15.1"
   - "A.17"

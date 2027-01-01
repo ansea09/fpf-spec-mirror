@@ -6,12 +6,12 @@ section_id: "A.1.RI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:11 — SoTA-Echoing"
-line_start: 3917
-line_end: 3930
+line_start: 4012
+line_end: 4025
 dependencies:
   - "A.1"
   - "A.3.3.PI"

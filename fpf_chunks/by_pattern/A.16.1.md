@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
-line_start: 39859
-line_end: 40080
+line_start: 40041
+line_end: 40262
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -107,7 +107,7 @@ Require `cueNucleus` and a recoverable reason to preserve it. Use `preservationR
 
 To find a contrast, group observations of the same subject by a condition that might matter. Where could you find such a condition? Follow a result into its next use. Where did someone have to intervene? If possible, compare what preceded the intervention with what happened when the work could continue unaided. If no such pair is available, compare what the next operation needs with what reached it. With no known use yet, take an event you noticed and look at the same subject just before and after it ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)). Which difference would be worth investigating?
 
-**Which observations belong together?** If the contrast depends on what happened under which condition, keep the observations and conditions fixed and try another possible pairing. Could the contrast disappear or reverse? If so, preserve enough of the correspondence to rule that out, or keep a way to recover it in time. If every admissible pairing supports the same contrast, the two lists and the constraints on their pairing can suffice for that question. Keep the scope and witnesses needed to see the contrast again, as in [the operator example](#a161131---operator-cue-pack). Its cause can remain open.
+**Which observations belong together?** If the contrast depends on what happened under which condition, keep the observations and conditions fixed and try another possible pairing. Could the contrast disappear or reverse? If so, what would rule out that pairing? For a finite list of possible pairings and a known original, start with the links the recipient can already recover. Find a pairing that respects those links and changes a contrast or ground still needed. Keep one fact about the original pairing that rules out this alternative, or a way to recover that fact in time. For a complete one-to-one match, keep an original link it breaks. If the alternative merely adds a link, preserve what rules that link out. Repeat with all the facts retained so far. Each step eliminates at least that pairing. Once no remaining pairing can change the required contrast or its necessary grounds, show how the recipient can recover both in time, for instance by reconstructing one compatible pairing. If the original links are uncertain, retain that uncertainty. If every admissible pairing supports the same contrast, the two lists and the constraints on their pairing can suffice for that question. Keep the scope and witnesses needed to see the contrast again, as in [the operator example](#a161131---operator-cue-pack). Its cause can remain open.
 
 Use `primaryWitnessRef` or `primaryAnchor` when one witness or anchor carries the preservation need. If several grounds are jointly essential, preserve that joint basis instead of inventing a single primary one. Add secondary material only for the contribution it makes to understanding or using the cue.
 

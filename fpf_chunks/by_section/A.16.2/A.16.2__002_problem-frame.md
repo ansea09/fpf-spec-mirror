@@ -6,12 +6,12 @@ section_id: "A.16.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:1 — Problem frame"
-line_start: 40093
-line_end: 40095
+line_start: 40275
+line_end: 40277
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -34,5 +34,5 @@ keywords:
 ---
 
 ### A.16.2:1 - Problem frame
-A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions can people still rely on? They may have acted on the explanation or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
+A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions are still warranted for the intended uses? Who has relied on them or on conclusions now in doubt? Those relying on the explanation may have acted on it or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
 

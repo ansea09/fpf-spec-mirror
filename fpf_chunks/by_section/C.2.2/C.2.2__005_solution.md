@@ -6,12 +6,12 @@ section_id: "C.2.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:4 — Solution"
-line_start: 59996
-line_end: 60155
+line_start: 60263
+line_end: 60422
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -102,7 +102,7 @@ If all failures lie in a known subset, every unit outside it passed both tests. 
 
 **Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
 
-**Must we recalculate everything after a revision?** Trace the verdict to the inputs it depends on. Carry each change through every use of that input (B.5.RR §4.3). If every revision still possible on the evidence gives the same verdict, that can settle the comparison. A request for the revised value still needs that value. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
+**Must we recalculate everything after a revision?** Trace the verdict to the inputs it depends on. Carry each change through every use of that input (B.5.RR §4.3). Check that at least one revision fits the evidence. If none fits, examine the conflicting premises. If all the revisions still possible give the same verdict, that can settle the comparison. A request for the revised value still needs that value. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
 
 **Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
 
@@ -170,7 +170,7 @@ For a loss-only interpretation on an ordered scale, worsening fit cannot by itse
 Use B.3.3 to select the assurance contributions needed by the claim and receiving use. In this KD-CAL account, these labels distinguish contributions when reporting them is useful:
 
 * **TA** (Typing assurance): establish the types and semantic correspondences needed for this transport or composition. Use B.3.3’s Concept-Bridge Assurance when the conclusion depends on whether meanings, referents or conditions correspond across descriptions. When the argument also relies on a tool, establish separately whether that tool is qualified for the operation it performed.
-* **VA** (Verification assurance): logical/algorithmic checking, proof, model checking, static guarantees.
+* **VA** (Verification assurance): logical/algorithmic checking, proof, model checking, static guarantees. For model checking, which behavior can the model represent? If you checked only up to a given length, what would force a violation to appear by then (A.3.3.TR §§4.4–4.5)? If the method explores all allowed starts and sequences to that length and the question concerns those prefixes, keep that narrower result. A delay of that length leaves eventual delivery open.
 * **LA** (Validation assurance): empirical adequacy under declared conditions, tests, benchmarks, telemetry.
 
 Keep each contribution interpretable in the form the use needs, such as SCR, notes or lane tags. Combining them numerically requires the model in §4.3.
@@ -180,7 +180,7 @@ Keep each contribution interpretable in the form the use needs, such as SCR, not
 Establish the kinds of the claim subjects before combining their scopes.
 
 **Well-formedness constraint WFC‑C2.2‑1 (Type before scope).**
-Let `G1` and `G2` be claim scopes for claims about entities of kinds `K1` and `K2`. A scope operation that combines them—such as `G1 ∩ G2` for serial intersection or `SpanUnion({G_i})` for parallel coverage—is defined only if:
+Let `G1` and `G2` be claim scopes for claims about entities of kinds `K1` and `K2`. For conditions that must hold on the same occasion, express each on a common description of that occasion before taking `G1 ∩ G2`. For successive stages, find which outputs of the first stage can actually reach the second and apply its conditions there ([C.2 §4.3](https://fpf.tools/C.2:4.3)). Use `SpanUnion({G_i})` for independently supported areas. In each case the operation is defined only if:
 
 * `K1 = K2`; or
 * an established inclusion (C.3.1), correspondence (C.3.3) or justified conversion makes this operation well typed for these participants and this direction. Show which premises it preserves. A cast alone supplies no such grounds.

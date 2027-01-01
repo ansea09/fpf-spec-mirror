@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.11.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
-line_start: 150636
-line_end: 150878
+line_start: 151585
+line_end: 151827
 dependencies:
   - "A.13"
   - "A.15"
@@ -120,7 +120,7 @@ A claim that a System or Work used, followed, deviated from, conformed to, or re
 
 #### F.11:6.1 - Which way of doing?
 
-Work back from the intended result or the condition the method should maintain. If you have only a trace of what happened, pick an action and recover what the performer could tell before acting. Use A.3.1.MR §4.2 to propose and test a possible rule. To consider replacing a submethod, follow what it supplies to the operations that need it. Vary that contribution and trace the consequences for the whole, including any required way of obtaining it. Retain the conditions a replacement must meet. An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
+Work back from the intended result or the condition the method should maintain. If you have only a trace of what happened, pick an action and recover what the performer could tell before acting. Use A.3.1.MR §4.2 to propose and test a possible rule. To consider replacing a submethod, follow what it supplies to the operations that need it. Vary that contribution and trace the consequences for the whole, including any required way of obtaining it. Retain the conditions a replacement must meet. Try the proposed replacement with what each performer will actually have when called on to choose. For a promised guarantee, follow every permitted outcome into the remaining work, including what happened to the time, materials and options available there. If a later choice is due, start before the replacement commits any of those resources. Does that preparation still leave every promised option open until the chooser can act, even if the same performer decides again? An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
 
 #### F.11:6.2 - Which description?
 
@@ -274,14 +274,14 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 
 #### F.11:15.2 - Regression
 
-* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Trace each claim of actual use to the instructions that reached the performer and guided that Work (§6.5). Agreement with an instruction shared by both editions leaves the choice of edition open.
+* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Trace each claim of actual use to the instructions that reached the performer and guided that Work (§6.5). Agreement alone with an instruction shared by both editions cannot distinguish them. Evidence of which text was available and used may still settle the question.
 * **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.
 
 ### F.11:16 - Didactic distillation
 
-> “Start with what the reader needs to establish. To recover the **Method**, follow how the result is to be obtained or the condition maintained. If you have only a record of actions, start at §6.1. A **MethodDescription** concerns that one Method as its exact `EntityOfConcern` and makes a substantive claim about it. A precondition can suffice. To establish what happened, trace dated **Work** to any control or transformation output the question concerns. For a claim about the edition used, check which instructions reached the performer and guided the work (§6.5). These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
+> “Start with what the reader needs to establish. To recover the **Method**, follow how the result is to be obtained or the condition maintained. If you have only a record of actions, start at §6.1. A **MethodDescription** concerns that one Method as its exact `EntityOfConcern` and makes a substantive claim about it. A precondition can suffice. To establish what happened, trace dated **Work** to any control or transformation output the question concerns. For a claim about the edition used, check which instructions reached the performer and guided the work (§6.5). These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. For each contribution attributed to a particular assignment, establish the corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
 
 ### F.11:End
 

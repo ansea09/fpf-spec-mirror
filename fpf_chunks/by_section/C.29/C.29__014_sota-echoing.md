@@ -6,12 +6,12 @@ section_id: "C.29:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__014_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:13 — SoTA-Echoing"
-line_start: 79750
-line_end: 79802
+line_start: 80171
+line_end: 80223
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -104,7 +104,7 @@ Applied category theory remains one organizer for composition, interfaces and tr
 
 #### C.29:13.5 - Obstructions to compositionality
 
-Adapt the obstructions and failures-of-compositionality perspective into `LostStructure` and `StopCondition`: a lens can be useful precisely because it exposes where transfer fails, not only where it succeeds. In plain language, a good lens does not only say "this transfer holds"; it also names the boundary where transfer stops.
+**Where does composition fail?** Keep the two summaries fixed. Could the same pair of summaries come from parts that can be joined in one case but cannot in another? If the recipient must decide whether the join is allowed, no rule using only that pair can work in both cases. For a join already known to be possible, compare the results of all permitted joins with that pair. If their required summaries agree, that common value defines the answer. How to obtain it with the available operations remains a separate question ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)). What distinction, if any, did the summaries lose (`LostStructure`)? When would that loss prevent the next use (`StopCondition`)?
 
 #### C.29:13.6 - Computation and its physical realization
 

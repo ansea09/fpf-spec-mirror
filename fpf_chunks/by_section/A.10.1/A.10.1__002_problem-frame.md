@@ -6,12 +6,12 @@ section_id: "A.10.1:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:1 — Problem Frame"
-line_start: 32224
-line_end: 32252
+line_start: 32398
+line_end: 32426
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -32,7 +32,7 @@ The `EntityOfConcern` is the bounded source-to-use structure. Which results, dec
 
 **First useful move.** Compare source episteme `S0` with later or replacement episteme `S1` for the present question `Q`. Identify what changed in the claim or the conditions for relying on it for `Q`, or state what prevents that comparison.
 
-If only the address or presentation changed, follow the reference from the starting information and access available to each affected audience. Show how to locate the relevant claim and recover its conditions and grounds under the same terms, in time for the same use. If easier to state, give one way to translate any earlier route into a usable new one. Check integrity, permission and any duties triggered by republication. Once these conditions are met, correcting the reference can finish the task without a wider search or a second account. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
+If only the address or presentation changed, follow the reference from the starting information and access available to each affected audience. Show how to locate the relevant claim and recover its conditions and grounds under the same terms, in time for the same use. If easier to state, give one way to translate any earlier route into a usable new one. Check also what the new presentation lets the recipient infer or do (§4.2). Can a reader now take a step on grounds that the source did not supply? Check integrity, permission and any duties triggered by republication. Once these conditions are met, correcting the reference can finish the task without a wider search or a second account. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
 
 When a material change warrants revalidating several uses or finding additional ones, state:
 

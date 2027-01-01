@@ -6,12 +6,12 @@ section_id: "F.9:25"
 section_title: "Bridge Card publication discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__027_bridge-card-publication-discipline.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:25 — Bridge Card publication discipline"
-line_start: 150037
-line_end: 150054
+line_start: 150986
+line_end: 151003
 dependencies:
   - "A.10"
   - "A.13"
@@ -61,7 +61,7 @@ keywords:
 
 A reusable description/Card states its mode and exact C.2.1 identity. An actual one names its already individuated Bridge; a candidate or negative one names the admitted direct Bridge relation kind and modally designates proposed endpoints, profile, and polarity in its ClaimGraph.
 
-On a Card, distinguish an intended use `<u,d,r,t>` from a judgement about it. For a judgement, give its polarity, evidence, observed loss where known, currentness and nearest non-use. For reliance give the A.10 disposition or, for an actual named assurance claim, its B.3 `AssuranceResult`.
+On a Card, distinguish an intended use `<u,d,r,t>` from a judgement about it. For a judgement, state whether this Bridge suits that use under those conditions. Give the evidence, observed loss where known, currentness and nearest non-use. For reliance give the A.10 disposition or, for an actual named assurance claim, its B.3 `AssuranceResult`.
 
 If availability matters, use E.24.PUB to establish how the declared audience can obtain the selected edition for the bounded use. Check the particular expression on its carrier and any required form.
 

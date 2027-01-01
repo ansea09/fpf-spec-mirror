@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.2.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
-line_start: 40081
-line_end: 40266
+line_start: 40263
+line_end: 40448
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -45,10 +45,10 @@ keywords:
 **First useful result.** Make the source, reason, surviving content and changed use recoverable in the existing publication or an accompanying note. Apply A.16:4.3 to any episteme-identity change. Use A.16.0 only when the receiving question needs a separate account of the history.
 
 ### A.16.2:1 - Problem frame
-A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions can people still rely on? They may have acted on the explanation or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
+A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions are still warranted for the intended uses? Who has relied on them or on conclusions now in doubt? Those relying on the explanation may have acted on it or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
 
 ### A.16.2:2 - Problem
-Deleting the claim can hide what people relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
+Deleting the claim can hide what the recipients relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
 
 ### A.16.2:3 - Forces
 | Force | Tension |
@@ -61,7 +61,7 @@ Deleting the claim can hide what people relied on. Leaving it in place without q
 ### A.16.2:4 - Solution
 This pattern defines the retreat, reframing, and retirement side of the `A.16` move family.
 
-Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Try making the same inference without any of the disputed premises. Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
+Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Set aside the disputed premises together. From what remains and any new evidence, what could still support the conclusion? What could now rule it out? Check alternative grounds even when the original inference fails (B.5.RR §4.3.1). Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
 
 #### A.16.2:4.1 - Move family
 | Move | When to use it | What remains stable | What may change |

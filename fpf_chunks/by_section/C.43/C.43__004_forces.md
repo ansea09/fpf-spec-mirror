@@ -6,12 +6,12 @@ section_id: "C.43:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:3 — Forces"
-line_start: 110747
-line_end: 110759
+line_start: 111469
+line_end: 111481
 dependencies:
   - "A.12"
   - "C.11"
@@ -32,7 +32,7 @@ keywords:
 | --- | --- |
 | The world changes during deliberation | Relate information and proposed action to the time at which they can matter. |
 | Fast correction and slower planning | The regulator needs a reference it can track. The planner needs the limits and costs of tracking it before committing to that reference. |
-| Internal feedback and independent observation | A copy of a command can improve the next estimate. It cannot tell you that the actuator obeyed. |
+| Internal feedback and independent observation | What the controller requested can improve the next estimate. To establish what took effect, use the execution rule where it settles the matter or obtain evidence of execution (§4.1.1). |
 | Useful action under incomplete knowledge | Preserve distinctions that could change the action without requiring a complete description of the system. |
 | Present gain and future choice | Compare what a continuation obtains and what it leaves possible, including its informational effects. |
 | Several participants and shared conditions | Keep affected interests, commitments, resources and authority visible before aggregating consequences. |

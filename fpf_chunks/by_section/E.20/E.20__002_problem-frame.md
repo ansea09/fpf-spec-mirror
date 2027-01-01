@@ -6,12 +6,12 @@ section_id: "E.20:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.20/E.20__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
   - "E.20:1 — Problem frame"
-line_start: 140719
-line_end: 140754
+line_start: 141640
+line_end: 141675
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -54,7 +54,7 @@ This protocol tells authors how to assign each change to its governing definitio
 
 **Use this when.** Use E.20 when a proposed FPF change introduces or revises mechanism meaning, suite denotation, suite closure, suite conditions, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, public or canonical naming or the denotation of a citeable token.
 
-**First useful move.** Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
+**First useful move.** Start with what a user must be able to obtain. Trace the required use back to the operation, rule, binding or reference that needs to change (§4.1). Check whether the same rules and names would still cover it. Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
 
 **When the change also involves a transformation flow.** Use `E.18` for transformation-flow structure, paths, valuations and crossings, `A.20` for internal step validity, `A.21` for a gate profile application and decision, and `E.20` to assign mechanism meaning to its definition. Open each of the other three only when its own claim is present.
 

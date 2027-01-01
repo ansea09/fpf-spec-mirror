@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 38467
-line_end: 38562
+line_start: 38649
+line_end: 38744
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -81,7 +81,7 @@ Suppose the performer knows the fixed rule for issuing cues. The sources togethe
 
 **Design the signal.** Suppose only two possibilities remain before the signal, with different answers. Link them. The signal has to be the same in both. When only one possibility gives “no” and all the rest give “yes”, link each “yes” to that “no”. Any other signal would reveal “yes”. Reverse the answers as needed. For a single common signal, also link situations the issuer cannot distinguish in time. Follow the links through overlaps. A prompt required anywhere along a chain must reach the whole chain. If it is forbidden elsewhere on that chain, change the occasion or the help.
 
-More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If people see different parts of a message, only the part seen by the performer making the check must match across that pair. Choose one permitted message for each situation the issuer can distinguish. Check all the pairs together, comparing just the parts each performer would see.
+More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If recipients see different parts of a message, only the part seen by the performer making the check must match across that pair. Choose one permitted message for each situation the issuer can distinguish. Check all the pairs together, comparing just the parts each performer would see.
 
 An open answer can still become much more likely. The cue can even supply the idea of making the comparison. Would the performer still have to invent what to vary or how to observe the difference (§5.2)? If needed, [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
 

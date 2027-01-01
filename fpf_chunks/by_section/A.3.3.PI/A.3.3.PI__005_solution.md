@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:4 — Solution"
-line_start: 14941
-line_end: 15036
+line_start: 15043
+line_end: 15138
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -89,7 +89,7 @@ A finite history can close some models, including the two-substance example. Oth
 
 #### A.3.3.PI:4.4 - Construct the prediction and its update
 
-For an algebraic reconstruction, solve the observation and change equations for the hidden values. Check the admitted domain and substitute the result back. Derive a recurrence if the next prediction will use a rolling history. Include how to discard old information and incorporate the next reading.
+For an algebraic reconstruction, combine the observations with the change equations. Check that they admit at least one solution in the domain. Can you eliminate the hidden values from the forecast itself? For a finite system of linear equations in finitely many real unknowns, solve for one unknown from an equation with a nonzero coefficient. Substitute in the other equations and in the forecast. Repeat until the equations leave only free values. If these too drop out of the forecast, you can calculate it directly. If a free value remains with a nonzero coefficient in a linear forecast, try changing it and recovering the other values by substitution. Two permitted solutions giving different forecasts rule out exact recovery. Check all other restrictions before using the pair. Recover the hidden values themselves if the question calls for them. Derive a recurrence if the next prediction will use a rolling history. Include how to discard old information and incorporate the next reading.
 
 For a set of possible states, apply the change rule to that set under the admitted inputs, then use the observation relation to obtain possible outputs. A simpler enclosing interval can be enough for a threshold question. Keep the direction of the bound that makes the decision valid.
 

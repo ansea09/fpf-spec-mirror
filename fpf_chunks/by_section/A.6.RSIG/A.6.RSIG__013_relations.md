@@ -6,18 +6,23 @@ section_id: "A.6.RSIG:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:12 — Relations"
-line_start: 17082
-line_end: 17088
+line_start: 17189
+line_end: 17195
 dependencies:
   - "A.6"
   - "A.6.P"
   - "E.10"
   - "F.18"
 keywords:
+  - "API access"
+  - "carrier"
+  - "description-recognition signature"
+  - "method applicability"
+  - "promise"
 ---
 
 ### A.6.RSIG:12 - Relations

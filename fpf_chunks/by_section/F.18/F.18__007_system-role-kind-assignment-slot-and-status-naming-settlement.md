@@ -6,12 +6,12 @@ section_id: "F.18:5"
 section_title: "System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__007_system-role-kind-assignment-slot-and-status-naming-settlement.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:5 — System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
-line_start: 154529
-line_end: 154658
+line_start: 155480
+line_end: 155609
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -60,7 +60,7 @@ If a phrase such as `SeniorReviewer`, `NightOperator`, or source wording such as
 
 #### F.18:5.2 - System-Role-Assignment Names
 
-A system-role-assignment name designates one already recoverable obtaining occurrence of an exact direct species under `U.SystemRoleAssignment` and A.2.1; the system-role-kind name does not identify that occurrence. Recover the admitted holder system, the exact assigned local system-role kind, and only additional participants needed to distinguish that direct species. A taxonomy, reference scheme, description, display, or generic context episteme is not a mandatory assignment participant.
+A system-role-assignment name designates one already recoverable obtaining occurrence of an exact direct species under `U.SystemRoleAssignment` and A.2.1; the system-role-kind name does not identify that occurrence. Recover the admitted holder system, the exact assigned local system-role kind, and every further participant the species declares. Hold the system, kind and time fixed. Could different commissions still identify different appointments under that same rule (A.2.1 §4.2)? A taxonomy, reference scheme, description, display, or generic context episteme is not a mandatory assignment participant.
 
 Assignment extent follows uninterrupted predicate truth; an assertion or occurrence-description episteme may state a known interval separately.
 

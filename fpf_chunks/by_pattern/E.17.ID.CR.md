@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.ID.CR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
-line_start: 135390
-line_end: 136112
+line_start: 136302
+line_end: 137025
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -29,10 +29,13 @@ dependencies:
   - "B.5.2.0"
   - "C.11"
   - "C.2.2a"
+  - "C.3.1"
+  - "C.3.3"
   - "E.14"
   - "E.17.AUD.LHR"
   - "E.17.AUD.OOTD"
   - "E.17.EFP"
+  - "F.0.2"
   - "F.9"
   - "F.9.1"
 keywords:
@@ -136,7 +139,7 @@ When a source is silent, report the missing coverage. Infer absence only when an
 
 Recover a missing interpretation from the source's definitions or cited basis. Use the subject's comparison Method for the claim being compared: C.16 for measurement conditions, for example, or F.9 when a required semantic correspondence connects distinct local senses. If the correspondence or required fact remains unavailable, split the contrast into what each source establishes and state the exact missing basis for the stronger comparison. Different conditions can themselves be the useful contrast.
 
-If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). Before settling for separate findings, check how they can fit together. Hold the reported facts fixed and try to satisfy them together. If no combination fits, revisit the premises. Otherwise derive what follows across the possible combinations (C.37.MM §4.2). A bound may answer the question even when the exact joint result is missing (§12a). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
+When comparing ways of explaining a method, keep what the reader is given to assess and set aside the author’s worked solution. With the same task and starting knowledge, what can the reader recognise, devise, justify and revise from each account? For mathematical material, try the same reasoning in the other wording. Then try changing how the reader reaches the answer, keeping the same model where possible (C.47 §4). If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). Before settling for separate findings, check how they can fit together. Hold the reported facts fixed and try to satisfy them together. If no combination fits, revisit the premises. Otherwise derive what follows across the possible combinations (C.37.MM §4.2). A bound may answer the question even when the exact joint result is missing (§12a). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
 
 **Derive and bound the result.** State what follows from the aligned claims and show the reason that connects them. For textual emphasis, identify the content or allocation of discussion that warrants the contrast; this alone says nothing about the described alternatives' actual performance.
 
@@ -206,7 +209,7 @@ When one of those fields starts carrying a bridge, evidence, gate, speech-act, c
 - a separate F.9.1 stance note that only clarifies an already constituted F.9 bounded-use claim;
 - explanation-face use discipline, bounded-use boundary, or added-link review on existing faces (`E.17.EFP`);
 - explanatory questions with rival explanations open (`B.5.2.0` or `B.5.2`), and choice among already available actions, probes, or method options (`C.11`);
-- ontology-facing reframing or changed EntityOfConcern (`OntologicalReframing` or `A.6.4`);
+- establishing that two accounts concern the same subject (`C.2.1` and the subject’s identity rule), developing a common interpretation across sources (`F.0.2`) or judging a proposed use across different subjects (`A.6.4`), when the task calls for that result as well as the comparison.
 - policy, gate, adjudication, assurance, or work-facing use (name the claim and use its governing pattern; see `E.17.ID.CR:4.5`).
 
 #### E.17.ID.CR:4.2.a - Working-fit test
@@ -411,7 +414,7 @@ For a fuller reading of a mixed case, read the applicable neighboring pattern wi
 | the same unit still has unstable reviewed-source, comparative-move identification, or outside-work boundary after local repair | `E.17.AUD.OOTD` (`PublicationUnit Primary-Subject Discipline`) |
 | the task is to govern explanation use on existing faces | `E.17.EFP` |
 | the comparison raises an explanatory question with rival explanations still open | `B.5.2.0` or `B.5.2` |
-| the target or ontology is changing and now needs continuity witnesses | `OntologicalReframing` or `A.6.4` |
+| the comparison turns on a change of subject or classification | Identify the subjects independently (`C.2.1`). Compare membership criteria (`C.3.1`). Use `C.3.3` for a needed correspondence between distinct kinds. Use `F.0.2` to develop a shared account and `A.6.4` for an inference across different subjects. |
 | the unit is now used to choose among already available actions, probes, or method options, or to publish the resulting decision record | `C.11` |
 | the unit is now being used for execution, gate, or adjudication consequence | `A.15` for System-Role–Method–Work alignment, `A.15.1` for dated `U.Work`, and `A.21` for a named gate decision under its applicable profile; `A.20` only for a named internal-constraint check in a transformation-flow case; adjudication stays with its defining policy or pattern |
 
@@ -607,10 +610,11 @@ Why it does not enter interpretation:
 
 **Ontology-pressuring review unit.** `The older maintenance note and the new field-observation note are best treated as two observational cuts over the same latent failure mode, so we normally recast both under a new operational kind and treat the source labels as legacy labels.`
 
-Why `ComparativeReviewUnit` no longer governs:
-- the case is now asking for a same-referent interpretation with continuity-witness demand or retargeted-EntityOfConcernRef interpretation;
-- continuity witnesses would now be needed;
-- bounded comparative interpretation is no longer enough, so the case applies `OntologicalReframing`.
+What would warrant the proposed change?
+
+- The two notes can agree about a symptom even if it has different causes. Establish which equipment and episodes each describes. What did each observer actually record?
+- To propose a common failure mode, derive what each observation would look like under it. Could rival modes also produce these observations? Look for an inspection result on which they differ (`B.5.2`). If the evidence still fits different causes, retain the findings they support in common. Neither the comparison nor a change of label establishes a shared cause.
+- Compare the old and proposed membership criteria (`C.3.1`). For distinct kinds check any correspondence needed to reuse the former classifications (`C.3.3`). Retain the observations, their original classifications and any distinctions the new account loses. If a finding on one subject is to warrant a conclusion about another, check that use separately (`A.6.4`).
 
 ##### E.17.ID.CR:5.4.10 - Authority and gate misuse anti-case
 
@@ -669,7 +673,7 @@ Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when t
 #### E.17.ID.CR:7.2 - ID.CR-Conditional checks
 
 1. **CC-ID-4 - Base-case governing-pattern relation is explicit.**
-   Identify the contrast derived from the sources and what further claim, if any, needs its own grounds (§4.5). A comparison may depend on work under `A.6.3.*`, an F.9 Bridge or bounded-use branch, an F.9.1 stance-note branch, `E.17.EFP`, `B.5.2(.0)`, `OntologicalReframing`, or `A.6.4`. Establish which rule governs each claim.
+   Identify the contrast derived from the sources and what further claim, if any, needs its own grounds (§4.5). A comparison may depend on work under `A.6.3.*`, an F.9 Bridge or bounded-use branch, an F.9.1 stance-note branch, `E.17.EFP`, `B.5.2.0`, `B.5.2`, `C.3.1`, `C.3.3`, `F.0.2`, or `A.6.4`. Establish which rule governs each claim.
 2. **CC-ID-5 - Bridge declaration does not hide.**
    If the case depends on bridge-mediated comparison, `bridgeOccurrenceRef` and `boundedUseClaimRef` are required. The latter resolves a claim whose `EntityOfConcern` is that Bridge and whose use/direction/rule/loss/polarity tuple matches the comparative unit.
 
@@ -702,7 +706,7 @@ Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when t
 | **Viewing capture** | Same-entity restatement or representation-shift work is pulled into interpretation on the strength of improved readability alone. | Name the base source relation or representation work first and identify any additional contrast derived from source claims under a common criterion. Apply §4.1.1 to that contrast even if preparing the representation is the main task. |
 | **Explanation-face laundering** | Interpretation language is used to avoid explicit `E.17.EFP` class and bounded-use review. | If face class or bounded connective prose is primary, stay with `E.17.EFP`. |
 | **Gentle-tone advisory overread** | A calm explanatory tone can conceal an unsupported recommendation, assurance or gate claim. | State the applicable use limit and recover the grounds required by that stronger claim when it is requested. |
-| **EntityOfConcern shift** | A changed target is mislabeled as interpretation because the prose still sounds comparative. | Apply `OntologicalReframing` or `A.6.4` once continuity witnesses or changed target govern the claim. |
+| **EntityOfConcern shift** | A changed target is mislabeled as interpretation because the prose still sounds comparative. | Apply the subject’s identity rule to the two designations. What would change if they identified different things? Use `A.6.4` for the proposed inference across subjects. If identity is undecided, use only conclusions you can justify across the remaining readings. |
 | **Interface neutrality fiction** | A guided or contrastive aid pretends to be audience-neutral while steering blocked downstream use. | Make `targetUserModel`, `interactionMode`, and `contrastiveQuestion` explicit and keep the non-bounded use forbidden. |
 
 ### E.17.ID.CR:9 - Consequences
@@ -745,7 +749,7 @@ Where applicable, the **Downstream-use limit** and **World-contact limit** rows 
 - **Citation.** Cite this pattern as `E.17.ID.CR`, `ID.CR`, or `ComparativeReviewUnit` when the current object is one bounded comparative review unit. Use `A.6.3.CR` when the intended pattern is `ConservativeRetextualization`.
 - **Placement.** `ComparativeReviewUnit` sits inside the wider `InterpretationDiscipline` naming family, but the local governing object is the comparative review unit and its bounded comparison. The wider review or decision work remains outside until a crossed claim becomes primary.
 - **Builds on:** `C.2.2a`, `A.16.0`, `F.9`, `F.9.1`, Part F, `A.6.9`, and `E.14`.
-- **Coordinates with:** `A.6.P`, `A.6.3`, `A.6.3.CR`, `A.6.3.RT`, `A.6.3.CSC`, `F.9`, `F.9.1`, Part F, `A.6.9`, `E.17.EFP`, `B.5.2.0`, `B.5.2`, `OntologicalReframing`, `A.6.4`, `C.11`, `A.15`, `A.15.2`, `A.15.4`, `A.20`, `A.21`.
+- **Coordinates with:** `A.6.P`, `A.6.3`, `A.6.3.CR`, `A.6.3.RT`, `A.6.3.CSC`, `F.9`, `F.9.1`, Part F, `A.6.9`, `E.17.EFP`, `B.5.2.0`, `B.5.2`, `C.3.1`, `C.3.3`, `F.0.2`, `A.6.4`, `C.11`, `A.15`, `A.15.2`, `A.15.4`, `A.20`, `A.21`.
 - **Boundary map.** Use `E.17.ID.CR:4.5` when the comparison starts carrying relation precision, bridge or sameness, prompt or action selection, ontology or changed target, decision, work or reliance, gate, assurance, adjudication, or reduced-source-use claims. The neighboring pattern governs only the crossed claim it names.
 - **Local repair neighbors.** Use `E.17.AUD.LHR` only when a local lexical head or qualifier still destabilizes the same unit; use `E.17.AUD.OOTD` only when the reviewed-source, publication-unit, comparative-move, or outside-work boundary is still unstable after local repair.
 

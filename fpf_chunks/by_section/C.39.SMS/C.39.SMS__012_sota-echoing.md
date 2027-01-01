@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 99697
-line_end: 99750
+line_start: 100323
+line_end: 100376
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -44,7 +44,7 @@ keywords:
 
 **Which variations put the synthesis at risk?** In their sensitivity analysis Carroll and colleagues judged that leaving out three studies would preserve their themes and model, yet one study contributed a view found nowhere else in the review. In §4.4 ask who needs that contribution. [Short and colleagues, *Multicurious*, Fig. 1](https://doi.org/10.1177/25152459261434881) ask whether the whole sequence of analytical decisions is defensible. [Rohrer, Hullman and Gelman, §4](https://doi.org/10.1007/s10182-026-00575-4) ask whether analyses still address a coherent quantity. Adopt the checks on the whole analysis and the question. In §4.2 keep a common question while changing both reading and translation. Comparing just one change at a time can protect a shared assumption. One tenable disagreement can defeat a claim of necessity. How often an answer occurs among the versions tried cannot establish necessity.
 
-[Armas Romero and colleagues, §3.3](https://www.cs.ox.ac.uk/isg/tools/PrisM/moduleExtractionDatalogAAAI2015.pdf#page=4) distinguish preserving consequences of individual facts from preserving them for combined inputs. [Liberatore, Lemma 5](https://arxiv.org/pdf/2006.11152#page=8) uses additions in shared vocabulary. Adapt the first distinction and the restriction on additions. One-at-a-time checks can miss an inference requiring several inputs, and dropping an internal name can prevent a future exchange. Section 4.4 derives its own condition for exchanging reusable results. It depends on what the schools can draw on in each other’s work.
+[Armas Romero and colleagues, §3.3](https://www.cs.ox.ac.uk/isg/tools/PrisM/moduleExtractionDatalogAAAI2015.pdf#page=4) distinguish preserving consequences of individual facts from preserving them for combined inputs. In the [Oxford copy, p. 4, after Theorem 5](https://ora.ox.ac.uk/objects/uuid:66582e16-9d83-42fc-96a9-3d662c6b62d6/files/mc8551a2fb1970624c8f2cef39b6da342#page=4), preserving facts about named individuals can still lose an answer about existence. [Liberatore, Lemma 5](https://arxiv.org/pdf/2006.11152#page=8) uses additions in shared vocabulary. We adapt both distinctions about inputs and questions, and the restriction on additions. Dropping an internal name can prevent a future exchange. Section 4.4 derives its own condition for exchanging reusable results. It depends on what the schools can draw on in each other’s work.
 
 [Shimojima, §1](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/expressive_diagrams.pdf#page=1) describes how a representation can force extra specificity. Adapt the test by trying another language in §4.2 when separating a synthesis author's interpretation from those of participants and study authors ([eMERGe](https://pmc.ncbi.nlm.nih.gov/articles/PMC6359764/)).
 

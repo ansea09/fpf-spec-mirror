@@ -6,12 +6,12 @@ section_id: "G.8:4"
 section_title: "Solution — Publish the rules and their evidence for selector use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__005_solution-publish-the-rules-and-their-evidence-for-selector-use.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:4 — Solution — Publish the rules and their evidence for selector use"
-line_start: 159965
-line_end: 160192
+line_start: 160921
+line_end: 161148
 dependencies:
   - "A.10"
   - "A.21"
@@ -126,7 +126,7 @@ Include `DefaultId.GammaFoldForR_eff` in `DefaultsConsumed` **only if** the bund
 **Naming discipline (E.10 + “Spaces ≠ Maps”).**
 
 * Technical heads are normative; Plain twins are didactic only and MUST NOT cross kinds.
-* To distinguish `CharacteristicSpace` from `DescriptorMap`, first identify the characteristics people use to describe candidates and the scales on which they report them. Then trace how a candidate gets its particular description. The same space of possible values can serve several mapping rules. Name the space and the map separately. Before comparing coverage, check that the records cover the same kind of population and identify which entries would qualify under the receiving assignment rule (§6).
+* To distinguish `CharacteristicSpace` from `DescriptorMap`, first identify the characteristics used to describe candidates and the scales on which an evaluator reports them. Then trace how a candidate gets its particular description. The same space of possible values can serve several mapping rules. Name the space and the map separately. Before comparing coverage, check that the records cover the same kind of population and identify which entries would qualify under the receiving assignment rule (§6).
 
   * `DescriptorMapRef` is a **map‑reference** (typically used with QD archives).
   * `CharacteristicSpaceRef` is a **space‑reference** (grid/cell semantics, if used).
@@ -235,7 +235,7 @@ Use `EvidencePathRefs` to cite the relevant `PathId[]` or `PathSliceId[]` when t
 
 Start with the work for which the family might be used. Follow a proposed use of the rule. At each step ask what finding a recipient would need to look up, verify or reuse. For example, where would they otherwise have to repeat a calculation, inspection or search? Identify the finding and its evidence. If the rule has yet to be tried, specify the evidence it calls for and cite only findings already available. Include any finding they are required to report even when it leaves the admission decision unchanged. A `MethodFamily.AdmissionEvidenceDescription@Context` identifies the exact `MethodFamilyRowRef`, any `GeneratorFamilyRowRef` used, evidence profile, claim scope and selected slices, qualification window, reference plane, intended use, finding and its resolvable sources. Cite its edition using `AdmissionEvidenceRef`. Several findings can apply together. The rule and ledger may also cite a sufficient study, observation or calculation directly. The applicable G.4 AcceptanceClause sets the threshold and says how to handle uncertainty.
 
-**When does the evidence cover the combination?** [Trace each handover](https://fpf.tools/B.1.5.CM:4.1) in the range of uses claimed. Where several findings must hold for the same member, check what puts that member within the scope of every finding. A result covering all members applies to any established member. Separate reports of success somewhere in the group may concern different members. Retain any evidence of identity the rule itself requires (§6). Do the operations concern the required subjects, and can the next operation use what the previous one actually supplies under the same conditions? Include the effect of joint demands on shared means. Separate findings can support the whole when the grounds for these connections complete the inference. If the rule requires independent replication of the complete method, locate evidence of that performance. Replicating each part with independently prepared inputs can leave the actual handovers untested.
+**When does the evidence cover the combination?** [Trace each handover](https://fpf.tools/B.1.5.CM:4.1) in the range of uses claimed. Where several findings must hold for a particular member, check what puts that member within the scope of every finding. A result covering all members applies to any established member. Separate reports of success somewhere in the group may concern different members. What if the rule only asks whether at least one member passes both tests? For a common finite group, count distinct members who passed the first test, then do the same for the second. If the two counts add up to more than the size of the group, at least that excess passed both, since each member contributes at most one to the sum unless it passed both tests. Otherwise the counts alone allow disjoint groups of passes. To choose a qualifying member you still need a way to identify one. Retain any evidence of identity the rule itself requires (§6). Do the operations concern the required subjects, and can the next operation use what the previous one actually supplies under the same conditions? Include the effect of joint demands on shared means. Separate findings can support the whole when the grounds for these connections complete the inference. If the rule requires independent replication of the complete method, locate evidence of that performance. Replicating each part with independently prepared inputs can leave the actual handovers untested.
 
 An existing study covering the whole method can establish the replication if its conditions meet the rule. Evidence for just one operation may suffice for that narrower inquiry.
 

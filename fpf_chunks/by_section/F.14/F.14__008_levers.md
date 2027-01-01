@@ -6,12 +6,12 @@ section_id: "F.14:7"
 section_title: "Levers"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__008_levers.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:7 — Levers"
-line_start: 151700
-line_end: 151737
+line_start: 152651
+line_end: 152688
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -70,7 +70,7 @@ Local-sense reuse does not imply sameness with another local sense; row reuse do
 
 #### F.14:7.3 - Use relations among system-role kinds before hybrid kinds
 
-If the use requires assignments to several kinds together, recover the A.2.7 bundle condition and its holder-allocation rule. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
+Start with the contributions the job needs together. Which can one holder supply, how many different holders are needed and when? For assignments to several kinds together, recover the bundle condition and allocation rule in A.2.7 §4.5. If several independent judgements by holders of the same kind are due, retain that number and the independence condition in the receiving rule. Listing the kind once loses that distinction. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
 
 When checking actual assignments against one of these rules, identify their occurrences under A.2.1 and any applicable A.2.5 currentness condition. Use F.6 only when the receiving claim separately says that dated Work was performed under one of those assignments. When an assignment to one system-role kind may satisfy a condition written for another, use A.2.7:4.2 to establish in which direction and for which use that substitution holds. The relation expression assigns no system and does not become a new kind by name.
 

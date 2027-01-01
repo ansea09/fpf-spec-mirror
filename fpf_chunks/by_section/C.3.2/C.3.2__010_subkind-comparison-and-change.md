@@ -6,12 +6,12 @@ section_id: "C.3.2:8"
 section_title: "Subkind Comparison and Change"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__010_subkind-comparison-and-change.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:8 — Subkind Comparison and Change"
-line_start: 63115
-line_end: 63136
+line_start: 63384
+line_end: 63405
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -33,7 +33,7 @@ Whenever `SubkindOfObtains(k1,k2)` holds under C.3.1, its practical consequence 
 
 > For the same candidate and slice, an admissible `true` judgment for `k1` must not coexist with an admissible `false` judgment for `k2` within the relation's declared applicability.
 
-C.3.1 decides whether exact criterion entailment or exhaustive evaluation over a deliberately closed finite domain makes the relation obtain. Non-exhaustive classifications support its assertion or expose a counterexample; they do not establish an open-domain relation. A `not-applicable` request is outside the comparison.
+C.3.1 decides whether exact criterion entailment or exhaustive evaluation over a deliberately closed finite domain makes the relation obtain. One admissible candidate with established `true` for `k1` and `false` for `k2` on that slice refutes inclusion. On a closed finite inventory, account for every candidate. Even totals can rule out exceptions if they show that every candidate qualifies for `k2` (§7). For an open domain, show why the criteria exclude exceptions throughout the intended range (C.3.1 §5). A `not-applicable` request is outside the comparison.
 
 Cross-local use first compares kind identities: reuse the same kind directly when its membership distinction continues; only distinct kinds with an obtaining correspondence use C.3.3. A bridge never transfers source classification truth.
 

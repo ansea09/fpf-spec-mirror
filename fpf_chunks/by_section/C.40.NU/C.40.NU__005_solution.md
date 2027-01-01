@@ -6,12 +6,12 @@ section_id: "C.40.NU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:4 — Solution"
-line_start: 106725
-line_end: 106789
+line_start: 107435
+line_end: 107499
 dependencies:
   - "C.17"
   - "C.18"
@@ -58,7 +58,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 Protect binding limits, including safety, confidentiality, legal obligations and authority. To judge whether a protective limit or a prescribed precaution is warranted, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Establish separately who may revise that limit or precaution and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
 
-**What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer a group, let people try this independently before they hear one another’s suggestions. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
+**What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer the search, let each participant try this before seeing the others’ suggestions. Check what the selection of material already reveals. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
 
 #### C.40.NU:4.3 - Keep the operation, source, and claim status together
 
@@ -76,7 +76,7 @@ Include continuing as before and making a smaller repair when credible. Count th
 
 #### C.40.NU:4.5 - Stop at a useful difference or a gap
 
-For each outstanding question, take the plausible answers in turn. Would the next inquiry be different? If all promising leads depend on the same unknown, look for a way around that dependence or a source that could settle it. Finding another means with the same dependence may add little.
+What could still change which lead to pursue? Try answers to the outstanding questions together wherever they can coincide (§4.4, C.40.OI §4.6). Would any such combination change the next inquiry? If all promising leads depend on the same unknown, look for a way around that dependence or a source that could settle it. Finding another means with the same dependence may add little.
 
 Stop when the requested difference or local answer is available, or when further search cannot help within the agreed effort. For a comparison, keep the competing answers and what distinguishes them. For a claim of completeness, show how the search covered the declared range. If time or evidence runs out first, name the limit and what the unsearched area could still change. For optional inquiry compare the expected gain with the burden and delay (A.15.9 and C.11.DUA).
 

@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 131034
-line_end: 131212
+line_start: 131942
+line_end: 132120
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -112,7 +112,7 @@ Make the account noticeable from the ordinary entrance to the explained language
 
 Place that choice where readers first choose how to enter, alongside the route to a known Method. A link buried among filenames or offered only as an extra worked example does not communicate that purpose.
 
-Start at the first choice of route with the practitioner’s question and preparation. Which words there identify the whole, the question about its arrangement and the way to its explanation without prior knowledge of the Reference title? Follow those directions. Show also how to reach a familiar Method directly. If the claim concerns what people actually noticed, look first for records of their choices before anyone supplied the title or destination.
+Start at the first choice of route with the practitioner’s question and preparation. Which words there identify the whole, the question about its arrangement and the way to its explanation without prior knowledge of the Reference title? Follow those directions. Show also how to reach a familiar Method directly. To establish what readers actually noticed, look first for evidence of their choices before anyone supplied the title, destination or a search phrase that gave away the choice.
 
 
 Make the facts needed to identify and use the architectural reference recoverable before the reader chooses an entry. An embedded account can use the containing publication's identifying information and ToC. A separately carried unit exposes the necessary information at its own entrance:
@@ -186,7 +186,7 @@ What must the reader be able to establish or decide from this entry? Identify th
 
 To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each finding and decision the practitioner owes, including a change of course. Which difference would alter the conclusion, its grounds or the choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 
-Call the combination **minimal under inclusion** if no proper subset suffices. Single deletions settle that question when sufficiency is monotone under adding eligible items. Then any sufficient proper subset would fit inside a sufficient set obtained by deleting just one item. Otherwise a smaller subset may work even though every single deletion fails. An engagement can accept either a trio or a solo and decline a duo. To claim the **smallest** combination, give the size criterion and establish that no smaller in-scope combination, including an alternative outside this set, suffices.
+Call a sufficient combination **minimal under inclusion** if no proper subset suffices. Single deletions settle that question when sufficiency is monotone under adding eligible items. Then any sufficient proper subset would fit inside a sufficient set obtained by deleting just one item. Otherwise a smaller subset may work even though every single deletion fails. An engagement can accept either a trio or a solo and decline a duo. To claim a sufficient combination is the **smallest**, give the size criterion and establish that no smaller in-scope combination, including an alternative outside this set, suffices. For a short complete list of resources with a decisive test, try combinations in increasing order of size. Stop at the first sufficient one if one answer will do. Under the monotonicity condition above, you can find an inclusion-minimal subset of a sufficient set in one pass. Try removing each item in turn, keeping it out if the remainder suffices. A failed removal cannot succeed after further deletions, since putting those other items back would then have worked too.
 
 Return the strongest supported conclusion. Keep a sufficient combination while its minimality is open. When sufficiency itself remains open, name the missing premise. For a Reference compare the effort of locating, understanding and applying the answer, including any extra retrieval caused by shortening it. A shorter entry can make consultation more costly.
 
@@ -196,7 +196,7 @@ Distinguish resources included together from alternatives retained for later cho
 
 The architectural reference supplies the current account of the explained whole, with exact returns to inherited explanations. For a Suite it distinguishes constituent DPFs from the external frameworks that a question happens to use. It also identifies the supplying edition, Method or result whenever that difference can change the answer. A reproducible comparison may pin an assembly and constituent-edition selection; ordinary current use needs a reliable current return, not a history of editorial decisions.
 
-When any supplying account, including Core, changes, compare the contribution used by the answer. Follow a correction in a worked application back to the advice in the entry. Under what other conditions could that advice fail? Refresh the answer if the Method, conditions, result, evidence, applicability or availability changed materially. A new layout need not change the answer; a stable URL does not prove stable content. Use E.4.PFIP for preservation across reconstructed publications and E.4.PFR for a genuine edition dependency or compatibility claim.
+When any supplying account, including Core, changes, compare the contribution used by the answer. Follow a correction in a worked application back to the advice in the entry. Under what other conditions could that advice fail? Start also from the work the Reference undertook to support ([F.0.2.RC §4.4](https://fpf.tools/F.0.2.RC:4.4)). Where did the answer stop? What could the reader previously leave out, and why? Look for other ways to obtain what was missing (§4.4). A new source can now supply it even if the entry never cited that source. Where the answer depends on several contributions, try using them together even if only one changed. Start at the first choice the change could affect. Can the people or agents responsible still obtain and use what they need in time? Follow the change through the later decisions that depend on it. Refresh the answer if the Method, conditions, result, evidence, applicability or availability changed materially. A new layout need not change the answer; a stable URL does not prove stable content. Use E.4.PFIP for preservation across reconstructed publications and E.4.PFR for a genuine edition dependency or compatibility claim.
 
 When a DPF moves or a former pattern is divided, return to the full current Methods that supply the required results. Preserve a distinct result only where its explanation still exists. A list of successor titles, an empty redirect pattern or an old locator cannot stand in for lost content. Update maintained links and test their destinations and complete returned sections in the selected publication form.
 

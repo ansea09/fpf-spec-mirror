@@ -6,12 +6,12 @@ section_id: "C.47:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.47/C.47__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.47 — Explain a Mathematical Method in Natural Language"
   - "C.47:7 — Conformance Checklist"
-line_start: 113694
-line_end: 113699
+line_start: 114513
+line_end: 114518
 dependencies:
   - "A.6.3.RT.OE.LR"
   - "C.29"

@@ -6,12 +6,12 @@ section_id: "B.5.MR:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:10 — Architectural Rationale"
-line_start: 55768
-line_end: 55771
+line_start: 56017
+line_end: 56020
 dependencies:
   - "B.1"
   - "B.5.FM"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.WN.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
-line_start: 53152
-line_end: 53439
+line_start: 53391
+line_end: 53680
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -98,7 +98,7 @@ What could change this thought or change because of it? Look for a use across su
 
 Keep a way to recover the earlier connections and change the grouping. Try reversing the arrangement. [Two views of the same notes](https://fpf.tools/Library.Reference:7.3.3.4) may suffice. Mark what each connection contributes. “Related” could hide a premise, analogy, objection or gap. Do its conditions still hold?
 
-**Where should I look for the missing link?** Arrange the notes by the decisions they could have changed. What reached the person choosing, and when? Try putting an event on either side of a decision while keeping what the notes establish. Would that change what I can infer? Seek a trace made where the two histories would differ. If I only need to act, check whether the same move would serve in both.
+**Where should I look for the missing link?** Arrange the notes by the decisions they could have changed. Who could make or revise each decision? What reached them before the choice? What could they still use then? Try putting an event on either side of a decision while keeping what the notes establish. Would that change what I can infer? Seek a trace made where the two histories would differ. If I only need to act, look for a move I can make in time that would serve in every history I still cannot distinguish.
 
 **Could my choices have the same explanation?** Recover [which rivals were still in contention](https://fpf.tools/C.40:4.8.4) when each choice was made. A proposal considered earlier may already have dropped out. To test a fixed strict ranking, place each winner above everyone it actually beat. Follow those comparisons. A chain returning to its start would put a choice above itself. Without such a cycle, a finite list can be ordered by repeatedly placing first a remaining option with no remaining winner above it. If none existed, following winners backwards would revisit an option.
 
@@ -121,6 +121,8 @@ Use a journal for sequence, a network of notes for relations across episodes or 
 **What should I keep before I know what to ask?** Start with a difference I could still recover now. If I exchanged the grounds of two claims or changed which observation went with which occasion, what would that change in my reasoning? Look for a decision that still worked despite the exchange. What further report, objection or change of purpose could bring the difference out? This gives me possible questions and a reason to keep the connection (§5.5).
 
 **Can I shorten the note?** Take a connection I might omit. Change it while keeping the proposed note fixed. Which earlier accounts could leave that note? If I need a report, try making the request with only the short note and what else I would know at the time. The same request must be possible in every case I cannot yet tell apart. For each possible reply, including silence by the decision, keep the accounts that fit it and the other information I will have by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together. If one possible reply still leaves a gap, try another request before sending this one.
+
+**Did I use the note to choose what to ask?** Even if I can still interpret every reply, could I choose the right request? Take a question I could always settle with the longer note and at most one request. Can I settle it now without asking? If two accounts that fit the short note give different answers, who could have seen the difference? What record would show it? Try a request I can make in time. For each possible reply, including silence by the deadline, could I still reach a definite answer with what I would then have? If that fails, try another request. Rule out all the available ways before concluding I cannot manage with the shorter note. If the note or the identity of my request could disappear, [choose the request and work out how to read the reply together](https://fpf.tools/A.6.3.RT.OE:4.5). For several successive requests follow A.6.3.RT.OE §4.3.
 
 If I want to ask **any** question about which histories remain possible, try each history in turn. Could it still have happened? Losing even one such distinction loses that question. Keeping the same possible histories suffices for every question settled by them. I still need a way to work out the answer in time. This test offers no guarantee for questions that require something I never observed. To notice such a gap, follow the contribution into the work where it would be used (§4.3).
 

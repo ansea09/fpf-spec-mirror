@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 107092
-line_end: 107346
+line_start: 107802
+line_end: 108056
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -76,7 +76,7 @@ If the receiving claim depends on a Method or MethodDescription, preserve its es
 
 Trace a ready answer or a cue back to whoever chose its content. What had the performer already worked out? What did they deliberately [leave for themselves to use later](https://fpf.tools/A.15.8:4.2.1)? Look for the earlier decision and what was available when they made it. Recovering one’s own choice, making a fresh choice and applying someone else’s choice can lead to exactly the same action. If the evidence cannot distinguish them, leave the origin open (§5.1).
 
-From the instructions and the permitted help, trace what remains for the person to notice and decide. Show how someone with the assumed skills could obtain the evidence and act on it in time. To find out whether this person can do that now, use comparable work where those choices were still theirs. If a consequential doubt remains, give them a [fresh opportunity to make the decision](https://fpf.tools/HCD.12:4.2) with the support permitted in later work. Observe the attempt before offering further help. A new attempt can answer that question even when it cannot recover what happened before. Apply the relevant capability and subject methods for any transfer claim.
+From the instructions and the permitted help, trace what remains for the performer to notice and decide. Show how someone with the assumed skills could obtain the evidence and act on it in time. To find out whether this performer can do that now, use comparable work where those choices were still theirs. If a consequential doubt remains, give them a [fresh opportunity to make the decision](https://fpf.tools/HCD.12:4.2) with the support permitted in later work. Observe the attempt before offering further help. A new attempt can answer that question even when it cannot recover what happened before. Apply the relevant capability and subject methods for any transfer claim.
 
 #### C.40.DC:4.3 - Construct materially different directions
 
@@ -84,7 +84,7 @@ Work back from a required action to what the performer must be able to distingui
 
 * **Can the same performer do it with different support?** If they know what to request, try making it available without choosing for them. Compare access to the permitted material, help selecting from it and help interpreting the selection. Keep the task fixed. At which point does the work resume? What decision did the added help supply? If the performer can now make that decision, try returning it to them while keeping the means they need to act. For an assessment, allow for what they learned on earlier attempts ([HCD.12 §§4.3–4.5](https://fpf.tools/HCD.12:4.3)). A failure on one attempt leaves other explanations open.
 * **Can we move the decision?** Find where the necessary information, competence and authority could meet in time. Move the information to the decision, move the decision where permitted, or supply the missing capability there. When moving work to a provider, recover what the recipient must tell them and how the recipient would handle a delay, refusal or wrong answer.
-* **Can we remove the dependence?** Take the situations that look alike to the performer at the time of choice. For each, list the actions that would work. Which actions remain in every list? If none do, could an earlier change make one action work throughout, or let the performer distinguish enough to choose ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the change still serves everyone owed a result. At each later decision, group the histories still possible under the earlier rules by everything the person deciding can tell then. Use one action throughout each group and check the continuations after each possible outcome (C.43 §4.3). If none works, reconsider the earlier choices and what will be known by then.
+* **Can we remove the dependence?** Take the situations that look alike to the performer at the time of choice. For each, list the actions that would work. Which actions remain in every list? If none do, could an earlier change make one action work throughout, or let the performer distinguish enough to choose ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the change still serves everyone owed a result. At each later decision, group the histories still possible under the earlier rules by everything the next decision maker can tell then. Use one action throughout each group and check the continuations after each possible outcome (C.43 §4.3). If none works, reconsider the earlier choices and what will be known by then.
 
 **All our ways still work. What else could we devise?** For each way, ask what each step requires. What preparations made any of those conditions seem automatic ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1))? Vary who will do the work or what they can obtain. Keep the intended use fixed. Try to defeat each way. If you can establish that a way works throughout, ask what it costs to maintain or what more it could supply (§4.3 below). To investigate shared failure, try combining one possible failure per way. Can they occur together, perhaps through the loss of a shared prerequisite? If so, locate where each way fails. If that combination is impossible, try others before ruling out joint failure. If different ways would work but the performer cannot tell which to use in time, try a common preparation and follow each possible reply, including silence, through the next choice (§4.3 above).
 
@@ -114,7 +114,7 @@ For each retained direction, state the finite change `Delta` and candidate confi
 
 Trace each required contribution back to what is already available. Where several providers are waiting for one another, look for a first part someone can supply, a joint operation or an outside source. [C.40.JD §4.2](https://fpf.tools/C.40.JD:4.2) derives which requests can let the work start and finish when contributions persist and steps do not compete. Try this for delivery, then include what the performer needs to devise and test the next change.
 
-Follow the change forward. Would a recipient have to redo the work to check it? Could they still notice a reason to intervene? Test [the proposed transfers together](https://fpf.tools/C.32.MWA.TR:4.4). What opportunities to try, learn and [revise the arrangement](https://fpf.tools/C.32.MWA.TR:4.6) would remain? Check what the people and tools working together could now do (§5.3). If several changes are needed, check when each must take effect. Can the same people supply the continuing service, provide support and still return decisions to the performer when promised?
+Follow the change forward. Would a recipient have to redo the work to check it? Could they still notice a reason to intervene? Test [the proposed transfers together](https://fpf.tools/C.32.MWA.TR:4.4). What opportunities to try, learn and [revise the arrangement](https://fpf.tools/C.32.MWA.TR:4.6) would remain? Check what the performers and tools working together could now do (§5.3). If several changes are needed, check when each must take effect. Can the same performers supply the continuing service, provide support and still return decisions to the performer when promised?
 
 Keep the proposal conditional where a premise is unknown. Seek the missing answer from the responsible practice. If an indispensable condition fails, rule out that way of obtaining the result and retain the problem. Where demands compete, or someone can decline to help, establish [what can be counted on together](https://fpf.tools/C.40.JF:4.3).
 
@@ -244,7 +244,7 @@ A conforming direction/support account:
 
 ### C.40.DC:9 - Consequences
 
-The recipient can tell which part of a proposal to question and what could replace it. Recovering the real starting conditions and dependencies costs time. A commitment may have to wait for evidence from the people who would supply them.
+The recipient can tell which part of a proposal to question and what could replace it. Recovering the real starting conditions and dependencies costs time. Before making a commitment, you may need evidence from each provider about what it could supply and when.
 
 ### C.40.DC:10 - Rationale
 

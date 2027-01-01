@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.3.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.3 — Computational Realization"
-line_start: 81205
-line_end: 81569
+line_start: 81643
+line_end: 82007
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -122,13 +122,13 @@ If several outcomes still look alike, keep what follows across them all. Suppose
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
-Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For a property that must hold throughout, establish it at the start. For each permitted action show why it still holds afterwards. Where the claim includes the intervening states, cover the whole action too. Include any other changes the system allows. Propagate approximation errors into the receiving quantity.
+Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. If relying on a finite calculation for a general guarantee, show why any violation in use would appear in the comparison. Even with one input, different orders of access to shared state can give different results. For a property that must hold throughout, establish it at the start. For each permitted action show why it still holds afterwards. Where the claim includes the intervening states, cover the whole action too. Include any other changes the system allows. If a step would break the property, can the system reach that step from an admitted start? [Trace it back or strengthen the argument](https://fpf.tools/A.3.3.TR:4.4). Where a result must eventually arrive, [also establish progress](https://fpf.tools/A.3.3.TR:4.5). For a deadline, account for waiting as well as execution. Propagate approximation errors into the receiving quantity.
 
 For a probability requirement, identify the event in the interpreted output and derive which execution histories produce it. Sum their probabilities for a finite set of histories. Compare that probability or a bound with the target and tolerance. Estimating it from observations requires sampling assumptions and an uncertainty calculation.
 
-**Check joint behavior.** When the result depends on several outputs, derive the chance of each relevant combination from their joint law. For a finite sequence of discrete outputs, multiply the probabilities conditional on the preceding values along each possible path. Replacing these by the separate probabilities requires independence or a proof that the substitution preserves the result. To test whether the separate laws suffice, keep them fixed. Can two permitted ways of producing the outputs give different probabilities for the required event (§5.4)?
+**Check joint behavior.** To predict how often a combination of outputs will occur, derive its probability from the way those outputs are generated together. For a finite sequence of discrete outputs, multiply the probabilities conditional on the preceding values along each possible path. Replacing these by the separate probabilities requires independence or a proof that the substitution preserves the result. To test whether the separate laws suffice, keep them fixed. Can two permitted ways of producing the outputs give different probabilities for the required event (§5.4)?
 
-Choose a distinguishing case where competing accounts differ, such as a range endpoint, initial state, overlap or readout error. One permitted execution confirmed outside tolerance refutes a universal guarantee. For a distributional guarantee use the probability law. Two differing draws alone settle neither fit nor failure.
+While the verdict is open, compare what each account predicts for an input and starting state you can arrange. Where they differ at an admissible endpoint, start there. Can a permitted overlap of actions or a readout error put the interpreted result outside tolerance? Use the operating rules to settle what you can. If the verdict still depends on which behavior occurs, seek evidence where the predicted observations differ. One permitted execution confirmed outside tolerance refutes a universal guarantee. For repeated use, check what connects the outputs. If both must reproduce one draw exactly, two values known to differ refute that promise. For the probability of a combination, use the joint calculation above or a justified reduction. If the law allows both outcomes together, their difference alone leaves agreement with the law open.
 
 Separate three possible outcomes:
 

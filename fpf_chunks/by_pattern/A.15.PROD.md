@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.PROD.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
-line_start: 38713
-line_end: 39320
+line_start: 38895
+line_end: 39502
 dependencies:
   - "A.1"
   - "A.10"
@@ -198,7 +198,7 @@ Plain: **when this entity first exists**. `inceptionBoundary` is a case-local bo
 
 **When did it first exist?** Read the identity rule for this candidate. Trace each required condition to what could establish or end it, including a change in the rule’s applicability. Look for the relevant events in the production history. Where the list may be incomplete, test whether an earlier qualifying state could have come and gone between observations. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
 
-**When must several conditions hold together?** Match the candidate, the applicable rule and the versions to which the conditions refer. Within each admissible history intersect the times when all required conditions hold, including renewals and the rule’s own applicability. A time possible for each condition in different histories need never be possible for all of them together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If the rule allows alternatives, take the union of the qualifying times for compatible alternatives **within that history** before finding its first time. Check coverage of every possible earlier boundary (§4.7). Compare the findings across histories consistent with the evidence. Give a definite first boundary only if every such history has that same first boundary. Otherwise report what holds across them, such as a supported bound, and what remains open.
+**When must several conditions hold together?** Match the candidate, the applicable rule and the versions to which the conditions refer. Within each admissible history intersect the times when all required conditions hold, including renewals and the rule’s own applicability. A time possible for each condition in different histories need never be possible for all of them together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If the rule allows alternatives, take the union of the qualifying times for compatible alternatives **within that history** before finding its first time. Under the declared order check every possible earlier or incomparable boundary (§4.7). Could any of them also qualify? Establish that at least one history fits the evidence. If none does, resolve the discrepancy before deciding when this entity first existed. Otherwise compare the findings across all histories that fit. Give a definite first boundary only if every such history has that same first boundary. Otherwise report what holds across them, such as a supported bound, and what remains open.
 
 **Which Work brought it about?**
 
@@ -238,7 +238,7 @@ The **state-satisfaction claim** names:
 
 When persisted, this C.2.1 episteme has `completionSubject` as its EntityOfConcern. It says nothing yet about whether Work is complete.
 
-The separate **production-work-completion claim** names `productionWork`, the state-satisfaction claim, the same boundary, and the declared closure predicate or filled local A.6.RCD claim that makes this criterion satisfaction sufficient to close that Work. Its EntityOfConcern is `productionWork`.
+The separate **production-work-completion claim** names `productionWork`, the state-satisfaction claim, the same boundary, and the declared closure predicate or filled local A.6.RCD claim. Show how that rule closes the Work on this state finding together with any other facts the rule requires. Its EntityOfConcern is `productionWork`.
 
 If no closure governor is available, keep the positive state-satisfaction claim and return `missing-governor[production-work-completion]`; do not apply a subject-state predicate to Work by metonymy.
 
@@ -540,7 +540,7 @@ In the failing variant this constructor lacks the change-to-identity conjunct an
 | `CC-A15.PROD-7` | `productIdentitySpecification` is identified as a C.2.1 episteme without a surrogate future `producedEntity`. A named applicability predicate or filled local claim applies it to the candidate basis, subject context, and `inceptionBoundary`, and the entity is designated only once that applicable rule first holds. Distinguish this boundary from the time the claim is recorded. Publication availability, when required, is a separate E.24.PUB occurrence. Any claim that this is an edition of another specification names an obtaining C.2.1 `EpistemeEditionRelation`. |
 | `CC-A15.PROD-8` | Apply `A15PROD-D1` to `producedEntity` under `productIdentitySpecification` and its applicability basis. Establish first satisfaction at `inceptionBoundary` across the admissible history, including alternatives. For attribution also identify the contributing Work and effects under §4.5. |
 | `CC-A15.PROD-9` | For separately admitted Work occurrences whose effects jointly first satisfy the identity rule, establish each contribution, their joint sufficiency and the boundary. For a claim that these works constitute one identity-closing Work, establish the composite and its A.15.1 work-part relations. Incomparable minimal composites remain plural. Retain the applicable identity specification in each account. |
-| `CC-A15.PROD-10` | A completion use first names `completionSubject`, criterion episteme, applicability, boundary-state facts, and state-satisfaction predicate. A separate Work-completion claim names `productionWork` and the closure predicate or local claim that makes that satisfaction sufficient to close it. Missing closure semantics blocks only Work completion. |
+| `CC-A15.PROD-10` | A completion use first names `completionSubject`, criterion episteme, applicability, boundary-state facts, and state-satisfaction predicate. A separate Work-completion claim names `productionWork` and the closure predicate or local claim that closes it on that finding and any additional grounds the rule requires. Missing closure semantics blocks only Work completion. |
 | `CC-A15.PROD-11` | Historical state-satisfaction and Work-completion claims retain their criterion episteme, applicability basis, boundary, and boundary-state facts. Rework, a later criterion, damage, loss, delivery, acceptance, release, publication, or availability receives a separate claim. |
 | `CC-A15.PROD-12` | Each separately identified local assertion is one C.2.1 episteme with one truthful `EntityOfConcern`, claim content, effective reference scheme, and decided positive or negative polarity; no union concern is manufactured, and unresolved information sufficiency or reliance remains separately evaluated. |
 | `CC-A15.PROD-13` | An unresolved basis is returned as the missing-information, missing-governor, work-granularity, criterion, applicability, boundary-state, or transformation-composition blocker, not as a third predicate value. |

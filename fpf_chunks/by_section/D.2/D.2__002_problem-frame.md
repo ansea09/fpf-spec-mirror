@@ -6,12 +6,12 @@ section_id: "D.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:1 — Problem Frame"
-line_start: 114926
-line_end: 114931
+line_start: 115749
+line_end: 115754
 dependencies:
   - "A.1"
   - "A.15"

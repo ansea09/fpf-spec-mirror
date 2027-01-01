@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.LCA.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
-line_start: 85003
-line_end: 85366
+line_start: 85443
+line_end: 85806
 dependencies:
   - "A.10"
   - "A.20"
@@ -278,7 +278,7 @@ For dated Work involving an episteme, identify the System and the assignment tha
 
 Use the applicable safety pattern for the safety claim, `B.3` only for a named assurance claim, `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, `C.27.TA` for temporal aspects and rate bands, `C.27` for authored temporal-claim adequacy, and `A.3.3` or the applicable dynamics pattern for dynamics or stability.
 
-**When do the layers interact?** For each periodic contribution recover its period and its timing relative to the others. For an event-triggered contribution identify the trigger and what happens between detection and effect. Which observations could reach which decisions? Find the first effective intervention for each possible onset, including the effect of a command superseded before it acts. Recompute under any change of reference that can affect the timing or response. Use [C.43 §4.5](https://fpf.tools/C.43:4.5) for the bound.
+**When do the layers interact?** For each periodic contribution recover its period and its timing relative to the others. For an event-triggered contribution identify the trigger and what happens between detection and effect. Which observations could reach which decisions? For each possible onset, when would a command take effect? Could a later command replace it before it acts? Follow what the system actually applies. How long could the process run without an effective intervention? Include the possibility that none arrives. Recompute under any change of reference that can affect the timing or response. Use [C.43 §4.5](https://fpf.tools/C.43:4.5) for the bound.
 
 Systems, classifications, assignments, Methods, and Work are added only where independently current. A C.30.LCA description establishes no rate adequacy. If the rate relation matters for oscillation, latency, stability, or safety, next use `C.27.TA` for temporal aspect or rate-band structure, `C.27` when an authored temporal-claim adequacy question is under repair, and the dynamics or assurance pattern named by value when that claim kind is being made.
 

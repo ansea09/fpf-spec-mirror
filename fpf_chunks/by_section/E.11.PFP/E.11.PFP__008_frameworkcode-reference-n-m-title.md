@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-007"
 section_title: "<FrameworkCode>.Reference:<n>.<m> - <Title>"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__008_frameworkcode-reference-n-m-title.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-007 — <FrameworkCode>.Reference:<n>.<m> - <Title>"
-line_start: 130813
-line_end: 130863
+line_start: 131717
+line_end: 131771
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -60,6 +60,10 @@ A result dependency is one possible connection; shared assumptions, jointly nece
 Recover missing reasons through B.5.RA and develop missing constructive joins through E.4.CM. The presence of one operational step per source topic does not preserve the explanation.
 
 Explain how to assemble and revise the answers. Which partial answers can be used now, what remains unknown, and how do local answers constrain the whole? Which changes reopen which other answers? How can a reader choose the next inquiry or construction without mistaking the teaching order for a work sequence? Use the actual subject knowledge to answer these questions. A drawing of connected boxes or a sequence of PatternIDs cannot provide an absent inference, construction or applicability condition.
+
+**What connects the answers?** Start where a reader uses one answer with another. Must both concern the same participant, result or occasion? If they concern different things, what must relate them? Try a different match that fits the separate accounts. Include any other changes it would force. Where would the reasoning break? Show how to establish the connection in time and check that the same choices work wherever the argument uses them. To discover the relation across different accounts, see F.0.2.OA §§4.2–4.7.
+
+Keep the subject fixed. Could you explain the two answers in the opposite order? A reader can start by asking what a later decision will need, then work back to how to obtain it. To decide where and when the work can start, try a first move. What would the performer need by then? Who could supply it in time? What else could the performer use? Follow the possible outcomes. If another participant can choose later, would that start let the performer respond in time to each permitted choice? Where would a different start change the answer (A.22.CGUS §4.1)?
 
 Keep the full explanation at the scale that owns its subject. E.4.CM:4.5 distinguishes completing an existing pattern, developing a separately useful recurring Method as a pattern, and explaining the material relations of several Methods in an Architectural Reference. The title or mnemonic form settles none of those choices.
 

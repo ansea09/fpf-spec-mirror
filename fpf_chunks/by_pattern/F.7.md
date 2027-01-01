@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.7.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
-line_start: 148722
-line_end: 148967
+line_start: 149669
+line_end: 149914
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -103,7 +103,7 @@ Use F.9 only for a relation between distinct local meanings. For every other rel
 
 ### F.7:6 - The table
 
-Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time.
+Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time. Before dropping several columns, try the reconstruction without all of them together. If you split the display, follow the argument across the split. Using what the reader will see, work out which entries from the separate parts could go together. Could a wrong combination fit the headings and references yet change the conclusion? Keep the identifying detail or the condition that rules it out. If the conclusion holds for every combination still possible, show why.
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |
@@ -273,7 +273,7 @@ Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https
 
 * **RSCR-F7-E01 (relation drift).** A changed relation triggers re-evaluation of dependent use conclusions, not a global row score.
 * **RSCR-F7-E02 (sense split).** A split local claim leaves no ambiguous cell reference.
-* **RSCR-F7-E03 (use integrity).** No consumer treats a row label as licence outside the stated conclusion.
+* **RSCR-F7-E03 (use integrity).** Check each affected use. Do the row, the directions or a rule that consumes the row treat its label as permission beyond the stated conclusion? Trace what follows under the available conventions and remove any unsupported permission. To establish what a particular consumer did, examine the work in which they used the row.
 * **RSCR-F7-E04 (no stealth growth).** New entries create no silent relation, closure, or widened use.
 
 ### F.7:16 - Didactic distillation

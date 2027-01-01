@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.8.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
-line_start: 148968
-line_end: 149435
+line_start: 149915
+line_end: 150382
 dependencies:
   - "A.11"
   - "A.15"
@@ -140,7 +140,7 @@ If the expression or use is missing, look at the instruction or citation the nam
 
 **When is a maintained name worth the work?** Compare the same expected uses over the same period. Count the work of settling the name once, learning it for each new reader who needs it, resolving ambiguity at each use, and finding and revising affected uses at each change. Include the cost of moving existing users to a different name. A shared definition can spare many explanations while adding work to keep its references current.
 
-For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. With uncertain frequency compare the savings at the plausible limits. If the choice reverses, identify which frequency would change it. When readers or revisions differ materially, sum their separate contributions. Where people cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, give the separate consequences (C.11.CRC §4) to whoever can settle the priority (C.11 §4.2.4). Saving time gives no authority to publish a term.
+For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. For a positive saving per use, add the setup and revision hours and divide by the hours saved per use. The number of uses must exceed that figure to save time. With fixed total revision hours and known limits on uses, compare the low and high counts because each further use adds the same saving. If revision counts also vary, compare the counts that can occur together. A saving even at the lowest use count and highest revision cost guarantees a saving throughout, whether or not these extremes can occur together. To show that the choice can reverse, find attainable cases on both sides. When readers or revisions differ materially, sum their separate contributions. Where the participants cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, give the separate consequences (C.11.CRC §4) to whoever can settle the priority (C.11 §4.2.4). Saving time gives no authority to publish a term.
 
 Choose the disposition that serves the proposed use.
 
@@ -394,7 +394,7 @@ If the expression still hides the governed object—for example, whether it is a
 
 The `ReviewerRole` case closes with one readable result. The recovered kind is a local `U.Kind` for `U.System` candidates, distinguished by its stable review contribution and tested by its `KindSignature`; any assignment remains separate. The result is:
 
-> Under `PatternReviewReferenceScheme-2026`, start from the expression `ReviewerRole`. For the local review manuals propose **reviewer (system role)** [`ReviewerSystemRole`]. Under the criterion in F.4 §7.2 the system compares the pattern claims with each selected scale and returns a reasoned judgement. Independent authors must keep the designation stable across review manuals. The local description already uses this spelling (F.4 §7.2), but suppose no prior settlement or alias covers its use across those manuals, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
+> Under `PatternReviewReferenceScheme-2026`, start from the expression `ReviewerRole`. For the local review manuals propose **reviewer (system role)** [`ReviewerSystemRole`]. Under the criterion in F.4 §7.2 the system compares the pattern claims with each selected scale and returns the required reasoned judgement with the assessed values or defects. Independent authors must keep the designation stable across review manuals. The local description already uses the spelling `ReviewerSystemRole` (F.4 §7.2), but suppose no prior settlement or alias covers its use across those manuals, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
 
 This naming result needs no decision occurrence or result episteme. If a later claim must cite, replay, or assign accountability to the decision, use §4.5. No naming-decision governor is available in this case, so that branch returns `missing-governor` rather than inventing `ReviewerSystemRoleNamingDecision-2026-07-31`.
 
@@ -469,9 +469,9 @@ Costs:
 - If A.6.RCD, C.11, C.2.1, or A.15.1 changes how a decision or choice occurrence, result, result episteme, decision-making Work, or missing governor is established, revisit §4.5, the accountable stop in 7.6, invariant 6, and check 10.
 - If E.24.CD, E.24.UK, A.8, or A.11 changes object recovery, admission dispositions, or the admission-before-naming order, revisit the entry and ordinary conditions for use, stopping, or returning, the pre-admission target and step 11, case 7.5, invariant 8, and check 12.
 - If the policy subject pattern, E.9, A.6.RCD, C.11, or C.2.1 changes the policy specification–identifier distinction or the support required for mint history, revisit the policy target, step 10, case 7.4, §8.1, invariant 9, and checks 10 and 13.
-- If a source used in §12 changes a distinction that F.8 adopted, or a better current source preserves the needed precision and readability at lower use cost, revisit that source row and only the F.8 loci named by it.
+- If a source used in §12 changes a distinction that F.8 adopted, or a better current source preserves the needed precision and readability at lower use cost, start with that source row and the uses it names in F.8.
 
-A new edition number, publication status, link, harmless wording repair, or added example does not reopen F.8 when these meanings stay unchanged. A changed disposition, governed subject, kind or relation, admitted use, ordering dependency, or better solution reopens only the dependent loci named above.
+A new edition number, publication status, link, harmless wording repair, or added example does not reopen F.8 when these meanings stay unchanged. If the disposition, subject, kind, relation, admitted use, order of decisions or best solution changes, trace its effects through the instructions, related patterns and uses that depend on it (F.0.2.RC §4.4). For instance, a change in the cost of reuse can affect the calculation at the start of §4 even if the decision table stays the same. Keep conclusions whose grounds still hold.
 
 ### F.8:11 - Rationale
 

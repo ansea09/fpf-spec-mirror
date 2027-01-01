@@ -6,12 +6,12 @@ section_id: "E.16:6"
 section_title: "Conformance Checklist (SCR - E.16-CC)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__007_conformance-checklist-scr-e-16-cc.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:6 — Conformance Checklist (SCR - E.16-CC)"
-line_start: 132685
-line_end: 132696
+line_start: 133595
+line_end: 133606
 dependencies:
   - "A.10"
   - "A.13"
@@ -27,7 +27,6 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.24"
-  - "C.9"
   - "E.10"
   - "E.18"
   - "E.8"

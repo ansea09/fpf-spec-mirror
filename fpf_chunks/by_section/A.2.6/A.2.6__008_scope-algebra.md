@@ -6,12 +6,12 @@ section_id: "A.2.6:7"
 section_title: "Scope Algebra"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__008_scope-algebra.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:7 — Scope Algebra"
-line_start: 8359
-line_end: 8481
+line_start: 8455
+line_end: 8579
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -116,6 +116,8 @@ An A.10 `pass`, or a B.3 `AssuranceResult` with `disposition=supported-for-use`,
 Observed mismatch, calibration error, and counterexamples are evidence about the use claim. The permitted loss is the tolerance inside that claim. If the rule and tolerance permit translation only for part of the source scope, identify that part and return its target image. Neither the Bridge nor the claim supplies direct support for adding a slice, and neither makes membership true. The exact `deriveTranslatedScope` application remains an A.6.1 operation application; the claim and reliance basis do not prove that it occurred.
 
 **Which receiving conditions keep a guarantee?** Start with a proposed receiving slice. Under the supported correspondence, recover all source slices that could account for it. Keep dependencies between selectors. If no source slice corresponds, seek other grounds. If the receiving rule requires the guarantee in every compatible case, exclude the receiving slice as soon as one compatible source slice falls outside the supported scope. To include it on these grounds, establish coverage of the entire nonempty set. An unresolved correspondence can leave the decision open.
+
+**Can different arguments supply that coverage?** Under the same correspondence, take each compatible source slice and look for grounds for the same conclusion there (§7.3). If every slice is covered, the conclusion follows whichever slice applies. Translating the separate areas first and then taking their union can lose this result. It asks for one area that covers every compatible slice. If the holder must actually choose how to act, group the possibilities by what the holder will know at that choice. Can one permitted course serve the whole group, and can the holder follow the resulting choices together (§7.2, [A.2.2 §2.1](https://fpf.tools/A.2.2:2.1))? A different workable action for each hidden case alone gives no such guarantee.
 
 If the receiving process changes, check whether the translated scope covers it. To establish performance separately, trace the reported result back to the quantities and comparisons that determine it. Establish which of them the new process preserves under the receiving conditions. For any that may change, check whether their combined effect can change the decision at the required bound, including equality. A bound that settles the decision can suffice even if the reported value changes.
 

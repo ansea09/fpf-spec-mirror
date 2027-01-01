@@ -6,12 +6,12 @@ section_id: "F.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:4 — Solution"
-line_start: 148115
-line_end: 148201
+line_start: 149062
+line_end: 149148
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,7 +75,7 @@ Make these facts recoverable in the prose, direct admission, F.4 description, Co
 | `SystemRoleKindDescription` designation | F.4 description episteme whose exact EntityOfConcern is one local system-role kind | Name the description separately, for example `PumpInspectorSystemRoleKindDescription`; never use the description name as the kind or assignment name. |
 | Relation among system-role kinds or a system-role–Method expression | Exact relation under A.2.7 and, when current, a separately recovered Method, MethodDescription, or Work | Name the recovered relation or neighboring object. Ordinary phrasing may stay compact but must not hide independent classifications or assignments. |
 | Method, Method family, Method relation structure, WorkPlan, or Work name | A.3, A.15, G.5, and the exact composition or Work pattern | Name that object directly. Shared words with a system-role-kind label create no relation or identity. |
-| Mathematical object or representation | Definition of a mathematical object or description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | For a mathematical question, name the object or operation the argument depends on. When it represents something else, try a change to the representation alone. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
+| Mathematical object or representation | Definition of a mathematical object or description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | For a mathematical question, name the object or operation the argument depends on. When it represents something else, try varying the representation while keeping the work fixed. Then hold the representation fixed. Which changes in the work could it conceal? When the inference needs both, name what in one tells you about what in the other. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
 | Status, evidence, clause, source, standard, publication, assurance, gate, or decision name | Exact direct relation or value | Do not treat it as a `SystemRoleKindDescription` branch. Use F.18 only after the direct object is recovered. |
 | Relation slot or argument-position name | A.6.RSIR, A.6.5, and the exact relation or signature declaration | Name the participant meaning, slot, or argument position. Do not use `SystemRole` morphology unless the value is independently a local system-role kind. |
 

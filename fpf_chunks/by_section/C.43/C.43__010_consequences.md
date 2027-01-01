@@ -6,12 +6,12 @@ section_id: "C.43:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:9 — Consequences"
-line_start: 111564
-line_end: 111569
+line_start: 112328
+line_end: 112333
 dependencies:
   - "A.12"
   - "C.11"

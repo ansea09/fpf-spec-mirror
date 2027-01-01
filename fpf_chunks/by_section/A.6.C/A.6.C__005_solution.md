@@ -6,12 +6,12 @@ section_id: "A.6.C:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:4 — Solution"
-line_start: 18050
-line_end: 18233
+line_start: 18157
+line_end: 18340
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -117,13 +117,13 @@ When unpacking contract-like wording or deciding what the terms and acts togethe
 
 **Find out what has taken effect.** Identify what has to be established, for whom and as of when. If a decision depends on it, who must decide and by when? Identify the terms in force and the events, if any, that triggered particular duties. Establish when each change took effect and which work it covers. Where someone made a request, compare it with those terms. Did the provider undertake anything new in response? If the provider changes, [who still owes work on cases already open, and on which clock?](https://fpf.tools/A.2.8:4.3)
 
-Trace the finding or decision back to what it depends on and when each contribution matters. For each contribution check the terms for any undertaking to supply it and identify who owes what to whom. Check whether the terms allow a different way of providing the same result. Establish which tasks are due even if they yield no usable result and which choices the terms reserve for someone else. A contribution can enter the work, supply a condition for acceptance and be due under a separate undertaking. Establish each connection on its own grounds. For composition of the work use B.1.5.EW §4.2. For separate undertakings see §5.4.
+Trace the finding or decision back to what it depends on and when each contribution matters. For each contribution check the terms for any undertaking to supply it and identify who owes what to whom. Check whether the terms allow a different way of providing the same result. Establish which tasks are due even if they yield no usable result and who retains each choice under the terms and how long it must stay open. A contribution can enter the work, supply a condition for acceptance and be due under a separate undertaking. Establish each connection on its own grounds. For composition of the work use B.1.5.EW §4.2. For separate undertakings see §5.4.
 
 **Which cases are we checking?** [Derive the covered occasions from the undertaking](https://fpf.tools/F.12:4) before matching them to reports. One occurrence may give rise to several reports or leave none. Recover the event that starts each obligation and what would discharge it. When the undertaking calls for a timely opportunity to act, [trace what the recipient could still change](https://fpf.tools/C.41.OF:4.1). Distinguish the information provided, the choice it enabled and the work that followed. See §§5.3–5.4.
 
 **Was the promised result accepted?** Compare what was promised, what the provider actually produced and what the provider declared ready. What, if anything, did the authorised party accept, and on which terms? If the results differ, find out whether the parties agreed to a substitution and what became of the original obligation. When did delivery occur? When was notice given? When did the recipient learn of the result? Check each event the rule needs. One act can have several effects.
 
-**When did acceptance take effect?** If the rule recognises tacit acceptance, identify whose conduct counts and what made it count here. If an event by itself has the prescribed effect, establish the event and the rule. This does not establish that a person assented, even tacitly. For each way to accept that the terms recognise, find the last required event or elapsed period and anything that can prevent or reverse the effect. Distinguish a condition that postpones acceptance from a right that continues after it. Use an earlier decision only where the terms allow it and it covers the result, recipient and conditions at issue. If a fresh decision is required, establish that it was made. If acceptance confers a right, when can the recipient first exercise it and for how long? See §5.5.
+**When did acceptance take effect?** If the rule recognises tacit acceptance, identify whose conduct counts and what made it count here. If an event by itself has the prescribed effect, establish the event and the rule. That effect alone leaves assent open. Whose conduct would express assent, even tacitly, and on whose behalf would it count? For each way to accept that the terms recognise, find the last required event or elapsed period and anything that can prevent or reverse the effect. Distinguish a condition that postpones acceptance from a right that continues after it. Use an earlier decision only where the terms allow it and it covers the result, recipient and conditions at issue. If a fresh decision is required, establish that it was made. If acceptance confers a right, when can the recipient first exercise it and for how long? See §5.5.
 
 **Which period does the right cover?** Identify the work or results to which it applies and the dates the terms use to include them. The period covered can start before the recipient can exercise a right. What, if anything, must they do first (§5.5)?
 

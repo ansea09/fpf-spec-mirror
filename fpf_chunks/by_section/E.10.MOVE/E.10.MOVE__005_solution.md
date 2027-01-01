@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:4 — Solution"
-line_start: 126766
-line_end: 126915
+line_start: 127658
+line_end: 127807
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -150,7 +150,7 @@ Ask only the questions the receiving use needs:
 2. What identity, continuity, membership, lineage, or edition rule matters?
 3. Which declared position, state, configuration or possibility space is relied on, if any? Name a defining episteme edition separately when the use depends on it.
 4. What is the ordering or reference domain—time, event, generation, plan order, graph order, or another index?
-5. What counts as a position, segment, branch, interval, generation, or edge for this use? For a plotted history, follow a point back to what was recorded. Check the dating rule for the event or its entry. If what happened between readings matters, try fitting a change and its reversal into the gap. Allow for what the readings and their errors permit. Would the available observations or a law of change rule that out? Report what is still open.
+5. What counts as a position, segment, branch, interval, generation, or edge for this use? For a plotted history, follow a point back to what was recorded. Check the dating rule for the event or its entry. If what happened between readings matters, keep the plotted values fixed. Which states of the subject could give each value? Try joining them by two permitted histories on which the claim differs. A change and its reversal may fit into the gap. A change can also persist if the new state gives the same reading. Allow for what the readings and their errors permit. Would the available observations or a law of change rule that out? Report what is still open.
 6. What posture does the claim need—for example, actual, observed, reconstructed, predicted, simulated, proposed, recommended, or planned?
 7. Which direct pattern owns the resulting claim, what receiving use is allowed, and is any grounded non-use boundary needed under the `F.19` plausible-intended-reader test?
 

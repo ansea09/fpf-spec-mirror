@@ -6,12 +6,12 @@ section_id: "E.23:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:11 — SoTA-Echoing"
-line_start: 142884
-line_end: 142905
+line_start: 143819
+line_end: 143840
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -30,7 +30,7 @@ keywords:
 
 ### E.23:11 - SoTA-Echoing
 
-`SoTA` here means the current best-known problem-solving practice for the stated question, not the newest, most official, or most familiar source. Comparisons are qualified as of 2026-08-19 unless a row states its own qualification date. Lineage, bounded current research, internal governing dependencies, and rejected transfers are named as such.
+Use E.8 §11 for the current front of solutions to the stated question. A comparison with a particular earlier practice can justify an improvement over that practice alone. Comparisons are qualified as of 2026-08-19 unless a row states its own qualification date. Lineage, bounded current research, internal governing dependencies, and rejected transfers are named as such.
 
 | Practice question | Exact source and status | Selected payload and limit | Source-use decision, receiving locus, qualification, and reopen |
 |---|---|---|---|

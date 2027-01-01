@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
-line_start: 51005
-line_end: 51357
+line_start: 51242
+line_end: 51594
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -170,7 +170,7 @@ The letters `F`, `G`, `R`, and `CL` may appear inside a declared local scheme, b
 - **Reliability-like characteristics.** Use the domain definition, bearer and scale, with any applicable unit and the population or trials, conditions and qualification window required by that definition or the receiving use. A system reliability measure and an evidence-quality judgment are not interchangeable.
 - **Relation congruence.** Characterize one mapping, calibration, interface, or other relation occurrence only under a declared scale and interpretation. The value neither changes the participants nor supplies a universal penalty.
 
-Never average ordinal values. Do not subtract an ordinal value from a ratio quantity. Thresholds and order comparisons are valid only under the scale that defines them.
+An average of codes alone gives no measured amount on an ordinal scale. To compare two nonempty groups using only their ranks on the same finite, totally ordered scale, ask whether the ordering of coded means survives every strictly increasing recoding. Compare the proportions above each cut between successive ranks as in A.18 §4.2. Report the warranted order, if any. Do not subtract an ordinal value from a ratio quantity. Thresholds and order comparisons are valid only under the scale that defines them.
 
 #### B.3:4.4 - Aggregate only under an applicable model
 
@@ -215,7 +215,7 @@ State the window only when time changes the assurance conclusion. Monitoring, dr
 
 **Can we rely on the result without knowing which premise was lost?** Identify the possible changes consistent with what the recipient can establish. Check that at least one possibility remains. Apply all the changes in each possibility together, including any change in the scope of the evidence. For each possible loss, can we find at least one surviving argument? If so, a proof by cases can establish continued support. If even one possibility defeats every sufficient argument on the stated basis, that basis cannot guarantee continued support. Failure to find a surviving argument can leave the question open. If none leaves an argument, the stated grounds no longer suffice. If the recipient must name a valid argument now, can they identify one that survives every possible loss?
 
-For a finite list of sufficient arguments under pure withdrawals, this is a test on their premises. Suppose the list is complete, the premises each argument needs and the rules for using them stay fixed and withdrawal only removes support. A loss defeats the claim’s support exactly when it removes at least one required premise from **each** argument. To find one argument that is safe to name now, collect all premises that could be lost and seek an argument needing none of them. That collection may itself be an impossible loss (§6.3). For changing time limits, [work out when each argument holds](https://fpf.tools/B.3.4:4.2). For changed rules or new contrary evidence, [reassess the affected inferences](https://fpf.tools/A.10.1:4.4).
+For a finite list of sufficient arguments under pure withdrawals, this is a test on their premises. Suppose the list is complete, the premises each argument needs and the rules for using them stay fixed and withdrawal only removes support. A loss defeats the claim’s support exactly when it removes at least one required premise from **each** argument. To find one argument that is safe to name now, collect all premises that could be lost and seek an argument needing none of them. That collection may itself be an impossible loss (§6.3). When designing a notice of withdrawals, check whether the recipient could name a surviving argument on the proposed information (B.1.3 §4.5). For changing time limits, [work out when each argument holds](https://fpf.tools/B.3.4:4.2). For changed rules or new contrary evidence, [reassess the affected inferences](https://fpf.tools/A.10.1:4.4).
 
 An argument about a design can establish what follows if its assumptions hold. Evidence from an implementation can establish that specified assumptions held for a given run. Combine the two when the design, implementation and conditions match in the respects the receiving claim uses. A successful run can demonstrate an attainable result or bear on a wider claim to the extent its selection and the domain argument warrant. Preserve the conclusions supported for each scope.
 

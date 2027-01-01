@@ -6,12 +6,12 @@ section_id: "C.40.NP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:9 — Consequences"
-line_start: 109158
-line_end: 109161
+line_start: 109878
+line_end: 109881
 dependencies:
   - "C.18"
   - "C.19"

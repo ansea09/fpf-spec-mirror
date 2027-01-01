@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:4 — Solution"
-line_start: 13011
-line_end: 13071
+line_start: 13113
+line_end: 13173
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -49,7 +49,7 @@ Follow the result from the operation that produces it to each use. Who needs the
 
 **Try making the decision with less information.** Take what the performer will know at the time. Vary the missing result over all values still possible together with that information. For a required verdict, look for two values that give different verdicts. What could the performer observe in time to tell them apart? Check whether the proposed observation separates every pair requiring different verdicts (A.3.1.FT:4.1.1). If every value gives the same verdict, try computing that verdict directly or bounding the answers over the whole range. Establish that at least one value is possible and that the proposed operation can finish in time. If several actions are acceptable, look for one that works throughout the group (C.29.1:4.4).
 
-**Which later choices would this foreclose?** If the earlier source will disappear, try the next intended revision with just what the proposed method retains. Can the developer still derive the answers the revision requires? If two cases would look the same but need different answers, use the difference to decide what to recover while you can (A.3.1:4.5.1). If the developer plans to reconsider a rejected proposal, could it ever reach the new check? Trace the exclusions back to the generator (C.40:4.2.1).
+**Which later choices would this foreclose?** If the earlier source will disappear, try each intended revision with just what the proposed method retains. Can the developer still derive the answers the revision requires? If another change can follow, check which grounds for it survive the first change. If two cases would look the same but need different answers, use the difference to decide what to recover while you can (A.3.1:4.5.1). If the developer plans to reconsider a rejected proposal, could it ever reach the new check? Trace the exclusions back to the generator (C.40:4.2.1).
 
 Compare the proposed operation with the variation the parent method permits (A.3.1:4.7). If the parent requires obtaining the intermediate result before the decision, allowing the decision without it changes the method. If the parent already permits either calculation, the change may be confined to the method for one constituent operation. To follow a change that preserves an independent condition of release, see §§4.4 and 5.3.
 
@@ -78,7 +78,7 @@ Local departures can remain Work evidence, descriptions can evolve without multi
 
 Identify the decision that could be made earlier and every action it might trigger. Which of these may now proceed? Recover the condition for each from the parent. If an intermediate finding was required before two decisions, a way to reach one of them without it leaves the other obligation in force until there are grounds and authority to change it.
 
-Start with the information still available at the earlier decision. If it suffices under §4.1.1, state how to reach the verdict and when to withhold it. Follow each possible verdict forward. Which uses still require the missing finding? Keep the evidence, access and time needed to obtain it for those uses. Apply the rules for proceeding to the message and other information available to later users. If the same notice could cover both a cleared and a pending case, show how they can tell which condition is still open or give them a way to check before acting.
+Start with the information still available at the earlier decision. If it suffices under §4.1.1, state how to reach the verdict and when to withhold it. Follow each possible verdict forward. Which uses still require the missing finding? Keep the evidence, access and time needed to obtain it for those uses. Apply the rules for proceeding to the message and other information available to later users. If the same notice could cover both a cleared and a pending case, what may users do in both? Wherever their next move requires the distinction, show how they can obtain it in time or state what must wait.
 
 Compare the proposed change with the parent’s permitted variation. To show that the new rule changes the procedure, look for circumstances in which it would permit an operation or order the parent forbids, or forbid one the parent permits. A change in what an operation does can also matter when the order is unchanged. For a calculation compare the result on the same inputs. For a heuristic ask which searches and judgements remain open to the performer even when two runs give the same answer. Apply the Method’s identity conditions to the difference. If only the support or representation changed, identify what needs maintaining there. Compare these alternatives in §5.3.
 

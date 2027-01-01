@@ -6,12 +6,12 @@ section_id: "E.11.PUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:4 — Solution"
-line_start: 129458
-line_end: 129933
+line_start: 130360
+line_end: 130835
 dependencies:
   - "A.13"
   - "A.15"
@@ -444,7 +444,7 @@ Use this test when the declared teaching, rehearsal, or evaluation use is to est
 
 Inspect what the exercise supplied. When a tutor names the pattern or the form gives its decisive question, the participant can still demonstrate application and preparation of a continuation. Credit independent selection when the choice was open and the participant made it. Earlier attributable work can supply that evidence. To entrust the complete job to the participant, establish that they can take their own choice through application to a handover the recipient can use. For instance, a decision log can show which pattern they selected and why, while the matching work and handover show what they did with that choice. A prior selection in one job and execution after a tutor supplied the question in another leave that connection open.
 
-Look for a later choice that depends on an earlier result. Try changing one condition after that result. Could the next person still rely on it, or would they have to return or change course? Choose work with a determinable first result state and enough genuine continuations to meet the exercise below, including a branch or return and a consequential unknown for which a pattern can help. Leave the choices to the participant. To judge the handover, work out which moves the recipient could justify from each set of facts available at the choice. For a choice about reopening, include a change that defeats the earlier result and one that leaves it usable. If the same information still permits both, show how to proceed on that information or how to distinguish the cases in time. Identify what remains open. To judge the recipient’s own performance, use evidence of how they resumed and why. The row count belongs to this exercise alone. No wider CGUS is required.
+Look for a later choice that depends on an earlier result. Try changing one condition after that result. Could the recipient still rely on it, or would they have to return or change course? Choose work with a determinable first result state and enough genuine continuations to meet the exercise below, including a branch or return and a consequential unknown for which a pattern can help. Leave the choices to the participant. To judge the handover, work out which moves the recipient could justify from each set of facts available at the choice. For a choice about reopening, include a change that defeats the earlier result and one that leaves it usable. If the same information still permits both, show how to proceed on that information or how to distinguish the cases in time. Identify what remains open. To judge the recipient’s own performance, use evidence of how they resumed and why. The row count belongs to this exercise alone. No wider CGUS is required.
 
 ```text
 PatternUsePracticeContinuationDescription@Context <: U.Episteme:

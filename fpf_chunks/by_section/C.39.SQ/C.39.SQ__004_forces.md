@@ -6,12 +6,12 @@ section_id: "C.39.SQ:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:3 — Forces"
-line_start: 99997
-line_end: 100000
+line_start: 100629
+line_end: 100632
 dependencies:
   - "A.19.ECS"
   - "C.16"

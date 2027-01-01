@@ -6,12 +6,12 @@ section_id: "E.24.CD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.CD/E.24.CD__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
   - "E.24.CD:4 — Solution"
-line_start: 144428
-line_end: 144508
+line_start: 145363
+line_end: 145443
 dependencies:
   - "A.1"
   - "A.14"
@@ -88,7 +88,7 @@ When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separat
 
 For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, follow the rules for making an entry. What has to be known before it can be made? What follows whenever those rules produce that entry? For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Look for another admissible way to produce the same entry with a different answer. If the answers differ, the entry alone leaves the exact answer open. Check what the recipient can establish in time from the rule, the other fields and independent sources together. If an action suffices, could one justified response serve throughout (E.18.1 §4.2 and E.24 §4)? Trace actual work where the claim needs it.
 
-**When several forms describe related parts of the work, where do their entries meet?** Find the first decision that needs them together. Trace each entry back to the person, item, event or relation it concerns. Use the rules for issuing and changing identifiers and what was known at the time. Which matches would have to change together? Try another consistent way to match all the affected entries. Does it change what the recipient can conclude or do (SIE.5 §4.1.1)? If it does, look for the link in the work that established the correspondence. If several matches remain possible, retain unconditionally what follows under every remaining match. A needed link can be missing from every form. Use [F.0.2.OA §4.4](https://fpf.tools/F.0.2.OA:4.4) to find what the forms must let you recover or what must be established before filling them in. To decide whether its rule needs a shared definition, use §4.3 and E.24 §4.
+**When several forms describe related parts of the work, where do their entries meet?** Find the first decision that needs them together. Trace each entry back to the participant, item, event or relation it concerns. Check the rules for issuing and changing identifiers. What can each contributor know when making an entry? For existing entries, establish what actually happened and what the contributor knew then where the claim depends on it. What can the recipient use at the decision? Which matches would have to change together? Try another consistent way to match all the affected entries. Does it change what the recipient can conclude or do (SIE.5 §4.1.1)? If it does, find what establishes the correspondence. For proposed forms, work out how to supply that link in time. If several matches remain possible, retain unconditionally what follows under every remaining match. A needed link can be missing from every form. Use [F.0.2.OA §4.4](https://fpf.tools/F.0.2.OA:4.4) to find what the forms must let you recover or what must be established before filling them in. To decide whether its rule needs a shared definition, use §4.3 and E.24 §4.
 
 Use the following questions only for the distinctions the work needs.
 
@@ -129,7 +129,7 @@ When the available facts do not yet justify applying a pattern, say:
 
 > For `<work or decision>`, leave `<exact subject or claim question>` unresolved because `<missing subject, predicate, or subject pattern>`; return when `<missing fact becomes recoverable>`.
 
-Any denied reading must pass `F.19`'s grounded-contribution test. Use a longer explanation when the recipient needs it to decide a disputed point or to connect the result to the work in question.
+Before adding a warning against a rival reading, apply `F.19`’s grounded-contribution test. Keep any exclusion the task itself requires and give its grounds. Use a longer explanation when the recipient needs it to decide a disputed point or to connect the result to the work in question.
 
 Do not create an `OnticCandidateCluster`, candidate registry, scorecard, or mandatory disposition form. Continue at the applicable pattern or unresolved return; return to E.24.CD when the subject or practical use changes, or when a missing detection fact becomes available for the same inquiry.
 

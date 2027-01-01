@@ -6,12 +6,12 @@ section_id: "G.8:6"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__007_archetypal-grounding-system-episteme.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:6 — Archetypal Grounding (System / Episteme)"
-line_start: 160309
-line_end: 160329
+line_start: 161265
+line_end: 161285
 dependencies:
   - "A.10"
   - "A.21"
@@ -52,7 +52,7 @@ A workshop admits a run if it produced at least one handle within the specified 
 
 To compare the retained designs, use the archives. To compare what the runs produced, check the origin of the entries and recover discarded designs from the production records where possible. For the population you can establish, take a shape cell occupied in A. In another comparison A might have none. Then there is no occupied cell of A to look for in B. Use the same shape measurements and cell boundaries in B or establish which B entries would fall in that A cell. If a B cell straddles the boundary, inspect the measurements of its entries. Mere occupancy of that B cell can leave coverage of the A cell open. Report a gap only after excluding every B entry from the A cell. Repeat for the other occupied A cells.
 
-To check for a particular shape, inspect the designs themselves. Identify how designs were assigned to shape cells and how entries were generated and retained. The bundle identifies `DescriptorMapRef.edition`, `DistanceDefRef.edition` and the insertion and emitter policies. Here the illumination metric describes the coverage of A and B. For run eligibility, check what the workshop accepts as evidence of the dimensions and load capacity of a single handle. If the two test results suffice under that rule, establish that both passes concern the same handle and that the run produced it. For a claim about performance in use, check that the tests cover the conditions of that use. Use an illumination metric for dominance only when the CAL policy explicitly gives it that role and the admissibility trace identifies that policy.
+To check for a particular shape, inspect the designs themselves. Identify how designs were assigned to shape cells and how entries were generated and retained. The bundle identifies `DescriptorMapRef.edition`, `DistanceDefRef.edition` and the insertion and emitter policies. Here the illumination metric describes the coverage of A and B. For run eligibility, check what the workshop accepts as evidence of the dimensions and load capacity of a single handle. Where passing both tests suffices, establish that some handle produced in the run passed both. Counts for that population can suffice (§4.5). To select a handle, show how to pick one that qualifies. For a claim about performance in use, check that the tests cover the conditions of that use. Use an illumination metric for dominance only when the CAL policy explicitly gives it that role and the admissibility trace identifies that policy.
 
 **Which test result can be used on a changed task?**
 A puzzle generator has supplied two evaluation mazes. Assume the fixed solver has been tested successfully on the doorless one; the new maze adds a locked door and has not been tested. For a demonstration on the tested layout, use the successful run if the demonstration rule permits it. For an order that specifies the locked-door layout, report the result for that layout as unevaluated. Offer the doorless demonstration if the narrower use is available under the order.

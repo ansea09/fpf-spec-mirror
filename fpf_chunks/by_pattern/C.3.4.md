@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.4.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
-line_start: 63479
-line_end: 63700
+line_start: 63748
+line_end: 63969
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -119,7 +119,7 @@ For a single query scan the rows once. For repeated use, compare the short rows 
 
 When exactly `r` conditions fail and **any** set of that size is possible, fewer than `r` waivers leave a failure in every case. With at least `r`, a pass is possible. If `r > 0` and even one condition remains, it could fail. Only dropping all the additional conditions guarantees a pass then. With `r = 0` the candidate already passes.
 
-**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. Find out what the examiner can obtain and what can reach the decision maker in time. If the check can change the outcome, trace each possible starting case through the check to what could be reported. For each report, including silence when a reply may be late, keep every compatible case. Apply the test to the original or the resulting conditions as the question requires. To settle the answer in every case, no possible report can leave both a pass and a failure. Include reports that other checks would have to resolve together.
+**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. Find out what the examiner can obtain and what can reach the decision maker in time. If the check can change the outcome, trace each possible starting case through the check to what could be reported. For each possible combination of the report and the other information the decision maker could use in time, keep every compatible case. Include silence when a reply may be late. Apply the test to the original or the resulting conditions as the question requires. To settle the answer in every case, no such combination can leave both a pass and a failure. If several checks are available, test what the recipient could learn from them together in time.
 
 The two summaries above suffice for changing waivers **on the same evidence**. When further evidence rules out a row, a discarded larger failure set may become minimal. Keep access to the underlying possibilities or a way to reconstruct them if this matters. If the supplier never sent the candidate, revisit the earlier selection (C.3.3 §7.2). A check now may establish present membership while leaving earlier membership open.
 

@@ -6,12 +6,12 @@ section_id: "A.15.11:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:6 — Bias-Annotation"
-line_start: 38627
-line_end: 38633
+line_start: 38809
+line_end: 38815
 dependencies:
   - "A.15"
   - "A.15.7"

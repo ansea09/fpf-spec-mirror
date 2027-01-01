@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:12 — Relations"
-line_start: 24023
-line_end: 24028
+line_start: 24192
+line_end: 24197
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"

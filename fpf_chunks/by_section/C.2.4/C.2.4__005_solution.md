@@ -6,12 +6,12 @@ section_id: "C.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:4 — Solution"
-line_start: 61170
-line_end: 61224
+line_start: 61437
+line_end: 61491
 dependencies:
   - "A.13"
   - "A.15"
@@ -66,7 +66,7 @@ Writing can help obtain the meaning that will later be assessed. If all you have
 
 Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; give a separate history when asked for it or when the next use depends on it.
 
-When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. Try the next operation with what the unchanged account makes explicit. The recipient may now need to identify who can act where it was enough to know when an action becomes possible. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
+To see whether an account will also serve for review at `AE5`, identify the changes the reviewer must be able to assess. Set the original source aside. From what the reviewer will have, trace each change to the claims and decisions that used the earlier meaning. Could two originals fit that same account and call for different revisions? If so, keep the distinction the reviewer would need. Otherwise show how to carry out the review on those materials. When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. Try the next operation with what the unchanged account makes explicit. The recipient may now need to identify who can act where it was enough to know when an action becomes possible. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
 
 #### C.2.4:4.1 - Characteristic specification
 - **Assessed subject:** the identified episteme edition, with assessment scope and receiving use stated.

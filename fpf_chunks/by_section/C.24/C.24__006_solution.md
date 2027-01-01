@@ -6,12 +6,12 @@ section_id: "C.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:4 — Solution"
-line_start: 73568
-line_end: 73739
+line_start: 73929
+line_end: 74100
 dependencies:
   - "A.10"
   - "A.15"
@@ -96,7 +96,7 @@ To construct the route, use the backward construction and forward check in `OPS.
 
 **Who needs to know while the route can still change?** Trace what proposing, reserving and calling would each commit, including capacity other work would lose. Bring the consequences back to the planner and to anyone whose earlier choice is needed ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). If their response changes the route or another commitment, work out the consequences again from what is now committed. Keep this projection available for comparison with what happens. A report of execution needs the grounds in ATC-5.
 
-**Work back through a check.** What will the authorized chooser know before the next commitment? Group cases by that information, including silence or delay. For a guarantee, find a continuation the chooser can select for the whole group. It may branch again when a later observation permits. Test it in the state the check will leave in each case (C.40.JF:4.3–4.4). Repeat at earlier choices with one common preparation until the answers diverge (C.43:4.3). A permitted stop can protect equipment while leaving the order unfilled. If observing or interrupting competes with doing the work, try moving the observation, saving its result or changing who responds (C.44:4.4).
+**Work back through a check.** What will the authorized chooser know before the next commitment? Group cases by that information, including silence or delay. For a guarantee, find a continuation the chooser can select for the whole group. It may branch again when a later observation permits. Test it in the state the check will leave in each case (C.40.JF:4.3–4.4). Work back to the preparation needed before the answers arrive (C.43:4.3). Then follow the calls forward again. At each handover bring together all the cases that still look alike to the next chooser, even if earlier callers could tell them apart. Can that chooser get what they need and make the same justified choice throughout each such group? Where decisions depend on one another, [try the choices together](https://fpf.tools/C.32.LCA:4.4). A permitted stop can protect equipment while leaving the order unfilled. If observing or interrupting competes with doing the work, try moving the observation, saving its result or changing who responds (C.44:4.4).
 
 For a serial route with time `T` left, pair the time to get and act on each possible reply with the time its continuation requires. Include review, permission and entry exactly once. Each pair must fit in `T`. A uniform allowance for the check and decision is `T` less a sufficient bound on the remaining work across replies. Exceeding that allowance can still fit when the slower replies leave less work. Use the joint bounds before rejecting the route. If a reply can fail to arrive, derive when to stop waiting from the time needed to act without it.
 
@@ -122,7 +122,7 @@ First try the interface description, provider or existing observations. **Before
 - If a commission or prescription ceases to apply, establish whether the action still has a sufficient basis. When it reopens, return to its responsible holder before committing further resources.
 - If the action or option remains fixed and the uncertainty concerns the route, rollout order or grounds for using that route, the probe uses enactment budget and its checkpoint belongs here.
 
-A `commitTrigger` names the condition for using a specified plan. If the holder reserved adoption, return the evidence and recommendation for that decision. If the holder adopted a conditional route earlier, check that the decision remains in force and all conditions hold. State which applies. Establish permission at work entry. Apply E.16-S1.A where autonomy limits govern.
+What changes when the `commitTrigger` is met? Identify the proposed plan and who can adopt it. If the decision holder reserved adoption, meeting the trigger brings the plan to them for a decision. Return the evidence and recommendation. If a prior decision adopted the route conditionally, check that the decision still applies and its conditions hold. In both cases account for the budget spent and what remains. State which decision, if any, is still due. For bounded specialization scouting under E.16-S1.A, establish the explicit checkpoint decision through the declared guard or override path before leaving the probe state. A prior choice of route can leave this decision outstanding. Apply the autonomy limits in force. Establish permission at work entry.
 
 **When a call gets cheaper**, price the same routes again. Then ask who can change what is requested, computed, retained or repeated. Which possibilities were set aside because the call cost too much? Reconsider them even if the current plan still works. Hold the commissioned result fixed. Take a proposed change to that result back to whoever can authorise it.
 
@@ -212,5 +212,5 @@ An existing plan in ordinary prose can suffice. Include material dependencies, c
 
 #### C.24:4.7 - Closure and worked cases
 
-When asked for a plan, return a `CallPlan` with an order and budgeted route that can complete the specified action within its applicable limits, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
+When asked for a plan, return a `CallPlan` with an order and budgeted route that can complete the specified action within its applicable limits, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. Identify any separate decision needed to leave the probe under §4.2. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
 

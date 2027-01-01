@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:4 — Solution"
-line_start: 24097
-line_end: 24310
+line_start: 24266
+line_end: 24479
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -214,7 +214,7 @@ Show how to finish under the arrangements you offer. One argument can cover many
 
 **Choose the signal from the possible misreading.** Decide whether the reader needs to recognise an ordering of the account, a restriction on the work or a reference back to the same subject. For a turn the reader should follow, put the cue at the first affected choice, including in an extract that circulates alone. If the words already convey the relation, keep them. For a turn the reader should discover, trace what in the extract could suggest it and how to check it (§4.3.1, “What has the order already told me?”). In an exercise, keep that evidence available and [let the reader try first](https://fpf.tools/NSTD.3:4). If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading. Show how to match its entries to the text (A.6.3.RT.OE:4.3, §5.7).
 
-**Which order did you observe?** Which orders does the agreement allow? Which can participants carry out? Check that results used together apply to the same matter and remain valid at the point of use. When a decision relies on several people, show how their contributions can reach the decision maker together in time.
+**Which order did you observe?** Which orders does the agreement allow? Which can participants carry out? Check that results used together apply to the same matter and remain valid at the point of use. When a decision needs several contributions, show how the decision maker can obtain and use them together in time.
 
 **Can the reader revise the order?** If a restriction can change separately, keep its grounds even when it follows from the others. Listing all the old possibilities can still hide a reason.
 
@@ -224,7 +224,7 @@ When requirements interact, rederive what follows from the ones still in force. 
 
 **What has the order already told me?** Stop where you would have to decide what to examine. Cover the conclusion. When the account puts two facts side by side, could you have picked that pair with what you knew then? Keep that knowledge fixed and vary what happened later. If the opening changes with the outcome, it can explain a known result. To show how to find it, recover what prompted the comparison, how to choose its terms and what to do if the comparison comes out differently.
 
-**Test the telling.** Vary the order while preserving what each participant could know. At each choice, trace who can still offer or select each alternative to what the telling has disclosed. Keep the order and change a relation, or several together if they interact. At the point of disclosure, rederive the conclusions from the grounds that remain. Show where the account lets the reader do so (§4.3.1). For actual discovery, look first for an attempt with ordinary access to the facts before anyone singled out the relevant ones. Observe a new attempt if it could resolve a remaining question. If that selection is essential to finish in time, keep it for the work and assess the choice it leaves open (C.44:4.6).
+**Test the telling.** Vary the order while preserving what each participant could know. At each choice, trace who can still offer or select each alternative to what the telling has disclosed. Keep the order and change a relation, or several together if they interact. At the point of disclosure, rederive the conclusions from the grounds that remain. Show where the account lets the reader do so (§4.3.1). To establish independent discovery, look first for an attempt with ordinary access to the facts. What had reached the participant before the choice? Had the selection or ordering already pointed out the connection? Observe a new attempt if it could resolve a remaining question. If that selection is essential to finish in time, keep it for the work and assess the choice it leaves open (C.44:4.6).
 
 #### A.6.3.NAR:4.4 - Event model, viewpoint, and agency
 

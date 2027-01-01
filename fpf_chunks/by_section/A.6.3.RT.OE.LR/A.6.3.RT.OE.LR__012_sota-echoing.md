@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:11 — SoTA-Echoing"
-line_start: 23989
-line_end: 24022
+line_start: 24158
+line_end: 24191
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -31,7 +31,7 @@ keywords:
 
 **What does “all” attach to?** [A study of the grammar of multiply quantified statements](https://doi.org/10.1016/j.jmathb.2022.100992) describes a collective reading of a universal quantifier that can lead students to seek one witness for the whole collection. In §4.4.1 we change one argument of the predicate and ask whether the choice made for it may change too. That comparison reveals a difference between the claims even where we have no evidence about which reading a particular person adopted.
 
-**How can a condition yield a procedure?** [Dijkstra, §3.1, Example 3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) gives the composition rule for weakest preconditions. [Program Verification, Table 2.6](https://pv.cmath.eu/01-overview.html) gives the calculation for assignments and sequences. In §4.4.1 we use the backward direction to find what an earlier step must supply. For a human decision, also establish who can make it and which states that person can tell apart at the time. A separate solution in each fully described state can leave the person without a way to act.
+**How can a condition yield a procedure?** [Dijkstra, §3.1, Example 3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) gives the composition rule for weakest preconditions. [Program Verification, Table 2.6](https://pv.cmath.eu/01-overview.html) gives the calculation for assignments and sequences. In §4.4.1 we use the backward direction to find what an earlier step must supply. For a decision in the work, also establish who can make it and which states they can tell apart at the time. A separate solution for each fully described state can leave the decision maker without a way to act.
 
 **When does the check help us construct a solution?** In [syntax-guided synthesis](https://sygus-org.github.io/) the specification and the language of admissible programs make distinct demands. In §4.4.1 this distinction explains why finding an answer for every observation can still leave the writer without a procedure to give the reader. [Larrosa and Dechter, p. 7](https://ics.uci.edu/~dechter/publications/r89a.pdf#page=7) eliminate variables while retaining the means to build an optimal assignment. We derive the simpler feasibility argument for choosing parts of a design. Compare the cost of computing intermediate tests with the cost of returning to earlier choices.
 

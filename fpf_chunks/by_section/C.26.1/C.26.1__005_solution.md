@@ -6,12 +6,12 @@ section_id: "C.26.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:4 — Solution"
-line_start: 74918
-line_end: 75085
+line_start: 75281
+line_end: 75452
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -82,11 +82,15 @@ Give the supported interpretation or the gap. A change of procedure or further i
 
 Use the [workshop in §5](https://fpf.tools/C.26.1:5) to see why an accurate final map can leave a question about earlier practice open.
 
-**What did the inquiry itself settle?** Start with an action that depends on the boundary. For each participant recover who could decide, which local distinctions the action used and what crossed the boundary. Work back to the first proposal or question that could have changed the answer. Recover what people could do and what they actually did before that point.
+**What did the inquiry itself settle?** Start with an action that depends on the boundary. For each participant recover who could decide, which local distinctions the action used and what crossed the boundary. Work back to the first proposal or question that could have changed the answer. Recover what each participant could do and what each actually did before that point. Include decisions a service could already make under its own rule.
 
 Compare the earlier work with the proposed division, the agreement in force and its later use. A map can record an agreement made while drawing it. Check who could bind whom and for which decisions. To establish earlier agreement look for earlier grounds. To establish a change in the work follow the first affected decision through to its consequences.
 
 Before carrying a term across the boundary, compare the actions that its local meanings permit. Which cases treated alike in the export must the recipient still distinguish? Recover their correspondence in F.9. If the distinction has disappeared, restrict the use, restore it or change the proposed arrangement. The evidence about an inquiry can change a design choice without conferring authority to make it (§5).
+
+**Did the trial make the split work?** A bounded context sets the scope of a domain model. Where is the first decision one service makes using a reply from another? Could they still work together if the teams deployed their changes independently? What did the test harness tell the receiver before it acted? It might identify the sender’s version. In operation a log may identify it only later, when someone investigates [which reply the service used](https://fpf.tools/C.26.2:4.3.1).
+
+Follow a request through the [versions that could be in use together](https://fpf.tools/C.31.IA:4.1). Include replies still in transit during a change. At the decision, take all the cases the receiver cannot distinguish, allowing for what it knows locally and for a reply that may never arrive. Which responses would meet the commitment in every one of those cases? If none would, could the sender convey the missing distinction in time, make the decision instead or change what it supplies? If there is a common response, can we [combine the choices](https://fpf.tools/C.26.3.OR:4.5) across the services? Cover [every change the teams are free to make](https://fpf.tools/C.31.IA:4.5), including changes in combination. Compare the freedom gained with what it costs to maintain compatibility. If the teams must coordinate the switch, which changes have to go together?
 
 #### C.26.1:4.4 - Boundary interaction under concern and operational sequence
 
@@ -103,7 +107,7 @@ Operational sequence:
 5. Retain the effects, export losses, order, memory or frame conditions that matter for this use. Seek an existing trace or procedural fact that distinguishes material alternatives. For an optional comparison or probe, weigh the attainable gain against the cost (C.11.DUA §4.2). Meet any separate measurement or reporting obligation. If the distinction remains open, state its consequence.
 6. Return the supported reading and choose any needed continuation: qualify the output, redesign the probe or export, change the boundary arrangement, or use the subject method for the remaining question. A sufficient reading finishes here.
 
-Locate the sampling interval relative to any change the operation could cause. For an earlier value, check whether it was sampled then and the reading survived delivery. A later reading can also help. Start with each possible earlier condition, apply the changes and the sampling rule, and retain the histories consistent with all the evidence. If no history fits, revisit the evidence and assumptions (C.16.IR §4.4). Otherwise check the requested claim across the surviving histories. An earlier value is recoverable exactly when all surviving histories give it the same value. A coarser claim may be settled even when that value varies. If the change and sampling can overlap, compare the readings possible under each allowable order. Can the receiver still draw the same conclusion? Obtain the missing timing or restrict the claim if the conclusion depends on it (§5.1).
+Locate the sampling interval relative to any change the operation could cause. For an earlier value, check whether it was sampled then and the reading survived delivery. A later reading can also help. Start with each possible earlier condition, apply the changes and the sampling rule, and retain the histories consistent with all the evidence. If no history fits, revisit the evidence and assumptions (C.16.IR §4.4). Otherwise check the requested claim across the surviving histories. The evidence determines an earlier value exactly when all surviving histories agree on it. Where the recipient needs to use it, show how they can recover it in time. With a short finite list they can take the value from any surviving history. For an inverse calculation or sufficient bound see [C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3). A coarser claim may be settled even when that value varies. If the change and sampling can overlap, compare the readings possible under each allowable order. Can the receiver still draw the same conclusion? Obtain the missing timing or restrict the claim if the conclusion depends on it (§5.1).
 
 ##### C.26.1:4.4.1 - Why did reversing the checks change the results?
 
@@ -180,7 +184,7 @@ Use this guide when a draft says that a boundary, system, team, or service is "c
 | Recover an earlier boundary | Did discussion change the local meaning, ownership or agreement described by the final map? | Distinguish the resulting arrangement from the pre-workshop arrangement; add `F.9` only for an actual cross-context sense correspondence. | Use the supported domain account, or state which step or effect remains unknown. |
 | Read a state through an interface | What value is sampled relative to cache updates, mutations and response construction? | Interpret the output at that point in the sequence; if the needed state cannot be recovered, limit the claim and consider a different way to observe it next time. | Use adequate interface semantics, measurement or freshness grounds; do not infer a pre-state or post-state value from the verb "read" alone. |
 | Act on a transmitted decision | Did transmission or reception change the authority, trust, timing or meaning needed by this use? | Qualify the carried claim and use the applicable work or authority method. | Keep the supported transfer; identify any unresolved relation needed by the receiving use. |
-| Evaluate a proposed split | Does the evaluation depend on a change caused by the split or by the observation procedure? | Use `C.26.3` for the envelope and the probe account for the affected observation. | Use an adequate boundary or quality account, retaining a material unknown where necessary. |
+| Evaluate a proposed split | Does the evaluation depend on a change caused by the split or by the observation procedure? | If there was a trial, check what it supplied to the services. For an agreement reached during the inquiry, establish when it took effect (§4.3). Use `C.26.3` for the conditions the work must meet and §4.4 for the affected observation. | Use an adequate boundary or quality account, retaining a material unknown where necessary. |
 
 Use the direct relation pattern when the relation and participants are known, `A.6.P` when their meaning remains unclear, and `F.18` when the settled relation needs a reusable name.
 
@@ -188,7 +192,7 @@ Use the direct relation pattern when the relation and participants are known, `A
 
 **Did using the output change what we next observe?** To decide whether a probe changed the reported state, look for changes in the work, starting when the probe could first be anticipated (§4.4). Locate any change relative to the probe and receipt of its output. Trace possible responses to what the participants could know then, and check whether the operation itself changed the subject. Compare this account with changes in reporting alone and with independent causes of a change in the work. Recover the evidence that would tell them apart. Compare the interventions and near misses in §5.1.
 
-**What would happen under the rule we are about to use?** If a prediction guides action, trace who sees it, how they can respond and whose outcomes then enter the record. Separate a change in reporting from a change in outcomes. Compare proposed rules on the people and conditions each rule would bring about. To reuse the old observations, justify the transfer to those conditions. Where comparable outcomes are unavailable, identify which comparison remains open (§5.1).
+**What would happen under the rule we are about to use?** If a prediction guides action, trace who sees it, how they can respond and whose outcomes then enter the record. Separate a change in reporting from a change in outcomes. Compare each proposed rule on the cases, responses and conditions that would arise under it. Include changes in who takes part and whose outcomes can be observed. To reuse the old observations, justify the transfer to those conditions. Where comparable outcomes are unavailable, identify which comparison remains open (§5.1).
 
 Which predictors minimise the loss on the distribution produced by the current predictor? The current predictor is performatively stable if it is among them. To predict whether retraining will reproduce the current predictor, establish which data and fitting rule it uses and how it resolves ties. To choose what to deploy, ask instead how each predictor would fare on the distribution **it** would produce. A predictor can be best on its own data even though a different deployment would lead to lower loss. Revisit both questions when access, incentives or the action taken on a prediction changes.
 

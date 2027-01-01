@@ -6,12 +6,12 @@ section_id: "A.6.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:4 — Solution"
-line_start: 20557
-line_end: 20880
+line_start: 20716
+line_end: 21039
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -204,7 +204,7 @@ Use A.19 and the applicable measurement and scale patterns for numeric compariso
 
 **Does admission depend on what happened earlier?** Hold the proposed arguments fixed. Vary the preceding operations and their outcomes within the claimed scope. If the next call is admissible in one history and barred in another, put the decisive prior condition in the admission rule and state how the realizer can establish it in time. If a condition restricts the joint behavior of calls already admitted, state the law over those calls. When the participant who must act cannot tell which choice to make, [check the exchange among participants](https://fpf.tools/A.6.S:4.1).
 
-A recognition-evaluation operation declares the finite result-value domain `true | false | unknown`. It returns `true` when its governed bound argument values determine that the candidate satisfies the selected world-side criterion, `false` when they determine that the candidate fails it, and `unknown` when missing evidence or an unavailable dependency prevents either determination. Here `unknown` means that the governed values determined neither satisfaction nor failure; the application may still be admitted and occur. Candidate status and any receiving-work disposition remain separately governed.
+A recognition-evaluation operation declares the finite result-value domain `true | false | unknown`. It returns `true` when its governed bound argument values determine that the candidate satisfies the selected world-side criterion, `false` when they determine that the candidate fails it, and `unknown` when missing evidence or an unavailable dependency prevents either determination. When deciding this by possible cases (§4.2), first establish that at least one fits. If none does, check the inputs and the declared treatment of inconsistent evidence. Agreement across an empty list establishes neither verdict. With cases left on both sides, the governed values determine neither satisfaction nor failure. The application may still be admitted and return `unknown`. Candidate status and any receiving-work disposition remain separately governed.
 
 World-side satisfaction or failure follows the direct criterion and candidate facts whether or not the project can currently determine them. Measurements, evidence, and assurance may support or warrant claims about those facts or about the returned judgment.
 
@@ -249,7 +249,7 @@ Which candidates did the team need to consider? Find what was being compared and
 
 If the candidate reached the comparison, check whether the results justify its exclusion under the rule applied there. To explain a past rejection, establish what led to it at the time. A valid reason discovered later can justify a new decision. If the candidate never reached the comparison, check how the proposals were generated, filtered and passed on.
 
-To find out whether an omission mattered, reconstruct the answer with and without the candidate under the original conditions, where the evidence allows. Could both calculations give the reported answer? If so, seek evidence of the inputs actually used (§5.3). Check the actual return before attributing the reported set to this invocation. Trace the origin of a reused result as well as the current application.
+To find out whether an omission mattered, reconstruct the answer with and without the candidate under the original conditions, where the evidence allows. Compare what each calculation determines or leaves open for the decision. If the rule gives the same unique answer either way, that answer is independent of this omission under those conditions. Could both calculations give the reported answer? Then the answer alone cannot show whether the candidate was considered. For that question seek evidence of the inputs actually used (§5.3). Check the actual return before attributing the reported set to this invocation. Trace the origin of a reused result as well as the current application.
 
 **Who made each choice?** The designer may have fixed the rule, a service may have applied it and another participant may have chosen among the returned options. At each choice, identify what the participant could still vary. If a service had already narrowed the list, who set that filter? Look for the instruction or setting in force and what that participant actually did with the result while the choice was open. When attributing a revision, recover the developer’s first proposal and what the developer had already received. Helping a developer locate the omission can change which discovery you can credit to that developer (C.39.QR §4.6).
 

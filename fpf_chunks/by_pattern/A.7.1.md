@@ -6,18 +6,15 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
-line_start: 30828
-line_end: 31011
+line_start: 30998
+line_end: 31181
 dependencies:
-  - "A.11"
   - "A.7"
-  - "A.7.1"
   - "A.7.2"
   - "A.7.CP"
-  - "A.8"
   - "C.19.2"
   - "E.24"
   - "E.24.UK"
@@ -40,7 +37,7 @@ keywords:
 
 Use this pattern when a clear or apparently clear engineering claim produces the wrong action, identity, dependence, obtaining, responsibility, or projection consequence, and a typed or constructive distinction may repair it. One grounded counterexample or one subject-pattern invariant can trigger the work; you do not need two alternative ontologies before starting.
 
-Start with the result the engineer sought or the difficulty they noticed. Include any claim already in dispute. If you have only a failure, follow the work to what someone could no longer do or establish. If a rule was broken, find what it prescribed or ruled out in this case. At the step in question, look for a claim that could justify what happened or block an alternative. Would it allow a faulty result or exclude a permissible way of doing the job? Compare what it allows with what would let the work proceed and with any applicable rule (§§4.2, 4.4). If someone acted, trace what the person or controller took as sufficient. If you can reconstruct only a possible reason, test that explanation without attributing it to the decision maker. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
+Start with the result the engineer sought or the difficulty they noticed. Include any claim already in dispute. If you have only a failure, follow the work to what someone could no longer do or establish. If a rule was broken, find what it prescribed or ruled out in this case. At the step in question, look for a claim that could justify what happened or block an alternative. Would it allow a faulty result or exclude a permissible way of doing the job? Compare what it allows with what would let the work proceed and with any applicable rule (§§4.2, 4.4). If someone acted, trace what the decision maker took as sufficient. For a joint decision, find how the participants’ contributions counted together. If you can reconstruct only a possible reason, test that explanation without attributing it to the decision maker. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
 
 **Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same claim or decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
 
@@ -69,7 +66,7 @@ Which distinction could change the engineering conclusion, the action or its gro
 | Consequence focus vs ontological completeness | The next action may need one distinction, while the subject admits many legitimate constructions. |
 | Subject-pattern reuse vs missing ontology | Existing patterns should decide ordinary cases, yet a durable missing distinction sometimes must be admitted. |
 | Early stop vs hidden projection loss | Coarse accounts are economical until a consequential counterexample defeats them. |
-| Domain inquiry vs ontology analysis | Missing facts require observation; conflated kinds require conceptual repair. |
+| Domain inquiry vs ontology analysis | Could what you already know settle the question? Seek evidence for any fact still needed (§4.3). When known differences disappear in the rule itself, reconsider what it distinguishes. |
 | Working account vs reusable record | A local decision may be enough; recurrence, automation, dispute, or high consequence can justify durable capture. |
 
 ### A.7.1:4 - Solution
@@ -126,11 +123,11 @@ These are method-result dispositions, not new U-kinds. Each names the affected u
 
 #### A.7.1:4.5 - Decide whether the working account is enough
 
-A working account is sufficient when admitted direct kinds and relations warrant the conclusion or move you owe, with the required grounds and guarantee, under every construction still in play. When you owe one move, that same move must work throughout. When you owe a choice of moves, establish which options must remain available and check that they do. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
+Check that at least one construction fits the established facts and applicable rules. If none does, revisit the conflicting premises. Otherwise a working account is sufficient when admitted direct kinds and relations warrant the conclusion or move you owe, with the required grounds and guarantee, under every construction still in play. For a move due now, find one that works across every construction you cannot yet distinguish. If you are to provide a procedure, follow the choices to their deadlines. What can each participant tell apart by then? Find rules that work together on that information (A.7.2 §4.1, step 4). For any choice that must remain open, keep all promised options available from the same preparation until the decision can guide the work. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
 
 Save the ontology result when reuse, dispute, consequence, automation or cross-pattern change makes persistence valuable.
 
-Admission of a proposed framework pattern or U-kind follows E.24 or E.24.UK respectively; a local distinction follows its subject rule. Persistence alone opens no new-kind admission. If a needed predicate or kind remains unadmitted, return the missing governor or affected blocked claim; rely on it only after the applicable positive admission.
+Apply the subject rule to a local distinction. For rules that several patterns would have to define together, use E.24 to decide whether a durable ontic is needed. For a proposed public U-kind use E.24.UK. Admission or refresh of the pattern that teaches the method is a separate decision under E.19. Persistence alone opens no new-kind admission. If a needed predicate or kind remains unadmitted, return the missing governor or affected blocked claim; rely on it only after the applicable positive admission.
 
 #### A.7.1:4.6 - Reopen and teach without premature structure admission
 
@@ -209,7 +206,7 @@ Ontology effort should scale with the consequence that changes. A subject-patter
 - **Consumes:** `A.7.CP` claim content when load-bearing; uses `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs the reasoning-basis account under §4.4.
 - **Coordinates with:** `A.7.2` when a material cross-pattern premise conflict is current; neither method is the other's parent or source of premise truth.
 - **Returns to:** direct relation, local system-role-kind, assignment, System, state, capability, Method, Work, responsibility, evidence, temporal, structural, and domain patterns for the claim being repaired.
-- **Uses for new framework-pattern or U-kind proposals:** `E.24` or `E.24.UK`, with `A.8` and `A.11`. A.7.1 itself admits neither; local kinds and relations retain their subject rules.
+- **For a distinction needed beyond this use**, apply the subject rule, A.8 and A.11. Use E.24 to decide whether to introduce a durable ontic, E.24.UK for a proposed public U-kind and E.19 for admission or refresh of a pattern. This analysis alone admits none of them.
 - **Preserves:** `A.7` Distinction and `A.22.CGUS` admission law.
 
 ### A.7.1:End

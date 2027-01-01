@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.2.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
-line_start: 21138
-line_end: 21606
+line_start: 21297
+line_end: 21767
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -258,6 +258,8 @@ On objects, `α(X)` is the EntityOfConcern resolved through `entityOfConcernRef(
 Thus a preserve-mode arrow maps to the base identity even when f is not an identity arrow in Ep, while a retarget-mode arrow maps to the unique formal arrow between its different endpoint entities. `α` intentionally forgets the rule that distinguishes two Ep arrows with the same endpoint entities.
 
 **Practitioner check.** Point to X, Y, and f; resolve both EntitiesOfConcern; and identify the resulting endpoint arrow. For a proposed composition, check whether both arrows use the same middle episteme under C.2.1. Follow each final assertion back through the intermediate account to its sources, carrying forward any further premises and their conditions. Use the substrate’s composition rule to form the candidate and check P0-P2 for it. For the family apply the laws below.
+
+If the substrate identifies arrows by an equivalence on their descriptions, first check that equivalent descriptions give the same source and target epistemes. Now replace one description by an equivalent one before composing. With the other arrow fixed, the composition must still be defined and its result must remain in the same class. Check this on either side for all matching arrows. Then replacing both in succession leaves the class unchanged, so the rule on descriptions gives one composite of the classes. A failure means we must distinguish the descriptions in this use or change how we compose them. Agreement of the endpoint subjects alone cannot secure this law.
 
 1. **Identities.** For each admitted episteme X, Ep contains `id_X : X -> X`. For every `f : X -> Y`:
 

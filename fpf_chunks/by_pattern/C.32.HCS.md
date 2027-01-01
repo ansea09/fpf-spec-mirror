@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.HCS.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
-line_start: 89446
-line_end: 89657
+line_start: 89940
+line_end: 90151
 dependencies:
   - "A.19"
   - "C.11"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.32.HCS:1 - Problem frame
 
-Use this pattern to choose the first characteristics to investigate in an architecture. You may be narrowing a long catalogue or looking for a property that no one has named yet. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
+Use this pattern to choose the first characteristics to investigate in an architecture. You may be narrowing a long catalogue or looking for a property that no one has named yet. Begin with what is being organized and for whose use. Changing the structure of a review method, changing who can take part in reviews and investigating one completed review can each call for different characteristics.
 
 Primary working reader: an architect or architecture-responsible practitioner choosing a small first set of architecture-characteristic heads for an admitted holon family or another recovered architecture-bearing family, after naming the described holon or source-bearing episteme or publication context and any recovery patterns used.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:1 — Problem frame"
-line_start: 108103
-line_end: 108112
+line_start: 108813
+line_end: 108822
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.40.OD:1 - Problem frame
 
-**Use this when** a successful project leaves you dependent on the people who chose the problem, devised the method or made the result usable. Or you have discovered something and can see no way for anyone to develop it further. Who could now undertake work that was previously out of reach? What would let them improve how they do it?
+**Use this when** a successful project leaves you dependent on those who chose the problem, devised the method or made the result usable. Or you have discovered something and can see no way for anyone to develop it further. Who could now undertake work that was previously out of reach? What would let them improve how they do it?
 
 Open-ended development here means growth in knowledge, understanding or methods that expands what can be obtained reproducibly and enables work on further problems worth solving. A person, a team, a provider or independent practitioners can undertake it. A better explanation can open a research question before any application is known.
 

@@ -6,12 +6,12 @@ section_id: "C.22:6"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__008_archetypal-grounding-tell-show-show.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:6 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 71694
-line_end: 71753
+line_start: 72053
+line_end: 72112
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -32,7 +32,7 @@ keywords:
 
 ### C.22:6 - Archetypal Grounding (Tell–Show–Show)
 
-What must a task description let the recipient decide? Group the tasks the chooser cannot tell apart in time. For an exact list of eligible methods, check that the lists agree within each group. For one usable method, check whether the same choice works throughout the group (§5.2). In A and B, trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the person choosing a solver must know about the task. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
+What must a task description let the recipient decide? Group the tasks the chooser cannot tell apart in time. For an exact list of eligible methods, check that the lists agree within each group. For one usable method, check whether the same choice works throughout the group (§5.2). In A and B, trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the selector needs about the task and can obtain in time. If it returns a shortlist, who makes the next choice? What grounds must reach that agent with the list? If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
 
 **A. Differential equations (continuous systems, solver choice).**
 

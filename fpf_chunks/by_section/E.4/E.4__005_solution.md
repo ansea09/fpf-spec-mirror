@@ -6,12 +6,12 @@ section_id: "E.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4/E.4__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.4 — FPF Ecosystem Architecture: Framework Families, Products and DPF Suites"
   - "E.4:4 — Solution"
-line_start: 117138
-line_end: 117384
+line_start: 117961
+line_end: 118215
 dependencies:
   - "C.20"
   - "C.33"
@@ -50,6 +50,12 @@ keywords:
 Describe an FPF-grounded pattern ecosystem as a family of framework editions and publication and access-facing presentation carriers, plus access routes, over selected structures. For each durable ecosystem-architecture claim, or technical claim on which later work will rely, state the exact subject and relation and cite the defining or constraining ClaimGraph in its subject pattern. The smallest route below needs no ClaimGraph citation when ordinary guidance or a stop already answers the question.
 
 A principle framework edition renders a selected architecture in pattern-language form for a declared reader and use. That architecture covers recurring problem situations, forces, known failure modes, reusable SoTA solution moves, consequences, cases, relation records, evaluation methods, and refresh conditions. Known failure modes include beginner mistakes and experienced-practitioner failures caused by stale, local-only, or non-SoTA practice.
+
+**How do principles narrow the search?** Start with what a proposed solution must achieve. Which principle applies here, on what grounds, and what would following it require of this design? What fails if that condition is absent? If the condition would suffice for success, losing it removes that assurance. Look for other grounds on which the same method could still work. If this method requires something unavailable, look for another way to produce its effect. Now take a choice you are considering for part of the design. Trace the effect the recipient needs back to what any solution must supply. Compare that with what would still be possible after this choice. Can you bound what all remaining parts together could supply, even with favourable assumptions? Would every completion fall short or break an applicable rule or agreement? If so, you can set aside all the designs that depend on it. This can save the work of developing and trying each one. Keep the reason and the conditions under which it holds. A change there can [reopen a whole family of designs](https://fpf.tools/A.22.CGUS:4.5).
+
+**What connects the patterns?** Take a choice that matters to several contributions. Follow it into each. Where they refer to the same part, occurrence or decision, carry its conditions back to the others. If that changes what another contributor can supply, trace the effect in turn. Try building one solution that meets all the applicable conditions together. A solution still under consideration may fail that test. If the search stalls, find which restrictions follow from the problem and which came from a particular method or division of work. Try changing the latter where the terms allow it ([C.32 §4](https://fpf.tools/C.32:4)). Use E.3 for conflicts between governing provisions. Use E.11.PUR to decide which pattern uses fit the work and what, if anything, has to come first.
+
+When one pattern governs how another is written, find the rule the author has to apply and the part of the explanation it shapes. For a claim that one pattern specialises another, find what the narrower pattern must retain from the broader one, what it changes and where it applies (E.8 §4.2.2). For specialisation of the methods themselves, show which construction or constraints the narrower method inherits and what further conditions it imposes (§4.2.2). A teaching sequence can illustrate how to use both. Recover the dependencies from what each step requires and supplies ([A.22.CGUS §4.4](https://fpf.tools/A.22.CGUS:4.4)).
 
 Start with the smallest route that answers the current question:
 
@@ -246,6 +252,8 @@ The series need not have one total version order. Supersession, unavailability, 
 If the series ends or is reidentified as another series, current belonging to the old series ends; the past fact remains. Establish belonging to any other series under that series’ constitution and admission rules. If a claimed earlier admission never satisfied the rule, correct the false claim instead of preserving it as historical truth.
 
 The same publishing arrangement can be used for a constituent DPF, a Suite framework or an independently managed Reference. It describes their publication continuity, not `DisciplinePartOfRelation`. A series may end while the described discipline continues, and a revised Suite edition may correct its account of that discipline. Establish publication, availability and maintenance separately through E.17, E.24.PUB, C.2.P and G.11 when those claims matter. Do not make a routine reader reconstruct admission decisions merely to use a current Method.
+
+**Which series does a publisher include together?** A publisher may keep a collection of independently issued series for a particular readership. To find its members at a given time, start with the collection’s own rule (A.14 §4). Which series can enter, what puts one in or takes it out, and what lets you recognise the same collection through a change? Apply the rule in force then. If membership follows from meeting certain conditions, establish whether the series met them then. If the publisher decides, check when each admission or withdrawal took effect, including any later readmission. An included series can acquire a new edition without leaving the collection. Check separately which editions a reader could obtain. The publisher can include the series of a separately issued Architectural Reference alongside the DPF series. To reproduce a particular use, recover which editions were actually used. The collection can remain the same while that selection changes. Which disciplines form a whole is a separate question (§4.2.1).
 
 #### E.4:4.3 - State the ecosystem architecture for the declared use
 

@@ -6,12 +6,12 @@ section_id: "C.39.PAR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:3 — Forces"
-line_start: 98528
-line_end: 98531
+line_start: 99117
+line_end: 99120
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -29,5 +29,5 @@ keywords:
 
 ### C.39.PAR:3 - Forces
 
-A familiar operation spares me the work of building it. It can hide the very distinction that would suggest another task. Making two changes together can remove a whole class of mistakes and cost me the ability to vary one alone. What I can do in a single thought may take several people, tools and earlier decisions to carry out.
+A familiar operation spares me the work of building it. It can hide the very distinction that would suggest another task. Making two changes together can remove a whole class of mistakes and cost me the ability to vary one alone. What I can do in a single thought may take several participants, tools and earlier decisions to carry out.
 

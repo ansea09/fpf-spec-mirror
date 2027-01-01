@@ -6,12 +6,12 @@ section_id: "C.21:6"
 section_title: "Archetypal Grounding (five domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__008_archetypal-grounding-five-domains.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:6 — Archetypal Grounding (five domains)"
-line_start: 71250
-line_end: 71285
+line_start: 71609
+line_end: 71644
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -74,7 +74,7 @@ Count that directed relation once in the numerator of AlignmentDensity and the c
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-For two independent selections of work, the chance of encountering different traditions is `1 − HHI`. For the expected information in the tradition of a single draw, use entropy (§4.1). Here the category set stays fixed at three.
+For two independent selections of work from the same distribution, the chance of encountering different traditions is `1 − HHI`. For the expected information in the tradition of a single draw, use entropy (§4.1). Here the category set stays fixed at three.
 
 **Both HHI and entropy can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. HHI reaches `19/32`, so the probability of drawing different traditions falls to `13/32`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
 

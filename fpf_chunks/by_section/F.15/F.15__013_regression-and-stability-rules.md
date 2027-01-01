@@ -6,12 +6,12 @@ section_id: "F.15:11"
 section_title: "Regression and stability rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__013_regression-and-stability-rules.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:11 — Regression and stability rules"
-line_start: 152163
-line_end: 152221
+line_start: 153114
+line_end: 153172
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -105,7 +105,7 @@ A later equivalence claim requires an exact Equivalence profile, true predicate,
 #### F.15:11.6 - Status and system-role-kind relation structure
 
 **RSCR-F15-E11 (Status-window and status-use stability).**
-Compare the exact status family and value definitions, target, scope, window, source condition, and intended use at `@t0` and `@t1`. Changed time, scale, confidence, or edition does not create a new family or preserve an old result automatically.
+Compare the exact status family and value definitions, bearer, target, scope, window, source condition and intended use at `@t0` and `@t1`. Changed time, scale, confidence, or edition does not create a new family or preserve an old result automatically.
 
 **RSCR-F15-E12 (System-role-kind relation stability).**
 Preserve, retire, or restate each entry rule and each distinct admission substitution, incompatibility, monotonic kind order, residual qualification, joint-admission bundle or selected `SystemRoleKindRelationStructure` before using it in a naming, assignment, or Work claim. No later description or fused label substitutes for the relation occurrence.

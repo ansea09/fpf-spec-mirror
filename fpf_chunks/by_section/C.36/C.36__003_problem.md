@@ -6,12 +6,12 @@ section_id: "C.36:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:2 — Problem"
-line_start: 94676
-line_end: 94691
+line_start: 95209
+line_end: 95224
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ The same name can hide different judgements about what persists as a practice sp
 - a method family or method relation structure
 - a work family or family of performed works
 - a local system-role kind, its classification judgment, or a separately obtaining system-role-assignment occurrence
-- a discipline or collective holon
+- a population of practitioners, a collective holon or a discipline
 - a canon or memory episteme
 - a recognition, selection, measurement, or visibility relation
 - a mediation system, product architecture, platform architecture, or algorithmic mediator

@@ -6,12 +6,12 @@ section_id: "F.11:15"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__016_acceptance-tests.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:15 — Acceptance tests"
-line_start: 150855
-line_end: 150872
+line_start: 151804
+line_end: 151821
 dependencies:
   - "A.13"
   - "A.15"
@@ -56,7 +56,7 @@ keywords:
 
 #### F.11:15.2 - Regression
 
-* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Trace each claim of actual use to the instructions that reached the performer and guided that Work (§6.5). Agreement with an instruction shared by both editions leaves the choice of edition open.
+* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Trace each claim of actual use to the instructions that reached the performer and guided that Work (§6.5). Agreement alone with an instruction shared by both editions cannot distinguish them. Evidence of which text was available and used may still settle the question.
 * **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.

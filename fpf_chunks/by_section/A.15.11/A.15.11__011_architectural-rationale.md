@@ -6,12 +6,12 @@ section_id: "A.15.11:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:10 — Architectural Rationale"
-line_start: 38666
-line_end: 38673
+line_start: 38848
+line_end: 38855
 dependencies:
   - "A.15"
   - "A.15.7"

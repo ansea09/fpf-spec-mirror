@@ -6,12 +6,12 @@ section_id: "C.29:9"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__010_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:9 — Conformance Checklist"
-line_start: 79671
-line_end: 79708
+line_start: 80092
+line_end: 80129
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -74,7 +74,7 @@ Use this checklist after constructing or delimiting the result in :4.1. Its cond
 | `CC-C29-2 Named mathematical object` | A mathematical phrase affecting explanation, decision, prediction, publication, comparison, assurance input, bridge, or reusable transfer names a concrete `CandidateMathObject`, not a family label alone. | Prevents a family label from replacing the mathematical object. |
 | `CC-C29-2a Intervention preservation` | If `LensMappingMode` is abstraction, quotient, coarse-graining, macro-model, or simulation and causal use is being claimed, state whether intervention and counterfactual structure is preserved, approximated, lost, unresolved, or outside the claim, then apply `C.28` for causal-use question and verdict. | Keeps intervention and counterfactual claims tied to their causal support. |
 | `CC-C29-3 Lens mapping mode` | State the `C.29`-local lens mapping mode and the concrete correspondence. If bridge semantics are claimed, apply `F.9`. | Makes the correspondence and any needed semantic Bridge explicit. |
-| `CC-C29-4 Relation used in the work` | Show how the representation expresses a particular dependency or operation in the subject. For a transferred operation compare its effect in both accounts through C.29.1. To obtain an exact answer, establish that there is at least one compatible original. Show how to get the answer and why every such original gives it. If any one acceptable answer will do, test for one that works across the cases (§4.1.2). If the user must retain a choice, check that each promised option can still be selected and carried out. | Shows why the operation answers the question about the subject. |
+| `CC-C29-4 Relation used in the work` | Show how the representation expresses a particular dependency or operation in the subject. For a transferred operation compare its effect in both accounts through C.29.1. To obtain an exact answer, establish that there is at least one compatible original. Show how to get the answer and why every such original gives it. If any one acceptable answer will do, test for one that works across the cases (§4.1.2). If the user must retain a choice, check that the same preparation leaves every promised option available until the user chooses and allows the chosen one to be carried out. | Shows why the operation answers the question about the subject. |
 | `CC-C29-5 Lost structure` | State which source distinctions or operations do not transfer. For a claim that all those needed in this use are available, show how the reader recovers them under C.29.1. Distinguish any extra objects used in the calculation from objects in the work. Identify any loss you could neither establish nor rule out. | Supports lossless embeddings as well as lossy representations. |
 | `CC-C29-6 Mathematical result` | State the mathematical result and what it lets the practitioner do. If a quantity or relation is invariant, name the changes under which you established that claim (§4.6). | Distinguishes finding something useful from showing that something stays the same. |
 | `CC-C29-6a First-principles family recovery` | When a first-principles lens-family row from `C.29:4.2b` is used for claim-bearing lens use, recover the concrete `CandidateMathObject` for the candidate family, how the construction expresses the relation used in the argument, which distinctions it leaves out, visible payoff, lens-use boundary value, and stop condition or neighboring-pattern application for that family. | Prevents family names such as boundary, cohomology, symmetry, variational, RG, diagonal, composition, probability, information, or structural-information compression from replacing MathLensUse recovery. |

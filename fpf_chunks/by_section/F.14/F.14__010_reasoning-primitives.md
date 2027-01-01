@@ -6,12 +6,12 @@ section_id: "F.14:9"
 section_title: "Reasoning primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__010_reasoning-primitives.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:9 — Reasoning primitives"
-line_start: 151751
-line_end: 151778
+line_start: 152702
+line_end: 152729
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -60,7 +60,7 @@ existingDesignationOrLocalExpression(v, u) is sufficient and no more burdensome 
   -> keep it. Use F.8 for the comparison and resolve exact cells for any separate semantic test.
 ```
 
-An obtaining `systemRoleKindBundleRelation(K1, K2)` does not by itself establish a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
+For a bundle involving `K1` and `K2`, take the set of kinds together with the rule for admitting assignments jointly (A.2.7 §4.5). Requiring one holder for both and requiring different holders give different rules for that same set. Neither arrangement by itself establishes a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
 
 ```text
 statusVariant(S, windowOrValue)

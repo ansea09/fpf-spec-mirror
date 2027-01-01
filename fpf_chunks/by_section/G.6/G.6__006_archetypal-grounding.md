@@ -6,12 +6,12 @@ section_id: "G.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:5 — Archetypal Grounding"
-line_start: 159388
-line_end: 159425
+line_start: 160344
+line_end: 160381
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -76,7 +76,7 @@ G.6 may give this chain one `PathId` only after the measurement, work, binding, 
 
 #### G.6:5.2 - Resource aggregation
 
-To trace a total, establish which contributions it uses and how it treats overlaps. Suppose two run totals include the same warm-up. Follow both to the warm-up measurement. If they used the same occurrence, trace how the aggregation counted it once under the applicable allocation rule. Identify the inputs and their uncertainty, the work and overlap, the policy edition, the aggregation Work, its result and the statement reporting it, with their sources and references (§4.1). Time labels alone leave that overlap open. An emissions verdict remains separate.
+To trace a total, establish which contributions it uses and how it treats overlaps. Suppose two run totals include warm-up and the allocation rule counts each warm-up once. Trace both totals to the measurements and the work they cover. If both include the same occurrence, check how many times the aggregation counted it. Identify the inputs and their uncertainty, the work and overlap, the policy edition, the aggregation Work, its result and the statement reporting it, with their sources and references (§4.1). Time labels alone leave that overlap open. An emissions verdict remains separate.
 
 For alternative sufficient sets (§4.3), suppose the rule requires at least two of three signatures. Check both signatures within each pair and accept any complete pair. Starting with all three valid signatures, losing one leaves the other pair. Starting with just two, losing one leaves no complete pair.
 

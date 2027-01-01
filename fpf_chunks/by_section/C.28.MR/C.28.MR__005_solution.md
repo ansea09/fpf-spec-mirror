@@ -6,12 +6,12 @@ section_id: "C.28.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:4 — Solution"
-line_start: 78421
-line_end: 78484
+line_start: 78832
+line_end: 78895
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -49,7 +49,7 @@ Replace each targeted mechanism by the specified constant or function. Keep the 
 
 **If the new rule acts on the proposal, keep the computation that makes it in the model.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Can an authorized participant obtain [the distinctions the rule uses](https://fpf.tools/C.28:4.10.2) in time to act? If asking changes the mechanism, derive the proposal under the request and follow its other effects too. What would change if the rule used that reply rather than the ordinary proposal ([C.28.CM:4.6.2](https://fpf.tools/C.28.CM:4.6.2))?
 
-**Which earlier decisions can we reuse?** Find the first point where the two courses could diverge, including what people expect while planning ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). From there, derive each proposal from the history the new rule would produce. Include the effects of announcing a proposal even if it is later withdrawn. A retained function gives the old answer when its inputs are unchanged or the change leaves its output invariant. Otherwise recompute it. If we lack the response to a new history, carry the possible responses into §4.4.
+**Which earlier decisions can we reuse?** Find the first point where the two courses could diverge, including what the planners expect ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). From there, derive each proposal from the history the new rule would produce. Include the effects of announcing a proposal even if it is later withdrawn. A retained function gives the old answer when its inputs are unchanged or the change leaves its output invariant. Otherwise recompute it. If we lack the response to a new history, carry the possible responses into §4.4.
 
 A record of proposals and the evidence for admission may let us [reconsider the same proposals](https://fpf.tools/C.40:4.12.1). If a different winner supplies the starting material for the next proposal, recover [the permitted edit and what it could produce](https://fpf.tools/C.40:4.8.1). If the successor must [change the way proposals are made](https://fpf.tools/C.22.1:7.1), locate the first choice they would have to make themselves. Can they change it while they still have the means to carry it out?
 

@@ -6,12 +6,12 @@ section_id: "C.16.MR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:7 — Conformance Checklist"
-line_start: 66953
-line_end: 66963
+line_start: 67268
+line_end: 67278
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -28,7 +28,7 @@ keywords:
 ### C.16.MR:7 - Conformance Checklist
 
 - **CC-C16.MR-1 - Sought property.** Subject, Characteristic and target conditions identify what is to be determined.
-- **CC-C16.MR-2 - Indication production.** The procedure's consequential interactions and transformations have relations with recoverable meanings.
+- **CC-C16.MR-2 - Indication production.** Explain how the procedure produces the indication. For an inference from a record, include how the indications enter it and what could reach the recipient in time.
 - **CC-C16.MR-3 - Shared values.** Composed relations agree on units, stages and shared quantities.
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
 - **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.QD.CF.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
-line_start: 56541
-line_end: 56775
+line_start: 56794
+line_end: 57028
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -62,7 +62,7 @@ Enter at the unresolved step. A short explanation beside the model can carry the
 
 #### B.5.QD.CF:4.1 - State what must be obtained and where the conflict arises
 
-Establish which results are due in their own right. Where a result is to serve another operation, try that operation with what would reach it, then without that contribution. If it still works, find out whether it drew on something else or could do without the effect. Where preferences matter, find out what the people affected value in the result or in the way it is obtained. Check your interpretation with them where possible. Compare proposals that serve different preferences. Try varying the contribution and its timing to see when their work would suffer. State what you propose as a means. Derive any limits imposed by the way the system operates. Check separately what a rule or agreement prescribes, for whom and when. A limit may have both grounds. Preserve those grounds throughout the attempt.
+Establish which results are due in their own right. Where a result is to serve another operation, try that operation with what would reach it, then without that contribution. If it still works, find out whether it drew on something else or could do without the effect. Where preferences matter, find out what the affected parties value in the result or in the way it is obtained. Check your interpretation with them where possible. Compare proposals that serve different preferences. Try varying the contribution and its timing to see when their work would suffer. State what you propose as a means. Derive any limits imposed by the way the system operates. Check separately what a rule or agreement prescribes, for whom and when. A limit may have both grounds. Preserve those grounds throughout the attempt.
 
 What conflicts? Two statements may contradict each other, two operations may compete for the same resource at the same time, or participants may disagree about a premise or a priority. A trade-off can permit both outcomes to some degree. Recover the conflict that matters for the construction.
 
@@ -112,13 +112,13 @@ Use this argument only when releasing a tie keeps every previously feasible choi
 
 #### B.5.QD.CF:4.4 - Construct a small answer and return it to the whole need
 
-Try the change in the work that prompted it. Show how the **same arrangement** delivers all the intended results together within the applicable limits. For each new freedom, find out who can use it and when. If you control the choice, show how to make it in time. For a guarantee, check the choices left to others under its terms. Could any of them defeat another result or break a rule or agreement? Check what must persist, what must cease to be available and what must still be possible during the change. Reuse grounds that still apply ([§5.2](https://fpf.tools/B.5.QD.CF:5.2)).
+Try the change in the work that prompted it. Show how the **same arrangement** delivers all the intended results together within the applicable limits. For each new freedom, find out who can use it and when. If you control the choice, show how to make it in time. If a choice must stay open, can the holder still take any promised option after the same preparation? If success is promised whatever the holder chooses, could an allowed choice defeat another result or break a rule or agreement? Check what must persist, what must cease to be available and what must still be possible during the change. Reuse grounds that still apply ([§5.2](https://fpf.tools/B.5.QD.CF:5.2)).
 
 **When must the choices separate?** Follow each proposed commitment to the choices it would leave open. If it would foreclose a required response, [return that consequence to the planner](https://fpf.tools/C.43:4.1.1). When a later signal will tell you which result is needed, work back from the time the result is due. Include receiving, interpreting and acting on the signal (C.27.RTA:4.4).
 
 Suppose one controller starts in a known state, actions have known deterministic effects and the possible messages are fixed. Include absence of a signal as an observation whenever delivery by the decision time can fail. Suppose the controller can first distinguish cases at the appointed observation time. At that proposed observation time, find which states the controller can reach while meeting the earlier obligations. Include in each state everything the continuation depends on. For each message, work back to the states from which one permitted response can finish in time **in every case giving that message**. Keep only reachable states that pass for every message. Before the signal the same preparation must serve them all. Conversely, reach any such state and attach a continuation for each message ([§5.1](https://fpf.tools/B.5.QD.CF:5.1)).
 
-If the same information can arrive earlier and be held unused without changing the available actions, means or obligations, any such earlier arrival also works. On a finite calendar find the last workable time by moving back from the deadline. If the message itself changes what is permitted, derive the reachable states anew for each timing. When preparation changes what can be learned, use the messages it leaves possible, including silence. One continuation rule must still work for all cases left indistinguishable by the same message.
+If the same information can arrive earlier and be held unused without changing the available actions, means or obligations, any such earlier arrival also works. On a finite calendar work back from the deadline until you find a time that works or rule out every available time. If the message itself changes what is permitted, derive the reachable states anew for each timing. When preparation changes what can be learned, use the messages it leaves possible, including silence. One continuation rule must still work for all cases left indistinguishable by the same message.
 
 Distinguish compatibility, an operation that could realize it, and an achieved result. A mathematical witness can settle a design question. Deploying that design requires the physical or organizational means to realize it. A proof of impossibility can settle feasibility. If a working arrangement was commissioned, the proof explains why it cannot be supplied under those conditions. Only the holder of that choice can revise the obligation or accept the finding in its place.
 

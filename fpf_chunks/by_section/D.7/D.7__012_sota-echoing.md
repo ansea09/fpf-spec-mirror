@@ -6,12 +6,12 @@ section_id: "D.7:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:11 — SoTA-Echoing"
-line_start: 116360
-line_end: 116369
+line_start: 117183
+line_end: 117192
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -31,7 +31,7 @@ keywords:
 
 **Who has to ask?** Adopt the questions about effective review in Alfrink and colleagues, [*Contestable AI by Design*, §§6.1.3–4](https://link.springer.com/article/10.1007/s11023-022-09611-z). In §4.2 work back through the exchange of reasons, the reviewer's powers and the burden of contesting. A review triggered by a decision cannot by itself protect someone who never got one. Compare the [OECD's account of proactive services, §5.5](https://www.oecd.org/en/publications/digital-government-outlook_0496b2bc-en/full-report/building-human-centred-and-proactive-government-services-in-the-digital-age_7cc9d8c5.html): a public service can itself identify likely recipients, prompt them or deliver a benefit. Adapt that change of initiative in §§4.2–3. What the provider already knows can leave someone out. Contacting only the people it finds may put them at risk. Revisit both choices if the means of identifying or reaching people change.
 
-**What may pass between the parties?** Adapt Helen Nissenbaum's [*Contextual Integrity Up and Down the Data Food Chain*, thesis 3](https://nissenbaum.tech.cornell.edu/papers/Contextual%20Integrity%20Up%20and%20Down.pdf) to ask who sends what about whom, to whom and under what conditions. In §4.3 compare the flows by role before and after the remedy. Then check what people can infer from the work itself. Establish separately which differences, if any, must remain unobservable.
+**What may pass between the parties?** Adapt Helen Nissenbaum's [*Contextual Integrity Up and Down the Data Food Chain*, thesis 3](https://nissenbaum.tech.cornell.edu/papers/Contextual%20Integrity%20Up%20and%20Down.pdf) to ask who sends what about whom, to whom and under what conditions. In §4.3 compare the flows by role before and after the remedy. Then check what each observer can infer from the work itself. Establish separately which differences, if any, must remain unobservable.
 
-An existing remedy may already meet all those terms. Where a permitted exchange still leaves a choice, §§4.3–5 add a construction. Follow chains of forced offers, derive the time needed with the callers' own information and choose responses jointly. An authorised transfer need not preserve the answers that must remain possible. Nor does a feasible timetable in the hands of one dispatcher give the callers a way to agree on it. The tests depend on the particular obligations and on what people can find out in time. A new observer or a different way of making a payment can change both answers.
+An existing remedy may already meet all those terms. Where a permitted exchange still leaves a choice, §§4.3–5 add a construction. Follow chains of forced offers, derive the time needed with the callers' own information and choose responses jointly. An authorised transfer need not preserve the answers that must remain possible. Nor does a feasible timetable in the hands of one dispatcher give the callers a way to agree on it. The tests depend on the particular obligations and on what each decision maker and each observer can find out in time. A new observer or a different way of making a payment can change both answers.
 

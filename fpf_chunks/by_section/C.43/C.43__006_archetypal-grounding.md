@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:5 — Archetypal Grounding"
-line_start: 111342
-line_end: 111524
+line_start: 112106
+line_end: 112288
 dependencies:
   - "A.12"
   - "C.11"
@@ -48,7 +48,7 @@ Return to the case where both operating choices remain open when the report arri
 
 If the outsourcing offer instead expires before the test returns, that combined policy is unavailable. Compare its immediate 55 with the original test-based 53.
 
-**Would the test still count as informative if we had to decide first?** Set aside outsourcing and any use of the test piece. To isolate the comparison in §4.7, score only the next observation. This is a different objective from scoring the completed job. Without testing we get a blank. With testing we get one of the two readings at a cost of 5. Assign the three outcomes costs of 0, 5 and 5 in the common preference model. The readings concern the original material, with no other evidence. Given either reading, the probability of the state it names rises from 0.5 to 0.8. The expected gain in information is therefore *0.8 ln(1.6) + 0.2 ln(0.4)*, about 0.193 nats. The blank gives zero.
+**Would the test still count as informative if we had to decide first?** Set aside outsourcing and any use of the test piece. To isolate the comparison in §4.7, score only the next observation. This is a different objective from scoring the completed job. Without testing we get a blank. With testing we get one of the two readings at a cost of 5. Include the instrument mode, off or on, alongside the material state. One observation law now gives a blank when off and the specified test accuracy when on. Under each policy the mode is fixed, so the gain in information concerns the material alone. Assign the three outcomes costs of 0, 5 and 5 in the common preference model. The readings concern the original material, with no other evidence. Given either reading, the probability of the state it names rises from 0.5 to 0.8. The expected gain in information is therefore *0.8 ln(1.6) + 0.2 ln(0.4)*, about 0.193 nats. The blank gives zero.
 
 At a weight of 0.03 per cost unit the extra cost contributes 0.15. The information term outweighs it even if the operator had to commit before the result arrived. Above about 0.03855 per unit the cost outweighs the information term. To improve the actual operating choice, the result must reach the operator before commitment and the operator must still be able to use it. With both methods open, compare 53 with 40. With a binding choice before the result and no other gain, compare 35 with 40.
 

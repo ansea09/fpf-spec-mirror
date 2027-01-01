@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:11 — SoTA-Echoing"
-line_start: 25517
-line_end: 25528
+line_start: 25686
+line_end: 25697
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -23,7 +23,7 @@ keywords:
 
 ### A.6.P.RI:11 - SoTA-Echoing
 
-The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. The method recovers the source reference, distinguishes the job of reporting the speaker’s meaning from the jobs of achieving an outcome or repeating a relative rule, and locates the recipient in the account. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
+The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. First distinguish reporting what the speaker meant, achieving an outcome and repeating a relative rule. Then recover the source reference and the recipient’s position to the extent that the chosen task requires. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 

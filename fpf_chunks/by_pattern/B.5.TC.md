@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TC.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
-line_start: 56013
-line_end: 56226
+line_start: 56262
+line_end: 56475
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -84,7 +84,7 @@ If you use a collaborator’s proof or a tool’s calculation, recover the inter
 
 Give competing accounts corresponding inputs and interpret their results in the terms of the question. When both use the same inputs, compare the rules step by step. At a difference, derive what each rule gives and follow both results forward. If you can vary a common input that affects this step, try that too, respecting any constraints on combinations. To test for missing information, hold fixed everything one account uses and vary the inputs used only by the other, together where necessary, within the possible combinations. If the required answer changes, the first account alone cannot determine it. If an input is unavailable, identify what it prevents you from deriving and what the other account already supplies.
 
-**Can we combine the contributions?** Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
+**Can we combine the contributions?** Follow one account to the first step for which it lacks a premise or a means of proceeding. Read the other forward from what it can use. Does one of its consequences, even an intermediate one, supply the missing contribution? To construct the connection, leave what the first step needs unknown. Express the conditions on it in both accounts for the same occasion, including any shared choices. Find what satisfies them together and check how the recipient can obtain or rely on it. If there is no such value, look for another connection before ruling out the use. Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
 
 Suppose each of two successive parts has a finite nonempty choice of ways to proceed and costs add. The sum of the two separate minima bounds every combined cost from below. Each excess above a part’s minimum is nonnegative. Their sum vanishes exactly when a permitted combination attains all the minima together. If none does, retain the dependence between choices. Group earlier choices by which later options and costs they leave available. Skip groups with no continuation. If none remain, no complete route is possible. Within each remaining group combine the least earlier cost with the least later cost. These choices fit by construction. The least such total is the minimum since the groups cover every allowed combination. To give instructions as well, recover choices attaining them (§5.1).
 

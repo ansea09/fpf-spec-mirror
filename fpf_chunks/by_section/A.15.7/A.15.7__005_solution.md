@@ -6,12 +6,12 @@ section_id: "A.15.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:4 — Solution"
-line_start: 37017
-line_end: 37109
+line_start: 37197
+line_end: 37289
 dependencies:
   - "A.10"
   - "A.13"
@@ -68,7 +68,7 @@ To claim that the domain Method includes this steering Method, establish both id
 
    Suppose one decision settles the matter. Group the cases by the revised list and everything else the chooser can tell in time (§5.5). Apply the rule in use to the revised inputs. Where it leaves the choice open or gives no response, identify what would settle the choice before predicting it. To reproduce a particular old choice for each case, use the old rule on the original inputs if it determines that choice. For a choice someone actually made, trace the evidence of what they chose. Within each group the required choice must be the same and must remain available (C.29.1:4.4). For a guarantee of the result alone, look for an action that works throughout each group. In either task, if you can set and use the responses independently in time, choose one per group. Otherwise show how one permitted rule can meet the task across all groups in time. Where no action covers the group, locate the condition that defeats each available response. Can you change that condition before acting? Otherwise [derive what an additional action must achieve](https://fpf.tools/C.39.INV:4.4.1) or divide the group so each part admits a common response and signal the part in time.
 
-   **How many different messages will we need?** Ask what the recipient must still be able to report as well as do. For finitely many possible cases and actions, use complete lists of feasible actions that would secure the result in each case. An empty list rules out a guarantee. Suppose the sender knows the case and can choose and reliably send any agreed value before the choice. The recipient knows when to act and can apply any agreed rule in time. With no other clues, find the fewest actions that together cover all cases. A feasible cover gives an upper bound. Cases with pairwise disjoint lists give a lower bound. If the bounds meet, stop. Otherwise, for a small list, start at the lower bound. For each candidate set start with the full list of cases and cross off those served by at least one action in that set. If none remain, stop. If all sets of that size fail, increase the size by one. The first successful size is minimal. Each message value can select only one action. Conversely, the sender can name a suitable action from that cover (C.39:4.3.4).
+   **How many different messages will we need?** Ask what the recipient must still be able to report as well as do. For finitely many possible cases and actions, use complete lists of feasible actions that would secure the result in each case. An empty list rules out a guarantee. For this count assume that sending or omitting the message changes only what the recipient knows. Suppose the sender knows the case and can choose and reliably send any agreed value before the choice. The recipient knows when to act and can apply any agreed rule in time. For the action alone, with no other clues, find the fewest actions that together cover all cases. A feasible cover gives an upper bound. Cases with pairwise disjoint lists give a lower bound. If the bounds meet, the count for the action is settled. Keep the cases and answers for any reporting duty. Otherwise, for a small list, start at the lower bound. For each candidate set start with the full list of cases and cross off those served by at least one action in that set. If none remain, stop. If all sets of that size fail, increase the size by one. The first successful size is minimal. Each message value can select only one action. Conversely, the sender can name a suitable action from that cover (C.39:4.3.4).
 
    If the recipient must also recover a fixed earlier answer for each case, group cases by that answer. Let `k(g)` be the minimum number of actions covering group `g`.
 

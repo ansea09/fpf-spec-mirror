@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 104503
-line_end: 105101
+line_start: 105201
+line_end: 105801
 dependencies:
   - "C.11"
   - "C.18"
@@ -485,7 +485,7 @@ With allowance 3, both candidate rules first open A and B. The incumbent then co
 
 If the prototypes compete for a shared rig whose temperature changes between tests, the independent unit-cost construction no longer answers the reordered-use question. Retain a permitted order or obtain the affected outcomes. A lower replay score cannot settle that missing premise.
 
-**Practising diagnostic judgement.** A learner can use an old problem-solving trace to practise choosing the next diagnostic question before its recorded answer is revealed. The usable result is an explicit choice rule, a justified comparison of its choices on the supplied trace, or a question for new practice. Remembering the solution leaks future information. To preserve discovery for this learner, use a trace whose answers they do not know. A participant who withholds later answers can control disclosure but cannot undo prior learning. The replay cannot restore the learner's former knowledge, fatigue or learning trajectory. It therefore does not show how that person would have learned under a different sequence. Trace each choice from the information then available. For actual transfer use comparable independent work by the learner or obtain it if needed. Keep support and acquisition costs under C.36.RP rather than treating the person's capability as a saved branch state.
+**Practising diagnostic judgement.** A learner can use an old problem-solving trace to practise choosing the next diagnostic question before its recorded answer is revealed. The usable result is an explicit choice rule, a justified comparison of its choices on the supplied trace, or a question for new practice. Remembering the solution leaks future information. To preserve discovery for this learner, use a trace whose answers they do not know. Withholding later answers controls disclosure. It cannot undo prior learning. For a human learner, replay cannot restore the learner’s former knowledge, fatigue or learning trajectory. It therefore does not show how that person would have learned under a different sequence. Trace each choice from the information then available. For actual transfer use comparable independent work by the learner or obtain it if needed. Keep support and acquisition costs under C.36.RP rather than treating the person’s capability as a saved branch state. For a learning program, establish separately whether you can restore everything its next update depends on (§4.7).
 
 Return to §4.8.1 before admitting a new order of tests or a different performer.
 
@@ -521,7 +521,7 @@ At `p = 0` the log shows T then A. Rescoring the second pair at `p = 1` gives B.
 
 Restoring T gives access to the second choice. If the weight can change after selecting T, switching from 0 to 1 suffices. T’s earlier selection remains in force.
 
-If only the child generator can change, at `p = 0` it could use T’s table and the new limit `L` to offer just the required child in place of A and B. Check it against the requirement. Test `L − 1, L, L + 1` expecting reject, accept, accept. At `p = 1` that generator never runs.
+If only the child generator can change, at `p = 0` it could use T’s table and the new limit `L` to offer just the required child in place of A and B. Check what it constructs against the table. Of `L − 1, L, L + 1` only the first falls below `L`, so the required answers are reject, accept, accept (§5.29). At `p = 1` that generator never runs.
 
 **Can we settle the choice without recovering all the old trials?** Keep the original times and let R always qualify. T needs 76 passes on 90 designated trials. With 85 passes overall in 100 trials, the count lies between 75 and 85. Above `p = 1/3` R wins regardless. Else read the ten excluded results. One failure qualifies T. Ten passes leave 75. With every placement possible and single results available, the bound in C.29.1 gives ten reads in the worst case.
 
@@ -536,6 +536,8 @@ Now suppose the designer reads only the highlighted entry. With A highlighted fi
 #### C.40:5.29 - Must the writer change with the runner?
 
 **Testing.** Keep A and B from §5.28 even where fresh search at `p = 1` misses both. For integer threshold `L > 0`, A writes the inputs `L − 1, L, L + 1` for direct use. B writes offsets `−1, 0, 1` and its runner adds `L`. A supplies the limit only to the writer, B to both. Both send actual inputs and results for independent checking. For `x ≥ L` expect reject, accept, accept. Using `>` fails at zero offset.
+
+**Which results do we need at the new limit?** Take the two eligible inputs `L − 1` and `L`. Check which integers actually reach the program. At this fixed limit, does the program under test decide on that input alone, with every acceptance holding for larger inputs too? If so, its answers at those two integers suffice for the acceptance rule by §4.2. A yes anywhere below the limit would force a yes at the first of these inputs, and a yes at the second supplies all those above it. The change to `>` preserves that order but disagrees exactly at the boundary. Without grounds for that persistence, even correct answers at all three inputs supplied in §5.29 leave the rest open. For instance, if an eligible input lies above `L + 1`, a program could reject it and still give those three answers. Keep all three checks if they are owed.
 
 By §4.11.1, to reuse B’s file at a new limit with A’s report, change the supply first, then writer and runner together. A mixed pair omits or doubles the addition. These are the only restrictions. Three parts change, at most two together, or one incompatible draft off line. From B just change report format. If each format also requires its own reader, either start needs a pair. Whether a running service can switch uninterrupted is a further question.
 

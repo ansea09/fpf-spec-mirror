@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:12 — Relations"
-line_start: 96337
-line_end: 96340
+line_start: 96914
+line_end: 96917
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

@@ -6,12 +6,12 @@ section_id: "C.32:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:1 — Problem frame"
-line_start: 87735
-line_end: 87857
+line_start: 88210
+line_end: 88332
 dependencies:
   - "A.10"
   - "A.15"
@@ -91,7 +91,7 @@ What goes wrong if C.32 is missed: the team optimizes one visible structure, suc
 
 What C.32 buys in practice: a practitioner can build a small set of candidate architecture configurations, each grounded in selected structure changes, architecture characteristics, known losses, and patterns for the next questions.
 
-Start with what someone needs to obtain, find out or keep working. Work back to what could produce or maintain it. Sketch a first arrangement if needed, then try a different way to connect the parts or arrange the work (§4, step 4). For each design, explain how the connections affect the characteristics that matter in use. Give expected gains, known losses, what people could still do and what the next comparison needs. Stop if the existing account already settles the question.
+Start with what someone needs to obtain, find out or keep working. Work back to what could produce or maintain it. Sketch a first arrangement if needed, then try a different way to connect the parts or arrange the work (§4, step 4). For each design, explain how the connections affect the characteristics that matter in use. Give expected gains, known losses, what each participant could still do and what the next comparison needs. Stop if the existing account already settles the question.
 
 A completed comparative palette makes at least two structurally different configurations recoverable, with their selected-structure changes, relevant characteristics, expected gains, known losses and next use. Count across the whole comparison. Two eligible wholes can supply one configuration each if their structures differ in a way that matters to the question. Different names or identities alone supply no structural difference. A single configuration can be the starting point for that construction; it is not yet the comparative palette. Preserve a source-return condition when omitted detail can change the receiving use.
 

@@ -6,12 +6,12 @@ section_id: "F.17:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:4 — Solution"
-line_start: 152788
-line_end: 152804
+line_start: 153739
+line_end: 153755
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -64,5 +64,5 @@ Recover the naming objects needed for the declared reuse, then constitute a row 
 7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value. Its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Hold the name and the value fixed. Could two readers still need different rules for using the name, or could one citation need revision while the other remains valid? Recover which conditions govern each. Split unlike governed values or independently different uses into separate rows.
 8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. For availability, trace the selected edition through its expression and carrier to the intended audience under E.24.PUB. If admitting the row already gives those readers access, one act can serve both purposes. Otherwise identify the missing access or publication step. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
 
-Apply the static and regression checks to the affected row, then stop. The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
+Apply the static and regression checks to the affected row and the uses that depend on it (§§10–11). If the question is about several entries together, follow the citation through all of them before stopping (§14). The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
 

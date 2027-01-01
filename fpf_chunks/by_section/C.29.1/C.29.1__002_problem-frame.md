@@ -6,12 +6,12 @@ section_id: "C.29.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:1 — Problem frame"
-line_start: 79874
-line_end: 79889
+line_start: 80295
+line_end: 80310
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.29.1:1 - Problem frame
 
-**Use this when** you have two mathematical accounts of a working situation, or a proposed change of representation, and want to carry a result from one to the other. For example, an inventory total may give the number of items recorded as on hand. To tell whether you can reserve another item, you may also need to know how many have been promised. Check which operations you can perform in the new account and which conclusions you can still justify. Before losing the original inputs, decide what to keep for the next calculation or the next person who may change it.
+**Use this when** you have two mathematical accounts of a working situation, or a proposed change of representation, and want to carry a result from one to the other. For example, an inventory total may give the number of items recorded as on hand. To tell whether you can reserve another item, you may also need to know how many have been promised. Check which operations you can perform in the new account and which conclusions you can still justify. Before losing the original inputs, decide what to keep for the next calculation or whoever may have to revise it next.
 
 Mathematical Lens Use, C.29, covers choosing a mathematical account and returning its consequence to a working question. Within that broader use, this pattern develops transfer of a mathematical result: construct the correspondence and compare the operations to establish which results of one account can serve as answers or premises in the other.
 

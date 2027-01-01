@@ -6,12 +6,12 @@ section_id: "C.22.2:8"
 section_title: "Portfolio, Archive, and Set-Return Treatment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__009_portfolio-archive-and-set-return-treatment.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:8 — Portfolio, Archive, and Set-Return Treatment"
-line_start: 72757
-line_end: 72780
+line_start: 73118
+line_end: 73141
 dependencies:
   - "A.10"
   - "A.15"
@@ -63,7 +63,7 @@ Archive, portfolio, pool, front, shortlist, selected-set, and set-return materia
 | Source wording | Current FPF pattern or relation | Required problem-card preservation when the corresponding claim is being made |
 |---|---|---|
 | Problem archive | `C.18`, `C.19`, `A.10`, `G.6` | Preserve source set or reference, retention criterion, candidate status, and provenance relation. |
-| Problem portfolio | `G.5`, `C.19`, `G.9`, `G.11` | Preserve selection or retention criterion, budget or window, review cadence, and selected-set or `LivePool` relation. |
+| Problem portfolio | `G.5`, `C.19`, `G.9`, `G.11` | Which problems will receive attention or resources this period? Trace this one to the reason for taking it up or keeping it in reserve. Distinguish alternatives left for later choice from work to be supported together (G.5 §4.4b). For a commitment, can the performers meet the joint demand on their time and the means they share (C.19 §4.0)? Preserve the selection or retention criterion, applicable budget and window, review cadence, and selected-set or `LivePool` relation. See §14 for assignments. |
 | Palette | `C.18`, `C.19`, `G.5` | Preserve candidate-family or option-set interpretation without turning it into evidence or approval. |
 | Front | `C.18`, `A.19`, `C.25`, `G.5` | Preserve declared characteristics and non-dominated set interpretation. |
 | Shortlist | `G.5`, with `G.9` when comparison pins matter | Preserve selected-set criterion and downstream use. |

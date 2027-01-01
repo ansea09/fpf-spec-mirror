@@ -6,12 +6,12 @@ section_id: "C.11:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__011_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:10 — Rationale"
-line_start: 64940
-line_end: 64951
+line_start: 65227
+line_end: 65238
 dependencies:
   - "A.10"
   - "A.13"
@@ -56,7 +56,7 @@ A live option set and a live choice among that set are not the same question as 
 
 `DecisionSubject` covers a person, a technical system or an organized body for the particular decision. Use `A.13` when a claim about agency itself needs examination.
 
-A minimal mathematical floor is necessary because choice doctrine without one stable object stack quickly turns into verbal drift. But a pattern also fails if it keeps only the object names and never shows how those objects discipline an actual choice. That is why `Solution` here is procedural: it must carry the path from `OptionSet` through one `ChoiceRule` to one `ChoiceResult`, including the stop-or-probe decision, rather than only one survey of neighboring theories.
+A comparison needs a rule the chooser can justify and apply. A rule may state conditions on acceptable results. To turn it into instructions, start with what the chooser can obtain in time. For each decision, identify an operation that supplies what the next one needs. Check whether the instructions finish in time, what they could return and which permitted choices must remain open. A test of a proposed answer alone may leave its construction unresolved ([C.47 §4.3](https://fpf.tools/C.47:4.3)). A relation among values may let us calculate in either direction. Inferring the effect of acting takes separate grounds (§4.3.2).
 
 The receiving work can use the selected option, retained alternatives or next probe together with the grounds and limits of that choice.
 

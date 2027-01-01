@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.4.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
-line_start: 147688
-line_end: 148031
+line_start: 148635
+line_end: 148978
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -191,7 +191,7 @@ Write a description in this order:
 1. Name the described local system-role kind and state its candidate domain, operative membership distinction, one useful member/non-member boundary, and continuity rule. Record source or practice provenance only when it helps the reader locate or compare the definition.
 2. Name the current `KindSignature` edition and effective reference scheme.
 3. Give one short recognition paragraph. Start with the work the criterion concerns. Say whether it requires the ability to perform it, actual performance or another condition. To show the boundary in step 1, try a candidate in the domain that meets the criterion. Vary how it contributes and try to make one condition of membership fail while keeping the candidate in the domain. Check whether it still qualifies by another route. Use a near miss if possible, or explain the boundary by the rule itself. Compare the systems the entry admits under the assumed vocabulary with the declared candidates. Clarify A.1’s use of *System* if a plausible reading would exclude eligible systems. Keep restrictions the local rule imposes.
-4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? If asked about a particular system, check applicability and apply the conditions to that system (§4.1). When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
+4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? If asked about a particular system, check applicability and apply the conditions to that system (§4.1). When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Check how the shorter account handles the domain boundary and any incomplete information a reader may have. Restore the distinction if a judgement becomes unavailable or changes, including a new verdict where the evidence left membership open. Apply the continuity rule too. Could a change still count as a new kind under one account and a revision of the same kind under the other? Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
 5. State an explicit boundary when the current use could otherwise confuse the description with classification, assignment, capability, Method, Work or another neighboring claim.
 6. Add neighboring references only when the receiving use depends on them.
 7. Use F.18 for a durable public name. Use C.3.3 to test a proposed correspondence between distinct kinds and F.9 for a proposed relation between distinct local meanings.

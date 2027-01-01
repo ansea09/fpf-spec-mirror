@@ -6,12 +6,12 @@ section_id: "E.10:11"
 section_title: "E.10 conformance prompts (normative, concept-only questions)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__013_e-10-conformance-prompts-normative-concept-only-questions.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:11 — E.10 conformance prompts (normative, concept-only questions)"
-line_start: 125899
-line_end: 125921
+line_start: 126781
+line_end: 126803
 dependencies:
   - "A.10"
   - "A.15"
@@ -74,7 +74,7 @@ keywords:
 10. **Promise, ability, access, and performance split.** Are service promise or acceptance content, service-access relation, **Capability** (ability), and **Work** (performance) distinct and defined by their patterns?
 11. **Plan and execution split.** Are planning cues and `U.WorkPlan` kept separate from performed `U.Work`? For each actual performer, does A.13 supply the local kind and criterion, classification, same obtaining assignment, any scope, working situation and window required by the use, and adequate core evidence, with a profile only when conditionally consumed? Does A.15.1 then independently admit the Work from its performance history, Method, time, and containing System? When precise assignment-bound attribution is claimed, does F.6 separately relate that already admitted Work through the same assignment? Do affected-referent, binding, resource-use, assertion, and description claims remain separate?
 12. **Predicate-compatibility cue.** When evidence, a document, publication, pattern, representation, or method is the grammatical subject of an agentive or causal predicate, read the complete span through `F.19`, including negation and modality. Retain clear ordinary metonymy; otherwise state the capable participant's action or the exact non-agentive relation positively. Open A.1, A.13, A.15.1, or F.6 only when precise agency, Work, or attribution is part of the claim.
-13. **Bridge prompt.** When the text asserts an F.9 Bridge between local senses, are the exact cells identified and does that relation obtain under its applicable profile? When a receiving use is current, does a separate C.2.1 claim state the proposed action, use direction, correspondence rule, tolerated loss and polarity? Keep reliance, assurance and any performed action separate and open them only when current. Other relations between local senses use their own defining rule.
+13. **Bridge prompt.** When the text asserts an F.9 Bridge between local senses, are the exact cells identified and does that relation obtain under its applicable profile? For a proposed use, what do the grounds establish about suitability for this action in the stated direction under the correspondence rule and tolerated loss? If the judgement is open, say what is missing. If someone has made a judgement, does a separate C.2.1 claim affirm or deny suitability? Keep reliance, assurance and any performed action separate and open them only when current. Other relations between local senses use their own defining rule.
 14. **Collision prompt.** Were full-text and Reserved-Names checks completed, with no other meaning of this token anywhere in FPF?
 15. **Naming-procedure prompt.** If one durable reusable name is needed because no admissible existing token carries the needed meaning beyond one local repair, was the governed value settled first, was the applicable **F.8** decision recorded, and were the **F.18** NameCard and any required **F.17** public term row completed rather than picking a label by intuition or filling publication apparatus around an unresolved object?
 16. **Value-substitution prompt.** Derive the admissible uses and next actions from each version with the same preparation (§0.2c.18). Check what the next step needs, what each version supplies, the resources required and the governing rule. For a claim about actual effort or success, compare evidence from use under comparable conditions. Did the repair preserve usability, affordability, semantic composability, fit with the rule governing the claim, and local action guidance? If not, narrow the repair, keep ordinary wording with a recovery note naming the recovered kind and use, or leave the issue blocking instead of optimizing for lexical purity.

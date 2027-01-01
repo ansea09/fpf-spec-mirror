@@ -6,12 +6,12 @@ section_id: "C.32.ACE:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__006_worked-slices.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:5 — Worked slices"
-line_start: 90097
-line_end: 90122
+line_start: 90592
+line_end: 90617
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -55,9 +55,9 @@ keywords:
 
 **A change passes the functional test.** The reply is still correct. The architect predicts that both bounds will hold after this change if the design is followed. The team computes the margin as 100 ms less elapsed time and checks for a negative margin. A cold request takes 106 ms under the specified conditions. The margin is −6 ms. Which earlier ground has ceased to apply?
 
-**Our response time passed the test. Can we add another step?** The design called for one lookup. A trace shows two. Restore the single lookup. Verify that the implementation now follows the design in every respect relevant to the prediction. Repeat the cold request under the specified conditions. At 96 ms the margin is 4 ms. That run passes the 100 ms test and contradicts the predicted bound of 80 ms. Check the two component bounds and whether they cover the entire path.
+**Our response time passed the test. Can we add another step?** The design called for one lookup. A trace shows two, so the prediction for one lookup leaves the 106 ms result open. Suppose the team restores the single lookup and verifies that the implementation now follows the design in every respect relevant to the prediction. A cold request under the specified conditions now takes 96 ms. The margin is 4 ms. This request passes the 100 ms test and contradicts the predicted bound of 80 ms. Check the two component bounds and whether they cover the entire path.
 
-Suppose the new step adds exactly 6 ms in sequence and leaves the rest unchanged. We need at most 94 ms for the rest. Repeating the 96 ms performance would give 102 ms. With a measurement error of at most 2 ms either way, the same reading allows 94 to 98 ms. It still settles the present test and refutes the prediction. For the proposed change, 100 and 104 ms are both possible if both endpoints are attainable. Measure more precisely or test the changed design before relying on it.
+Suppose the new step adds exactly 6 ms in sequence and leaves the rest unchanged. We need at most 94 ms for the rest. For the 96 ms request the total would be 102 ms. Suppose instead that 96 ms is only a reading with an error of at most 2 ms either way. It allows 94 to 98 ms for the rest. It still settles the present test and refutes the prediction. For the proposed change, 100 and 104 ms are both possible if both endpoints are attainable. If the design can take more than 94 ms for the rest under even one allowed condition, the addition defeats a guarantee of at most 100 ms. The reading alone leaves open whether that can happen. Look for a bound on the rest or an admissible violation. If a measurement can settle what remains open, choose its conditions and precision accordingly.
 
 Return to the single lookup without the extra step. If the request instead takes 103 ms end to end even with one lookup under the assumed conditions, enforcing the lookup rule alone will not repair this case. Reconsider the prediction behind that rule. To extend a pass to every request we need a bound or coverage of the full range ([§4](https://fpf.tools/C.32.ACE:4)).
 
@@ -71,7 +71,7 @@ Return to the single lookup without the extra step. If the request instead takes
 
 If the comparison asks whether a learner can design a review, determine which criteria, alternatives and checks the teaching material already supplied. For independent design, check what an earlier attempt and the record of help already establish. For a new assessment, give the learner the work and the commission, leaving the design choices under assessment open. Obtain the learner’s proposal before suggesting what to look for or showing others’ designs. Establish which choices the learner made and on what grounds. Choosing correctly among supplied alternatives can demonstrate their use. A design the learner developed and justified, with its available help recorded, provides evidence for that part of the design claim. The three Method variants in the evaluation alone establish no learning effect.
 
-**Can the workflow refresh its evidence?** Two AI workflows with different tool access answer the same tasks correctly from the same records. Both could be using old copies. Trace each workflow’s access, retrieval rule and use of a record through to the answer due. Could a permitted revision change the warranted answer while everything available to the workflow by then stayed the same? That would defeat a guarantee. To establish actual use, check existing retrieval and decision records. If that question still matters and remains open, compare responses to the same consequential revision made available through each workflow’s usual source under comparable conditions (§4, step 6). Trace which version each actually used before crediting the update. This comparison leaves latency across the workload, control over tool use and rollback to their own checks.
+**Can the workflow refresh its evidence?** Two AI workflows with different tool access answer the same tasks correctly from the same records. Both could be using old copies. Trace each workflow’s access, retrieval rule and use of a record through to the answer due. Could a permitted revision change the required exact answer while leaving the deciding agent’s information unchanged at that point? That defeats a guarantee. If several answers would do, can the agent obtain one justified throughout the cases still open? For a past response, check retrieval and decision records from that occasion. If these leave the version open, a new response need not reveal it. To compare how the workflows now handle a change, use any sufficient evidence or, if needed, compare responses to the same consequential revision supplied through each usual source under comparable conditions (§4, step 6). Trace which version each actually used before crediting the update. This comparison leaves latency across the workload, control over tool use and rollback to their own checks.
 
 **Hospital escalation.** A hospital escalation team has ACS rows for decision latency, accountability clarity, and evidence custody. Any source “role continuity” or “role-boundary” criterion first goes through `E.10.ROLE` and `C.32.ACS`, which binds the exact subject and predicate—such as continuity of assignment occurrences and their holder Systems, or a boundary among exact participant relations. ACE evaluates two recovered architecture variants under the same incident scenarios and handoff evidence window. Test the required staffing coverage and safety constraints in both, including any shift change that could leave an escalation unattended. The result can feed comparison or the next synthesis pass; staffing choice remains with the receiving decision pattern.
 

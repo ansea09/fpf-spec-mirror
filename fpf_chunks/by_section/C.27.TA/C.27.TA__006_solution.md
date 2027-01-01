@@ -6,12 +6,12 @@ section_id: "C.27.TA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:4 — Solution"
-line_start: 76632
-line_end: 76746
+line_start: 77031
+line_end: 77145
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -111,7 +111,7 @@ For synchronization, pair the events that belong together and state which times 
 
 **Must the clocks agree?** With calibrated rates in one time unit and an unknown fixed origin per clock, add each reading to its clock’s origin to obtain the event time. The origin cancels in a difference on the same clock. Take events A and B with exact readings a and b on different clocks. Subtract the two event times. The delay from A to B is `b − a` plus the second origin minus the first. Subtract `b − a` from both limits on the delay to bound that difference of origins. For a single event observed by both clocks, set the delay to zero. With rounded readings, bound each event time relative to its origin by the interval the reading represents. Give a clock a new origin after a reset.
 
-For finite sets of closed rational bounds on time differences, check consistency and [find the latest possible readiness relative to the choice](https://fpf.tools/C.44:4.5). Use the choice as time zero. A negative upper bound proves strict precedence. Zero suffices if simultaneous readiness counts. A possible late arrival defeats the claim only if it fits **all** the evidence. Take each possible matching in turn. Check that some account fits and the conclusion holds in every one.
+When do the records establish timely readiness? Include the possibility that the result never became usable if the evidence allows it. For each possible matching in which both events occurred, use the choice as time zero. For finitely many closed rational bounds on time differences, [check that the times fit and find what bounds readiness](https://fpf.tools/C.44:4.5). Discard inconsistent matchings. If B occurs at least three minutes after A, then A must be at least three minutes before B. Write that bound as `A ≤ B − 3`. Follow upper bounds from the choice. If B must occur no later than five minutes after A, add five minutes to any upper bound for A to bound B. If any path reaches readiness, take the tightest upper bound over all such paths. Under these bounds alone it is attainable. If no such path exists, the bounds alone allow arbitrarily late readiness. A negative upper bound proves strict precedence. Zero suffices if simultaneous readiness counts. If the bounds leave out other constraints, check those too before claiming a late arrival is possible. Require at least one account consistent with all the evidence. Rely on timely readiness only if every such account puts it in time.
 
 Optional reference-bearing form:
 

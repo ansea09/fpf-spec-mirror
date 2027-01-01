@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.4.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
-line_start: 51474
-line_end: 51631
+line_start: 51711
+line_end: 51868
 dependencies:
   - "A.10"
   - "B.3"
@@ -76,7 +76,7 @@ For a retrospective question, locate the change and the time it was discovered s
 
 **How long can we rely on the claim?** Take one use with a fixed interpretation. Suppose we know all the alternative arguments that could establish it. For each, find when each required premise holds and when the inference applies. Intersect those periods to find when the whole argument works. Take the union across sufficient arguments. At every time in that union at least one whole argument works. Outside it none supplies all the required grounds. If new evidence can defeat an inference, first establish over which times it survives that evidence.
 
-For a finite list of intervals, check each endpoint separately and each stretch between successive endpoints, including the limits of the intended use. Within an open stretch membership cannot change. Does the union cover every time support is required? If relying on the claim from now on, look for the first gap. Support may resume later. A requirement to name one argument valid throughout needs a single argument covering the entire period. If a change of basis requires action, establish who can recognize the need and make the change in time (§4.1, example in §10).
+For a finite list of intervals, check each endpoint separately and each stretch between successive endpoints, including the limits of the intended use. Within an open stretch membership cannot change. Does the union cover every time support is required? If relying on the claim from now on, look for the first gap. Support may resume later. A requirement to name one argument valid throughout needs a single argument covering the entire period. If a change of basis requires action, establish who can recognize the need and make the change in time (§4.1, example in §10). For finitely many fixed handover occasions and known conditions, list the arguments you could use up to the first handover. At each handover keep each possible next argument for which some retained predecessor covers the work up to the handover, the change is allowed and the new argument covers its required period. Include continuing with the same argument where allowed. For each surviving argument remember a qualifying predecessor so you can reconstruct one sequence. This finds every reachable argument at that handover when the current argument and occasion determine the future options. If earlier choices matter too, keep their effects with the argument. If later information is still to come, check the choices under A.22.CGUS §4.1.
 
 **When must we start the review?** [Work back from the limit of continuous support](https://fpf.tools/C.27.RTA:4.4.1) by the time required to obtain, interpret and act on the next observation. If the response takes effect just as the earlier support ends, which one covers that instant? When the limit and the time to respond vary together, check them on each possible course of events. An early limit from one course and a long delay from another may never coincide. Until the reviewer can distinguish courses, test a common start against the promised coverage. If even an immediate check could return too late, reconsider the response or restrict the use now. A later observation may still [settle what happened between reviews](https://fpf.tools/C.27:3.5). An average rate of change over the whole period can hide an earlier crossing.
 
@@ -86,7 +86,7 @@ For a review period set by rule or agreement, establish which cases it covers an
 
 A team may call its outstanding evidence-review or maintenance obligations **epistemic debt (ED)**. If it needs a number, define the counted entities, dependency treatment, scale and applicable unit, policy purpose, and meaning of any action threshold. An `epistemic_debt_budget` is then a planning-policy limit, not a universal allowance of harm.
 
-For a backlog, count distinct obligations under the terms that created them. Several uses of the same evidence can carry different obligations. For staffing, group obligations that one examination can discharge together. Check its scope, timing, qualification and permitted reuse against each obligation. Allocate the required work to qualified people in the available windows, counting each shared performance once. [Check that the assignments fit together](https://fpf.tools/B.1.6:5). If they conflict, first look for a qualifying earlier result or another feasible grouping. A changed due date helps once the authorized change takes effect.
+For a backlog, count distinct obligations under the terms that created them. Several uses of the same evidence can carry different obligations. To plan the work, group obligations that one examination can discharge together. Check its scope, timing, qualification and permitted reuse against each obligation. Who is qualified and authorised to make each examination? Allocate the work to those who can do it in the available windows. Count each shared performance once. [Check that the assignments fit together](https://fpf.tools/B.1.6:5). If they conflict, first look for a qualifying earlier result or another feasible grouping. A changed due date helps once the authorized change takes effect.
 
 Elapsed days may enter a justified priority rule or deterioration model. There is no default decay rate, sum or level downgrade. A backlog count gives no failure probability. Even with every review complete, the evidence may still be insufficient.
 

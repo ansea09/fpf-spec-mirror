@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
-line_start: 6019
-line_end: 6388
+line_start: 6115
+line_end: 6484
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -58,7 +58,7 @@ Typical moments:
 
 **Working reader.** A practitioner who must identify an assignment and any needed Work attribution while keeping their neighboring claims separate.
 
-**First useful move.** Start with the claimed assignment and the time it matters. Find the rule that governs selection for this contribution. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force at the time in question (§4.3). If another appointment could run alongside this one, find what could end one while leaving the other in force (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
+**First useful move.** Start with the claimed assignment and the time it matters. Find the rule that governs selection for this contribution. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force at the time in question (§4.3). Could another appointment run alongside this one, or replace it without any break in the holder’s duties? Find what distinguishes the appointments under the rule (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
 
 **What goes wrong if missed.** A kind name is mistaken for an assignment, a permissive generic signature accepts arbitrary kinds, two real commissions collapse into one record, or a taxonomy and scheme become world-side participants. Work can then be attributed to the wrong occurrence while capability, authorization, and evidence hide as assignment fields.
 
@@ -125,7 +125,7 @@ When the holder and assigned kind exhaust the participants, establish what selec
 
 #### A.2.1:4.2 - A Stronger Species Retains Its Real Participants
 
-Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Use the appointment or installation rule to find the difference. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](https://fpf.tools/A.2.1:5.3) and [5.5](https://fpf.tools/A.2.1:5.5)).
+Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Now follow the same holder in the same role through a change of commission, position or installation. Would the previous assignment still cover the next act? Check what the appointment or installation rule keeps in force. If the assignment follows the commission, replacing the commission changes the assignment even when the duties continue without a break. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](https://fpf.tools/A.2.1:5.3) and [5.5](https://fpf.tools/A.2.1:5.5)).
 
 The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Find what brings the assignment into force under the appointment or installation rule. Where a record is involved, check how the entry is made. Could someone correct it without a new assignment, or could the assignment end before the entry changes? Check separately whether making that entry helps constitute the assignment.
 
@@ -317,7 +317,7 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 ### A.2.1:7 - Working Guidance
 
 1. State the assignment claim in ordinary language.
-2. Select the direct assignment species if already admitted. To admit a new species under §4, hold the system, role kind and time fixed. Use the appointment or installation rule to find which other participants the assignment depends on. What could end one assignment while leaving another in force (§4.2)? Do not start from a universal root signature.
+2. Select the direct assignment species if already admitted. To admit a new species under §4, hold the system, role kind and time fixed. Use the appointment or installation rule to find which other participants the assignment depends on. What could end one assignment while leaving another in force? What could replace an assignment without interrupting the holder’s duties (§4.2)? Do not start from a universal root signature.
 3. Confirm the holder and exact local system-role-kind domain.
 4. Declare every real additional participant and the species predicate; reject placeholder fields.
 5. For a positive claim establish the predicate for these participants over the claimed interval. Stop at the readable assertion if the receiver needs no explicit occurrence identity.

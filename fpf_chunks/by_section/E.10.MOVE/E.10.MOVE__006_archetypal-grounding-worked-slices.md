@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:5"
 section_title: "Archetypal Grounding - Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__006_archetypal-grounding-worked-slices.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:5 — Archetypal Grounding - Worked Slices"
-line_start: 126916
-line_end: 127022
+line_start: 127808
+line_end: 127914
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -140,7 +140,7 @@ Initial sentence: "The next mantra move is: name the thing."
 
 An initial repair classified the phrase as `boundedDemonstratedContinuation`. Inspection then shows that the enclosing text is A.6.P's local RPR mantra: a short rendering of the A.6.P Solution. It has no qualifying wider `ConstraintGovernedUnfoldingStructure@Context`, no post-qualification slice of an independently qualified CGUS, and no E.11.PUA practice-continuation description with the required proposed use, expected result, pattern, condition, and disposition.
 
-The source offers a reminder. Withdraw the claim about a demonstrated continuation and use A.6.P for the full explanation. The local RPR mantra opens with “Name the referents. State the direct relation or comparison with its participants and use the pattern that defines it.”
+The source offers a reminder. Withdraw the claim about a demonstrated continuation and use A.6.P for the full explanation. The local RPR mantra starts by recovering the referents. For a rule, say who or what qualifies. In a case, establish identity where the claim names a participant or the answer depends on which one took part. Then state the relation or comparison with its participants and use the pattern that defines it.
 
 The `A.6.P` locator and Solution establish neither a `U.Method` nor a `U.MethodDescription`. Establish a separate `U.Method`, a qualifying `U.MethodDescription` episteme, and any Method-use relation only if A.3.1 and A.3.2 independently admit them and the receiving claim depends on those identities.
 
@@ -154,7 +154,7 @@ Read the sentence through `F.19` first. If it means only that the team expects t
 
 When an FPF inference relies on the trajectory claim, recover the exact architecture or system subject, the changing constraints and reference window, whether the sentence concerns actual changes to the architecture, editions of its description, a proposed evolution policy, or a modelled sequence, and the direct architecture, transformation, or model owner.
 
-For a C.29 curve or ordered rendering, show which arrangement and time each point represents, how the points are ordered and which differences between arrangements or times matter for the intended use. Check whether you can recover those differences from the points. Suppose the points count available links. Replace the only link to the reserve unit with a second link to the main unit, with all other links unchanged. The counts before and after agree. They leave open a temporary drop between readings. To judge whether the reserve was reachable, recover which units each link joined and was able to serve at the time, and check for a working path to the reserve. Establish transformation and evidence claims under their direct rules.
+For a C.29 curve or ordered rendering, show which features and times each point represents, how the points are ordered and which differences between arrangements or times matter for the intended use. Check whether you can recover those differences from the points. Suppose the points count available links. Replace the only link to the reserve unit with a second link to the main unit, with all other links unchanged. The counts before and after agree. They leave open a temporary drop between readings. To establish reachability from a given unit at a given time, one working path to the reserve suffices. Check what each link on that path could carry and in which direction at that time. To rule out reachability, show what blocks every possible path. Establish transformation and evidence claims under their direct rules.
 
 Overlap example: `The development trajectory improved.` Start with `E.10.DEV` to recover the developed subject and the basis of *improved*. Open this branch only when a separately relied-on ordered path, model, plan, or representation remains. Stop when the recovered direct claim answers the question.
 

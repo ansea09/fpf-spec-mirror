@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:1 — Problem frame"
-line_start: 99763
-line_end: 99770
+line_start: 100389
+line_end: 100396
 dependencies:
   - "C.22.1"
   - "C.3.3"

@@ -6,12 +6,12 @@ section_id: "F.9:8"
 section_title: "Bridge occurrence, description, Card, and publication"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__010_bridge-occurrence-description-card-and-publication.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:8 — Bridge occurrence, description, Card, and publication"
-line_start: 149646
-line_end: 149682
+line_start: 150595
+line_end: 150631
 dependencies:
   - "A.10"
   - "A.13"
@@ -75,7 +75,7 @@ BridgeCard:
   ProposedSourceSenseCellRef?: SenseCellAddressRef
   ProposedReceivingSenseCellRef?: SenseCellAddressRef
   ProposedBridgePredicateProfile?: by-value profile
-  BoundedUseClaims?: each with u, d, r, t, polarity, and effective ReferenceScheme
+  BoundedUseClaims?: in actual mode, each affirms or denies suitability of this Bridge for u in direction d under rule r with tolerance t, read under its effective ReferenceScheme
   A10EvidenceUse?: descriptive evidence-provenance path citing independently established direct relations, plus local RelianceDisposition
   B3Use?: exact AssuranceResult for the same bounded assurance use
   ObservedLossAndCounterexamples?:

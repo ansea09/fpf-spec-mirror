@@ -6,12 +6,12 @@ section_id: "E.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:4 — Solution"
-line_start: 132246
-line_end: 132345
+line_start: 133156
+line_end: 133255
 dependencies:
   - "C.18"
   - "C.19"
@@ -82,7 +82,7 @@ Keep hard constraints separate from quality comparisons. A failed identity rule,
 
 #### E.15:4.5 - Preserve the predecessor by independent probes
 
-For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried. For a method, try it from the material the reader would have before seeing the answer. Which inputs and operations did the reader have to find or devise? Follow how the text helped them obtain each one, including any move supplied only in a diagram or example.
+For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried. For a method, try it from the material the reader would have before seeing the answer. Which inputs and operations did the reader have to find or devise? Follow how the text helped them obtain each one, including any move supplied only in a diagram or example. When the aim is to recover a way of working, also start from the question that led to the pattern. What could participants in the original practice ask, invent and justify? On what information and authority? Compare that with the argument available in each edition, especially across a change of mathematical model, language or way of reasoning (C.47 §4). Both editions can leave the same need unanswered.
 
 Then test each probe against the candidate:
 
@@ -92,7 +92,7 @@ Then test each probe against the candidate:
 * **retired:** an explicit decision removes it and states the affected use;
 * **lost or unresolved:** repair it or return it before claiming continuity.
 
-For text copied unchanged, identity can establish preservation of wording. To establish preservation of a working function, compare the reader's question, referents, conditions and available support before and after the move. A passage that still names the same operation can lead its new recipient to do a different job. For a deletion, compression, move or rewrite, follow each affected predecessor function to its destination. For any preparation covered by the continuity claim, show how someone who could obtain the result before can still obtain it on the required grounds. If a route disappears, check for another that works with that preparation. To establish loss, find a supported starting point where all adequate routes fail. Check separately for newly allowed errors and for a usable way to begin under the conditions the new edition promises.
+For text copied unchanged, identity can establish preservation of wording. To establish preservation of a working function, compare the reader's question, referents, conditions and available support before and after the move. A passage that still names the same operation can lead its new recipient to do a different job. For a deletion, compression, move or rewrite, follow each affected predecessor function to its destination. For any preparation covered by the continuity claim, show how someone who could obtain the result before can still obtain it on the required grounds. If a route disappears, check for another that works with that preparation. When the reader is promised a later choice, check that the alternatives remain open together until that choice. Try the entire continuation using only what readers will still have or can still recover in time after any permitted loss of information. To establish loss, find a supported starting point where all adequate routes fail. Check separately for newly allowed errors and for a usable way to begin under the conditions the new edition promises.
 
 The independent inventory need not become a permanent row-by-row file when the receiving workflow needs only the verified candidate and aggregate result, but the inspection must be complete.
 

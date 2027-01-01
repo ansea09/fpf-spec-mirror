@@ -6,12 +6,12 @@ section_id: "E.18:5"
 section_title: "Solution - Transformation-flow structure model and relation disciplines"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__006_solution-transformation-flow-structure-model-and-relation-disciplines.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:5 — Solution - Transformation-flow structure model and relation disciplines"
-line_start: 137193
-line_end: 137583
+line_start: 138106
+line_end: 138500
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -44,7 +44,7 @@ Use a GateCrossing for a governed change of binding and a LaunchGate for a gover
 
 #### E.18:5.1 - S1 - Selected Structure (conceptual)
 
-Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. Distinguish a required operation, an actual performance and a report of the result. Which performance produced the result used here? To design a repeatable arrangement, work back from what the next performer needs and when. What can the available people or equipment supply? Try moving an operation to where its input is still available, or carrying the result to where it is needed (C.39.INV §4). Check whether the performers can complete the work together under the allowed conditions, using what they can know at each choice (A.3.2.DE §4.1.1). A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
+Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. Distinguish a required operation, an actual performance and a report of the result. Which performance produced the result used here? To design a repeatable arrangement, work back from what the next performer needs and when. What can the available participants and equipment supply, and on what terms? Try moving an operation to where its input is still available, or carrying the result to where it is needed (C.39.INV §4). Check whether the performers can complete the work together under the allowed conditions, using what they can know at each choice (A.3.2.DE §4.1.1). A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
 
 When a result from one independently identified flow is used in another, [E.18.NET:4.7](https://fpf.tools/E.18.NET:4.7) shows how to follow that connection through the performers and the methods they use.
 
@@ -176,7 +176,7 @@ Dom_nu(S, B) =
   { cut(k) : k in B }
 ```
 
-For each cut k, name S, the path family being cut, its entry and exit boundaries, and the crossing incidences with their boundary sides. Retain every full q to which an incidence belongs. To find a cut, begin with no incidences selected. Trace a path in the family that avoids the selection. Add an eligible crossing on that path and repeat. A path with none rules out a cut using those crossings. For all ordinary paths in a finite network, set the selected incidences aside. Start at the entries and follow each allowed step to any position not yet reached, retaining the first step into each. If you reach an exit, trace those steps back to recover a path. If no step extends the reached set and no exit was reached, the selection covers those paths. An unfinished search leaves coverage open.
+For each cut k, name S, the path family being cut, its entry and exit boundaries, and the crossing incidences with their boundary sides. Retain every full q to which an incidence belongs. To find a cut, begin with no incidences selected. Trace a path in the family that avoids the selection. Add an eligible crossing on that path and repeat. A path with none rules out a cut using those crossings. For all ordinary paths in a finite network, set the selected incidences aside. Start at the entries and follow each allowed step to any position not yet reached, retaining the first step into each. If you reach an exit, trace those steps back to recover a path. If no step extends the reached set and no exit was reached, the selection covers those paths. For admissible paths, two arrivals at one position can leave different time or supplies for the next operation. Ask what makes each continuation possible. Keep those facts with the position, update them at each step and check the exit conditions too. To find a path avoiding the selected crossings, you can keep just one of two arrivals if every remaining sequence of steps to an exit works after both or after neither. Include the identity of each crossing needed for the cut. Here is one sufficient test for merging arrivals. At each reachable position, check every pair of arrivals assigned to the same group. Both must agree on whether the path can end here. For each permitted next step from either arrival, the other must allow the same step into the same group at the next position. Repeating this match carries any finite continuation across in either direction. The same finite search works when these distinctions give finitely many states with steps you can list and check. An unfinished search leaves coverage open.
 
 The cut must intersect every entry-to-exit path of that family. An empty family permits an empty cut; an incidence cut cannot interrupt a zero-length path between coincident boundaries. Minimality is required only when the declared use asks for it. These are cuts of a representation, not additional world-side relations or wholes.
 
@@ -216,6 +216,10 @@ When the question instead depends on a particular delivery, receipt, displacemen
 #### E.18:5.2a - Split-and-join structure discipline
 
 Use split and join only as selected-structure relations inside one `TransformationFlowStructure`. A split separates one source locus, variant set, problem-side cue, or candidate family into several identified loci or flow valuations. A join relates several identified loci, selected sets, gates, measurements, or refresh returns back to one current structure position. Neither operation creates a new FPF kind, a new pattern, or a prescribed work procedure.
+
+**What must arrive together?** Work back from what a recipient may do with a joined result. If each branch supplies a prerequisite, show that its contribution is available for the same use and that the contributions fit together (§5.2). If any one branch suffices, establish what makes each eligible. When choosing among them, show which alternatives qualified, which you kept and on what grounds. Keep all those still offered for later choice. If the recipient needs the contributions in sequence, recover each required place and its order from the rule for that use. Delivery order can differ.
+
+**Did the same contribution arrive twice?** Trace each report to the occurrence and the place it fills in the joint result (§5.1). For a rule that counts each contribution once in each required place, assemble the result from those places. If a second copy merely repeats the same contribution in the same place, the inputs stay the same. So does the result under a fixed deterministic rule. Two equal readings can come from different trials. One result can also be required in two places. Preserve those distinctions. If a place receives conflicting versions, recover which applies or leave the affected conclusion open. When receipt itself triggers work or counts towards the result, account for each relevant receipt separately.
 
 Minimum split-and-join use names the selected `TransformationFlowStructure`, the actual split or join predicate and its complete participants, any applicable membership-change policy, the selector-facing outcome when selection is at issue and the actual result binding when a selector has returned a value, the selected-set result declaration when current, the publication relation when that value is published, and all slices needed for the actual dependency closure when currentness changes (5.13).
 
@@ -312,7 +316,7 @@ Use the following conditions to decide whether the comparison is admissible:
 
 * Compare on an already adequate common basis. Apply A.19.UNM before comparison when the CN-Spec, applicable protocol or receiving use requires re-expression. UNM admits different normalization methods. Retain the method used for this case, its invariants and edition, and any transport rule used. The comparison and aggregation still require their applicable rule, admissible operands and evidence. A missing compatible basis remains a comparison gap; a normalization label does not supply it.
 * A comparison can settle a relation between two candidates under the stated criteria. Preserve a partial or total order when the comparator actually defines it. For a shortlist, joint-use set or archive, report the result returned by the selected procedure under its declared semantics. Identify any scalarization and its basis.
-* If a claim is **ordinal-only**, publish comparison results under its declared order. Arithmetic transforms such as means and z-scores require a separately governed scoring method and Scale that support them under C.16; naming a comparator or downstream policy does not supply that justification.
+* If a claim is **ordinal-only**, publish comparison results under its declared order. To publish a mean or a z-score as a result, establish a separately governed scoring method and Scale that support it under C.16. Naming a comparator or downstream policy leaves that justification open. G.3 §4.3 S5 shows how to use changes of code to justify a comparison on the order alone.
 
 Edition-aware publication records for sets or archives (e.g., QD archives) pin `DescriptorMapRef.edition`, `DistanceDefRef.edition`, and the `CharacteristicSpaceRef` with its separate `characteristicSpaceDescriptionRef: U.EpistemeRef` under A.19:5.1.1.1 when applicable; refresh covers all actual dependent uses under 5.13.
 
@@ -368,7 +372,7 @@ Coordination wording may be published as **LexicalView** labels over a P2W carry
 
 **Use S12 only when** a current claim maps one identified viewpoint episteme to the E.18 constructs used. Ordinary work with a selected transformation-flow structure, valuation, path slice, or crossing does not open S12, and one mapping may stop after one row.
 
-**Imported interface.** E.17.0 defines viewpoint membership and episteme–viewpoint conformance. E.17.1 defines local catalogue declarations and `U.ViewpointRef` members. E.17.2 provides the project-local TEVB authoring template; it ships no catalogue, reference, or viewpoint episteme value. S12 uses those results and does not copy their catalogue or conformance procedure. E.24.PUB defines publication, and C.29 defines any separately current representation or correspondence.
+**Imported interface.** E.17.0 defines viewpoint membership and episteme–viewpoint conformance. E.17.1 defines local catalogue declarations and `U.ViewpointRef` members. Use those results when the claim needs them. A viewpoint concerned with the time available for a transfer can have its own reference. Which release, receipt or other events delimit the interval? Map the constructs the answer uses, even when the viewpoint belongs to no family. If the project uses the TEVB authoring template in E.17.2, obtain the actual catalogue, references and viewpoint epistemes from the project. E.24.PUB defines publication, and C.29 defines any separately current representation or correspondence.
 
 **First useful move.** Resolve one `viewpointRef : U.ViewpointRef` under the effective reference scheme to the named viewpoint episteme. Start with a claim the viewpoint calls for. Trace the positions and bindings needed to establish it. Name only the E.18 participant positions, selected internal relation occurrences r, resolved connection positions q, gates, crossings, paths or valuations consumed by the mapping. A relation reference names r under its direct predicate; a connection reference names q with rho(q)=r.
 
@@ -417,7 +421,7 @@ Start with the exact changed source, binding, calibration edition, rule or resul
 
 Apply G.11 to obtain the least closed set containing those direct uses and every further use whose result or admissibility depends on them. Include both dependent branches and their join, and further gate or publication uses.
 
-For a full n-ary application, establish every operand the applicable rule requires. An independently supported operand may be reused. For an inquiry about its outcome, a known operand may determine the answer for every admissible value of the remaining inputs. Report that finding with any outstanding checks or conditions. Follow each unresolved dependency that could change the required conclusion or performance.
+For a full n-ary application, establish every operand the applicable rule requires. An independently supported operand may be reused. To find out whether the outcome is already settled, check that at least one combination of inputs fits all the facts and rules together. If none does, investigate the conflict. If every remaining combination gives the same answer, these grounds settle the outcome. To credit one operand alone, keep its value fixed and let the others vary as the rule permits. Does the answer still hold? Report that finding with any outstanding checks or conditions. Follow each unresolved dependency that could change the required conclusion or performance.
 
 Use PathSlice identifiers to address the work, and extend the set of addressed slices until it covers that closure. A changed source shared by two slices reopens both and their join. A cross-member dependency follows the exact E.18.NET relation and retains each member's local state. “Slice-local” means that each action is addressed to the affected portion; it does not confine refresh to the slice that first detected the change.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.22.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.22 — Structure and Structural Views"
-line_start: 45965
-line_end: 46473
+line_start: 46187
+line_end: 46695
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -258,7 +258,7 @@ The membership criterion requires R to resolve d to exactly one independently id
 
 For an admissible reference candidate, established unique resolution to S satisfies the criterion; a completed resolution to no target, several targets, or an object outside the target range fails it. If missing resolution data or an uncertain target still leave the criterion unsettled, the judgement is unknown. An uninterpretable candidate or an inapplicable slice is not-applicable under C.3.2.
 
-In every case without established unique resolution, the structure-dependent use remains unresolved; no negative claim about a purported structure follows. The kind continues while this candidate interpretation and membership distinction remain unchanged.
+If unique resolution is unestablished, you cannot rely on this reference to identify the structure. No negative claim about a purported structure follows. For an answer that can stand without that identification, check the alternatives under §1 on their own grounds. The kind continues while this candidate interpretation and membership distinction remain unchanged.
 
 A returned document can help recover S, but the reader must recover the structure it describes rather than use the document as S. Resolve the four discriminators before testing any additional receiving condition, such as model-use or transformation-flow specialization. Reference membership establishes neither that specialization nor a description, viewpoint, architecture, or reliance relation. A proposal lacking established structure identity remains proposal content under C.2.1.
 
@@ -415,7 +415,7 @@ StructuralCoarseningDescription@Context ::= {
 
 #### A.22:4.5 - Structure-use return
 
-What would you conclude or do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices. Otherwise trace the difference back through the steps that produced the account (§4.4). Recover the last source that still distinguishes the arrangements, or look for independent evidence of the connection in question (§4).
+Can two arrangements that the shorter account shows alike require different conclusions? For one suitable action, take all arrangements the recipient still cannot distinguish at the choice (§1). Which action, if any, works throughout? If each action fails somewhere, trace one such failure for each option. If an arrangement permits no suitable action, more detail can reveal that obstacle but cannot supply the missing action. If each arrangement does permit one, look for information that can separate some of the conflicting arrangements in time and repeat the test on the groups it leaves (A.21 §4.6). A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices. Otherwise trace the difference back through the steps that produced the account (§4.4). Recover the last source that still distinguishes the arrangements, or look for independent evidence of the connection in question (§4).
 
 **Who can change the way the work is judged?** Follow the result into the recipient’s work to find what would let them proceed. Read any acceptance clause separately. Trace the rule for judging the work to its grounds and check how the test applies it. Try a result that would pass, close to a limit if there is one. Establish what that would settle about acceptance and what the recipient could still be unable to do. Before counting on such a result, check whether the work can produce it. If no attainable result passes, trace the conflict to the rule or the means of meeting it. Trace the expected answer back to its source. If it is a prediction, establish what agreement with it would show. Follow the work to the observation used in that test. Where the two paths share a source, could one mistake change the expected and observed answers together and leave them in agreement? Return to the [applicable constraint and the actual result](https://fpf.tools/A.20:4.3). If the difference is in the original material, who could read it without relying on that source? If it never reached the material, who could still observe the effect in use? A shared influence can also be exposed by [changing how it affects one of the observations](https://fpf.tools/RMP.12:4.2).
 

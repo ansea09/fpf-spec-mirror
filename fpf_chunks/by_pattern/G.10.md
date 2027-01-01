@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.10.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
-line_start: 161028
-line_end: 161443
+line_start: 161984
+line_end: 162399
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -415,7 +415,7 @@ For a selection alongside other results, distinguish the members actually includ
 A team working within a CG-Frame ships QD archive results (for example, from MAP-Elites-class or CMA-ME-class methods), a declared selector outcome derived from them, and generator-family results (for example, from POET-class environment generation). Suppose the recipient wants to know whether a new run produced at least one design that passed both specified tests. Some entries came from earlier runs. Start with any candidate that the production records attribute to the new run. Check its origin and follow both test results back to that design (G.8 §6). One such success suffices. To rule it out for the run, account for all its designs, including any the archive discarded. If the evidence stops at the retained entries, limit the conclusion accordingly. If the test concerns a particular manufactured item, check the identity of that item as well. A count of occupied cells leaves both the origin and the test results open. The shipped `SoTA‑Pack(Core)` cites the CHR/CAL packs and records the QD/OEE extension-required pins through the extension blocks so downstream parity and refresh can locate the affected `PathSliceId`s and reconsider their dependent uses.
 
 **Episteme‑plane (synthesis shipping).**
-A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method copies the written part into a catalogue. The other records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. For hearing departures from the score, what establishes that the voice will be audible over the accompaniment? If relying on a trial, cite the passage and recording conditions. A report that a recording was made leaves audibility open. A reader with access can listen for the relevant notes and check whether the conditions match the intended use.
+A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method copies the written part into a catalogue. The other records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. For hearing departures from the score, what establishes that the voice will be audible over the accompaniment? If relying on a trial, cite the passage and recording conditions. A report that a recording was made leaves audibility open. A reader with access can listen for the relevant notes and check whether the conditions match the intended use. If microphone placement is still open, look for positions at which the singer would be audible over the accompaniment. Check which positions the cited evidence covers and whether one is available for the rehearsal.
 
 For the next rehearsal, tell readers what they can do with the results of each admitted method. The catalogue lets them look up the written part. A clear recording lets them hear the performance. To check for notes beyond the written part, establish which version the singer used and compare it with what they sang. Here the two records can be useful together. The difference alone leaves open whether the singer had planned the addition. In a CG‑Frame the team delivers the admissible methods with the literature review and synthesis on which the selection rests. Here the shipped pack carries the CN/CG spec references, evidence path citations and an account of how the result was obtained. A downstream selector may retain both methods for documentation. For listening alone the recording method can suffice if the evidence supports intelligible playback in the intended conditions. If no method qualifies, preserve the actual G.5 outcome and its grounds. Recheck dependent uses when the synthesis or key references change.
 

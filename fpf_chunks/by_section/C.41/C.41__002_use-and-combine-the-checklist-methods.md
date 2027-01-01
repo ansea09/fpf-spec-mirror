@@ -6,12 +6,12 @@ section_id: "C.41:0"
 section_title: "Use and combine the checklist Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__002_use-and-combine-the-checklist-methods.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:0 — Use and combine the checklist Methods"
-line_start: 109186
-line_end: 109244
+line_start: 109906
+line_end: 109964
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -42,9 +42,9 @@ Start where help is missing. For a new form choose the questions first. For exis
 
 #### C.41:0.2 - Subjects, descriptions and useful characteristics
 
-**What does a positive answer establish?** Distinguish the subject, its description and the [use of that description as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. For each answer ask what a human or technical agent actually checked. Which condition of delivery follows? Which condition of use still needs grounds?
+**What does a positive answer establish?** Distinguish the subject, its description and the [use of that description as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. For each answer ask who checked what. If a team, organisation or service supplied the answer, how did the checks support its conclusion? Which condition of delivery follows? Which condition of use still needs grounds?
 
-A criterion gives an answer its meaning. For a delivery check, read the governing description to find what is due. To check use, work back from what the recipient must be able to do to the contributions that would make it possible. Match the contributions for each check to what actually arrived. If any one of several combinations would serve, finding one complete combination suffices for that check. For a promised choice, check every option the recipient must still have. Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
+A criterion gives an answer its meaning. For a delivery check, read the governing description to find what is due. To check use, work back from what the recipient must be able to do to the contributions that would make it possible. Match the contributions for each check to what actually arrived. If any one of several combinations would serve, finding one complete combination suffices for that check. For a promised choice, hold fixed what has to be prepared before the recipient decides. From that same start, could they take any option they were promised when they have to choose? Check that those who must act can tell in time what to do (§4.3). Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
 
 Which description governs delivery? What use is intended? A mismatch can call for changing the item, the description or the use. Check who may amend the agreement and which legal provisions apply.
 
@@ -62,7 +62,7 @@ Which description governs delivery? What use is intended? A mismatch can call fo
 
 Reuse adequate questions, forms and checking means. Obtain the missing contribution in §0.1. After an interruption recover the question, the grounds already obtained and the first unresolved decision. If the answers suffice, [compare the gain with the burden](https://fpf.tools/C.11.MV:4). [Use experience](https://fpf.tools/A.3.1.MI:4) to change the wording, occasion or support, or retire the aid.
 
-For shared work qualify uncertain checks. One list can suffice with common access and little burden. Independent users may prefer local lists. Where participants rely on one another, reconcile the shared claims, test the joint result and revisit conclusions after change. Work can overlap until one step needs another's result. Prefer the simpler adequate arrangement, allowing for upkeep of the connections.
+**Whose attention keeps the team on course?** Follow a change the team could miss. Who can notice it where they work? Who needs to act, and by when? Put the question and its grounds where the first participant can use them. How will the warning reach whoever can still act? If it never comes, what else would bring the change to their attention? See C.41.OF §§4.1–2. One list can suffice with common access and little burden. Where local lists serve better, keep the shared subject and occasion recognisable across them. Reconcile the claims that the participants rely on together. Qualify doubtful checks, test what the answers establish together and revisit conclusions after change (C.41.SR §§4.1–3). To assess [attentional reliability](https://fpf.tools/C.44.AR:4.1), distinguish what the team sustained together from what each participant noticed before a reminder. Work can overlap until one step needs another's result. Prefer the simpler adequate arrangement, allowing for upkeep of the connections.
 
 #### C.41:0.5 - Judging use and learning from it
 
@@ -72,7 +72,7 @@ Recognise the need from §0.1. For assurance, what warrants the coverage (§4.2)
 
 **Who judged what?** With an approved list and supplied reading, a performer may judge compliance. To credit selection of sources or questions, recover the design or revision, including what the brief, form or helper supplied. To judge those choices recover the reasons.
 
-**Was it worth asking?** Compare what the answer established with the finding or explanation required. If it was to guide action, trace it to the decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Where the effect is uncertain, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
+**Was it worth asking?** Compare what the answer established with the finding or explanation required. If it was to guide action, trace it to the decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Use existing evidence. If uncertainty about the effect could still change the choice, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
 
 For evidence on human and AI performance see [§11](https://fpf.tools/C.41:11) and the supplying Methods. Look outside the record for tacit knowledge, rare events and concerns unsafe to voice. Revise or retire an aid that displaces work, invites prefilling or uninterpretable answers, or encourages reliance beyond its scope.
 

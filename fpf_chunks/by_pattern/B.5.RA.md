@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RA.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
-line_start: 54678
-line_end: 55066
+line_start: 54925
+line_end: 55315
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -124,7 +124,7 @@ If the conclusion is unstated, propose the claim the offered reasons appear inte
 
 Where the wording admits readings that change the support, make the alternatives explicit. Compare them with the assertions, the question under discussion, surrounding replies and any shared premise that can be established. Prefer the reading that accounts for those contributions with the fewest unsupported additions. Interpret the source fairly. If you strengthen its argument, identify the improvement as your own. Agreement with the conclusion is no reason to prefer a reading.
 
-Where the source is available, ask about a consequence on which the readings differ. Could one property hold while the other fails? Which would count for the decision under discussion? If the source cannot be consulted, preserve both live readings or limit the use to what they share. Choosing a provisional reading can suffice for examining its consequences. The ambiguity remains.
+For each reading derive what follows for this use from the grounds on offer. Could one property hold while the other fails? Which would count for the decision under discussion? The same conclusion can follow for different reasons. Which of those reasons would survive a change we have to allow for? Use a conclusion supported either way where that suffices. Where the difference still matters, ask the source if available about the disputed commitment or a consequence that would distinguish the readings. Keep any unresolved alternatives visible. Choosing a provisional reading can suffice for examining its consequences. The ambiguity remains.
 
 An **argumentation scheme** describes a recurring arrangement of premises and conclusion. Try one as a hypothesis about the inference. Fill its places from the recovered claims and identify every place missing. For expert opinion, find the relevant expertise, the assertion and the proposition it is offered to support. Someone who handles a booking calendar can instead know its entries through ordinary access. A professional title by itself does not establish either expertise about this question or knowledge of this occasion.
 
@@ -181,6 +181,8 @@ Perform the intended use. Apply the result, explain the decisive step, raise a c
 When a premise or the question changes, follow the affected dependencies and reuse the grounds that still hold (B.5.RR). Understanding an argument, verifying it and establishing its real-world premises may call for different work. Carry out the checks required for that use. Weigh further optional inquiry against what it could contribute to the conclusion, its grounds or the decision (C.11.DUA).
 
 If another agent takes up a missing inference, supply its premises and intended use. On return, try using the inference in the argument. When assessing who found a way to reason, distinguish receiving the data, receiving the decisive comparison already made and using it to draw a further conclusion.
+
+**Was this the argument we used?** For an account of your own decision, start from the actual choice and the alternatives you could still take then. Which things and events did you distinguish in modelling the work? For each observation you cite, recover what was observed, what was entered and what you inferred from it. Which rival explanation could still fit? Follow the inference into the decision. What would you have proposed if that premise had failed? A sound reconstruction shows how the decision could be justified. To report how you made it, look for what you used or changed before making the choice ([C.11.DBR §4.1](https://fpf.tools/C.11.DBR:4.1)). Trace an objection to the claim or connection it challenged. Who received it in time? Who could act on it? What did they use it for, if anything, and what changed in the proposal or its execution? If several histories fit, state what they establish in common and leave the rest open. Identify any justification you supplied later.
 
 ### B.5.RA:5 - Archetypal Grounding
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.BR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
-line_start: 112495
-line_end: 112686
+line_start: 113264
+line_end: 113455
 dependencies:
   - "A.15.10"
   - "A.15.7"
@@ -66,7 +66,7 @@ Try the proposal that would protect the opportunity you most need. If you have n
 
 Where you can rely on a familiar arrangement, check just what could defeat it this time. Otherwise look for the first loss that you could not put right afterwards. Work back to when you could still save the evidence, book help, intervene or change the break. [Would action at the limit still work](https://fpf.tools/C.45:4.2)? Try another way of protecting the result. Two individually timely interventions may require the same opportunity. Try them together.
 
-**What if you cannot yet tell which job will need you?** For a guarantee, keep the same choice wherever the person making it cannot yet tell the situations apart. After each possible outcome there must still be a way through on the evidence then available. Include late and absent replies and the possibility of being unable to return. Check what the rule lets others choose for themselves. Use [C.27.RTA §4.4](https://fpf.tools/C.27.RTA:4.4) to work back from the required finishes and [C.26.3.OR §4.7](https://fpf.tools/C.26.3.OR:4.7) when earlier choices change later evidence or choices have to agree across different histories.
+**What if you cannot yet tell which job will need you?** For a guarantee, keep the same choice wherever the decision maker cannot yet tell the situations apart. After each possible outcome there must still be a way through on the evidence then available. Include late and absent replies and the possibility of being unable to return. Check what choices must stay open for the same participant or others. Can they still exercise each one with the time and means they would have then? Use [C.27.RTA §4.4](https://fpf.tools/C.27.RTA:4.4) to work back from the required finishes and [C.26.3.OR §4.7](https://fpf.tools/C.26.3.OR:4.7) when earlier choices change later evidence or choices have to agree across different histories.
 
 One permitted rule that works on every possible course suffices for permission to defer. Keep the instructions that make it work. To show that we **cannot** defer, show why each permitted rule for acting on the information available would fail on at least one possible course. Different rules can fail on different courses. Running out of time to decide can require the agreed fallback without settling that question. If even lifting every deferral leaves the break impossible, reconsider the break, the means or the commitments. That failure gives no priority among the jobs.
 
@@ -80,7 +80,7 @@ Before you go, arrange to keep at least one way of intervening open in that grou
 
 **How few matters can we leave open for early action?** Assume we can allow any subset of these early actions without changing the job. Start by trying to defer everything on the list. On failure find a conflict as above. Try allowing action on one of its members, in turn, testing the whole proposal again at each step. Stop a branch on success. If looking for the fewest permissions, stop a failing branch when even one more would equal or exceed the best number already found. Any successful extension has to lift at least one member of the conflict. Thus the search can reach a smallest successful set. It can still take too long for a live decision. Use a proven arrangement if you have one.
 
-More generally, a set of permissions suffices exactly when it meets **every** minimal conflict. Otherwise one remains in force. Conversely, any remaining failure could be reduced to such a conflict. Check separately whether you can grant that particular combination. If announcing your absence changes the calls people make, or releasing a reservation changes what you can get back, rebuild the alternatives before using the test.
+More generally, a set of permissions suffices exactly when it meets **every** minimal conflict. Otherwise one remains in force. Conversely, any remaining failure could be reduced to such a conflict. Check separately whether you can grant that particular combination. If announcing your absence changes which calls are made or routed to you, or releasing a reservation changes what you can get back, rebuild the alternatives before using the test.
 
 **Do I have to act now?** Failure to guarantee a deferral means every successful rule needs some early action on at least one possible course. It may suffice to arrange for someone to act **if** the occasion arises. To show a particular action is required now, try excluding it just at this choice. To find out what the participants actually did, return to the work (§4.6). See [§5.1](https://fpf.tools/C.44.BR:5.1) and [§5.2](https://fpf.tools/C.44.BR:5.2).
 
@@ -88,7 +88,7 @@ More generally, a set of permissions suffices exactly when it meets **every** mi
 
 Fix the start, the work to be done during the break and the conditions for completing it. Try a proposed return time. What exactly would you have to be able to do again? Repeat §4.2 with those actions unavailable during the break. Keep the same rules for preparation before it. If an earlier return lets you carry out the very same plan, a successful time covers every earlier return. On a finite schedule try the middle of the remaining range and drop the side settled by the answer. For a continuous range check whether the limiting time itself works. A strict deadline can exclude it.
 
-**Can we rely on an earlier return?** Check that you can wait, still obtain the same evidence and make the same choices. Your appearance may stop a substitute's work or change what people tell you. If so, compare possible returns on their own terms. If someone else chooses the time, find one preparation and responses that work for every permitted return as you learn of it. Separate plans for known times need not fit together. [§5.2](https://fpf.tools/C.44.BR:5.2) shows how a return can be too late for the combination.
+**Can we rely on an earlier return?** Check that you can wait, still obtain the same evidence and make the same choices. Your return may stop a substitute’s work or change which reports reach you. If so, compare possible returns on their own terms. If someone else chooses the time, find one preparation and responses that work for every permitted return as you learn of it. Separate plans for known times need not fit together. [§5.2](https://fpf.tools/C.44.BR:5.2) shows how a return can be too late for the combination.
 
 ##### C.44.BR:4.4.1 - Which jobs could we leave entirely until then?
 
@@ -167,7 +167,7 @@ Suppose in addition that nobody else can cover a reading available only at minut
 
 ### C.44.BR:6 - Bias-Annotation
 
-An interruption usually arrives with a reason to act. The work it displaces can have no advocate. Reconstruct the unannounced occasions too. Try making the same promise to each person waiting for your return. Which promise would use time already counted for another?
+An interruption usually arrives with a reason to act. The work it displaces can have no advocate. Reconstruct the unannounced occasions too. Try making the same promise to each party relying on your return. Which promise would use time already counted for another?
 
 ### C.44.BR:7 - Conformance Checklist
 

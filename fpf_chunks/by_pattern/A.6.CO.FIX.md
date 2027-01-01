@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.FIX.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
-line_start: 18986
-line_end: 19093
+line_start: 19121
+line_end: 19228
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"
@@ -81,7 +81,7 @@ If instead only continuously enabled rules must eventually run, look for a group
 
 Use the failed run. Where does a repair create another fault, or where is a useful opportunity lost? Try keeping one agent from overwriting the other’s contribution, requiring a current reading before acting, or letting the necessary repair finish before another can remove its occasion. Establish who can recognise that occasion and secure that order. If no one can, change the information, combine the changes or redesign the contributions.
 
-Recheck the new stops and returns, including work already in progress at the switch. To stay within a range, check every permitted next step from each reachable state in it. To agree on an outcome, compare the possible outcomes on the distinctions that matter to the recipient. To promise a time, include delays between calls as well as the [duration of the changes](https://fpf.tools/C.39:4.3.4.17).
+Recheck the new stops and returns, including work already in progress at the switch. To keep the result usable from the first recovery, check every permitted next step from each reachable usable state. What if early setbacks are allowed but the result must eventually remain usable? Under §4.3 take **all** reachable states, following paths through recoveries as well. A single reachable state in which work may stop for good outside the usable range rules out that promise. In the test for an endless run, look for a group that also contains an unusable state. Include a visit to it in each round trip. This gives recurring failure. Conversely, in a finite graph endlessly recurring failure must revisit some unusable state infinitely often. The states visited infinitely often therefore belong to a group that passes the round-trip test in §4.3. Without such a group or a final stop outside the range, every permitted run eventually stays in range. This gives no common deadline. To agree on an outcome, compare the possible outcomes on the distinctions that matter to the recipient. To promise a time, include delays between calls as well as the [duration of the changes](https://fpf.tools/C.39:4.3.4.17).
 
 ### A.6.CO.FIX:5 - Archetypal Grounding
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.AL.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
-line_start: 18783
-line_end: 18888
+line_start: 18918
+line_end: 19023
 dependencies:
   - "A.2.8"
   - "A.6.CO"
@@ -35,7 +35,7 @@ keywords:
 
 ### A.6.CO.AL:2 - Problem
 
-What needs to be observable or communicated for people and machines working from different records to honour an undertaking? The terms can stay unchanged while events change what each party can expect.
+What must each party be able to observe or find out in time to honour an undertaking when the parties work from different records? The terms can stay unchanged while events change what each party can expect.
 
 ### A.6.CO.AL:3 - Forces
 
@@ -62,7 +62,7 @@ For other terms repeat the reasoning. A change can end one duty and start anothe
 
 #### A.6.CO.AL:4.2 - What is missing from the local account?
 
-Take each needed conclusion or action back to the last occasion when it would help. Include any earlier occasion on which notice or an answer is due. For that participant list the facts then available. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
+When would each conclusion or action still help? Work back from the effect to the time needed for a decision, including any preparation and communication. Check whether the limit itself counts. Include any separate duty to give notice or answer, even after the opportunity to act has passed. At each decision list the facts available to that participant. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
 
 [Group the possible courses](https://fpf.tools/A.6.RO:4.2) that the participant could not tell apart. If no course fits, revisit the records and the terms.
 

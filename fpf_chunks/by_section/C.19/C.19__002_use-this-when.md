@@ -6,12 +6,12 @@ section_id: "C.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__002_use-this-when.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:0 — Use this when"
-line_start: 69795
-line_end: 69830
+line_start: 70152
+line_end: 70187
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -48,7 +48,7 @@ keywords:
 
 ### C.19:0 - Use this when
 
-You have several lines of inquiry, designs or methods that you could develop further. Which of them draw on the same time, people or equipment? Which opportunities should remain open, and at what cost? The candidates still under consideration form the *live pool*. The decision can concern a family or a part of its frontier. Use C.11 when the remaining choice is among fixed options for one decision.
+You have several lines of inquiry, designs or methods that you could develop further. Which of them draw on the same time, staff, services or equipment? Which opportunities should remain open, and at what cost? The candidates still under consideration form the *live pool*. The decision can concern a family or a part of its frontier. Use C.11 when the remaining choice is among fixed options for one decision.
 
 
 If a proposed pool policy depends on *learning progress*, information gain, novelty or a result first suggested by a cue, identify what was obtained. Use `E.10.LRN` when the meaning of *learning* is unclear and `A.10` when you need to retrace the evidence. Use `C.17` for characterization and `C.18` for the generation history, archive, front or a change in the space of possibilities. If you still need to establish what a proposed finite change contributes, compare it with continuing without that change (`C.11.CRC`). Use `C.11` to choose an option or probe. Continue here only for a policy over a live pool.

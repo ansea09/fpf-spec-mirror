@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.5.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
-line_start: 148032
-line_end: 148330
+line_start: 148979
+line_end: 149277
 dependencies:
   - "A.10"
   - "A.15"
@@ -93,7 +93,7 @@ Typical moments:
 - If the question concerns kind admission, classification, assignment, assignment extent, or performed-Work attribution, use A.2 with C.3, A.2.1, or F.6.
 - If the current object is another governed value rather than a name—for example, a status, evidence use, source use, standard use, use of a clause, publication use, assurance claim, gate result, or decision—use its direct pattern.
 - If *role* denotes a relation position, recover the position under A.6.RSIR and A.6.5.
-- If the naming use involves a cross-local relation, use C.3.3 for exact local kinds or F.9 for distinct F.17 cells.
+- If the naming use involves a cross-local relation, use C.3.3 for exact local kinds or F.9 when the meanings in the two F.17 cells differ in reference scheme or local claim. If only the expressions differ, compare the designations under F.18.
 
 ### F.5:1 - Problem Frame
 
@@ -157,7 +157,7 @@ Make these facts recoverable in the prose, direct admission, F.4 description, Co
 | `SystemRoleKindDescription` designation | F.4 description episteme whose exact EntityOfConcern is one local system-role kind | Name the description separately, for example `PumpInspectorSystemRoleKindDescription`; never use the description name as the kind or assignment name. |
 | Relation among system-role kinds or a system-role–Method expression | Exact relation under A.2.7 and, when current, a separately recovered Method, MethodDescription, or Work | Name the recovered relation or neighboring object. Ordinary phrasing may stay compact but must not hide independent classifications or assignments. |
 | Method, Method family, Method relation structure, WorkPlan, or Work name | A.3, A.15, G.5, and the exact composition or Work pattern | Name that object directly. Shared words with a system-role-kind label create no relation or identity. |
-| Mathematical object or representation | Definition of a mathematical object or description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | For a mathematical question, name the object or operation the argument depends on. When it represents something else, try a change to the representation alone. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
+| Mathematical object or representation | Definition of a mathematical object or description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | For a mathematical question, name the object or operation the argument depends on. When it represents something else, try varying the representation while keeping the work fixed. Then hold the representation fixed. Which changes in the work could it conceal? When the inference needs both, name what in one tells you about what in the other. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
 | Status, evidence, clause, source, standard, publication, assurance, gate, or decision name | Exact direct relation or value | Do not treat it as a `SystemRoleKindDescription` branch. Use F.18 only after the direct object is recovered. |
 | Relation slot or argument-position name | A.6.RSIR, A.6.5, and the exact relation or signature declaration | Name the participant meaning, slot, or argument position. Do not use `SystemRole` morphology unless the value is independently a local system-role kind. |
 

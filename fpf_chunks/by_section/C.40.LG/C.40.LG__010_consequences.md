@@ -6,12 +6,12 @@ section_id: "C.40.LG:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:9 — Consequences"
-line_start: 108814
-line_end: 108817
+line_start: 109530
+line_end: 109533
 dependencies:
   - "C.40"
   - "C.40.JD"

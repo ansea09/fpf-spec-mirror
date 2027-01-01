@@ -6,12 +6,12 @@ section_id: "C.28.MR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:7 — Conformance Checklist"
-line_start: 78537
-line_end: 78547
+line_start: 78948
+line_end: 78958
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"

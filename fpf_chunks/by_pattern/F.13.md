@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.13.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
-line_start: 151268
-line_end: 151571
+line_start: 152219
+line_end: 152522
 dependencies:
   - "F.1"
   - "F.17"
@@ -97,7 +97,7 @@ If meaning changes, first apply that subject rule and use F.8 to decide what nam
 
 ### F.13:6 - Solution — Continuity
 
-For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, try what each would let the reader infer or do then. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
+For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, check which can go together across the passages the reader needs. Where an earlier definition settled a use throughout a chapter, carry that same reading into the later steps. Allow a change of sense where the source supports it. Try what the reader could infer or do then under each surviving interpretation. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
 
 #### F.13:6.1 - Continuity relations (normative meanings)
 
@@ -325,7 +325,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 * **RSCR-F13-E01 (Edition drift audit).** Compare affected earlier/later definitions and naming uses. Stable meaning can support a rename with distinct expression-bearing cells; changed meaning requires the subject-governed revision, replacement, split, merge or retirement before fresh naming settlement.
 * **RSCR‑F13‑E02 (Alias change).** After changing aliases, verify that needed historical read-paths remain usable and the preferred current designation remains clear.
 * **RSCR-F13-E03 (Bridge leak check).** A claimed correspondence between different semantic projections is tested under F.9 only when a current use needs it. Retain exact meanings and an unresolved result when obtaining is unestablished; do not create a Bridge by rewriting a note.
-* **RSCR‑F13‑E04 (Didactic continuity).** For each passage in scope, compare the readings supported by the original edition with those recoverable through the explanation (§8). Keep all and only the supported readings, including unresolved alternatives, and justify any link to later usage. For a claim about actual recognition use evidence from the readers and conditions it covers.
+* **RSCR‑F13‑E04 (Didactic continuity).** For the passages in scope, compare the readings supported by the original edition with those recoverable through the explanation, both in each passage and when used together (§§6, 8). Keep all and only the supported readings, including unresolved alternatives, and justify any link to later usage. For a claim about actual recognition use evidence from the readers and conditions it covers.
 
 ### F.13:16 - Didactic distillation (60‑second script)
 

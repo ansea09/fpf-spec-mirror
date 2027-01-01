@@ -6,12 +6,12 @@ section_id: "C.44.BR:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:10 — Architectural Rationale"
-line_start: 112665
-line_end: 112668
+line_start: 113434
+line_end: 113437
 dependencies:
   - "A.15.10"
   - "A.15.7"

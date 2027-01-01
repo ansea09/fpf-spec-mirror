@@ -6,12 +6,12 @@ section_id: "F.9.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:4 — Solution"
-line_start: 150131
-line_end: 150189
+line_start: 151080
+line_end: 151138
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -42,7 +42,7 @@ Start with the reader’s difficulty. Read the phrase where the reader would use
 
 1. the two exact F.17 local senses are known;
 2. an F.9 Bridge between them obtains;
-3. one separate bounded-use claim identifies the proposed use, direction, rule, tolerated loss, and polarity; and
+3. one separate bounded-use claim affirms or denies that the Bridge suits the proposed use in a specified direction under the stated rule and tolerated loss; and
 4. the stance note has a named reader benefit that the claim does not already express plainly enough.
 
 If an endpoint or the Bridge is missing, use F.9 when the original question needs that correspondence. If the question needs a judgement about its use, establish the bounded-use claim before writing a gloss for it.
@@ -52,7 +52,7 @@ If an endpoint or the Bridge is missing, use F.9 when the original question need
 Write the note in this order:
 
 - cite the bounded-use claim it explains;
-- state one plain reading of that claim;
+- state in the reader’s terms which step the correspondence supports or fails to support. Trace the step to what the two accounts preserve. If the shorter expression leaves something out, try varying it while keeping what the reader still has fixed. What can the reader still work out, and what remains open?
 - name one primary stance when a reusable label helps;
 - state the nearest overread only when F.19's grounded-contribution test requires the correction; and
 - emphasize a material loss only when that emphasis changes how the reader should understand the claim.
@@ -66,8 +66,8 @@ The stance note may cite evidence or a current A.10 or B.3 reliance result, but 
 | `localRename` | For this use, read the receiving expression as a near-renaming within the stated local boundary. | Cross-local identity or unrestricted replacement. |
 | `operationalizes` | Name the expression that gives a procedural, observable or measurable reading of the other, and the aspect it makes observable in this use. | Enactment, implementation, work authority, permission, or type-structure equivalence. |
 | `partialAnalogy` | For this use, the two senses share one stated explanatory pattern and differ elsewhere. | Admissible substitution or equivalence. |
-| `projection` | For this use, the receiving expression keeps one stated aspect and drops others. | Completeness, reversibility, recoverability, or permission to ignore the dropped distinctions. |
-| `nonEquivalent` | For this use, read the comparison as an explicit warning against equivalence. | A claim of disjointness, a negative Bridge claim, or a general ban beyond the stated use. |
+| `projection` | Say which aspect is shown directly and which others are omitted. Check what can still be recovered from it under the stated conditions. | Completeness, reversibility, recoverability, or permission to ignore the dropped distinctions. |
+| `nonEquivalent` | Say which substitution fails for this use and why. If the comparison merely leaves equivalence open, say so without this label. If the meanings are equivalent and only the proposed use fails, name that limit directly and omit this label. | A claim of disjointness, a negative Bridge claim, or a general ban beyond the stated use. |
 
 These labels are optional local designations inside the stance episteme. They are not Bridge kinds, levels, scores, permissions, or a second taxonomy. If a plain sentence is clearer, use the sentence without minting a label.
 

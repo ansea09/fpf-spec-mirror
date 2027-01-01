@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:4 — Solution"
-line_start: 25378
-line_end: 25436
+line_start: 25547
+line_end: 25605
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -23,7 +23,7 @@ keywords:
 
 ### A.6.P.RI:4 - Solution
 
-Try passing the words on unchanged. Where the reading could shift, recover the source reference, establish what the recipient must report, achieve or repeat, then derive only the interpretation or instruction that those conditions support.
+Try passing the words on unchanged. Where the reading could shift, establish what the recipient must report, achieve or repeat. Recover the source reference to the extent that task requires, then derive only the interpretation or instruction those conditions support.
 
 #### A.6.P.RI:4.1 - Find the expression whose reference matters
 
@@ -35,7 +35,7 @@ Choose the smallest explicit account that removes the consequential ambiguity. A
 
 #### A.6.P.RI:4.2 - Recover the source conditions
 
-Establish the source participant and only the conditions needed to interpret the expression. Direction can depend on orientation; “here” can depend on location; “now” on the time of utterance; “our account” on the organization and account relation.
+Establish whose position governs this use (§4.3). Identify the source participant and the original circumstances wherever the required interpretation or attribution depends on them. Direction can depend on orientation; “here” can depend on location; “now” on the time of utterance; “our account” on the organization and account relation.
 
 C.2.1 supplies the distinction between the content and the rules used to designate its objects and interpret its expressions. Use the available records, communication setting or the participant's clarification to recover those values. A timestamp or sender field helps only if it identifies the relevant occurrence or speaker.
 
@@ -50,7 +50,7 @@ Ask what the recipient is being asked to do with the source. For example:
 - obtain the same external result through the recipient's own action; or
 - apply the same relative rule afresh to the recipient.
 
-Compare what two people taking turns would have to say or do under the same instruction. The occasion may change as well as the person. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
+Compare what two participants taking turns would have to say or do under the same instruction. What changes with the participant, what changes with the occasion, and what depends on both? For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same participant resumes work.
 
 A change of performer can also change how to achieve the same result. For example, to move a crate one metre to the speaker's left, a performer facing the speaker may have to move it to their own right. “Repeat the movement to your own left” can reverse the displacement.
 

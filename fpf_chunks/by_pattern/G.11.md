@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.11.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
-line_start: 161444
-line_end: 161942
+line_start: 162400
+line_end: 162900
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -252,7 +252,7 @@ Start from the changed premise and the receiving question. At each use try apply
 * declared crossings, including G.7 sentinels and required `CrossingBundle` visibility; and
 * pinned editions and policies consumed by the receiving result.
 
-Recover the exact direct use at each step. A common evidence item, causal assumption, calibration or policy can feed several paths and a result that combines them. Include those branches and the combining use before choosing actions. Check their joint effect even if each change alone would leave enough support. If a changed rule once excluded a candidate or study, return to what entered the earlier screening. Look also for people who might now take part and work that can now start (A.10.1 §4.4). See §5 for a shared qualification with different effects on two measurements and a choice that uses both.
+Recover the exact direct use at each step. A common evidence item, causal assumption, calibration or policy can feed several paths and a result that combines them. Include those branches and the combining use before choosing actions. Check their joint effect even if each change alone would leave enough support. If the changed rule could bring back an excluded candidate or study, check what you can recover from the retained evidence. Seek the earlier screening inputs where you need them (A.10.1 §4.4). Check who could now take part and what work could now start (A.10.1 §4.4). See §5 for a shared qualification with different effects on two measurements and a choice that uses both.
 
 Repeated citations to one basis do not make it independent support. G.6 provides the representation and indexes; A.10.1 supplies source-change discovery, direct-use tests and coverage limits when the existing account is insufficient.
 
@@ -267,6 +267,8 @@ Apply the subject rules with available evidence. An affected branch may retain t
 Use B.3.4 to identify what the trigger changes. When available evidence settles the claim, record the supported answer. Which work, if any, remains due? A date can mark a review, the end of a permission or the last day covered by an assessment. Follow the terms that set the date. Keep any limitation or reason a later recipient needs. If the subject judgement exposes another dependency that can change the conclusion, required grounds, action or check, include it before planning the work.
 
 ##### G.11:4.3.3 - Plan the refresh (P2W boundary)
+**What changed since we identified the front?** A new edition of a source can leave the solution and the comparison intact. An old source can disclose a limitation we missed. Did we discover another alternative, revise our estimate of a known one or change what the user needs? Follow the answer through eligibility and comparison (E.8 §11, C.18 §4.4.1). A different front can leave the user’s preferred method unchanged. A change of priorities can change the choice even on the same front.
+
 For a scheduled review or rerun, establish who is responsible, which work counts and when it is due. Check what the applicable rule itself permits and whether any separate exception needed for this case has taken effect. For discretionary inquiries, use C.11.DUA to compare the answer already available with what further work can change, including cost, delay and displaced work. C.11 and C.19.2 support that choice. Keep the applicable evidence and authority conditions in force. Produce `RefreshPlan@Context` only for selected refresh work that needs planning. Select the actions that serve the affected use.
 
 * `RerunHarvest` (delegates to the selected harvesting or SoTA method, such as `G.2`; use `G.1` additionally only when its generator-kit cards or wiring must change)
@@ -409,7 +411,7 @@ Scheduling strategies (bandit-style allocation, queueing, cadence policies, earl
 * `RSCRTriggerKindId[]` comes from `G.Core`; scheduling policy does not mint trigger kinds.
 * the plan for refresh is the `U.WorkPlan` locally called `RefreshPlan@Context`; executed refresh is recorded in `RefreshReport@Context` or Work-bound audit.
 
-Use an applicable ordinary queue-order rule when it already settles the scheduling choice. Where the order is still open, work back from when each affected result is needed. Allow time for review, correction and delivery. A shared step may serve several uses. Try a step that is ready to start. Allow for the resources it would use and check which obligations can still be met. With a short list of possible next steps, try each in turn, including waiting when it can help. For a guarantee, choose one move for all cases the scheduler cannot yet distinguish. Apply the same test after each possible report or delay, checking that all obligations can be met in time (A.10.1 §4.4, C.44 §4.5). If a needed priority or budget rule is missing, resolve that choice under its governing authority before the plan relies on it. Missing required policy pins remain a blocker. A heuristic supplies no policy merely by appearing in a queue.
+Use an applicable ordinary queue-order rule when it already settles the scheduling choice. Where the order is still open, work back from when each affected result is needed. Allow time for review, correction and delivery. A shared step may serve several uses. Try a step that is ready to start. Allow for the resources it would use and check which obligations can still be met. With a short list of possible next steps, try each in turn, including waiting when it can help. For a guarantee, choose one move for all cases the scheduler cannot yet distinguish. Apply the same test after each possible report or delay. Suppose one scheduler remembers all prior choices and observations, the possible moves, reports and delays form complete finite lists, and the number of steps is bounded. Establish what can follow each move and which endings meet the obligations in time. If a policy restricts how responses to different reports can be combined, compare permitted plans as wholes. The following backward construction applies when, after each move, you can combine the continuations for different observations freely. Start with the endings that meet all obligations in time. Work back one choice at a time. Only consider moves available on the information then in hand. Reject any that could stall past the deadline or end the work with an obligation unmet before there is another chance to act. For each move left, group the continuing cases by what the scheduler can tell at the next decision, even if no new report arrives. Keep the move exactly when every such group has a continuation that works throughout that group. Save these continuations with the move. If a move fails, try the others, revisiting earlier choices as needed. Include simultaneous starts when available. For separate schedulers or limited memory, check the rules together on all histories that each scheduler still treats alike (C.32.LCA §4.4). A short list at each step alone leaves open whether repeated waiting can prevent completion. Check that every permitted course under the proposed schedule finishes the required work in time (A.10.1 §4.4, C.44 §4.5). If a needed priority or budget rule is missing, resolve that choice under its governing authority before the plan relies on it. Missing required policy pins remain a blocker. A heuristic supplies no policy merely by appearing in a queue.
 
 ### G.11:5 - Archetypal Grounding — System and Episteme (informative)
 

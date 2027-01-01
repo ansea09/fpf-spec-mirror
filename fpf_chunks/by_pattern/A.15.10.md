@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.10.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.10 — Resume Work"
-line_start: 38229
-line_end: 38427
+line_start: 38411
+line_end: 38609
 dependencies:
   - "A.15"
   - "A.15.5"

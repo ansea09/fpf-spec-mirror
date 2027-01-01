@@ -6,12 +6,12 @@ section_id: "E.4.DPF:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__011_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:10 — Rationale"
-line_start: 119725
-line_end: 119730
+line_start: 120564
+line_end: 120569
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -61,5 +61,5 @@ keywords:
 
 Domain and local frameworks are FPF-grounded framework editions for declared domain or local use frames. They need domain source work, FPF authoring discipline, architecture decisions, direct relation assertions, quality loops, and refresh routes. Add the relation or edition records needed for a current maintenance use; a direct assertion closes the task when no such representation is needed.
 
-Its contribution is one framework-authoring Method plus Plain selection and branching guidance. This episteme qualifies as its A.3.2 `U.MethodDescription` because it describes that admitted Method as its EntityOfConcern. E.8 supplies the pattern-authoring and publication-form discipline; A.3.2 supplies MethodDescription qualification. When an A.22.CGUS is current, admit it separately with exact conditions, continuations, stops, and demonstration. Every produced or selected result needs a receiving use and the pattern that defines, constrains, or tests that result or use relation.
+Its contribution is one framework-authoring Method plus Plain selection and branching guidance. This episteme qualifies as its A.3.2 `U.MethodDescription` because it describes that admitted Method as its EntityOfConcern. E.8 supplies the pattern-authoring and publication-form discipline; A.3.2 supplies MethodDescription qualification. When a use calls for identifying a CGUS, justify the structure under A.22.CGUS §4.2. Its conditions determine which continuations are possible and when to stop or return. A demonstration, if needed, shows one way through it. Every produced or selected result needs a receiving use and the pattern that defines, constrains, or tests that result or use relation.
 

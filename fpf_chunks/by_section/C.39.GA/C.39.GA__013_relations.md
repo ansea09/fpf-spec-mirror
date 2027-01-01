@@ -6,12 +6,12 @@ section_id: "C.39.GA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:12 — Relations"
-line_start: 101049
-line_end: 101052
+line_start: 101688
+line_end: 101691
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

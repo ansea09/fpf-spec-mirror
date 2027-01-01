@@ -6,12 +6,12 @@ section_id: "C.42:End"
 section_title: "C.42:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__014_c-42-end.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:End — C.42:End"
-line_start: 110711
-line_end: 110712
+line_start: 111433
+line_end: 111434
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

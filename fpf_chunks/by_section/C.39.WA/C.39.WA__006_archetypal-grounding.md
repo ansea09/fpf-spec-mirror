@@ -6,12 +6,12 @@ section_id: "C.39.WA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:5 — Archetypal Grounding"
-line_start: 100843
-line_end: 100900
+line_start: 101482
+line_end: 101539
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -60,7 +60,7 @@ The completed entry contains that field explanation and the connections at the f
 
 **Did the planner select the model?** Return to admission and allocation (§4.2). Each of two stores closed yesterday with ten unreserved crates. They still hold them this morning. Twenty is the right total. Can the second store receive six more from the first by noon? The only timely run has room for either eight crates or four. Both schedules fit the total. If stock and space on that run are the only limits, the answer turns on how much space is free. A confirmed reservation for six on that run could settle this order. It would leave tomorrow’s capacity open.
 
-The stock figures fit both schedules. A sufficient explanation must therefore show how to check the transfer, obtain independent assurance or leave the answer open. An exercise that supplies the capacity of the timely run and says to compare it with six can test the comparison. It has already selected the decisive distinction. For the planner’s actual choice, look for the records consulted and grounds used before any hint. If this remains important and unknown, offer another order and the ordinary records. Observe what the planner consults before asking for the grounds (§4.3).
+The stock figures fit both schedules. A sufficient explanation must therefore show how to check the transfer, obtain independent assurance or leave the answer open. An exercise that supplies the capacity of the timely run and says to compare it with six can test the comparison. It has already selected the decisive distinction. For the planner’s actual choice, look for the records consulted and grounds used before any hint. Where that evidence runs out, leave the earlier choice open. If you still need to see how the planner chooses now, offer another order and the ordinary records. Observe what the planner consults before asking for the grounds (§4.3).
 
 Now suppose the stores ask whether the measuring instrument dispatched last week reached the second store. A reliable unique identifier on both records ties them to the same instrument. What caused the second store to enter it? A clerk may have copied the shipping notice. Check whether the clerk or scanner read the identifier on the instrument at receipt. Without evidence of arrival, leave delivery open. A matching type alone would also fit a replacement. Translating the certificate can give another reader access to the finding while the instrument stays at the store. Establish what moved from evidence about that transfer (§4.3).
 

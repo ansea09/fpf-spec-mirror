@@ -6,12 +6,12 @@ section_id: "A.9:4"
 section_title: "Solution — Select the Law Before Relying on Its Result"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__005_solution-select-the-law-before-relying-on-its-result.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:4 — Solution — Select the Law Before Relying on Its Result"
-line_start: 31663
-line_end: 31704
+line_start: 31833
+line_end: 31874
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -54,7 +54,7 @@ To test an exact answer, take any two allowed combinations giving the recipient 
 
 **What does each group need to send?** Fix the conditions known to all. Suppose finitely many groups each send one report based only on their own inputs. All combinations of those inputs are possible and the recipient must recover the exact answer from the reports alone. Take one group. For each possible local input, work out how the answer depends on the other groups’ inputs. Treat this as a function or, for small finite sets, a row of answers. Give different rows different reports. Otherwise, at a column where they differ, all reports would agree and the recipient could not choose the right answer. Identical rows can share a report. Where feasible, agree on a representative input for each distinct row and send its identifier. To see why this works, replace one group’s input at a time by its representative. Each replacement preserves the answer, so the recipient can calculate with just the representatives.
 
-If inputs are linked, intermediate replacements may be impossible. Compare whole combinations giving the same reports. A shared constraint can force several inputs to change together.
+If inputs are linked, intermediate replacements may be impossible. A shared constraint can force several inputs to change together. Compare whole combinations giving the same reports. Include anything the recipient learns independently in time. Suppose this information and the possible inputs are unaffected by the choice of reports. To design reports for a small finite list of allowed combinations, mark each pair that requires different answers and that the recipient’s other timely information would leave indistinguishable. At least one sender must distinguish that pair. Assign each such pair to one sender whose own inputs differ across it. If a pair has no such sender, these sources cannot supply the answer. For each sender, join the two local inputs of every assigned pair. Give each local input one report from that sender’s available list, using different reports at the ends of every link. Try other assignments and label choices if the lists run out. Any working scheme would supply such an assignment, since some sender’s report must differ for every marked pair. Conversely, the reports now separate every marked pair. For each possible combination of reports and other information, list the allowed inputs that could give it. They agree on the answer, so the recipient can use any one of these combinations of inputs to compute it. This search assumes reliable timely delivery and freedom to set each sender’s report as a function of its own input. Check any further restrictions before using it.
 
 **How often will the combination work?** Define a trial of the whole and what counts as success in it. For a finite nonempty group of components let `pᵢ` be their individual chances of success on those trials. Under mutual independence, all succeed with probability `∏ pᵢ`. At least one succeeds unless all fail, giving `1 − ∏(1 − pᵢ)`.
 

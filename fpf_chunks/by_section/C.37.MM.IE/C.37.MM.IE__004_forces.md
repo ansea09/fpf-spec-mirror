@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:3 — Forces"
-line_start: 96190
-line_end: 96193
+line_start: 96759
+line_end: 96762
 dependencies:
   - "B.5.MR"
   - "C.36.RP"
@@ -22,5 +22,5 @@ keywords:
 
 ### C.37.MM.IE:3 - Forces
 
-People want the freedom to try a setting without committing to it. They may also want an earlier trial to influence the next revision. Keeping every trial costs space and may disclose choices. Discarding a distinction may foreclose work nobody has asked for yet.
+Users want the freedom to try a setting without committing to it. They may also want an earlier trial to influence the next revision. Keeping every trial costs space and may disclose choices. Discarding a distinction may foreclose work nobody has asked for yet.
 

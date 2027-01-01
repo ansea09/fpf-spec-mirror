@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.4.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
-line_start: 15194
-line_end: 15571
+line_start: 15296
+line_end: 15674
 dependencies:
   - "A.1"
   - "A.10"
@@ -144,7 +144,7 @@ Treat a possible, desired, planned, predicted, modeled, asserted, or published c
 2. Work back from the later evidence. Which of those combinations could have led to it? Keep a combination only if the two parts of the history can belong to the same run. If you join them by matching states, include everything that restricts how the run can continue, such as a limit on how many readings can still go missing.
 3. If no combination survives, revisit the observations and assumptions. Otherwise, each survivor belongs to at least one complete history that fits the record. If the account covers what could have happened and the evidence warrants its application here, the facts common to all surviving histories can support the identification in §4.1. Establish only the extent and number of changes those facts distinguish.
 
-**Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could any two histories with different answers still give the same report by the deadline, including silence? If so, the test might settle this case, but it cannot guarantee an answer. Otherwise each possible report identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
+**Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could two histories with different answers still look the same to the investigator at the deadline? Include the test report or silence and any other evidence then available. If so, the test with that evidence might settle this case, but it cannot guarantee an answer. Otherwise the information available at the deadline identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
 
 In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
 
@@ -184,7 +184,7 @@ Use *component change* and *whole-configuration change* for the respective propo
 
 Identify every proposed component change and the proposed whole-configuration change independently. Temporal inclusion, shared subject, neighboring flow positions or parts of a representation establish neither composition nor absence of finer parts.
 
-The neighboring general patterns do not by themselves settle the composition question. `A.22` can identify a selected structure whose relation organization changes; `C.27.TA` can identify temporal aspects; `A.14` and `C.13` define structural mereology and a `Γ_m` construction trace. None of those results by itself says that several actual changes compose one actual change. A materialized `Γ_m.sum` trace is a C.2.1 episteme about identified entity-part relations, assembly, and direct identity or reidentification conditions.
+The neighboring general patterns do not by themselves settle the composition question. To investigate a change of connections, first find the System or collection of parts you can follow across it. Which parts were connected, how and when? Compare the connections that actually held at each stage. A change in the selected relation occurrences can give you two different structures under [A.22 §4.1](https://fpf.tools/A.22:4.1) even while the same System continues. Conversely, selecting different connections to examine can change the structure under study while the actual connections stay as they were. `C.27.TA` can identify temporal aspects. `A.14` and `C.13` define structural mereology and a `Γ_m` construction trace. None of those results by itself says that several actual changes compose one actual change. A materialized `Γ_m.sum` trace is a C.2.1 episteme about identified entity-part relations, assembly, and direct identity or reidentification conditions.
 
 A change of a selected configuration can be identified in its own right. If that answers the question, continue at §4.3. For a claim about composition, apply the governing construction to the proposed component changes and the identified change of the whole. Report the composition it establishes, the condition its facts fail or the facts still needed for its test. If the construction rule is missing, keep the independently identified changes and return **missing transformation-composition governor**. A proposed local compound claim also requires an admitted derivation substrate. Return **missing derivation substrate** when that basis is absent. Either gap leaves the composition question open.
 
@@ -248,7 +248,8 @@ For each neighboring claim, identify the object it needs and state that object's
 | typed operation arguments or results | A.6.1 governs the operation declaration and application binding; these are not generic transformation inputs or outputs |
 | intended work | `A.15.2` governs `U.WorkPlan` |
 | performed work | `A.15.1` governs dated `U.Work` occurrences; for the named work/transformation pair, apply the routes and stops in `4.2.4` |
-| transformation-flow location or composition | `E.18` governs selected `TransformationFlowStructure` |
+| contribution to the functioning of a system | What did the recipient need the system to do or keep in effect? Follow the changed quantity, material or signal to the operation that uses it. Under the conditions of that use, could the change occur and the contribution still fail? Work back from what the recipient needs to the required inputs and connections (A.6.F §4.1). To identify what supplied them on this occasion, trace which system acted and how its action reached the subject (A.12 §4.1, A.3.4.P §4.4). For an allocation still under design, compare candidate bearers under C.30.ASV §4.6. |
+| position or connection in a transformation flow | Use E.18 for one selected `TransformationFlowStructure` or a portion of it. For relations among independently identified flows use E.18.NET. For a claim that several changes compose one change, §4.2.1 identifies the additional grounds needed and what remains open without them. |
 | mathematical expression | Use `C.29` for mathematical representation and `E.18.2` for a transformation-flow structure or network of such structures. |
 | dynamics model | `A.3.3` governs the episteme |
 | evidence, measurement, evaluation, or assurance | apply the measurement, evaluation, evidence, provenance, or assurance pattern that states the support or judgment relation |
@@ -425,7 +426,7 @@ The first four sources concern how to identify a change. The last two address wh
 ### A.3.4:12 - Relations
 
 - **Builds on:** `A.1` for the independent holon criterion, `A.6.RCD` for the applicable relation-claim routes and stops, `C.2.1` for blocker and assertion epistemes, and `A.7` for category separation.
-- **Coordinates with:** `A.3` when the use makes an acting-system claim; `A.11` for parsimony; `A.14` and `C.13` for structural mereology without transformation-composition overread; `A.22` for a selected changed structure; `A.3.1`, `A.3.2`, `A.3.3`, `A.6.1`, `A.15.1`, `A.15.2`, and `A.15.PROD` for method, dynamics, operation, work, and production questions; `E.18`, `E.18.1`, `C.32.P2S`, `C.27.TA`, `C.27`, `C.29`, `A.10`, `B.3`, `G.11`, and `B.2`; and the work-to-change, evidence, evaluation, gate, decision, source-use, production, delivery, acceptance, transfer, assurance, and publication patterns for those claims.
+- **Coordinates with:** `A.3` when the use makes an acting-system claim; `A.11` for parsimony; `A.14` and `C.13` for structural mereology without transformation-composition overread; `A.22` to identify the structures selected before and after a change (§4.2.1); `A.3.1`, `A.3.2`, `A.3.3`, `A.6.1`, `A.15.1`, `A.15.2`, and `A.15.PROD` for method, dynamics, operation, work, and production questions; `E.18`, `E.18.1`, `C.32.P2S`, `C.27.TA`, `C.27`, `C.29`, `A.10`, `B.3`, `G.11`, and `B.2`; and the work-to-change, evidence, evaluation, gate, decision, source-use, production, delivery, acceptance, transfer, assurance, and publication patterns for those claims.
 
 ### A.3.4:End
 

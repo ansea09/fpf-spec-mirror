@@ -6,12 +6,12 @@ section_id: "C.3.A:7"
 section_title: "Decision trees (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__008_decision-trees-informative.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:7 — Decision trees (informative)"
-line_start: 64037
-line_end: 64064
+line_start: 64306
+line_end: 64333
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -55,7 +55,7 @@ Use §4.5 for independent lines supporting the same claim. Keep the exact suppor
 
 1. Recover what stopped the use. Distinguish a skipped check from one performed without settling the matter. A check never performed supplies neither `false` nor a judgement of `unknown`.
 2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For a change in which additional properties a candidate must have, see [C.3.4 §5](https://fpf.tools/C.3.4:5). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
-3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Take an actual omission if known. Otherwise compare the receiving criterion with what the producer can supply and earlier filters pass. Try a newly eligible case if possible. Also try varying a feature that both the old and new criteria leave open but the producer or a filter restricts. Follow the case to the first step that could keep it out. Check whether the cause still applies. Find who can change the admission rule, selection or production step in time. Make the change within your remit or bring the missing case and its consequences to the person who can decide. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
+3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Take an actual omission if known. Otherwise compare the receiving criterion with what the producer can supply and earlier filters pass. Try a newly eligible case if possible. Also try varying a feature that both the old and new criteria leave open but the producer or a filter restricts. Follow the case to the first step that could keep it out. Check whether the cause still applies. Find who can change the admission rule, selection or production step in time. Make the change within your remit or bring the missing case and its consequences to whoever can decide. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
 
 A missing report may call for recovering an existing result, arranging a check that was never made or finding a producer that can handle the candidate. Establish where the loss occurred before asking for a repeat (§9, E1).
 

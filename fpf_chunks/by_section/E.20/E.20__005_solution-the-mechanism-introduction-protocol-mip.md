@@ -6,12 +6,12 @@ section_id: "E.20:4"
 section_title: "Solution — the Mechanism Introduction Protocol (MIP)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.20/E.20__005_solution-the-mechanism-introduction-protocol-mip.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
   - "E.20:4 — Solution — the Mechanism Introduction Protocol (MIP)"
-line_start: 140775
-line_end: 141009
+line_start: 141696
+line_end: 141930
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -232,7 +232,7 @@ If the change class includes deprecation, supersession, or retirement (E.20:4.1 
 The author SHALL emit typed RSCR triggers through the RSCR subject pattern when a MIP-run changes any of the following:
 
 
-* mechanism signatures,
+* mechanism signatures, laws or other conditions that change which uses or results the declaration admits,
 * suite membership/protocols,
 * planned baseline pins,
 * shared operation-member vocabulary or declaration-local operation, argument, or result designators,
@@ -242,11 +242,11 @@ The author SHALL emit typed RSCR triggers through the RSCR subject pattern when 
 The author SHALL extend the regression envelope over the affected uses:
 
 * reference resolution for changed citeable references;
-* membership set semantics and protocol closure when a suite changes, with compatible conditions and usable handovers for any promised joint use;
+* membership set semantics and protocol closure when a suite changes, including when the declaration a member refers to changes for that use. Trace any newly possible output into the receiving operation under §4.6. Check also whether any result on which the suite relies can no longer be obtained. Recheck compatible conditions and usable handovers for any promised joint use;
 * guard/gate separation when that boundary changes; and
 * the P2W planning-to-work boundary when planned-baseline content changes.
 
-**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
+**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Check what actually changed against the definitions in G.Core §4.3.4. A changed law can require revisiting a comparison even while a plan still names the earlier edition. Report a changed edition pin only if the pin changed. If no kind covers a required cause, refer it to G.Core (§4.3) before issuing that trigger. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
 
 **Recommended manifest contents.** The MIP-run manifest SHOULD list emitted trigger types and changes to the regression envelope as checkable items.
 

@@ -6,12 +6,12 @@ section_id: "E.17:6"
 section_title: "Rules and Invariants (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__007_rules-and-invariants-normative.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:6 — Rules and Invariants (normative)"
-line_start: 134611
-line_end: 134642
+line_start: 135521
+line_end: 135554
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -55,7 +55,9 @@ keywords:
 4. `monotone promotion`: a richer face adds fields, pins, or typing without retracting or strengthening the source claim;
 5. `scope non-widening`: `U.PublicationScope` stays within the claim or work scope used by the selected description.
 
-For the optional formal profile, declare the source objects and arrows in scope, the target face category for each form `s`, and the equality used there. Give the rule that sends each object X to `FaceObj_s(X)` and each source arrow `f : X -> Y` to an arrow `Emit_s(f) : FaceObj_s(X) -> FaceObj_s(Y)`. Specify its action on the information retained by the face. For a function on represented inputs, put two source inputs in the same group exactly when they have the same representation on the face. If the required represented output is constant in each group, send each represented input to that common output. Distinct required outputs in one group defeat this construction (C.29.1:4.4). For a total function also specify the output for every other input the face admits. A function chosen this way may still fail to respect composition or another law governing the arrows. Check the following laws.
+For the optional formal profile, declare the source objects and arrows in scope, the target face category for each form `s`, and the equality used there. Give the rule that sends each object X to `FaceObj_s(X)` and each source arrow `f : X -> Y` to an arrow `Emit_s(f) : FaceObj_s(X) -> FaceObj_s(Y)`. Specify its action on the information retained by the face. For a function on represented inputs, put two source inputs in the same group exactly when they have the same representation on the face. If the required represented output is constant in each group, send each represented input to that common output. Distinct required outputs in one group defeat this construction (C.29.1:4.4).
+
+**When do the identity and composition laws follow from the construction?** Suppose the objects are sets and the arrows are functions on both sides, with ordinary composition and equality on all inputs. Use one fixed function to represent the values of each source set. Suppose every face value represents at least one source value and the construction works for every arrow. Then the identity leaves each represented input unchanged. For two successive steps choose any source input with the given representation. Applying the first arrow on the face gives the representation of the first source result. The next arrow on the face can use that very source result as representative, so it gives the representation of the composite result. This proves both laws. If the face admits additional inputs, also specify what each total function does there and check the laws there. Other constraints on the arrows need their own checks. The laws alone could hold even if each nonempty source set were represented by a single value. The only function between two such one-value sets preserves all the required compositions while telling the reader nothing about distinctions within either set. Apply §5.6 to the reader’s task.
 
 1. **Functoriality and typing per face.**
    * For each object X in the claimed domain, `Emit_s(id_X) = id_{FaceObj_s(X)}`.
@@ -63,7 +65,7 @@ For the optional formal profile, declare the source objects and arrows in scope,
    * If `f : X -> Y`, then `Emit_s(f) : FaceObj_s(X) -> FaceObj_s(Y)` is total in the selected formal substrate. An ill-typed composite blocks that formal claim. Weakening conformance does not repair it.
 2. **Face-promotion coherence.**
    * A more explicit form `t` may encode the same claims differently. Before composing arrows for `s <= t`, put both actions in a common target category, directly or via specified functors. Equality below concerns the translated actions. If translation merges outcomes, check that the recipient can treat them alike. To infer equality of the original arrows, show the translation reflects that equality.
-   * For a natural promotion give a component `PromoteFace[s->t]_X : FaceObj_s(X) -> FaceObj_t(X)` for every object. For every arrow `f : X -> Y`, establish `PromoteFace[s->t]_Y o Emit_s(f) = Emit_t(f) o PromoteFace[s->t]_X`. For functors on the stated domain, checking the squares on generators suffices when they generate all arrows. For a claim about just one arrow, its square is sufficient.
+   * For a natural promotion give a component `PromoteFace[s->t]_X : FaceObj_s(X) -> FaceObj_t(X)` for every object. For every arrow `f : X -> Y`, establish `PromoteFace[s->t]_Y o Emit_s(f) = Emit_t(f) o PromoteFace[s->t]_X`. Does the conversion supply the fuller card for that very source? Commuting with updates alone leaves this open. If the only update is the identity, every function between the two sets of cards commutes with it. Could one function of the short card alone recover the right fuller card? For the function construction above, group source values that give the same short card. If the fuller cards differ within a group, that conversion needs more information. Going back to the source can supply that information, but then the conversion has an additional input. If each group has one fuller card, send the short card to that common card. On represented inputs either order then gives the fuller card for the source result. To recover the shorter card from the fuller one, reverse the test. If two different full cards produce the same summary, this last recovery can still succeed when exact promotion cannot. For functors on the stated domain, checking the squares on generators suffices when they generate all arrows. For a claim about just one arrow, its square is sufficient.
    * For a coherent family in that common category require identity promotion for `s -> s` and equality of direct promotion `s -> u` with promotion via any admitted `s <= t <= u`. `AssuranceLane` stays outside the default chain.
 3. **Source episteme and construction.**
    * Every `Emit_s` use names the source episteme edition. It resolves a `publicationViewpointRef` only when the selected episteme is claimed as a `U.View` or the formal operation's definition depends on that viewpoint.

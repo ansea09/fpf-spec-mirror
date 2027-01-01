@@ -6,12 +6,12 @@ section_id: "C.43.CT:End"
 section_title: "C.43.CT:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__014_c-43-ct-end.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:End — C.43.CT:End"
-line_start: 112009
-line_end: 112010
+line_start: 112774
+line_end: 112775
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

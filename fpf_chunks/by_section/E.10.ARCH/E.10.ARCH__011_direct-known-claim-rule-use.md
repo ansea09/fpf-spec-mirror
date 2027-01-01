@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:5"
 section_title: "Direct known claim-rule use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__011_direct-known-claim-rule-use.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:5 — Direct known claim-rule use"
-line_start: 127350
-line_end: 127355
+line_start: 128242
+line_end: 128247
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -65,7 +65,7 @@ keywords:
 
 ### E.10.ARCH:5 - Direct known claim-rule use
 
-If the governed object, exact direct relation, claim-bearing episteme, representation use, or claim kind and its defining or testing rule are recoverable by value, use that rule directly and cite the pattern containing it. Use `A.6.P.WMR` only while the exact Work and Method boundary relation or exact non-assertability result remains hidden. For non-assertability, retain the reason and continuation defined in A.6.P.WMR:4.3, including a known rule's inapplicable result and unavailable constructor semantics. A missing subject rule and a missing derivation basis are different repair questions.
+If the governed object, exact direct relation, claim-bearing episteme, representation use, or claim kind and its defining or testing rule are recoverable by value, use that rule directly and cite the pattern containing it. If the reader must combine claims, apply the same test to the connection they need (§3, steps 3 and 5). Use `A.6.P.WMR` only while the exact Work and Method boundary relation or exact non-assertability result remains hidden. For non-assertability, retain the reason and continuation defined in A.6.P.WMR:4.3, including a known rule's inapplicable result and unavailable constructor semantics. A missing subject rule and a missing derivation basis are different repair questions.
 
 The selected entry conditions in sections 2 and 4 govern any remaining wording ambiguity.
 

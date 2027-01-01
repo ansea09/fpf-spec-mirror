@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:4 — Solution"
-line_start: 48810
-line_end: 48914
+line_start: 49045
+line_end: 49149
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -71,7 +71,7 @@ For a known rule, follow what it prescribes in each group. If several rules fit 
 
 **Does receiving a report earlier always help?** For each possible finding trace when its report could reach the recipient under the old arrangement. Include silence at the moment of choice. Derive what each time alone could rule out. Repeat for the replacement and keep the combinations of time and content newly possible at that choice. Under the replacement, derive how the active rule treats each newly possible combination. A recipient free to change rules can still use an old distinction if the new information lets them recover it in time. An unchanged rule can respond to the new input in a way the earlier arrangement precluded (§5.4).
 
-**What would we learn from another trial?** First compare the possible rules on the situations the replacement admits. If they disagree about success, find an input that would make the difference in action observable. When could we still use the result? Inspect the active procedure or reproduce that situation safely. If the new setting also changes the recipient’s behaviour, establish what can carry over before using the old records.
+**What would we learn from another trial?** First compare the possible rules on the situations the replacement admits. If their implications differ, what decision still depends on which rule is active? The disagreement itself can already rule out relying on an unchanged procedure without further grounds. An adaptation below might work with every rule. If identifying the active rule still matters, look for an input on which the difference in action could be observed. What rules would each possible observation leave open? Can you use the answer in time? Inspect the procedure or earlier records first. Arrange a safe trial if required or if its expected value justifies it (§4.4). If the new setting also changes the recipient’s behaviour, establish what can carry over before using the old records.
 
 **Can we adapt the input when we cannot inspect the rule?** Group the cases by what the adapter can tell apart in time. Include a missing report where possible. For each group try a signal the adapter is allowed and able to deliver in time throughout that group.
 

@@ -6,12 +6,12 @@ section_id: "F.8:7"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__009_archetypal-grounding-worked-cases.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:7 — Archetypal Grounding - worked cases"
-line_start: 149256
-line_end: 149314
+line_start: 150203
+line_end: 150261
 dependencies:
   - "A.11"
   - "A.15"
@@ -107,7 +107,7 @@ If the expression still hides the governed object—for example, whether it is a
 
 The `ReviewerRole` case closes with one readable result. The recovered kind is a local `U.Kind` for `U.System` candidates, distinguished by its stable review contribution and tested by its `KindSignature`; any assignment remains separate. The result is:
 
-> Under `PatternReviewReferenceScheme-2026`, start from the expression `ReviewerRole`. For the local review manuals propose **reviewer (system role)** [`ReviewerSystemRole`]. Under the criterion in F.4 §7.2 the system compares the pattern claims with each selected scale and returns a reasoned judgement. Independent authors must keep the designation stable across review manuals. The local description already uses this spelling (F.4 §7.2), but suppose no prior settlement or alias covers its use across those manuals, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
+> Under `PatternReviewReferenceScheme-2026`, start from the expression `ReviewerRole`. For the local review manuals propose **reviewer (system role)** [`ReviewerSystemRole`]. Under the criterion in F.4 §7.2 the system compares the pattern claims with each selected scale and returns the required reasoned judgement with the assessed values or defects. Independent authors must keep the designation stable across review manuals. The local description already uses the spelling `ReviewerSystemRole` (F.4 §7.2), but suppose no prior settlement or alias covers its use across those manuals, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
 
 This naming result needs no decision occurrence or result episteme. If a later claim must cite, replay, or assign accountability to the decision, use §4.5. No naming-decision governor is available in this case, so that branch returns `missing-governor` rather than inventing `ReviewerSystemRoleNamingDecision-2026-07-31`.
 

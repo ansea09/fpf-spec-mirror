@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
-line_start: 34071
-line_end: 34492
+line_start: 34245
+line_end: 34668
 dependencies:
   - "A.10"
   - "A.13"
@@ -249,7 +249,9 @@ For a precise performed occurrence, first recover the A.13 core for the actual p
 
 When planning tool calls or probing a route, establish who sets the criterion, who devises and tests alternatives and who can adopt a plan. Recover only the Systems, assignments, Methods, plans and Work needed by the alignment claim, with their applicable admission grounds. For instance, a human and an AI system working together may use four local system-role kinds for this bounded work: `OutcomeCriterionHolderSystemRole`, `AIScoutSystemRole`, `AISpecialistProbeSystemRole`, and `CommitAuthoritySystemRole`. Claim an assignment only by naming its occurrence and declared species under `U.SystemRoleAssignment`. The `CommitAuthoritySystemRole` name does not supply decision authority; any authority relation must obtain independently.
 
-First distinguish the current question. If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an operative commission, an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
+If the aim is to acquire a specialization, start with a task the intended performer needs to master. What would count as doing it, who needs to learn and what help will be available then (C.22.1 §7)? In a human–AI pair, who must make each decision? Where could responsibility shift? For a decision either partner could make, compare helping with it, preparing one partner to make it and changing how the two work together (C.40.JD). Can the intended chooser recognise when to use a specialist and get the needed contribution in time? Include that work in the comparison. A faster answer from an existing specialist can meet a delivery need while leaving acquisition open.
+
+Which decision is still open? If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an operative commission, an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
 
 Use a sufficient existing `CallPlan` directly. Otherwise use C.24 to construct the fixed action's route from available inputs, qualified Method contributions and required intermediate results, then check its feasibility. Include required checks. Choose an optional probe when its attainable answer could change the route or the grounds for using it enough to justify the inquiry within budget and permission. After actual probing, return what was tested and observed in a `CheckpointReturn`. Use A.15 for the assignment, Method, plan and Work claims this use needs, and C.24 for planning and checkpoint semantics. When an E.16 autonomy budget governs the scouting, retain its scout budget, probe budget, commit checkpoint and guard or override path.
 

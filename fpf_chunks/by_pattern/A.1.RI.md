@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.RI.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
-line_start: 3734
-line_end: 3943
+line_start: 3829
+line_end: 4038
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -74,7 +74,7 @@ State which object the observations may concern and what would count as its cont
 
 Recover the relevant temporal and contextual scope. Coordinates need a frame; a local process number needs the system and naming scope in which it was issued. If the observations use different references, establish their correspondence before comparing values.
 
-State the receiving use. Estimating one object's displacement needs its association across observations. Estimating the mean position of a fixed observed population can leave those associations unresolved.
+State the receiving use. To find one object's displacement, first establish which histories fit (§§4.2–4.4). If none fit, revisit the evidence and the model. If the object need not exist at both times, say where the displacement is defined and limit the comparison to those histories. For every pair of positions still possible, subtract the initial position from the final position in the same frame. If the displacements agree, you have the answer even if different observations could be the object's. Otherwise keep the alternatives or establish which displacement applies (§4.5). For a fixed population observed in full once per object at each time, permuting the associations leaves the sum of the positions at each time unchanged, so you can compare the means directly.
 
 #### A.1.RI:4.2 - Separate observations, rules and assumptions
 
@@ -90,7 +90,7 @@ Construct the associations still possible under the available account. A connect
 
 Include a missed observation, new object, ended object or reused identifier when the observed situation and subject rules make that alternative live. For example, a process can terminate between reports and its number can later be reused. A fixed two-object motion exercise can instead supply persistence and complete detection as premises.
 
-When several objects share observations, construct complete associations for the relevant group. Retain the conditions linking their choices. For independent point motions a pair of admissible paths may suffice; interacting bodies can require a joint evolution satisfying their interactions.
+When several objects share observations, construct complete associations for the relevant group. Retain the conditions linking their choices. When several observations depend on one unknown setting, work back from each proposed connection to the settings it allows. Intersect those sets with the permitted settings before accepting the combination. An empty intersection rules it out. Otherwise try a common setting and check that the observations and intervening changes can all be realized together. If the sets are only outer bounds, a remaining value may still fail. For independent point motions a pair of admissible paths may suffice; interacting bodies can require a joint evolution satisfying their interactions.
 
 With one distinct observation per object in each of two finite rounds, no extras, the same objects throughout and only pairwise eligibility constraints, treat earlier observations as jobs and later ones as slots. Starting from a complete matching, forbid one of its pairs and try to complete the matching again ([C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1)). Restore that pair before trying the next. Every alternative must omit at least one original pair. A second matching disproves uniqueness under those premises. Additional joint constraints require a separate compatibility check.
 

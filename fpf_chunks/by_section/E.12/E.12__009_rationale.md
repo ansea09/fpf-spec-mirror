@@ -6,12 +6,12 @@ section_id: "E.12:8"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.12/E.12__009_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
   - "E.12:8 — Rationale"
-line_start: 131449
-line_end: 131486
+line_start: 132357
+line_end: 132394
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -39,7 +39,7 @@ The bounded inquiry supplies an attainable examination and honest stop. It compl
 
 **Practice question.** Does a reader's missed condition justify rewriting the passage, supplying a stated prerequisite, or retaining a necessary difficulty? The selected line examines one task and the initial attempt, compares a meaning-preserving alternative at the same prerequisites and control conditions, and stops with the supported result.
 
-An expert heuristic review offers a less costly alternative. It can identify likely wording or presentation problems without recruiting a reader, but cannot establish what a reader actually recovered.
+An expert can trace what the passage and the stated preparation allow. A missing premise can be decisive if every available way to reach the answer depends on it. A heuristic review can also suggest where to look for a difficulty. To establish what someone actually recovered, examine evidence from their work.
 
 The [GOV.UK Service Manual's moderated usability-testing guidance](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) supplies the task-observation line: use believable tasks and neutral instructions that do not reveal the route to completion. **Adapt** that discipline to §4.3 steps 1–2 and 4: preserve the public passage, task inputs and initial attempt before explaining.
 

@@ -6,12 +6,12 @@ section_id: "E.16:9"
 section_title: "Mini conformance checklist (cross-E-F; author's quick use)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__010_mini-conformance-checklist-cross-e-f-author-s-quick-use.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:9 — Mini conformance checklist (cross-E-F; author's quick use)"
-line_start: 132737
-line_end: 132749
+line_start: 133647
+line_end: 133659
 dependencies:
   - "A.10"
   - "A.13"
@@ -27,7 +27,6 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.24"
-  - "C.9"
   - "E.10"
   - "E.18"
   - "E.8"
@@ -53,7 +52,7 @@ keywords:
 
 Use the steps for the result commissioned. A prospective declaration can be completed before the first action. Permission, accounting for Work performed and exercising an override each depend on their own grounds.
 
-1. **Declare or recover the boundary:** when designing a remit, try fixed instructions first. Find which choices need discretion and bound what the performers together could commit before an intervention takes effect (§4, before S1). Name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
+1. **Declare or recover the boundary:** when designing a remit, try fixed instructions first. Where one direction fails, try an alternative or a prescribed response to what the performer can observe. Identify the choices left open and bound what the performers together could commit before an intervention takes effect (§4, before S1). Name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
 2. **Identify the proposed action:** keep an unscheduled budget prospective; use action-bound for a scheduled action, its work-entry claim, real assignments/holders and independent authority. Apply the declared action identity and continuation rule.
 3. **Gate permission.** Check the proposed allocation for incompatible roles, authority for the action, guards and available budget. Secure its share against competing claims at grant or make permission conditional on securing it before use. Recheck material changes.
 4. **Record actual Work:** after independent A.15.1 admission, emit the Work-anchored ledger entry, attribution and actual delta; relate it to prior permission through the policy-supported action match.

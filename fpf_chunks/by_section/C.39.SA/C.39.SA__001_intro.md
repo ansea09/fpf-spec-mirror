@@ -6,12 +6,12 @@ section_id: "C.39.SA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:intro — Intro"
-line_start: 101055
-line_end: 101060
+line_start: 101694
+line_end: 101699
 dependencies:
   - "B.1"
   - "B.5.MR"

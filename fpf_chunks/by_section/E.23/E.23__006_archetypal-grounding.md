@@ -6,12 +6,12 @@ section_id: "E.23:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:5 — Archetypal Grounding"
-line_start: 142735
-line_end: 142813
+line_start: 143670
+line_end: 143748
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -67,7 +67,7 @@ Use the smallest sufficient source route in E.4.DPF:4 for the seed's needed sour
 
 **Affordable floor evaluation.** E.22 resolves the evaluation question if needed; the evaluator applies E.21 to every coordinate and returns the result through the declared application binding or result relation. If that evaluation is recorded as dated Work, the central §4 rule applies. If the result is admissible and no improvement aim was requested, E.23 stays closed. Any admission, refresh, landing, or release claim still uses its own E.19 or release gate; the E.21 result is quality evidence, not the gate.
 
-**Pattern exceptional improvement.** A pattern already passes the declared floor. Trace a difficult choice back to the knowledge and operations it needs. For which intended starting points does the pattern leave one of these unavailable? Supply a missing step or show how to reach it. An illustration can clarify a step already supported. Extending the method to a new family requires showing how and why it works there. Identifying dependent uses can make source refresh easier to repeat. Use E.22 when this further improvement aim needs framing. Selecting a proposal does not perform it. Make the selected change, identify the repair pass as Work only if that dated occurrence is asserted, and re-evaluate the changed pattern through a later E.21 pass with its own result. Check what became worse. Stop under §4.3, giving the scope of the search and why the changes considered do not justify their cost or risk.
+**Pattern exceptional improvement.** A pattern already passes the declared floor. Trace a difficult choice back to the knowledge and operations it needs. For which intended starting points does the pattern leave one of these unavailable? Supply a missing step or show how to reach it. An illustration can clarify a step already supported. Extending the method to a new family requires showing how and why it works there. Identifying dependent uses can make source refresh easier to repeat. Use E.22 when this further improvement aim needs framing. Selecting a proposal does not perform it. If implementation is commissioned and authorised, make the selected change and re-evaluate the changed pattern in a later E.21 pass with its own result. Check what became worse. Identify a repair pass as Work only if that dated occurrence is asserted. On stopping under §4.3, give the scope of the search, the grounds for stopping and any aim still unmet.
 
 **Physical prototype improvement.** The object is `PumpAssembly@Prototype-3`. Its evaluation declaration states any evaluator condition that changes result admissibility and keeps the vibration evaluation pattern and Method, Q-Bundle and characteristic-space descriptions, expected calibrated evidence, and result form distinct. The question frame binds those values to the engineering decision that will consume the result.
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.AL:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.AL/A.6.CO.AL__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
   - "A.6.CO.AL:2 — Problem"
-line_start: 18792
-line_end: 18795
+line_start: 18927
+line_end: 18930
 dependencies:
   - "A.2.8"
   - "A.6.CO"
@@ -27,5 +27,5 @@ keywords:
 
 ### A.6.CO.AL:2 - Problem
 
-What needs to be observable or communicated for people and machines working from different records to honour an undertaking? The terms can stay unchanged while events change what each party can expect.
+What must each party be able to observe or find out in time to honour an undertaking when the parties work from different records? The terms can stay unchanged while events change what each party can expect.
 

@@ -6,12 +6,12 @@ section_id: "C.26.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:1 — Problem frame"
-line_start: 75220
-line_end: 75240
+line_start: 75587
+line_end: 75607
 dependencies:
   - "A.10"
   - "A.15"
@@ -28,9 +28,9 @@ keywords:
 
 ### C.26.2:1 - Problem frame
 
-Use this pattern when you need to establish how a collective system acted or whether its participants were ready together (§4.7). Trace what its parts did and how their actions were connected. A single incident record can show one team sending a particular item and another receiving it. Several reports of activity can leave that same handoff open. Recover the actions and relations the claim requires, wherever their evidence is recorded.
+Use this pattern when you need to establish how a collective system acted or whether its participants were ready together (§4.7). Trace what its parts did and how their actions were connected. Did they make a joint decision? [Could anyone report it alone, and who recognised it](https://fpf.tools/C.26.2:4.4)? A single incident record can show one team sending a particular item and another receiving it. Several reports of activity can leave that same handoff open. Recover the actions and relations the claim requires, wherever their evidence is recorded.
 
-The pattern supports a bounded claim about the collective's current organization or behavior from the evidence available across its parts. Distinguish what those observations establish about the state from what explains its occurrence, and preserve uncertainty in either question.
+If you need only to establish whether one participant used another’s result, follow the work in §4.3.1. One organisation can use another’s finding even if neither belongs to a system they operate together. To draw a conclusion about the state of a collective, establish what makes it a system and how the actions of its parts support that conclusion (§4.7). Distinguish what the observations establish about its organisation or behaviour from what explains it. Keep the uncertainty in each answer.
 
 | Working surface | Value |
 | --- | --- |

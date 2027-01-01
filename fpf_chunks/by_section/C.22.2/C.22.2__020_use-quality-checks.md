@@ -6,12 +6,12 @@ section_id: "C.22.2:19"
 section_title: "Use-Quality Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__020_use-quality-checks.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:19 — Use-Quality Checks"
-line_start: 72978
-line_end: 72981
+line_start: 73339
+line_end: 73342
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,5 +58,5 @@ keywords:
 
 ### C.22.2:19 - Use-Quality Checks
 
-Try putting the Thin form (§2.1) on one page. Before using the relation names, trace the signal to the work affected and what matters there. For each proposed next use, work back from its first step to the facts, grounds and meanings it needs. Locate them in the card, the sources the recipient can consult or the practice they know. If two readings remain, follow each into that step (§2.2). Keep additional fields where they change what can be done or justified. State what can go into P2W and which decisions still belong elsewhere (§§2.3, 23).
+Try putting the Thin form (§2.1) on one page. Before using the relation names, trace the signal to the work affected and what matters there. For each proposed next use, work back from its first step to the facts, grounds and meanings it needs. Locate them in the card, the sources the recipient can consult or the practice they know. If several readings remain, follow each from that first step until the next user can act or reach the conclusion they need. Would the readings allow different commitments or leave them different grounds for challenging the result (§2.2)? Keep additional fields where they change what can be done or justified. State what can go into P2W and which decisions still belong elsewhere (§§2.3, 23).
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:4 — Solution"
-line_start: 11562
-line_end: 11636
+line_start: 11664
+line_end: 11738
 dependencies:
   - "A.10"
   - "A.13"
@@ -56,7 +56,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
    For event data, name the preparation Method, relied-on description or configuration, source data, dated preparation Work, resulting event-log episteme, the identified event-data collection or structure that the log describes, and the interpretation scheme. If a relied-on Method, configuration, source, correlation key, event-state encoding, or observation window is unavailable, return that limit before mining.
 5. **Distinguish each candidate subject.** For each way distinguished under §4.1, state its provisional identity and scheme. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
 6. **Write one account per candidate.** Ask the `A.3.1` questions without granting Method membership: applicability, participant meanings, preconditions, intended results, which actions the way calls for or excludes and what stays available or within limits as the work proceeds, reusable actions, supported parts or interfaces, allowed variation, and stops. Mark every unsupported position unknown rather than filling a familiar template.
-7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
+7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. For a rule claimed to be the same across jobs, try to account for the observations together. At each decision, what did the performer know by then? Include any earlier choices, settings or experience the proposed rule uses. If the rule fixes one action on that information, two different actions on identical information defeat the account of consistent use. Different actions can still fit a rule that leaves the choice open. Where observations are incomplete, can one assignment of the missing facts and common settings support the whole account ([A.3.1.CC §4.1.1](https://fpf.tools/A.3.1.CC:4.1.1))? Frequency alone establishes neither a Method part nor its value.
 8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
 
    For a required investigation, check who must do what and on what terms. Choose an optional inquiry only if what it can establish justifies the cost of designing it, obtaining and interpreting the evidence and the work it displaces.

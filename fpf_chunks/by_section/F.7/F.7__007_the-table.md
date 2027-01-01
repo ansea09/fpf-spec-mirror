@@ -6,12 +6,12 @@ section_id: "F.7:6"
 section_title: "The table"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__007_the-table.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:6 — The table"
-line_start: 148787
-line_end: 148804
+line_start: 149734
+line_end: 149751
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -39,7 +39,7 @@ keywords:
 
 ### F.7:6 - The table
 
-Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time.
+Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time. Before dropping several columns, try the reconstruction without all of them together. If you split the display, follow the argument across the split. Using what the reader will see, work out which entries from the separate parts could go together. Could a wrong combination fit the headings and references yet change the conclusion? Keep the identifying detail or the condition that rules it out. If the conclusion holds for every combination still possible, show why.
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |

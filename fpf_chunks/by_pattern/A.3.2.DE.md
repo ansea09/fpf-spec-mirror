@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.2.DE.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
-line_start: 13786
-line_end: 14003
+line_start: 13888
+line_end: 14105
 dependencies:
   - "A.3.2"
   - "C.37"
@@ -91,7 +91,7 @@ Author claims for named uses while preserving the described Method's identity or
 
 **What must the performer be able to choose?** A rule can say which combinations are admissible. Does the performer need to find one, offer all of them or use a selection supplied by someone else? If someone else has already made the selection, say what the performer receives and when to ask for a new selection.
 
-**Write the instruction.** Find the choices that depend on one another. Which values must be the same throughout? Which can vary with the case? At each commitment, establish what the performer will already know. Which cases will still look alike? For a guarantee, find a choice that allows completion in every such case. Apply the same test at each later decision, using only what the performer can learn by then (B.1.5.RS §4.3). If the later choice cannot be made in time, revisit the earlier commitment.
+**Write the instruction.** Find the choices that depend on one another. Which values must be the same throughout? Which can vary with the case? At each commitment, establish what the performer will already know. Which cases will still look alike? For a guarantee, try one response for all cases the performer cannot distinguish in time. Use that response wherever the same decision arises on the same information. Carry each possible outcome forward, including what it lets the next performer learn. Group the remaining cases afresh for that performer, even when an earlier one could tell them apart (B.1.5.RS §4.3). Test the choices together. If you change an earlier response, work out the possible outcomes and information again. To leave someone a choice later, try each option they must still have from that same preparation ([A.3.1 §4.8](https://fpf.tools/A.3.1:4.8)).
 
 **How can you find the combinations?** Try a choice. Trace its effects to see whether it could still comply with every rule of the Method and produce the intended results. Rule it out if it cannot. See where this leaves only one option. Substitute a forced choice wherever it occurs and follow its consequences. Prune a branch only where you can show no admissible completion remains. Leave unresolved alternatives for the search. Check that the performer can make the remaining tests with the means and time available.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 102206
-line_end: 102421
+line_start: 102859
+line_end: 103074
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -103,9 +103,9 @@ A source or repository entry is worth inspecting when it may supply a relevant a
 
 **Can we start?** Separate what is available at the outset from what an entry could produce. For each entry, trace the operation to what would let it deliver its contribution, including the inputs, circumstances and permissions it depends on. Treat alternative ways of starting separately. Use the marking rule when the results remain usable together, gaining a result cannot disable a previously available step and you can repeat steps as needed within the available time and resources. Mark what is available or established at the outset. When all the inputs, permissions and circumstances needed for one way of starting are marked, mark what that operation supplies and remember how you reached it. Repeat until the target is marked or nothing more can be marked. For a finite stock of results and entries that each guarantee their stated contribution, continuing until no mark can be added finds every result obtainable by such steps. The marks supply a construction. If you missed a step in any such construction, take the first one you missed. You would already have marked everything it needed, so its contribution would also have a mark. Mutual references alone cannot start the work. For alternative starting provisions use [B.5.RR §4.3.1](https://fpf.tools/B.5.RR:4.3.1). If an entry is a conjecture, the construction using it is conditional. If using one result can foreclose another, recover which results can actually coexist, with the order, permissions and resources they require.
 
-**Which versions may people combine?** Follow a proposed contribution through to the next operation. What distinctions does the recipient need in time? What does the supplier preserve through each permitted change of representation? For two lists of alternatives, record which pairs have grounds for that use. Distinguish a known failure from a pairing still to investigate. When someone has to commit early, find a preparation and a way of continuing that serve all the possibilities still open to them ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). Check the choices each person can actually make on their own information ([C.39.RQ §4.1](https://fpf.tools/C.39.RQ:4.1)).
+**Which versions may the participants combine?** Follow a proposed contribution through to the next operation. What distinctions does the recipient need in time? What does the supplier preserve through each permitted change of representation? For two lists of alternatives, record which pairs have grounds for that use. Distinguish a known failure from a pairing still to investigate. When someone has to commit early, find a preparation and a way of continuing that serve all the possibilities still open to them ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). Check the choices each participant can actually make on their own information ([C.39.RQ §4.1](https://fpf.tools/C.39.RQ:4.1)).
 
-If users may pick freely from each list under one heading, every pairing under it must work. Cover the promised pairs by such headings, allowing an entry under several. Before the two choices, establish how both practitioners will know which heading applies. If the first practitioner instead picks an entry and sends just one code to the second, what choices must the code preserve? With no other clue, a code can preserve exactly the available partners only when all entries using it have the same list. For one workable continuation a common partner suffices if it can be chosen and used in time. [Derive the groupings from the pairings](https://fpf.tools/C.32.LCA:4.4). Sharing a heading for this purpose confers no family status (§5).
+If users may pick freely from each list under one heading, check what the selected entries would require together from the same supplier, setting or occasion. Does every selection the heading offers work as a whole? If every forbidden selection contains a pair that cannot occur in any working selection, checking those pairs suffices. Otherwise a restriction involving three or more entries might first appear when all of them are chosen. For two lists, every pairing under the heading must work. Cover the promised pairs by such headings, allowing an entry under several. Before the two choices, establish how those choosing can settle on the same heading in time. If one agent chooses both entries together, check which pairs that agent can actually choose and what freedom the offer promises. If the first practitioner instead picks an entry and sends just one code to the second, what choices must the code preserve? With no other clue, a code can preserve exactly the available partners only when all entries using it have the same list. For one workable continuation a common partner suffices if it can be chosen and used in time. [Derive the groupings from the pairings](https://fpf.tools/C.32.LCA:4.4). Sharing a heading for this purpose confers no family status (§5).
 
 #### C.39.RP:4.2 - Record the Result
 
@@ -193,7 +193,7 @@ Those gaps do not prevent A.3.1.QM from qualifying individual subjects or C.32.M
 - [ ] Every lineage claim names both subjects, the relation, and the supporting source without implying causation, superiority, or composition.
 - [ ] Publication/artifact edition and current project reliance are distinguishable. A new date alone neither defeats nor renews support; changed evidence, applicability and time boundaries govern the receiving use.
 - [ ] [Missing alternatives](https://fpf.tools/Library.Reference:7.3.3), provenance, relations, editions, evidence or source meanings remain visible.
-- [ ] The result supports the assigned use of the repertoire. Where practitioners will combine entries, can they start from what they have and choose a workable combination in time? If they may pick independently, does every permitted pairing work (§4.1)? A claim to list every eligible way has grounds for coverage.
+- [ ] The result supports the assigned use of the repertoire. Where practitioners will combine entries, can they start from what they have and choose a workable combination in time? If they may pick independently, does every combination offered to them work (§4.1)? A claim to list every eligible way has grounds for coverage.
 
 ### C.39.RP:8 - Common Anti-Patterns and How to Avoid Them
 

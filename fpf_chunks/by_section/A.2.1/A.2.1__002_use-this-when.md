@@ -6,12 +6,12 @@ section_id: "A.2.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__002_use-this-when.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:0 — Use This When"
-line_start: 6025
-line_end: 6058
+line_start: 6121
+line_end: 6154
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -53,7 +53,7 @@ Typical moments:
 
 **Working reader.** A practitioner who must identify an assignment and any needed Work attribution while keeping their neighboring claims separate.
 
-**First useful move.** Start with the claimed assignment and the time it matters. Find the rule that governs selection for this contribution. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force at the time in question (§4.3). If another appointment could run alongside this one, find what could end one while leaving the other in force (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
+**First useful move.** Start with the claimed assignment and the time it matters. Find the rule that governs selection for this contribution. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force at the time in question (§4.3). Could another appointment run alongside this one, or replace it without any break in the holder’s duties? Find what distinguishes the appointments under the rule (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
 
 **What goes wrong if missed.** A kind name is mistaken for an assignment, a permissive generic signature accepts arbitrary kinds, two real commissions collapse into one record, or a taxonomy and scheme become world-side participants. Work can then be attributed to the wrong occurrence while capability, authorization, and evidence hide as assignment fields.
 

@@ -6,12 +6,12 @@ section_id: "C.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:5 — Archetypal Grounding"
-line_start: 64808
-line_end: 64878
+line_start: 65095
+line_end: 65165
 dependencies:
   - "A.10"
   - "A.13"
@@ -103,7 +103,7 @@ Depending on what the board establishes, it might record
 
 - `ChoiceResult = probe again. A missing entry on what the board knew at each vote could reverse the ranking. Retrieval fits before either option closes and the expected decision gain warrants the delay.`
 - `ChoiceResult = choose now. The authorized risk-first comparison favours escalation and no further feasible test offers enough gain to justify delay.`
-- `ChoiceResult = reroute to C.24 because the board has already chosen escalation and the next task is to plan the service calls needed to arrange it`.
+- The board keeps its decision to escalate. The next question is how to arrange the service calls. Use `C.24` with the agreed escalation and its limits. Reconsider the choice if the required calls prove infeasible and that would undermine the decision.
 
 Record which comparison the board used, its conclusion and whether the board acted on it. When the ranking still depends on an unresolved framing choice, retain that uncertainty.
 

@@ -6,12 +6,12 @@ section_id: "A.13.IP:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:3 — Forces"
-line_start: 33587
-line_end: 33590
+line_start: 33761
+line_end: 33764
 dependencies:
   - "A.13"
   - "A.6.CO"

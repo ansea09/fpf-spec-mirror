@@ -6,12 +6,12 @@ section_id: "E.17.EFP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:intro — Intro"
-line_start: 134794
-line_end: 134868
+line_start: 135706
+line_end: 135780
 dependencies:
   - "A.10"
   - "A.15"
@@ -85,7 +85,7 @@ The note names a source-to-target relation when the text expresses a separately 
 | --- | --- | --- |
 | A `SourcePinnedExplanation` or `SourceLinkedExplanationReconstruction` helps navigation, bounded restatement, or source inspection with pins and trace visible. | A didactic explanation helps onboarding or source-finding, while any operative claim returns to the exact source or target episteme and its obtaining source-to-target relation. An `A.10` evidence path opens only when the receiving use needs evidence. | Fluency alone is taken to establish assurance, approval, gate passage, release permission, or evidence of a claim or of work performed. Check any grounds the explanation actually supplies under the applicable rule (§4.5.c). |
 
-**Neighboring patterns and project records.** `E.17.ID.CR` supplies the bounded-comparison discipline for a comparative review unit. `A.6.3.CR` and `A.6.3.RT` define same-entity rewrite and representation change. `A.6.3.CSC` defines the narrower-use result, blocked downstream use, and source-bearing reopen needed after deliberate coarsening. `A.6.4` and `OntologicalReframing` address a changed EntityOfConcern.
+**Neighboring patterns and project records.** `E.17.ID.CR` supplies the bounded-comparison discipline for a comparative review unit. `A.6.3.CR` and `A.6.3.RT` define same-entity rewrite and representation change. `A.6.3.CSC` defines the narrower-use result, blocked downstream use, and source-bearing reopen needed after deliberate coarsening. If the new explanation also changes the categories, identify what each account describes (`E.17` §5.1a). For the same EntityOfConcern, check which earlier claims survive the change of interpretation. Use `A.6.3.RT` to assess a change of representation. Use `A.6.4` when a claim about one subject is to support a conclusion about another.
 
 `A.15` governs System-Role–Method–Work alignment. `A.15.1` independently admits dated Work. `A.15.4` repairs an appearance-based work or reliance use only while its prerequisite remains unclear. `B.3` supplies assurance and engineering-justification tests. `A.20` tests a named internal constraint for a stated case under that pattern's subject and applicability conditions. `A.21` governs a named gate decision under its applicable profile.
 

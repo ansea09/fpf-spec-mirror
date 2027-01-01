@@ -6,12 +6,12 @@ section_id: "C.39.INV:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:3 — Forces"
-line_start: 98215
-line_end: 98220
+line_start: 98804
+line_end: 98809
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -35,5 +35,5 @@ keywords:
 
 * A familiar use helps you pick the right tool quickly. It can make another use of that very tool hard to see.
 * Dropping a familiar means opens the search. Dropping the reason it was required can make the answer useless.
-* An intervention can supply what was missing and reveal the answer to the person you hoped would discover it. Helping someone now and finding out what they could have done alone can compete for the same occasion.
+* An intervention can supply what was missing and reveal the answer to the participant you hoped would discover it. Helping someone now and finding out what they could have done alone can compete for the same occasion.
 

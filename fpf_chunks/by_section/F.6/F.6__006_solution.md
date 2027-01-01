@@ -6,12 +6,12 @@ section_id: "F.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:4 — Solution"
-line_start: 148399
-line_end: 148540
+line_start: 149346
+line_end: 149487
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -99,7 +99,7 @@ Two overlapping assignments held by the same System may satisfy all five constra
 
 These facts may be recoverable from an existing execution trace, correspondence, direct observation or another adequate source; no particular record format is required.
 
-Reuse an already established pairing. When it is not established, inspect the point at which the histories would differ: for example, which commission's question the performer undertook and to which commission the resulting review answered. Shared task wording, holder and time alone do not decide that question. If the available facts still cannot distinguish the assignments, leave the attribution unresolved rather than asserting both.
+Reuse an already established pairing. For an open pairing, trace what the performer undertook and did under that appointment. If several appointments fit, compare what the evidence could show about work undertaken under just one, under several, or under a different assignment altogether. Another commission may merely have used the result later. What, if anything, in the available evidence distinguishes those histories? Shared task wording, holder and time alone do not decide that question. If the available facts still cannot distinguish the assignments, leave the attribution unresolved rather than asserting both.
 
 Select the Work occurrence from the contribution the recipient wants attributed. If it is one constituent of a larger job, identify that constituent under A.15.1 and check its assignment. An adequate commission and execution record can link the whole job directly to its assignment. Where the answer depends on contributions to that job, establish which performances composed it and how they supplied its result (B.1.5.EW). A confirmed assignment for a constituent can answer a question about that constituent. Its bearing on the whole depends on that Work-part relation and the contribution the assignment covered.
 
@@ -110,7 +110,7 @@ PerformedUnderAssignmentOccurrenceKey =
   <WorkOccurrenceSlot, SystemRoleAssignmentSlot>
 ```
 
-This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. Extending an open Work interval or later recording its end does not create another attribution occurrence while both participants and the direct relation remain the same. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
+This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. When work continues, check the assignment and the link over the additional time. An interruption in the appointment rules out attribution of the whole interval to it even if the same holder was reappointed. As long as both participants and the direct relation remain the same, continued work or a later record of its end leaves one attribution occurrence. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
 
 An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. If a record is missing, ask whether the work under this assignment would necessarily have left an entry still visible here (A.10 §4.6b). If not, the absence alone cannot rule out this link. Where the facts leave the link open, withhold attribution and state the limit on reliance. If another performer is established, rule this one out only where their contributions are incompatible. Failure of coverage or of the direct link rules the pair out.
 

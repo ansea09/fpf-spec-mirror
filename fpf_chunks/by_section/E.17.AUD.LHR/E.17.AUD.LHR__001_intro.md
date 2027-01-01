@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:intro — Intro"
-line_start: 136384
-line_end: 136427
+line_start: 137297
+line_end: 137340
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,7 +53,7 @@ keywords:
 
 **Use this when.** A familiar word has an unclear FPF kind or locally declared meaning in a note, memo, review unit or table, or in a paragraph chiefly about episteme publication. Start here when that word is the source of the ambiguity and the need to stabilize the primary subject of the whole unit has yet to be established.
 
-**First check.** Try each plausible reading where the reader first needs the phrase. What would the reader infer or do, and on what grounds? If the difference matters, follow §3.4. If the same warranted conclusion suffices, keep it.
+**First check.** Try each plausible reading where the reader first needs the phrase. What would the reader infer or do, and on what grounds? If the same warranted conclusion completes the task on every reading, keep it. Otherwise follow the difference through the remaining argument (§3.4).
 
 **What goes wrong.** The next three sentences inherit the ambiguity of one word. Reviewers argue about taste because the unit leaves them to guess whether it names a description, a carrier, a publication unit, a carried move, a governing pattern, or wider work.
 
@@ -63,7 +63,7 @@ keywords:
 
 The local result is the repaired head, its kind and reading, the primary entity or relation when one is active, the action or question under repair, and the boundary with outside work.
 
-**Success condition.** Try the plausible readings in the next inference or action. If the sentence and context suffice to identify what is at issue and what follows, stop. A difference that could change the answer calls for grounds to choose a reading or a statement of what remains open. Use `E.17.AUD.OOTD` for unresolved shifts across the unit.
+**Success condition.** Try the plausible readings wherever the intended judgement depends on this expression. Trace them through the argument even if the next inference or action is the same. Stop the local repair when the wording and context settle the needed interpretation. A difference that could change the answer calls for grounds to choose a reading or a statement of what remains open. Use `E.17.AUD.OOTD` for unresolved shifts across the unit.
 
 **When another approach applies.** Use another approach when:
 - the same publication unit still has unstable primary-subject or carried-move reading after local repair and now needs one stable answer to what it is about, what move it carries, and what remains outside;

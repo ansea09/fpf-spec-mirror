@@ -6,12 +6,12 @@ section_id: "C.40.JF:End"
 section_title: "C.40.JF:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__014_c-40-jf-end.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:End — C.40.JF:End"
-line_start: 107568
-line_end: 107569
+line_start: 108278
+line_end: 108279
 dependencies:
   - "A.10"
   - "A.15.9"

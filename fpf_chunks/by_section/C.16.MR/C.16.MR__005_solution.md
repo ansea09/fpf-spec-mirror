@@ -6,12 +6,12 @@ section_id: "C.16.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:4 — Solution"
-line_start: 66817
-line_end: 66883
+line_start: 67130
+line_end: 67198
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -41,9 +41,11 @@ Name the receiving question. Estimating a value, deciding whether it exceeds a l
 
 Trace the interactions, transformations and sampling that lead to the indication. Use a supplied law, operation, conversion or calibration where it applies. Recover a missing construction (B.5.RC), develop a first model (B.5.FM) or identify the empirical relation still needed.
 
+**What could the recipient get from this measurement?** Follow one possible sample from the instrument to the person or system using it. Which sample, from which source and time, would the reading describe? What would cause it to be saved, combined with others or left out? Include what the recorder uses to make that choice, even if the recipient never sees it. Follow the resulting [record](https://fpf.tools/MMP.16:4.2) through delivery. What could still arrive in time if the sample were missed or a later value replaced it?
+
 **What changed on the way?** Follow the subject from the requested state to its state during measurement, then follow the instrument or observer from that state to the indication. Identify the quantity shared at each connection. For simultaneous interactions solve the relations together (§5.1). For successive stages substitute the result of one into the next. If calibration already relates the final indication to the original state under this procedure, applying the intervening change again would count it twice.
 
-**Could the procedure do part of the work we meant to measure?** If the property concerns a choice, identify the alternatives the participant could still take after each instruction or demonstration. Could the procedure supply the same indication even if someone else made that choice? Trace what the participant could observe before committing, including the preparations for the test. Preserve evidence of [who made the choice](https://fpf.tools/C.26.2:4.3.1) while it is still available. A later attempt can address a different question if the first one changed what the participant could do.
+**Could the procedure do part of the work we meant to measure?** If the property concerns a choice, identify the alternatives the participant could still take after each instruction or demonstration. Could the procedure supply the same indication even if someone else made that choice? Could the participant have produced the same response without making the choice at all? Try following a [cue in the task or its timing](https://fpf.tools/A.15.11:4.3) alone. What trace of the attempt would distinguish that shortcut from the choice you want to assess? Trace what the participant could observe before committing, including the preparations for the test. Preserve evidence of [who made the choice](https://fpf.tools/C.26.2:4.3.1) while it is still available. A later attempt can address a different question if the first one changed what the participant could do.
 
 For a statistical procedure distinguish the expected response from a realized sample. Establish how the probabilities depend on the property and conditions. Estimating or transferring them calls for the relevant subject methods.
 
@@ -63,7 +65,7 @@ Combine relations only after their shared quantities, units, stages and conditio
 
 A direct formula for the sought value is convenient but not required. Keep an implicit relation when solving it needs additional information or when several sought values remain compatible. A computational procedure can express the relation when its steps and interpretation are available.
 
-**How much of the distinction survives?** Take two proposed values of the sought property. Derive the difference they would make to the indication. For a stage with fixed relation `y = a + b x`, subtracting the outputs gives `b Δx`. Along a chain of such stages multiply the slopes. A zero slope erases the distinction along that path. Given a guaranteed error of at most `ε` on each final value, a separation greater than `2ε` keeps the possible reports disjoint. At or below that separation the ranges can overlap. With variable influences, compare the jointly possible indications directly ([C.16.IR §4.2](https://fpf.tools/C.16.IR:4.2)).
+**How much of the distinction survives?** Take two proposed values of the sought property. Derive the difference they would make to the indication. For a stage with fixed relation `y = a + b x`, subtracting the outputs gives `b Δx`. Along a chain of such stages multiply the slopes. A zero slope erases the distinction along that path. If the recipient always gets the final number with an error of at most `ε`, a separation greater than `2ε` keeps the possible reports disjoint. At or below that separation the ranges can overlap. With variable influences, compare the jointly possible indications directly ([C.16.IR §4.2](https://fpf.tools/C.16.IR:4.2)).
 
 For a fraction `p` of a population having a property, split the population into those with and without it. If the corresponding positive response rates are `s` and `f`, their contributions give `q = sp + f(1 − p)`. The slope is `s − f` while the rates stay fixed. Apply this once per stage, matching each rate to the population and time at which the property was assessed. With conditional probabilities this gives the expected fraction. With actual proportions the counts in each group must be possible, and an empty group contributes zero.
 

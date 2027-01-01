@@ -6,12 +6,12 @@ section_id: "C.40.JF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:4 — Solution"
-line_start: 107378
-line_end: 107460
+line_start: 108088
+line_end: 108170
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -61,7 +61,7 @@ If specialist work is needed, decide who will devise it, who can perform and int
 
 With separate decision makers, find a rule for each on the information available to that decision maker. Where the information is the same, prescribe the same action or leave the same choice open. Check the rules together for every combination they allow ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). A later participant may never see which choice another made. Pooling their observations on paper can give the planner a choice nobody has at work. Use common causes consistently throughout. The dependency structure alone gives no probability of success.
 
-**Whose firm commitment would suffice?** Establish who has the right to decline, what a commitment secures and when the others would know. A person who agrees can still lack access or be unable to finish. Include those possibilities. For an assignment that must stand before access is known, see [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1). For teams that decide separately whether to ask, use [C.32.MWA.PP §4.7.3](https://fpf.tools/C.32.MWA.PP:4.7.3).
+**Whose firm commitment would suffice?** Establish who has the right to decline, what a commitment secures and when the others would know. Even a provider bound by an agreement may lack access or be unable to finish. Include those possibilities. For an assignment that must stand before access is known, see [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1). For teams that decide separately whether to ask, use [C.32.MWA.PP §4.7.3](https://fpf.tools/C.32.MWA.PP:4.7.3).
 
 Suppose the possibilities are finite. We can obtain commitments before choosing how to act. Each commitment only excludes a specified refusal or combination of refusals. Together they exclude exactly the courses of events that at least one of them excludes. All other terms stay fixed. Admit only agreements the participants can keep together. At each reachable decision, check that the agreement leaves a possible response for every circumstance and every action that must still be allowed. An impossible promise could otherwise exclude every failure simply by excluding every response. Which commitments do we need to secure in advance (§5.1)?
 
@@ -69,7 +69,7 @@ Suppose the possibilities are finite. We can obtain commitments before choosing 
 2. For each failure, list the commitments that would exclude that course. To use these rules, obtain at least one commitment from every such list. An empty list defeats the rules. With no failures, no further commitment is needed. Each uncovered failure remains possible. For an admissible agreement, covering them all suffices because the commitments cannot introduce a new course.
 3. To find all minimal agreements for these rules, choose a commitment from each list in every possible way. Count repeats once. If only some agreements are possible, try all permitted extensions of each selection, including the selection itself. Every sufficient agreement contains such a selection. Try all possible rules, including ones that use different early preparations. Among all the successes drop any agreement containing a smaller success if you seek only those minimal by inclusion.
 
-Each agreement must work with **one** set of rules. Combining a success obtained with one early choice and a success requiring another can leave no way to start. If refusals become known before dispatch, [C.40.OP §4.4.1](https://fpf.tools/C.40.OP:4.4.1) also shows which alternatives to keep ready. If an agreement changes the use of time, what people learn or which requests may arrive, rebuild the affected courses under that agreement. A search that omits possible rules can establish sufficiency for a proposal but may miss a smaller agreement.
+Each agreement must work with **one** set of rules. Combining a success obtained with one early choice and a success requiring another can leave no way to start. If refusals become known before dispatch, [C.40.OP §4.4.1](https://fpf.tools/C.40.OP:4.4.1) also shows which alternatives to keep ready. If an agreement changes the use of time, what each decision maker can learn before acting or which requests may arrive, rebuild the affected courses and check the rules together again. A search that omits possible rules can establish sufficiency for a proposal but may miss a smaller agreement.
 
 #### C.40.JF:4.4 - Include transition burden, recovery, and future options
 
@@ -83,7 +83,7 @@ When comparing the finite change's contribution, use [C.11.CRC](https://fpf.tool
 
 If someone must remain free to choose later, fix the preparation *before* considering the different requests. For each possible request find how to meet it from that preparation. If different requests could still look the same when action is due, retain only choices that work across them. Apply §4.3 at each decision. When no single preparation works, find which earlier commitment, observation or permission would have to change. Even if every result remains attainable separately, the right to choose among them later may have gone ([§5.3](https://fpf.tools/C.40.JF:5.3)).
 
-Include an investigation as a step when it consumes time or resources, changes access or reveals information. Apply §4.3 with what each possible outcome leaves available. Can the person who learns the answer still act on it? Compare with proceeding without the investigation. Before proposing the inquiry establish who may conduct it and whether the inquiry itself is feasible. Include what it could disclose and to whom.
+Include an investigation as a step when it consumes time or resources, changes access or reveals information. Apply §4.3 with what each possible outcome leaves available. Can the answer reach whoever can act on it while there is still time to do so? Compare with proceeding without the investigation. Before proposing the inquiry establish who may conduct it and whether the inquiry itself is feasible. Include what it could disclose and to whom.
 
 #### C.40.JF:4.5 - Return the strongest supported reachability claim
 

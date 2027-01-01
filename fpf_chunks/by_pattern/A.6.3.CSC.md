@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.CSC.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
-line_start: 21869
-line_end: 22240
+line_start: 22030
+line_end: 22401
 dependencies:
   - "A.15"
   - "A.20"
@@ -44,7 +44,7 @@ keywords:
 
 **Practical entry.** To make a shorter account, establish the intended use and identify the source. Find what supports the reader’s conclusion or action. Which changes in the conditions could alter that conclusion, its grounds or what the reader can do (§4)? Keep the distinctions the reader will need. Write the candidate and compare it with the source. To assess an existing candidate, start from its present use, the source and the text as received. You can establish what the text preserves or obscures without reconstructing the author’s sequence of operations. With only the resulting text, F.19 can assess whether its reader can recover the content needed for the promised use. Establishing its fidelity to a particular source requires that source or adequate evidence of its claims.
 
-When the result must travel independently or endpoint or construction identity matters to the receiving use, identify source episteme `X`, receiving episteme `Y`, and `c : X -> Y`. Exact CSC remains a same-EntityOfConcern construction; a changed EntityOfConcern requires A.6.4.
+**What has to travel independently?** Someone may use the shorter text for the agreed purpose while a custodian keeps the source and checks the comparison (§4.2). If the extract goes to another recipient, does that check cover their use? Can they get any further check in time? If the next recipient must judge fidelity independently, what must go with the text? They need to know which account was shortened, which result they have and how it relates to that source. For that transfer, or when the receiving use requires us to identify either account or the construction, specify source episteme `X`, receiving episteme `Y`, and `c : X -> Y` (§4.3). Exact CSC remains a same-EntityOfConcern construction. A changed EntityOfConcern requires A.6.4.
 
 **Use this when.** You are preparing a shorter account or assessing a finished one against its source. Decide which distinctions the reader needs and which claims the source supports. A summary, a disclosure with restricted details and a dashboard can each leave different questions open. If the task is only layout, carrier, extraction, or authoring, use E.24.PUB, A.7, or E.8 as appropriate. Identify the episteme endpoints under §4.3 when their identity matters.
 
@@ -84,7 +84,7 @@ Without a named pattern for that relation, neighboring patterns repeat partial c
 | Force | Tension |
 | --- | --- |
 | Reader economy vs source relation | Readers need short, useful renderings, but shortness must not erase the source-bearing side or its limits. |
-| Ordinary use vs exact reuse or reliance | Independent transfer requires the exact branch; other reuse or reliance opens it when endpoint or construction identity matters. Add evidence or assurance only to the extent required by that use. |
+| Ordinary use vs exact reuse or reliance | Independent transfer of the source-to-result comparison requires the exact branch; other reuse or reliance opens it when endpoint or construction identity matters. Add evidence or assurance only to the extent required by that use. |
 | Helpfulness vs non-admissible authority interpretation | A reader may propose the same short account for orientation and for a decision requiring evidence, a Bridge or substitution claim, approval, or execution authority. Those uses need their own support. |
 | Coarsening-chain reuse vs provenance reset | Reusing one coarsened rendering to make another saves effort, but it must not reset source path, loss envelope, uncertainty, or reopen duty. |
 
@@ -95,7 +95,7 @@ For a new account, name the reader and the intended use. Trace what the reader m
 
 In ordinary use, provide the shorter candidate with the distinctions and grounds its recipient needs. Someone who must check fidelity needs access to the source or adequate evidence of its claims. Where disclosure is restricted, a custodian can provide authorized review (§4.4). The surrounding text may already make the use, loss and means of review clear. Use §4.1 when the receiving work benefits from a separate comparison record.
 
-A comparison against the source can justify the named use when the retained claims, their grounds and the applicable rules suffice for the decision. If reliance depends on which exact source, candidate or coarsening was used, follow the exact branch below. For independent transfer, establish what the new recipient can recover from the material available to them.
+A comparison against the source can justify the named use when the retained claims, their grounds and the applicable rules suffice for the decision. If reliance depends on which exact source, candidate or coarsening was used, follow the exact branch below. For any handover, establish what the new recipient can recover from the material available to them. If they need a ruling from a custodian, can they get it in time? To check the comparison themselves, can they identify both accounts and tell which claims in the source warrant each claim in the shorter one (§4.3)?
 
 When endpoint or construction identity changes interpretation, comparison, migration, conflict, publication, reuse, or reliance, identify A.6.3 construction `c : X -> Y`. `X` and `Y` are then independently constituted C.2.1 epistemes about the same EntityOfConcern. State the claim-content rule from `X` and any named additional source epistemes to `Y`, the relation between their effective reference schemes, preserved claims, controlled loss, prohibited strengthening, applicability, narrower admissible use, and return.
 
@@ -106,7 +106,7 @@ Use these Plain terms with that progressive boundary:
 - **Present or narrower admissible use** means the practical use for which the candidate is being made, such as orientation, retrieval, bounded disclosure, workshop framing, or preliminary triage. In the exact branch this becomes the explicitly bounded use of `Y`.
 - **Non-admissible downstream use** means the use the candidate or `Y` does not make admissible alone, such as approval, audit closure, release gate, work plan, equivalence, bridge/substitution, accountability finding, or canonical technical claim.
 - **Return trigger** means the condition that requires the source, local re-expansion, `X`, a source relation, or the pattern that supplies the needed definition, constraint, test, or method.
-- **Exact reuse or reliance case** means a coarsening result that must travel independently or whose endpoint or construction identity matters to the receiving use.
+- **Exact reuse or reliance case** means a use that requires the source-to-result comparison to travel independently or depends on endpoint or construction identity (§1).
 
 Producing an ordinary candidate does not require a Work record. When the current claim needs the history of coarsening, use A.13 to establish each performer's agential basis and A.15.1 to admit the dated Work independently, including at least one Method followed. Add F.6 only if that use must also state under which assignment the Work was performed. Name a separate capability claim, an additional enacted Method, source-use or A.6.1 bindings, and any A.15.PROD inception claim only when the receiving claim depends on them. Establish conservativity or controlled loss through the source-to-candidate comparison.
 
@@ -129,7 +129,7 @@ When a card is useful, keep it with the candidate and identify the source so tha
 
 If no required distinction was lost, no claim was added or strengthened beyond what the source licenses, the non-use boundary is clear, and the return remains cheap, stop. Do not create another durable coarsening object or an identity dossier solely for local orientation.
 
-If the candidate must travel independently or the content identity changes the receiving use, carry the already recovered source, candidate, use, loss, and return into the exact branch instead of starting a second account.
+If the next user needs the comparison in its own right or the identity of the source, result or construction matters (§1), carry the already recovered source, candidate, use, loss, and return into the exact branch instead of starting a second account.
 
 #### A.6.3.CSC:4.2 - First check
 
@@ -147,7 +147,7 @@ This first check establishes source-to-candidate fidelity within the comparison 
 
 For a short orientation, a redacted partner note, a workshop explanation or a lookup handle, the comparison and a usable route for any required review may suffice. Review can be direct or through an authorized custodian. The six-row form is optional.
 
-Open the exact branch when the account must travel independently. In other cases open it only when identity matters to the dispute, reliance, citation, cross-scheme interpretation, policy, bridge, work, gate, privacy, engineering justification, assurance or other receiving use. Then:
+For independent transfer of the comparison, use the exact branch (§1). If the earlier check does not cover the new use, compare the accounts for that use before relying on the extract. Keep the decision fixed. Could the short text leave out a qualification in one source but give all the conditions in another? To check fidelity to a specified source, compare with that source. To find out which one the author used, look for evidence from the work. Likewise, could changing the shorter text or the rule for selecting claims change what you can establish? In other cases open it only when identity matters to the dispute, reliance, citation, cross-scheme interpretation, policy, bridge, work, gate, privacy, engineering justification, assurance or other receiving use. Then:
 
 1. identify source episteme `X` and receiving coarsened episteme `Y` by claim content, EntityOfConcern, and effective interpretation rules (`ReferenceScheme`);
 2. confirm that both concern the same EntityOfConcern;
@@ -168,7 +168,7 @@ Keep only entries that change the current use or next action:
 - an exact `E.17:5.1b` literal in a local field permitted by `E.17:5.1e` only when that source-relation status changes the next bounded use; CSC keeps no local paraphrase catalog;
 - uncertainty or abstention state when branch interpretation, preserved distinctions, source pin, or named narrower use cannot yet be stated stably;
 - the independent-verification question when downstream testing, assurance, gate, or external reliance appears;
-- `audienceOverReadRisk` when a summary could be taken as authority. Compare what each supported reading would permit with the governing rule and the facts needed for permission. If the decision depends on how people actually relied on it, first inspect existing uses. Seek further evidence only for an unresolved difference that matters to that decision.
+- `audienceOverReadRisk` when a summary could be taken as authority. Compare what each supported reading would permit with the governing rule and the facts needed for permission. If the decision depends on who actually relied on the summary and how, first inspect existing uses. Seek further evidence only for an unresolved difference that matters to that decision.
 - whether local re-expansion is enough or the proposed use still requires return to `X`, a source relation, an `authoritySourceRef`, or the pattern that supplies the needed definition, constraint, test, method, evidence rule, or gate rule.
 
 The concrete narrower-use boundary and return trigger govern the current use and are stated once. Name an excluded use only when that explanation passes F.19:4's guard test; keep the underlying admissibility condition in force.
@@ -235,9 +235,9 @@ Neighboring guidance may cite CSC when controlled loss, narrower use, and source
 
 #### A.6.3.CSC:4.7 - Well-formedness constraints
 
-**Well-formedness constraint CSC-WF-0 (ordinary bounded use).** The candidate identifies its present use and retains the distinctions it needs. Make material losses, additions or strengthening beyond source support, and the resulting use boundary visible. Provide a practicable route to the source for whoever must check the comparison. An authorized recipient can use a verified extract on grounds sufficient for their decision while the source remains with its custodian. For exact endpoint identity or a construction that will travel independently, establish the corresponding conditions under §4.3.
+**Well-formedness constraint CSC-WF-0 (ordinary bounded use).** The candidate identifies its present use and retains the distinctions it needs. Make material losses, additions or strengthening beyond source support, and the resulting use boundary visible. Provide a practicable route to the source for whoever must check the comparison. An authorized recipient can use a verified extract on grounds sufficient for their decision while the source remains with its custodian. If the recipient must rely independently on the comparison itself, or needs the identity of either account or the construction, apply §4.3.
 
-**Well-formedness constraint CSC-WF-1 (exact controlled-coarsening construction).** An exact or independently reused CSC account is well formed only when it identifies `X`, `Y`, and `c : X -> Y`; the same EntityOfConcern; one declared narrower admissible use; controlled loss; and one visible return to `X`, established source relations, or the pattern that supplies the needed definition, constraint, test, or method. Identify the claim-bearing whole under C.2.1; a model, graph, state representation or selected set qualifies only when it satisfies those conditions. Keep its publication, form and carrier separate. An open corpus, folder, topic or search cluster alone does not identify either endpoint.
+**Well-formedness constraint CSC-WF-1 (exact controlled-coarsening construction).** An exact account, including a comparison for independent reuse, is well formed only when it identifies `X`, `Y`, and `c : X -> Y`; the same EntityOfConcern; one declared narrower admissible use; controlled loss; and one visible return to `X`, established source relations, or the pattern that supplies the needed definition, constraint, test, or method. Identify the claim-bearing whole under C.2.1; a model, graph, state representation or selected set qualifies only when it satisfies those conditions. Keep its publication, form and carrier separate. An open corpus, folder, topic or search cluster alone does not identify either endpoint.
 
 **Well-formedness constraint CSC-WF-2 (no authority upgrade).** A coarsened rendering does not gain evidence, bridge, work, approval, gate, or adjudication authority by repetition, fluency, audience convenience, citation, or publication on a more visible publication face or channel.
 
@@ -245,7 +245,7 @@ Neighboring guidance may cite CSC when controlled loss, narrower use, and source
 
 ### A.6.3.CSC:5 - Archetypal Grounding
 
-To shorten an account, work back from what the recipient must decide or explain to the grounds they need (§4). Compare the candidate with its source for that use. It must neither lose a needed distinction nor add or strengthen anything the source does not support, while the effect of material loss, the limits on use and the return to source remain visible. When the result must travel independently or endpoint or construction identity matters to the receiving use, the exact account is `c : X -> Y` under same EntityOfConcern, declared loss, narrower use, prohibited strengthening, and return.
+To shorten an account, work back from what the recipient must decide or explain to the grounds they need (§4). Compare the candidate with its source for that use. It must neither lose a needed distinction nor add or strengthen anything the source does not support, while the effect of material loss, the limits on use and the return to source remain visible. When the comparison must travel independently (§1) or endpoint or construction identity matters to the receiving use, the exact account is `c : X -> Y` under same EntityOfConcern, declared loss, narrower use, prohibited strengthening, and return.
 
 **Briefing about a system incident.** Incident episteme `IR-42-X` contains trace, confidence-band, and alternative-branch claims. Orientation episteme `IR-42-Manager-Y` carries a controlled subset. If the planner only needs to locate the incident already selected for discussion, a dashboard tile exposing `Y` can suffice. If the planner must choose which explanation to investigate, establish whether omitted alternatives or their uncertainty could change that choice. For release approval, audit closure, causal justification, or a Work order, return to `X` and apply the evidence, Work, or gate rule that governs that use; for an authority-looking claim, select the matching `A6-AW-*` row in A.6.B §4.5 and follow its direct subject pattern.
 
@@ -294,13 +294,13 @@ Keep checks needed to establish a requested fact, comparison or justification, a
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | **CC-CSC-0 (Ordinary entry).** | The practitioner establishes the present use and its required distinctions, writes a shorter candidate or evaluates the one received, and compares it with the source. Establish material loss, detect unsupported additions or strengthening, and give the supported use and return condition. | Supports authoring and assessment of an existing account. |
-| **CC-CSC-1 (Exact endpoints when material).** | When the candidate must travel independently or content identity changes the receiving use, `X` and `Y` each have recoverable claim content, EntityOfConcern, and effective interpretation rules (`ReferenceScheme`). | Requires an identified claim-bearing episteme even when the source is presented as a set, model, graph or other representation. |
+| **CC-CSC-1 (Exact endpoints when material).** | When the comparison must travel independently (§1) or the receiving use depends on endpoint or construction identity, `X` and `Y` each have recoverable claim content, EntityOfConcern, and effective interpretation rules (`ReferenceScheme`). | Requires an identified claim-bearing episteme even when the source is presented as a set, model, graph or other representation. |
 | **CC-CSC-2 (Exact construction when material).** | The same trigger requires `c : X -> Y` with same EntityOfConcern, claim construction, endpoint-scheme relation, preservation, controlled loss, prohibited strengthening, applicability, and return. | Makes a load-bearing coarsening claim testable without making the formal account the ordinary entrance. |
 | **CC-CSC-3 (Admissible use).** | The ordinary candidate names its present use; `Y` has one stated narrower admissible use. | Keeps convenience from becoming broad authority. |
 | **CC-CSC-4 (Non-admissible use).** | The use boundary is clear. Where a proposed stronger use needs lost distinctions or additional support, its limiting condition remains explicit; express the boundary under `F.19:4`. | Blocks authority laundering. |
 | **CC-CSC-5 (Return).** | For ordinary use, the intended verifier can recover the source directly or through an authorized route under the applicable access and timing conditions. Where the recipient has to initiate a check, the condition is recognizable from what they can know in time to request it (§4.5.1). An exact account resolves to `X`, an established source relation, an authority source or the particular contribution needed by a stronger claim. | Preserves the means of verification for the use at issue. |
 | **CC-CSC-6 (Neighbor separation).** | Work, additional source epistemes, correspondence, representation, mathematical-lens use under C.29, viewpoint/`U.View`, grounding, publication occurrence, form, carrier, audience, and bounded use remain separate and use their own definitions, tests, or methods when current. | Prevents a filled coarsening card from becoming an omnibus ontology. |
-| **CC-CSC-7 (Ordinary economy).** | Ordinary cases return the shorter candidate with the source return required for the receiving use (§4.2, §4.4) after comparison; a separate six-row note is optional. Exact endpoint and construction identity open only when independent transfer or the receiving use makes them material. | Preserves usability without deleting the exact branch. |
+| **CC-CSC-7 (Ordinary economy).** | Ordinary cases return the shorter candidate with the source return required for the receiving use (§4.2, §4.4) after comparison; a separate six-row note is optional. Identify both accounts and the construction for independent reuse of the comparison or when their identity matters to the receiving use (§4.3). | Preserves usability without deleting the exact branch. |
 
 #### A.6.3.CSC:7.2 - Exact reuse or reliance conditions
 
@@ -318,7 +318,7 @@ Keep checks needed to establish a requested fact, comparison or justification, a
 | Case | Required result |
 | --- | --- |
 | Preserve vs retarget | Same EntityOfConcern permits CSC; aggregation into a new proxy subject requires A.6.4. |
-| Ordinary candidate vs exact `Y` | A directly linked local candidate may be useful through the source-to-candidate comparison without a separate card or exact endpoint dossier; it cannot travel independently or support the exact branch until `Y` and `c` are established. |
+| Ordinary candidate vs exact `Y` | A recipient can use the short account for the agreed decision when the comparison supports that use, the retained grounds suffice and any checks or approvals due by then are complete. Keep a way to obtain any further check in time. To pass on the comparison independently, establish `X`, `Y` and `c` under §4.3. |
 | Same vs different scheme | Coarsening can occur within one scheme; material representation-semantic change additionally opens RT, but scheme difference alone establishes neither `c` nor controlled loss. |
 | Candidate vs `U.View` | Coarsened `Y` can be valid under CSC and still fail E.17.0 conformance; a tile or layout is not a View. |
 | Source publication/form/carrier | A publication occurrence may make `X` available; form and carrier express it. None becomes `X`, and changing one does not reidentify unchanged `X`, `Y`, or `c`. |
@@ -352,7 +352,7 @@ Keep checks needed to establish a requested fact, comparison or justification, a
 
 ### A.6.3.CSC:10 - Rationale
 
-A short account can save work if it still supports the intended choice or justification. Compare the time and effort it saves in reading with what the reader must spend recovering and checking what it leaves out. To write one, try the reader’s next step without the detail you propose to omit. To assess an existing one, compare what it lets the reader recover with what the source supports. In both cases keep the limits of use and a workable way back to the source clear. Independent transfer requires the exact account (§4.3). For other uses identify the endpoints and construction when their identity matters. Establish work, evidence, publication or assurance separately as needed.
+A short account can save work if it still supports the intended choice or justification. Compare the time and effort it saves in reading with what the reader must spend recovering and checking what it leaves out. To write one, try the reader’s next step without the detail you propose to omit. To assess an existing one, compare what it lets the reader recover with what the source supports. In both cases keep the limits of use and a workable way back to the source clear. Independent transfer of the comparison requires the exact account (§4.3). For other uses identify the endpoints and construction when their identity matters. Establish work, evidence, publication or assurance separately as needed.
 
 This pattern is narrower than a general simplification pattern. It applies only when the coarsened rendering remains tied to a source-bearing side and has a declared narrower use and return condition.
 
@@ -382,7 +382,7 @@ The practical implication is the same across these traditions: coarsened readabl
 
 - **Specializes:** `A.6.3 U.EpistemicViewing` as same-EntityOfConcern controlled-loss construction `c : X -> Y` between independently constituted epistemes.
 - **Coordinates with:** `A.6.3.CR`, `A.6.3.RT`, `A.6.3.NAR`, `E.17.EFP`, `E.17.ID.CR`, F.9 for the Bridge and bounded-use claim, F.9.1 for an optional stance note about that claim, `A.15`, `A.6.4`, `A.20`, and `A.21`.
-- **Entry relation:** open CSC when a shorter candidate needs an explicit account of needed distinctions, any loss, anything added or strengthened beyond source support, the supported-use boundary and source return. `Y` and `c` are required only when the result travels independently or their identity changes the receiving use; a readable form alone establishes neither.
+- **Entry relation:** open CSC when a shorter candidate needs an explicit account of needed distinctions, any loss, anything added or strengthened beyond source support, the supported-use boundary and source return. Identify `X`, `Y` and `c` for independent reuse of the comparison or when a receiving use depends on their identity (§4.3). A readable form alone establishes none of these.
 - **Concrete contribution:** CSC is a `specialization under A.6.3` that supplies the controlled-loss, narrower-use, non-use, and source-return account. Use `F.19:4` to express a use boundary without adding unsupported warnings.
 
 ### A.6.3.CSC:12a - Boundary with quantum-like state-representation coarsening

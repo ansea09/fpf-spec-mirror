@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:5 — Archetypal Grounding"
-line_start: 91988
-line_end: 92279
+line_start: 92507
+line_end: 92798
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -81,9 +81,9 @@ For EC-417, check the safety and release assignments and mandates before the `D-
 
 To meet the integration slot with A, check that the signed evidence will be available in time and that the team can do the work with its capacity and authority. If the team lacks versioned provisional evidence or supplier preparation, or cannot meet the confidentiality, permission, assignment or authority conditions, B2 is unavailable. The decision maker may have authority to wait. With signed evidence due at `D-8`, waiting still misses `D-21`. Try to secure what is missing, find another permitted arrangement, seek an authorized change to the commitment or defer the work. Once early B2 integration has occurred, A is no longer a possible history for that release.
 
-**When is it time to change course?** Before entering B2, work back from the scheduled review on `D-8`. When does the preparer need the signed edition? Who can still change the arrangements if it is late? Allow for the time to notice the delay, reach that person and act. Agree when to check even if the supplier sends no message.
+**When is it time to change course?** Before entering B2, work back from the scheduled review on `D-8`. When does the preparer need the signed edition? Who can still change the arrangements if it is late? Allow time to notice the delay, decide, pass on any request needed and act. Agree when to check even if the supplier sends no message.
 
-For example, say the comparison has to be ready by noon. All 96 minutes of preparation by the supplier depend on the signed edition and the safety engineer then needs 24 minutes. Even with immediate handover, preparation has to start by 10:00. The team can book a later review that same day within the trial limits. Booking takes 15 minutes. A booking completed at or before 10:00 counts. To keep that option, start booking by 09:45. To time the reminder, work back from 09:45. Allow time to notice it, check for the signature, decide and reach the person who can reserve the slot. If those steps together take two minutes, set the reminder for 09:43 or earlier. At 09:45 the team may still be unsure whether the signature will arrive by 10:00. Is keeping both options open worth the cost? If the signed edition first arrives at 11:50, it is available at the meeting but the team cannot finish the comparison by noon.
+For example, say the comparison has to be ready by noon. All 96 minutes of preparation by the supplier depend on the signed edition and the safety engineer then needs 24 minutes. Even with immediate handover, preparation has to start by 10:00. The team can book a later review that same day within the trial limits. Booking takes 15 minutes. A booking completed at or before 10:00 counts. To keep that option, start booking by 09:45. To time the reminder, work back from 09:45. Allow time to notice it, check for the signature and decide. If another participant or a booking service must start the reservation, include the time for the request to reach them. If those steps together take two minutes, set the reminder for 09:43 or earlier. At 09:45 the team may still be unsure whether the signature will arrive by 10:00. Is keeping both options open worth the cost? If the signed edition first arrives at 11:50, it is available at the meeting but the team cannot finish the comparison by noon.
 
 A new booking moves the agreed signature checkpoint only if the agreement says so. If the signed edition is present but comparison or verification is unfinished, withhold release. Can the team finish within the agreed limits and secure the required decisions? This alone does not trigger R.
 

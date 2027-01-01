@@ -6,12 +6,12 @@ section_id: "F.7:15"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__016_acceptance-tests.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:15 — Acceptance tests"
-line_start: 148944
-line_end: 148961
+line_start: 149891
+line_end: 149908
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -52,6 +52,6 @@ keywords:
 
 * **RSCR-F7-E01 (relation drift).** A changed relation triggers re-evaluation of dependent use conclusions, not a global row score.
 * **RSCR-F7-E02 (sense split).** A split local claim leaves no ambiguous cell reference.
-* **RSCR-F7-E03 (use integrity).** No consumer treats a row label as licence outside the stated conclusion.
+* **RSCR-F7-E03 (use integrity).** Check each affected use. Do the row, the directions or a rule that consumes the row treat its label as permission beyond the stated conclusion? Trace what follows under the available conventions and remove any unsupported permission. To establish what a particular consumer did, examine the work in which they used the row.
 * **RSCR-F7-E04 (no stealth growth).** New entries create no silent relation, closure, or widened use.
 

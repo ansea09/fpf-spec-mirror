@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.9.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
-line_start: 37989
-line_end: 38228
+line_start: 38171
+line_end: 38410
 dependencies:
   - "A.10"
   - "A.13"
@@ -106,7 +106,7 @@ Start from the decision or the work owed. An independent judgement may itself be
    **Which contribution went missing?** Start with what was owed before the supplier selected what to do or show. Can you [establish that scope and the coverage of your evidence independently](https://fpf.tools/A.6:4.1.1)? Trace each required contribution as far as the claim needs, from performance to result, selection for transmission, dispatch, receipt and actual use. Locate the first transition where the input is established and the required output demonstrably failed or arrived too late. If the evidence runs out earlier, keep the possible causes open. Which earlier observation would distinguish them while someone still has time and authority to act?
 
    For an inference from absence, could the event have happened without leaving a trace you can still use? Exclude the event on that basis only if every way it could have happened would have left such a trace. A promise to pass on every result can leave open which work produced a result in the first place (§5.4). For a gate, identify which finding the applicable profile calls for, on which subject and by when, and apply the profile’s rule for missing results (A.21 §§4.2–4.4). Who still has the time and authority to intervene (C.27.RTA §4.4)?
-9. **Reopen locally.** Which change of source, Method, configuration, use, capability, authority, conflict, evidence or observation would alter this conclusion? Revisit the affected request, result, reliance or decision.
+9. **Reopen locally.** What could change the answer, its grounds or the work still due? Consider changes in source, Method, configuration, use, capability, authority, conflict, evidence and observations, including changes that can occur together. Revisit the affected request, result, reliance or decision. For a [change in what a source supports](https://fpf.tools/A.10.1:4.4), check the other uses of that premise too.
 
 Independent contributions can proceed together. One receiver may use a result while another claim remains open.
 
@@ -142,7 +142,7 @@ Keeping fewer leaves an omission short of substitutes even if we keep all d. Pro
 
 **Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. If the recipient must name a survivor, first check what they will know (next paragraph). For coverage alone, consider just the nonempty lists. When each is finite, meeting every inclusion-minimal one meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.3). Use C.18 §4.4.1 for changes to the front after withdrawals.
 
-**Who will know what changed?** If the recipient has to name one candidate, group the changes by everything the recipient can tell at that decision. Before pruning lists or choosing representatives, intersect the original lists for the changes in each group that require a candidate. Skip groups with no such demand. An empty intersection defeats the guarantee even with all candidates. Otherwise retain at least one member of each resulting intersection. If a verdict of “none” is also due, or naming a candidate when none qualifies is forbidden, the recipient must also be able to tell an empty list from a nonempty one. Could the supplier name a qualifying survivor on the information available to them, or pass on the missing distinction (§5.1)? Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
+**Who will know what changed?** If the recipient has to name one candidate, first suppose everything they can tell in time, including what they can find out independently, stays the same whichever candidates we keep. Group the possible changes by that information. Before pruning lists or choosing representatives, intersect the original lists for the changes in each group that require a candidate. Skip groups with no such demand. An empty intersection defeats the guarantee even with all candidates. Otherwise retain at least one member of each resulting intersection. If a verdict of “none” is also due, or naming a candidate when none qualifies is forbidden, the recipient must also be able to tell an empty list from a nonempty one. Can the recipient implement those choices together in time? If keeping or omitting candidates changes what they can tell, try a proposed retention. Derive what the recipient could see after each change, including which offers appear and what else the recipient could then learn (A.15.7 §4.2). Regroup by those observations. Within each group intersect the original lists for just the changes that require a candidate. Skip groups with no such demand. The proposed retention must meet every such intersection and allow any required distinction between success and failure. A common retained answer for each group suffices when the recipient can use that rule in time. A failure rules out this retention. Try the other permitted subsets before ruling them all out. Could the supplier name a qualifying survivor on the information available to them, or pass on the missing distinction (§5.1)? Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
 
 #### A.15.9:4.4 - Separate recognition from assurance
 

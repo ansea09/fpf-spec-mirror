@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
-line_start: 62822
-line_end: 62996
+line_start: 63091
+line_end: 63265
 dependencies:
   - "A.1"
   - "A.11"
@@ -77,7 +77,7 @@ Are we classifying one item or claiming inclusion? Calling a particular cooling 
 | --- | --- |
 | Small typed reasoning vs ontology growth | Projects need reusable kinds without a new public `U.*` name for each distinction. |
 | Preorder vs kind identity | Mutual subkind facts may hold for different intensional kinds; classification equivalence must not collapse their identities. |
-| Criterion entailment vs observed support | Exact rule entailment or exhaustive evaluation of a closed domain can establish the obtaining condition; a non-exhaustive sample only supports an assertion. |
+| Criterion entailment vs observed support | Exact rule entailment or exhaustive evaluation of a closed domain can establish inclusion. One confirmed exception in scope suffices to refute inclusion. With a sample alone, agreement leaves the other candidates open. |
 | Stable kind vs changing declaration | A kind may continue across a compatible change, while a changed membership distinction must not inherit identity silently. |
 | Applicability vs uncertainty | A non-applicable classification request is not an `unknown` judgment and cannot establish or refute a subkind fact. |
 | Locality vs correspondence | A changed practice or source prompts comparison but does not establish another kind or a bridge. |
@@ -88,7 +88,7 @@ Are we classifying one item or claiming inclusion? Calling a particular cooling 
 | --- | --- | --- |
 | `U.Kind` | The admitted meta-kind whose individuals are reusable intensional classification distinctions. One individual is recovered through its candidate domain, operative membership condition, intended member/non-member distinction, and continuity rule. | A `KindSignature`, label, source boundary, reference scheme, current extension, or receiving use is not the kind. |
 | `U.SubkindOf` | The admitted direct relation kind whose occurrences relate narrower and broader `U.Kind` participants within declared applicability. Its obtaining facts form a preorder. | It is not a predicate expression, assertion episteme, dependency, part-whole relation, construction, system-role assignment, or admission relation. |
-| `SubkindOfObtains(k1, k2)` | The relation-obtaining condition. It holds either because the exact membership criterion for `k1` entails the criterion for `k2` under an aligned interpretation and applicability, or because an exhaustive evaluation over a declared common finite domain establishes that every member of `k1` there is also a member of `k2` (§4.1). | The first branch is criterion-based. The second is explicitly domain-bounded. Non-exhaustive observations support a separate assertion but do not make the relation obtain. |
+| `SubkindOfObtains(k1, k2)` | The relation-obtaining condition. It holds either because the exact membership criterion for `k1` entails the criterion for `k2` under an aligned interpretation and applicability, or because an exhaustive evaluation over a declared common finite domain establishes that every member of `k1` there is also a member of `k2` (§4.1). | The first branch is criterion-based. The second is explicitly domain-bounded. Observations on part of the domain may support or defeat a separate assertion. A verified exception rules out the relation within the applicability claimed. Agreement on just that part leaves any remaining possible exceptions to be excluded (§5). |
 | `R_sub : U.SubkindOf` | One obtaining relation occurrence between narrower kind `k1` and broader kind `k2`. | Use a designator only when a receiver needs it. The ordered kind participants determine occurrence identity; schemes, signatures, evidence, assertions, and publications do not. |
 | subkind assertion episteme | A C.2.1 episteme that affirms, denies or reports uncertainty about the obtaining condition and cites its interpretation, applicability, branch, and support. | The assertion does not make the relation obtain; denial or reported uncertainty establishes no occurrence. |
 | classification equivalence for an alignment | Mutual obtaining `U.SubkindOf` facts between two kinds within the same declared applicability. | It says that the two membership distinctions classify alike there. It does not identify the kinds. A consumer that needs a partial order may order these equivalence groups. |
@@ -111,7 +111,7 @@ A scheme-edition change therefore prompts an alignment and renewed test; it does
 1. **Recover each kind before comparing it.** For each kind, state the candidate domain, membership condition, intended member/non-member contrast, and continuity rule. Use practice/source provenance to locate the declaration, not to decide identity.
 2. **Check admissibility first.** Compare only candidates admissible under both aligned declarations and the stated applicability. `not-applicable` forms no C.3.2 judgment.
 3. **Select a branch (§4.1).** For rule entailment try to satisfy the first criterion while violating the second. For membership criteria built from properties with implications and forbidden combinations see [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4). Check that a proposed exception can occur. Failure to find one proves nothing by itself. Use exhaustive evaluation only for a deliberately closed finite domain. State the branch and where it applies.
-4. **Keep observations in their proper role.** A non-exhaustive sample, test run, or extension can support the subkind assertion and expose a counterexample. It cannot close an open-domain obtaining claim.
+4. **Keep observations in their proper role.** Compare the classifications for the same candidate under the aligned declarations. For inclusion alone you can set a candidate aside once you know it fails the narrower criterion or meets the broader one. A confirmed narrower member that fails the broader criterion refutes inclusion. If none was found, which candidates could still be exceptions? Rule those out from the criteria or cover the remaining candidates on the declared closed inventory. Otherwise report the cases examined and leave wider inclusion open.
 5. **Use transitivity within one alignment.** If A implies B at one plant and B implies C at another, where do both implications hold together? Within common applicability inclusion is reflexive and transitive. Mutual inclusion gives classification equivalence. Order the groups if useful, retaining kind identities.
 6. **Separate relation, predicate, and assertion.** Use the readable relation sentence first. Add `R_sub`, a C.2.1 assertion, evidence, or publication only when a named receiver consumes that object.
 7. **Diagnose counterexamples at the rule.** Repair a false relation proposal, incompatible declaration alignment, or missing distinct-kind bridge. Do not edit an extension row to make the order appear true.
@@ -176,7 +176,7 @@ Try one exception to the proposed inclusion. Would the reaction be to revise the
 | `CC-C31-2` | Identify ordered participants, applicability, obtaining branch and participant-determined occurrence identity. |
 | `CC-C31-2a` | Distinguish predicate, assertion, evidence, edge, editions and any designator from the relation. |
 | `CC-C31-2b` | Use the preorder under one alignment. For a partial order group mutually included kinds without merging identities. |
-| `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A sample can refute it or support its assertion. |
+| `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A confirmed exception in scope refutes inclusion. Which possible exceptions would a sample miss (§5)? |
 | `CC-C31-4` | Compare only jointly admissible cases. An unresolved possible counterexample leaves inclusion open (§4.1). |
 | `CC-C31-5` | Changes to the scheme or signature require renewed assessment. Neither identifies the relation occurrence. |
 | `CC-C31-6` | Test continuity on the domain, criterion, any contrasting candidates and receiving use. Preserve old judgments under their own editions. |

@@ -6,12 +6,12 @@ section_id: "A.11:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:2 — Solution"
-line_start: 32623
-line_end: 32667
+line_start: 32797
+line_end: 32841
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -33,7 +33,7 @@ For a positive parsimony finding or a complete assessment, apply all four tests 
 
 | Gate | Test question | Pass condition |
 | --- | --- | --- |
-| Composition | What necessary claim, boundary or admissible use would be lost? | Show why the loss persists across the compositions under consideration. One way to rule out a family of expressions is to find two cases that require different answers. Show that every expression you can start with gives the same information in both, and that each permitted way of combining expressions uses only that information. Then no number of those combinations can tell the cases apart. Check for rules that can consult additional facts. If coverage is incomplete, limit the finding to the alternatives ruled out. |
+| Composition | What necessary claim, boundary or admissible use would be lost? | Show why the loss persists across the compositions under consideration. One way to rule out a family of expressions is to find two cases that require different answers. Show that every expression you can start with gives the same information in both, and that each permitted way of combining expressions uses only that information. Then no number of those combinations can tell the cases apart. Check for rules that can consult additional facts. If the inputs do distinguish the cases, see whether the permitted operations can express the required distinction (A.6.RCD §4.1, step 7). If coverage is incomplete, limit the finding to the alternatives ruled out. |
 | Non-redundancy | How far does the candidate overlap an existing governed value or relation, and what discriminates the remainder? | Pass only when the bounded remainder changes an admissible claim for the same use. |
 | Action-facing contribution | Which claim or action becomes admissible because this addition exists? | Pass only when that contribution reaches the named use rather than supplying naming comfort or source prestige. |
 | Boundary | What is the one-sentence inclusion test, and which nearest case is excluded? | Pass only when both cases can be distinguished from stated facts without private author intent. |

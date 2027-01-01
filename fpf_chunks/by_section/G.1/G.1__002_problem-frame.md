@@ -6,12 +6,12 @@ section_id: "G.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:1 — Problem frame"
-line_start: 156438
-line_end: 156456
+line_start: 157392
+line_end: 157410
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -57,7 +57,7 @@ keywords:
 You are authoring a **CG‑Frame** and want a **repeatable scaffold** that connects:
 
 * a declared **scope anchor** (`CG‑FrameContext`, `entityOfConcern`, governing spec refs),
-* a **local SoTA set** (scoped and provenance‑anchored),
+* a **local harvest** (`SoTA_Set` in G.2, with scope and provenance, distinct from a judgement about the current front under E.8 §11),
 * a **variant pool** (candidate ideas / decision options / method variants),
 * a **selector or declaration result** in the form the recipient needs, such as a shortlist or a set agreed for joint use,
 * **publication‑ready bindings** into Part‑F artefacts (UTS rows, Name Cards, RSCR tests, worked examples),

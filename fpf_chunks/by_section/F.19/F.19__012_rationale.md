@@ -6,12 +6,12 @@ section_id: "F.19:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__012_rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:10 — Rationale"
-line_start: 155543
-line_end: 155550
+line_start: 156497
+line_end: 156504
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -34,9 +34,9 @@ keywords:
 
 ### F.19:10 - Rationale
 
-Precise plain language has two obligations. The sentence must be semantically complete enough to recover its predicates, participants, referents, kinds, and operational detail. Every additional structure must also earn its place by changing understanding or use for the intended reader.
+Precise plain language has two obligations. Readers must be able to reconstruct the claim or instruction, including who or what it concerns, how the participants are related and how the argument uses those relations. Every additional structure must also earn its place by changing understanding or use for the intended reader.
 
-Either obligation alone is insufficient: a fully typed sentence can still be noise, and a short sentence can still hide its object.
+A fully specified statement can contribute nothing to the reader’s work. A passage in which every sentence contributes can still omit the connection needed to go from one to the next.
 
 Recover the governing message and relations, remove unsupported structure and displaced apparatus, then write concisely while preserving the reasoning and live meaning. Use `E.10` for cues and unresolved FPF wording. `F.19` supplies the ordinary connected reading. Attention management remains outside the language pattern.
 

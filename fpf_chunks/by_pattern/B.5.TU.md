@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TU.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
-line_start: 55786
-line_end: 56012
+line_start: 56035
+line_end: 56261
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -64,7 +64,7 @@ You can work back from a question to what you need from the theory, or follow a 
 
 #### B.5.TU:4.1 - Choose an application worth constructing
 
-**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, find the step in the job that would use the answer. From the task and any available account, follow what the step does back to the information or means it needs. If the use still matters and remains unclear, ask the person who needs the answer where it would help, or observe the step if you need to know what actually happens. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
+**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, find the step in the job that would use the answer. From the task and any available account, follow what the step does back to the information or means it needs. If the use still matters and remains unclear, check what the recipient has to do next and what the answer could supply. Consult the recipient if possible. For a claim about actual use, look for evidence from the work. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
 
 If you try a smaller case, say what operation or inference you could take back to the assignment. The question “Can these two operations use the same input?” can expose a missing composition rule. Permission to use a formal input twice still leaves open whether a particular implementation can supply both operations.
 

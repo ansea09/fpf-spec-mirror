@@ -6,12 +6,12 @@ section_id: "C.39.SA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:5 — Archetypal Grounding"
-line_start: 101212
-line_end: 101261
+line_start: 101853
+line_end: 101902
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -58,7 +58,7 @@ In one acceptance decision the team may rely on an earlier report. Establish whi
 
 **Try the range test in [§4.3](https://fpf.tools/C.39.SA:4.3).** A machinist applying an interchangeability rule might reason, “Our shop permits replacement inserts from 1.9 to 2.1 mm thick. The bearing seat accepts 1.8–2.2 mm. Every conforming insert therefore satisfies the thickness condition for this seat.” Widening the permitted range to 1.7–2.3 mm removes the guarantee, although an insert measured at 2.0 mm with an error of at most 0.1 mm still fits as far as thickness is concerned. For both conclusions assume the thickness stays the same in transit. To judge overall fit, establish that the other criteria hold under the conditions of use as well. In that argument, what the shop may supply gives the first set. What the seat accepts gives the second. Checking all permitted thicknesses settles interchangeability on these terms. Measuring one insert can settle whether to use that insert.
 
-**Who chose the question?** A team asks how to select a finishing operation. An author explains why the current one works. An editor recommends the explanation because it is clear and accurate. Which choices were still open when the team ordered the text? Did anyone with authority agree to narrow the question? Which decision actually put the text into use? Compare the order, proposal and decision (§4). One person may have made both choices. Even an accurate explanation of the installed process can leave the team unable to choose a replacement.
+**Who chose the question?** A team asks how to select a finishing operation. An author explains why the current one works. An editor recommends the explanation because it is clear and accurate. Which choices were still open when the team ordered the text? Did anyone with authority agree to narrow the question? Which decision actually put the text into use? Compare the order, proposal and decision (§4). The same agent may have made both choices. Even an accurate explanation of the installed process can leave the team unable to choose a replacement.
 
 #### C.39.SA:5.4 - Did the test establish joint performance?
 

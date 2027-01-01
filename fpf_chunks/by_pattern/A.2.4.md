@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.4.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.4 — Episteme Evidence-Use and Status-Use Relations"
-line_start: 7340
-line_end: 7647
+line_start: 7436
+line_end: 7743
 dependencies:
   - "A.10"
   - "A.2"
@@ -180,7 +180,7 @@ A.2.4 does not fill a missing direct governor with a generic status, evidence, w
 
 #### A.2.4:4.5 - Formal, empirical, causal, and status first uses
 
-Source labels such as `AxiomaticProofRole`, `ObservationEvidenceRole`, `MeasurementEvidenceRole`, `ModelFitEvidenceRole`, `CalibrationEvidenceRole`, and `BenchmarkEvidenceRole` are wording triggers. Recover the first-use classification or relation; the labels are neither local system-role kinds nor result kinds by spelling.
+Source labels such as `AxiomaticProofRole`, `ObservationEvidenceRole`, `MeasurementEvidenceRole`, `ModelFitEvidenceRole`, `CalibrationEvidenceRole`, and `BenchmarkEvidenceRole` are wording triggers. What would the recipient conclude from this source? Find the premise they would use and check which claim the source actually establishes ([A.10 §4.1](https://fpf.tools/A.10:4.1)). For a proof, match its assumptions and conclusion to the proposed use. A failed attempt to prove a claim may still settle that the submitted argument has a gap. For a measurement, trace what was observed to the property the decision turns on. Does the rule judge the reported range itself or the value of the property? For the latter, ask which values fit all the observations and conditions together ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). State what the source supports, rules out or leaves open for that claim. A label alone identifies neither a system-role kind nor a result kind.
 
 **Formal line.** Classify the proof, derivation, counterexample, theory note, or proof-result episteme against the named theorem and theory-version fence. The formal pattern contains the defining content for entailment, refutation, malformed-proof, timeout, or checker-failure results; C.2.1 is the pattern for the episteme that states the result.
 

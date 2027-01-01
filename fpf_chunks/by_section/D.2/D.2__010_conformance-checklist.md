@@ -6,12 +6,12 @@ section_id: "D.2:6"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__010_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:6 — Conformance Checklist"
-line_start: 115032
-line_end: 115040
+line_start: 115855
+line_end: 115863
 dependencies:
   - "A.1"
   - "A.15"

@@ -6,12 +6,12 @@ section_id: "C.31.IA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:5 — Archetypal Grounding"
-line_start: 87243
-line_end: 87287
+line_start: 87718
+line_end: 87762
 dependencies:
   - "C.31"
   - "C.32"
@@ -53,7 +53,7 @@ To let the workshop stop calling even when its group goes first, either include 
 * With the store, we can leave the inspector and the lookup separate. Three groups.
 * With the inspector and the lookup, we can leave the store separate. Two groups. Splitting the group of three would let the workshop stop first without a complete source.
 
-By §4.4 neither division can be split further. If the store cannot commit to the workshop's date, the second division may be the one to offer. Before doing so, establish that the inspector and the people providing the lookup can make that date together.
+By §4.4 neither division can be split further. If the store cannot commit to the workshop's date, the second division may be the one to offer. Before doing so, establish that the inspector and the lookup provider can make that date together.
 
 #### C.31.IA:5.3 - Could we appoint a first team instead?
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.0.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
-line_start: 132752
-line_end: 133319
+line_start: 133662
+line_end: 134229
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -230,7 +230,7 @@ One viewpoint can carry the entire test in the first row. In the second, check w
 
 ##### E.17.0:4.6.1 - Author the smallest self-contained viewpoint episteme
 
-Start from what a reader must be able to decide or explain from a description made under P. Which subjects can that question concern? Work back from the reader’s question through a rule, observation or argument that could answer it. Which facts or connections does the reader need, even for an unchanged conclusion? Use those needs to choose the target and concerns. Draft the content rules from the differences the reader needs to recognise. Allow for alternative ways to provide the grounds. In each permitted case, try answering with just what the description must supply in that case and what the reader brings to it. Test allowed combinations of omissions together. Use the result to justify which omissions to allow (C.39.SA:4). Identify the independently admitted target kind `K_target` that the candidate epistemes' EntitiesOfConcern must satisfy. For a local kind, recover its candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule. Use a practice or source boundary only to find or compare that membership rule. Use an exact C.3.2 `KindSignature` edition and `U.ContextSlice` only as separate inputs when the membership test needs them.
+Start from what a reader must be able to decide or explain from a description made under P. Which subjects can that question concern? Work back from the reader’s question through a rule, observation or argument that could answer it. Which facts or connections does the reader need, even for an unchanged conclusion? Use those needs to choose the target and concerns. Draft the content rules from the differences the reader needs to recognise. Allow for alternative ways to provide the grounds. For each account these rules allow, what situations still fit what the reader can learn from it and other sources in time? Test allowed combinations of omissions together, including ones that leave different situations looking alike. Where the reader needs an exact answer, show how to recover it throughout the group. Where any suitable action will do, find one the reader can take that serves throughout (§4.8, E.17.2 §4.3). Use the result to justify which omissions to allow (C.39.SA:4). Identify the independently admitted target kind `K_target` that the candidate epistemes' EntitiesOfConcern must satisfy. For a local kind, recover its candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule. Use a practice or source boundary only to find or compare that membership rule. Use an exact C.3.2 `KindSignature` edition and `U.ContextSlice` only as separate inputs when the membership test needs them.
 
 Constitute P under C.2.1 as `<ClaimGraph(P), K_target, ReferenceScheme(P)>`; the target kind is P's EntityOfConcern because P states how epistemes about members of that kind are to be read. P's fixed ClaimGraph:
 
@@ -306,7 +306,7 @@ When the structured branch is triggered, Q carries these eight organization cons
 
 Replay mutually dependent groups through stratified or witnessed joint/fixed-point semantics. Without that witness, the candidate fails the A.22 selection criterion for the named use. A graph, strongly connected component, iteration syntax, or fixed-point diagram is at most a C.29 representation of already judged occurrences and semantics; it is not the witness, criterion, or selected structure.
 
-For a cycle, write the condition that each participant must satisfy given the others. [Solve the conditions together](https://fpf.tools/C.37.MM:4.2). Substitute a proposed solution back into every condition and check it against the selected semantics. If several solutions qualify, retain a conclusion common to all when it suffices. Identifying the solution actually used requires evidence of that choice.
+For a cycle, write the condition that each participant must satisfy given the others. [Solve the conditions together](https://fpf.tools/C.37.MM:4.2). Substitute a proposed solution back into every condition and check it against the selected semantics. If none qualifies, revisit the conflicting conditions or the interpretation. If several qualify, retain a conclusion common to all when it suffices. Identifying the solution actually used requires evidence of that choice.
 
 An identified System uses the applicable A.22 structure-selection method over C, the obtaining occurrences `r_1,...,r_n`, the applied Q constraints, and the admissible-use frame. The symbols `r_1,...,r_n` are local notation, not an O object or collection kind. The selection yields S under A.22; C remains the C.13 collection, and each r retains the predicate and occurrence identity defined by its relation pattern.
 
@@ -454,7 +454,7 @@ For one current describing use, name the question the reader must answer. When y
 
 One description may supply the entire answer. When it takes several, trace each needed conclusion to what the descriptions establish for the original question. Identify what relates their subjects and conditions. If their claims must hold together, establish that they concern compatible objects or situations. If the descriptions express alternative readings, check what follows on each. In a question about joint work, a change in one participant’s choice can alter what another must do for the common result. Follow that dependence through the descriptions the participants can use. A similar label on both pages can leave it invisible. Use C.37.MM:4.1.1 where the inference needs a correspondence. If the commission asks only whether E conforms to a specified P, §§4.1–4.5 give the complete test. Add one singular `viewpointRef : U.ViewpointRef` only when selecting P changes what the use reads or checks or what a relying use may conclude; otherwise omit the reference. When present, resolve it under the effective reference scheme to P. `ViewpointId` is P's designator; designator, reference, episteme, and describing use remain different objects.
 
-When the viewpoint matters, select P only for that describing use. The selection does not establish conformance or `U.View` membership, give E a new C.2.1 identity, reidentify E, or create a universal selection relation, legacy context tuple, bounded-context object, or generic model-use identity field. Another use may select another P while E remains unchanged. When a question requires two viewpoints, identify each by its own reference and establish how their descriptions bear on the same subject. Use C.13 when the collection, its membership or its edition matters to the answer.
+When the viewpoint matters, select P only for that describing use. The selection does not establish conformance or `U.View` membership, give E a new C.2.1 identity, reidentify E, or create a universal selection relation, legacy context tuple, bounded-context object, or generic model-use identity field. Another use may select another P while E remains unchanged. When a question requires two viewpoints, identify each by its own reference. Do the descriptions concern the same subject or related subjects? Establish the identity or connection the answer depends on. Use C.13 when the collection, its membership or its edition matters to the answer.
 
 The architecture therefore keeps exactly two positive dependent-kind rules—P as `U.Viewpoint` by its fixed self-contained content about an exact target kind or, conditionally, by fixed content about selected S; and E as `U.View` by obtaining conformance—and two direct relation kinds: viewpoint-convention dependence and E/P conformance.
 
@@ -480,7 +480,7 @@ Several conforming views do not automatically form one new entity. For ordinary 
 
 When the work depends on the collection as a whole, construct it under C.13. When it depends on an organization among those views, recover the exact direct relation occurrences and select one `U.Structure` under A.22. A package, table, graph, or shared EntityOfConcern is not that structure by appearance.
 
-When cross-view correspondence matters, start with the question the accounts must answer together or the correspondence you were asked to check. In each account follow the relevant operation, item or quantity and match the participants by their identifiers or relations to other identified items. If more than one match remains possible, try another. Trace any change in the answer to a fact that would distinguish the matches. Look for the connection in the design or the work itself as the claim requires (§5.6).
+When cross-view correspondence matters, start with the question the accounts must answer together or the correspondence you were asked to check. In each account follow the relevant operation, item or quantity and match the participants by their identifiers or relations to other identified items. Keep the matches possible together under all the accounts’ constraints. If none fit, revisit the accounts and the matching rule. If several fit, could any two give different answers? Trace a difference to a fact that would distinguish the matches. Where all give the same answer, show why. That can settle the question even if identifying the actual match would take more evidence. Look for the connection in the design or the work itself as the claim requires (§5.6).
 
 1. name the participant epistemes or represented entities;
 2. state the direct correspondence, consistency, realization, trace, or change-impact relation that is claimed;

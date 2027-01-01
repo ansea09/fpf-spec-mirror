@@ -6,12 +6,12 @@ section_id: "C.39.WA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:3 — Forces"
-line_start: 100682
-line_end: 100692
+line_start: 101321
+line_end: 101331
 dependencies:
   - "C.20"
   - "C.39.QR"

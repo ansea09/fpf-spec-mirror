@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.3.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
-line_start: 147429
-line_end: 147687
+line_start: 148376
+line_end: 148634
 dependencies:
   - "A.11"
   - "A.7"
@@ -112,7 +112,7 @@ Hold the facts and other premises fixed. Split if the expression itself requires
 
 Merge candidates when the recovered source uses establish that they are interchangeable for the receiving question and preserve every relevant conclusion. A failed attempt to find a distinction is insufficient when the source basis is too weak to decide. State which comparison remains unresolved. Test the proposed grouping across all the uses it would cover. If it admits a counterexample, narrow the claim or split the uses where the source supports distinct meanings.
 
-Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. Try varying one of the quantities or facts the expressions refer to. If one can change under the source rules while the other stays fixed, agreement today cannot license the substitution (§12.3).
+Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. Keep the participants, occasion and other arguments the same on both readings. Vary the facts as the source allows. Can the answers come apart? Try changing one quantity while keeping the other fixed (§12.3). If they have to change together, use the rule that connects them. It may preserve equality only at particular values. A difference due solely to applying the same expression to different arguments leaves its meaning intact.
 
 #### F.3:6.5 - Keep labels honest
 

@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:5 — Archetypal grounding"
-line_start: 135781
-line_end: 135990
+line_start: 136693
+line_end: 136903
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -30,10 +30,13 @@ dependencies:
   - "B.5.2.0"
   - "C.11"
   - "C.2.2a"
+  - "C.3.1"
+  - "C.3.3"
   - "E.14"
   - "E.17.AUD.LHR"
   - "E.17.AUD.OOTD"
   - "E.17.EFP"
+  - "F.0.2"
   - "F.9"
   - "F.9.1"
 keywords:
@@ -217,10 +220,11 @@ Why it does not enter interpretation:
 
 **Ontology-pressuring review unit.** `The older maintenance note and the new field-observation note are best treated as two observational cuts over the same latent failure mode, so we normally recast both under a new operational kind and treat the source labels as legacy labels.`
 
-Why `ComparativeReviewUnit` no longer governs:
-- the case is now asking for a same-referent interpretation with continuity-witness demand or retargeted-EntityOfConcernRef interpretation;
-- continuity witnesses would now be needed;
-- bounded comparative interpretation is no longer enough, so the case applies `OntologicalReframing`.
+What would warrant the proposed change?
+
+- The two notes can agree about a symptom even if it has different causes. Establish which equipment and episodes each describes. What did each observer actually record?
+- To propose a common failure mode, derive what each observation would look like under it. Could rival modes also produce these observations? Look for an inspection result on which they differ (`B.5.2`). If the evidence still fits different causes, retain the findings they support in common. Neither the comparison nor a change of label establishes a shared cause.
+- Compare the old and proposed membership criteria (`C.3.1`). For distinct kinds check any correspondence needed to reuse the former classifications (`C.3.3`). Retain the observations, their original classifications and any distinctions the new account loses. If a finding on one subject is to warrant a conclusion about another, check that use separately (`A.6.4`).
 
 ##### E.17.ID.CR:5.4.10 - Authority and gate misuse anti-case
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.OOTD.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
-line_start: 136719
-line_end: 137093
+line_start: 137632
+line_end: 138006
 dependencies:
   - "A.10"
   - "A.15"
@@ -270,7 +270,7 @@ Either finding can guide an interface decision. Where a broader assessment also 
 An incident note begins as a comparative review of timing variance and operator context.
 It ends as if it already recommends a production action.
 
-The incident may stay the primary subject while the move changes from comparison to recommendation. Mark the change if the reader needs both. To communicate an existing approval, cite its authoritative outcome and scope. For a status inquiry, check what the applicable rule and the available decisions establish. Was approval required, granted, deferred, refused or still pending? If a decision is outstanding, identify who can make it. Take the proposal and its grounds to that authority when the commission or a duty requires it.
+The incident may stay the primary subject while the move changes from comparison to recommendation. Mark the change if the reader needs both. To communicate an existing approval, cite its authoritative outcome and scope. For a status inquiry, check what the applicable rule and the available decisions establish. Was approval required? Has the authority approved the proposal, refused it or deferred the decision? Distinguish a pending decision from one whose outcome you have yet to find out. If a decision was made, check when and under what conditions it takes effect. If a decision is outstanding, identify who can make it. Take the proposal and its grounds to that authority when the commission or a duty requires it.
 
 Use `C.11` if the new text chooses among already available actions. If an actual approving communication and an instituted permission matter, keep the `A.2.9` communicative Work and the `A.2.8.PER` grant relation separate. Use `A.21` only when a current `OperationalGate(profile)` publishes a gate decision.
 

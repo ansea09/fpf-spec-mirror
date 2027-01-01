@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.P.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.P — Clarify Architecture and Structure Wording (Precision Restoration)"
-line_start: 83536
-line_end: 83771
+line_start: 83974
+line_end: 84209
 dependencies:
   - "A.10"
   - "A.15"
@@ -181,7 +181,7 @@ Use the note only when the repair must remain inspectable. A local rewrite is en
    - stratification wording or source-label wording such as `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, `block`, `expert`, `cache`, `router`, or `gate` -> `C.30.STRAT` while the label's technical meaning remains unclear, before choosing the final subject pattern;
    - named C.30 subcase -> that subpattern.
 5. **Assign non-architecture claims to their subject patterns.** If the sentence uses architecture wording to carry relation, function or functionality, mathematical-lens, characteristic and scale, quality, evidence, assurance, gate, work, decision, causal-use, release, or method claim, apply the subject pattern for that claim and keep this pattern only for the architecture or structure wording repair.
-6. **Return to the reader's job.** From the revised sentence, the available sources and the knowledge assumed for this job, derive each conclusion the earlier account warranted. Check what in the work or the sources supports any stronger reading. State what the reader can now do and on what grounds. Warn against a reading only if you can identify what here would suggest it to someone with that preparation and how it would change the conclusion or action (F.19 §4.4).
+6. **Return to the reader's job.** Read the revision through to the point where the recipient must use it. From the connected account, the available sources and the knowledge assumed for this job, derive each conclusion the earlier account warranted. Can the recipient still find how to make the choices left to them, including after a change the account is meant to cover? Trace any newly permitted inference or action to its grounds in the work or the sources. State what the reader can now do and on what grounds. Warn against a reading only if you can identify what here would suggest it to someone with that preparation and how it would change the conclusion or action (F.19 §4.4).
 7. **Stop when those grounds supply the conclusion or action the job needs.** If plausible readings still change the conclusion, its grounds or what to do, state what would distinguish them and what remains supported meanwhile. Direct an open question to the method for resolving it.
 
 ### C.30.P:5 - Subject pattern assignments

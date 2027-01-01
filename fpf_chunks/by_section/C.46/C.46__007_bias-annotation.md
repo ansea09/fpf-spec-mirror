@@ -6,12 +6,12 @@ section_id: "C.46:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:6 — Bias-Annotation"
-line_start: 113554
-line_end: 113557
+line_start: 114367
+line_end: 114370
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"

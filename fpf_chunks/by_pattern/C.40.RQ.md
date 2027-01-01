@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 107860
-line_end: 108096
+line_start: 108570
+line_end: 108806
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -72,7 +72,7 @@ Distinguish the relevant kinds of change:
 
 One event may change several premises. Establish separately what happened to the subject and what the evidence now supports. A change to the subject can put it outside the scope of an earlier evaluation (§5.1). A correction can change the warranted belief about an unchanged past (§5.2).
 
-**Whose work would now be different?** Follow the output into the next decision. Who used to receive an answer, who now receives it, and what happens to the work that no longer goes through that route? Check the participants’ actual access, workload and opportunity to question the answer before acting. A change can affect people outside the newly declared scope by shifting work onto the means they rely on. Test that dependence in §4.3 even when the retained cases are unchanged ([§5.1](https://fpf.tools/C.40.RQ:5.1)).
+**Whose work would now be different?** Follow the output into the next decision. Who used to receive an answer, who now receives it, and what happens to the work that no longer goes through that route? Check the participants’ actual access, workload and opportunity to question the answer before acting. Follow any work shifted onto shared resources. Who outside the new scope still relies on them, even without using the service? Test that dependence in §4.3 even when the retained cases are unchanged ([§5.1](https://fpf.tools/C.40.RQ:5.1)).
 
 If a credible change indicates a possible protection breach, follow the existing applicable protection or escalation rule at its required speed. Identify that rule and its authorized owner. A routine requalification account neither suspends an applicable duty nor creates a new intervention authority.
 
@@ -100,9 +100,9 @@ Suppose the records describe the same fixed population of `N` cases, with `s` su
 
 Treat inclusion in the new scope and success as [two conditions on the same completed work](https://fpf.tools/C.2.2:4.3). If at least `t` retained cases must have succeeded and there were `s` successes in all, at most `s − t` successes may lie outside. Subtracting the outside successes leaves exactly the number inside. With `s < t` the target is impossible. If at most `s − t` cases were excluded, it is assured.
 
-If those checks leave the answer open, how much more must we learn? Suppose we know the outcomes of some excluded cases. Let `a` count their successes and `u` count the remaining excluded cases with unknown outcomes. The number of outside successes ranges from `max(a, s − m)` to `min(a + u, s)`. For any whole number in that range we can place the extra outside successes among the unknown cases and the rest inside. This assumes no other restrictions on placement. An empty range signals inconsistent premises. For this threshold alone, stop as soon as the whole range lies at or below `s − t` or wholly above it (§5.1). An exact count or a required review of each trial can still be due. For a change of weights see [C.16.IR §4.4.1](https://fpf.tools/C.16.IR:4.4.1). These conclusions concern the original records. Changing the work can change outcomes even for the same people.
+If those checks leave the answer open, how much more must we learn? Suppose we know the outcomes of some excluded cases. Let `a` count their successes and `u` count the remaining excluded cases with unknown outcomes. The number of outside successes ranges from `max(a, s − m)` to `min(a + u, s)`. For any whole number in that range we can place the extra outside successes among the unknown cases and the rest inside. This assumes no other restrictions on placement. An empty range signals inconsistent premises. For this threshold alone, stop as soon as the whole range lies at or below `s − t` or wholly above it (§5.1). An exact count or a required review of each trial can still be due. For a change of weights see [C.16.IR §4.4.1](https://fpf.tools/C.16.IR:4.4.1). These conclusions concern the original records. Changing the work can change outcomes even for the same performers.
 
-Use C.11.CRC for the changed finite comparison. Consider the results, resources, effects on other systems and their distribution, and protected conditions on a common basis. Keep the scale and direction of each. What other work falls on the same means over the same interval? [Test the combined demand](https://fpf.tools/C.40.JF:4.3) after the change. If an earlier plan left the recipient a later choice, [check that the choice survives](https://fpf.tools/C.40.JF:4.4). Establish who may choose and when. If the provider may supply either result, one will do. If the recipient can choose later, the same preparation must still allow delivery of whichever result the recipient may then request.
+Use C.11.CRC for the changed finite comparison. Consider the results, resources, effects on other systems and their distribution, and protected conditions on a common basis. Keep the scale and direction of each. What other work falls on the same means over the same interval? [Test the combined demand](https://fpf.tools/C.40.JF:4.3) after the change. If an earlier plan left the recipient a later choice, [check that the choice survives](https://fpf.tools/C.40.JF:4.4). Establish who may choose and when. When either delivery fulfils the order and the provider chooses, a way to deliver just one of them can suffice for the provider. For the receiver, check how to continue after every delivery the provider can still choose. Where the receiver cannot tell in time which arrived, find one way to proceed that works throughout those possibilities. If the recipient can choose later, the same preparation must still allow delivery of whichever result the recipient may then request.
 
 #### C.40.RQ:4.4 - State the smallest warranted disposition
 
@@ -122,7 +122,7 @@ A change can leave one use intact and end another. Explain the difference throug
 
 Who could act on the earlier conclusion, and when? Preserve what they received and the basis then available. Distinguish a later observation from a correction of an earlier error. Work back from the last decision each recipient can still change. Send the revised conclusion and its scope by a permitted route they can still use in time. Keep any gaps in whom you could reach visible.
 
-Recover any actual decision or work already begun. Even an acknowledged recommendation leaves the recipient’s action open. If the decision is unknown, say so. Apply the relevant decision or protection rule for changes in operation. Bring affected advice to the person responsible for follow-up.
+Recover any actual decision or work already begun. Even an acknowledged recommendation leaves the recipient’s action open. If the decision is unknown, say so. Apply the relevant decision or protection rule for changes in operation. Bring affected advice to the party responsible for follow-up.
 
 **Does the advice need to change?** Establish what someone actually observed, what it warrants and which premise of the earlier advice that affects. Even if the favoured option still works, could a newly available or newly burdened alternative change the comparison? Reconsider any combined recommendation that depended on it. Conversely a change in the grounds may call for correcting the explanation while leaving the advice usable. For a decision-support engagement, [recover what was advised, decided and done](https://fpf.tools/PSDA.15:4.1), [interpret the new evidence](https://fpf.tools/PSDA.15:4.5) and [return the affected judgement](https://fpf.tools/PSDA.15:4.6). Before giving fresh advice, establish [who can recommend what to whom](https://fpf.tools/PSDA.14:4.1) (§5.3).
 
@@ -132,7 +132,7 @@ A change in recipient, conflict of interest, consent or disclosure terms can res
 
 Close each bounded question once the inspected use has an answer or a specific obstacle, with the limits of coverage. A direct answer can suffice. Give a common account when the recipient needs one.
 
-**Could we notice the next change?** Start from the last decision that could still be revised. Allow time to respond, interpret the indication and obtain it. Find who has access early enough. What would that person observe if the premise failed? Could the failure itself silence the indication? If so, look for an independent source, arrange a check when the indication is overdue or limit reliance to what remains justified without it ([C.44 §4.3](https://fpf.tools/C.44:4.3)). Check who can act, who has agreed to watch and what that costs. A missed observation matters now if continued reliance required it. See §5.3.
+**Could we notice the next change?** Start from the last decision that could still be revised. Allow time to respond, interpret the indication and obtain it. Find who has access early enough. What could they observe if the premise failed? Could the failure itself silence the indication? If so, look for an independent source, arrange a check when the indication is overdue or limit reliance to what remains justified without it ([C.44 §4.3](https://fpf.tools/C.44:4.3)). Check who can act, who has agreed to watch and what that costs. A missed observation matters now if continued reliance required it. See §5.3.
 
 Use [G.11](https://fpf.tools/G.11) for source currentness, decay, scoped refresh planning, or reporting. It does not decide the new domain result or replace the opportunity judgement. If the guidance itself fails across applications, return the bounded failure to its maintainer; a changed fact about one subject normally changes only that application.
 

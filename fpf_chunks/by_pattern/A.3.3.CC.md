@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.CC.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
-line_start: 14359
-line_end: 14605
+line_start: 14461
+line_end: 14707
 dependencies:
   - "A.17"
   - "A.18"
@@ -99,7 +99,7 @@ For a parametrization, establish the coverage its use needs. If the task claims 
 
 Keep redundant coordinates if they make a connection easier to use, for instance the length constraint when calculating the force in the link (§5.1), or if eliminating them would be difficult. If the equalities near a configuration determine k of the n coordinates uniquely from the others, with those others free to vary nearby, you have n − k local parameters. Check any remaining restrictions. For smooth equations this count applies where the k equations have independent gradients and no further equation constrains the patch. A count alone supplies neither a parametrization nor global coverage.
 
-When replacing one representation with another, reconstruct the participant values and compare the receiving result. C.29.1 supplies a fuller transfer comparison when the replacement can change an operation or lose information. To recover an exact answer from each group, check that all its members give that answer. To find just one workable action, different lists of options can suffice if they share an action (§4.3.1). To form a quotient by an equivalence relation, put two configurations in the same group exactly when they are equivalent. To carry an operation over to those groups, check that replacing inputs by others in the same respective groups never changes whether the operation is defined or, where defined, which group contains the result. Keep differently labeled endpoints distinct when exchanging them changes the answer.
+When replacing one representation with another, identify which participant values the receiving operation needs. Try expressing the result directly in the new coordinates. If several arrangements fit the same description, work out what that use requires across them. Reconstruct individual values when the use requires them. C.29.1 supplies a fuller transfer comparison when the replacement can change an operation or lose information. To recover an exact answer from each group, check that all its members give that answer. To find just one workable action, different lists of options can suffice if they share an action (§4.3.1). To form a quotient by an equivalence relation, put two configurations in the same group exactly when they are equivalent. To carry an operation over to those groups, check that replacing inputs by others in the same respective groups never changes whether the operation is defined or, where defined, which group contains the result. Keep differently labeled endpoints distinct when exchanging them changes the answer.
 
 ##### A.3.3.CC:4.3.1 - Which readings would let us act without knowing the whole configuration?
 

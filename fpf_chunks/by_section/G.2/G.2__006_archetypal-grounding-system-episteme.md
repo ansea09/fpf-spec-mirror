@@ -6,12 +6,12 @@ section_id: "G.2:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__006_archetypal-grounding-system-episteme.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:5 — Archetypal Grounding (System / Episteme)"
-line_start: 157264
-line_end: 157306
+line_start: 158220
+line_end: 158262
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -56,7 +56,7 @@ keywords:
 | --- | --- | --- |
 | What must the synthesis distinguish? | A team compares robust and learned controllers for the same vehicle under a declared operating envelope. A scenario generator supplies a run ending in collision. | A report claims a proof excluding collision on every run admitted by its model. Which conclusion does the run put in question? |
 | Which premises matter? | Check whether the vehicle with that controller can follow the generated transitions under the allowed disturbances. To challenge an unconditional guarantee within the envelope, establish that this is a possible run there. | Check whether the actual assumptions and transitions of the cited model admit the run. If they do, the run refutes the stated universal conclusion under those assumptions. If they exclude a possible vehicle run in scope, investigate the claim that the model covers that use. |
-| What should the team keep? | A single possible collision leaves a positive risk bound open. Keep the comparison criteria and any trade-offs the evidence leaves unresolved. | Keep parallel Claim Sheets with exact sources, editions, claim regions, EntitiesOfConcern, comparison bases, evidence and freshness. Cite an F.9 Bridge and loss only for an actual relation. A card or matrix can represent the established result. |
+| What should the team keep? | The possibility of a collision alone does not give its probability. For a limit on the risk of collision, compare the probability or bounds on it with that limit under the specified conditions. Keep the comparison criteria and any trade-offs the evidence leaves unresolved. | Keep parallel Claim Sheets with exact sources, editions, claim regions, EntitiesOfConcern, comparison bases, evidence and freshness. Cite an F.9 Bridge and loss only for an actual relation. A card or matrix can represent the established result. |
 
 #### G.2:5.1 - Count one pack under a declared basis
 

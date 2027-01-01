@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.PFP.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
-line_start: 130534
-line_end: 130986
+line_start: 131436
+line_end: 131894
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -116,6 +116,8 @@ Across all segments, every published pattern body has exactly one row, every cur
 
 Explicit `PlannedCatalogEntry` rows reserve future locators under E.8 H-10; they are outside the current-pattern row/body bijection and supply no available pattern or current dependency. A Part label groups rows for navigation; it is not a pattern row, a semantic parent, or another index.
 
+What does `Status` tell readers here? Explain what each label means in this edition and where its value comes from. Where reliance depends on a status, identify whose decision or rule gives it that effect and when it applies (F.10 §§1, 4). Try keeping the title and method fixed and changing the status. What could the reader open, use or be obliged to check first? A publisher may release a pattern for trial use only. The release tells readers which text to open. The restriction tells them how far they may rely on it. If the distinction affects the reader’s choice, explain the conditions or point to them in time for that choice. For limits shared by the whole edition, one explanation can suffice if it reaches readers who need it even when they receive a row on its own. A blank cell by itself makes no claim.
+
 PatternID, title, Part, and `§` position remain separate even when one row displays them together. PatternID supplies the stable public address within the named framework; the title explains the pattern; Part and `§` show where the current edition places it. Within each Part, the ToC rows and pattern bodies follow the same order. That order need not ascend by PatternID, and moving or retitling a pattern does not by itself change its PatternID.
 
 For a portable reference, apply `E.8` H-10 to retain the complete PatternID or SectionRef and enough context to recover the publication set and document. Add a qualifier only where that identification is not already unambiguous.
@@ -210,7 +212,7 @@ This profile keeps structural field keys in canonical English. A translation may
 
 A Readme, architectural reference, ToC, pattern-body collection, relation or edition note, and refresh route may be publication units of one framework product when they serve its declared use and edition boundary. Place each unit where its readers can find and use it. A separate file is a carrier choice.
 
-Use `E.4:4.1` to decide an adjacent product boundary from the useful result and its intended use. People may need to use, cite, or change a result as an identified whole, whether it appears inside a collection or through a separate carrier. State its identity, edition or current state, users, use, content boundary, and access route to the extent needed for that use. An established maintainer or maintenance commitment is not a prerequisite; record maintenance and refresh conditions when they are established and change reliance or use.
+Use `E.4:4.1` to decide an adjacent product boundary from the useful result and its intended use. A recipient may need to use, cite, or change a result as an identified whole, whether it appears inside a collection or through a separate carrier. State its identity, edition or current state, users, use, content boundary, and access route to the extent needed for that use. An established maintainer or maintenance commitment is not a prerequisite; record maintenance and refresh conditions when they are established and change reliance or use.
 
 Examples include a source registry, MethodDescription collection, decision-support publication, inquiry evidence package, practitioner guide, pedagogical companion, catalogue, tool reference, access service, or inquiry programme. Their labels do not decide the boundary. Where an independent boundary is useful, point to the exact product edition or state. An annex may carry a declared snapshot or projection with a return to that product. Where ordinary framework use needs the material within the same boundary, include it as a named support publication unit.
 
@@ -300,7 +302,7 @@ When two entries compare models of the same subject for the same inquiry, use B.
 
 A pattern can participate in several profiles, and a profile can draw on several contributions. Describe this structure through the relations that hold.
 
-For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the sets of prescriptions but cannot distinguish profiles with identical sets. To find reusable instructions, take an instruction from one profile and work out what someone following it could do or omit under the other profile. Check its assumptions, the choices it leaves open and the result against what the second profile requires wherever you propose to reuse it. If only some of those choices work, identify the restriction needed. Different prescriptions can admit the same instruction. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
+For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the sets of prescriptions but cannot distinguish profiles with identical sets. To find reusable instructions, take an instruction from one profile and work out what someone following it could do or omit under the other profile. Check its assumptions, the choices it leaves open and the result against what the second profile requires wherever you propose to reuse it. Where you offer a way to act, can the participants follow it together in every situation covered, each deciding on what that participant can tell in time? If only some choices work, identify the restriction needed. Check whether that restriction would take away a choice the second profile promises to leave to someone else. Different prescriptions can admit the same instruction. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
 
 A partial order is reflexive, antisymmetric and transitive. In a lattice each pair also has a least upper bound and a greatest lower bound. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
 
@@ -338,6 +340,10 @@ A result dependency is one possible connection; shared assumptions, jointly nece
 Recover missing reasons through B.5.RA and develop missing constructive joins through E.4.CM. The presence of one operational step per source topic does not preserve the explanation.
 
 Explain how to assemble and revise the answers. Which partial answers can be used now, what remains unknown, and how do local answers constrain the whole? Which changes reopen which other answers? How can a reader choose the next inquiry or construction without mistaking the teaching order for a work sequence? Use the actual subject knowledge to answer these questions. A drawing of connected boxes or a sequence of PatternIDs cannot provide an absent inference, construction or applicability condition.
+
+**What connects the answers?** Start where a reader uses one answer with another. Must both concern the same participant, result or occasion? If they concern different things, what must relate them? Try a different match that fits the separate accounts. Include any other changes it would force. Where would the reasoning break? Show how to establish the connection in time and check that the same choices work wherever the argument uses them. To discover the relation across different accounts, see F.0.2.OA §§4.2–4.7.
+
+Keep the subject fixed. Could you explain the two answers in the opposite order? A reader can start by asking what a later decision will need, then work back to how to obtain it. To decide where and when the work can start, try a first move. What would the performer need by then? Who could supply it in time? What else could the performer use? Follow the possible outcomes. If another participant can choose later, would that start let the performer respond in time to each permitted choice? Where would a different start change the answer (A.22.CGUS §4.1)?
 
 Keep the full explanation at the scale that owns its subject. E.4.CM:4.5 distinguishes completing an existing pattern, developing a separately useful recurring Method as a pattern, and explaining the material relations of several Methods in an Architectural Reference. The title or mnemonic form settles none of those choices.
 

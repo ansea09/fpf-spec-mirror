@@ -6,12 +6,12 @@ section_id: "C.46:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:5 — Archetypal Grounding"
-line_start: 113536
-line_end: 113553
+line_start: 114349
+line_end: 114366
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"

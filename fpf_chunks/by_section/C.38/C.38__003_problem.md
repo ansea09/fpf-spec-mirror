@@ -6,12 +6,12 @@ section_id: "C.38:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:2 — Problem"
-line_start: 96374
-line_end: 96381
+line_start: 96951
+line_end: 96958
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -35,5 +35,5 @@ Common option labels name unlike things. *Buy* may name a purchase relation, *pr
 
 The error is not merely missing detail. If candidate rows seek different results, use different acceptance bases, or silently switch situations and horizons, no amount of scoring restores comparability. If possible-future rows are written as facts, capability, authority, Work, provision, delivery, acceptance, and availability are asserted without their direct support.
 
-What work would each proposal leave to the receiver? Recover the result people need, the conditions for using it and the contributions that could supply it. Compare arrangements that include the work on both sides. Keep what is known, what is proposed and what still needs establishing visible to the chooser.
+What work would each proposal leave to the receiver? Recover the result each recipient needs, the conditions for using it and the contributions that could supply it. Compare arrangements that include the work on both sides. Keep what is known, what is proposed and what still needs establishing visible to the chooser.
 

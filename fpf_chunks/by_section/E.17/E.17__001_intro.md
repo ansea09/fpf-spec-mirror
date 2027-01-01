@@ -6,12 +6,12 @@ section_id: "E.17:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:intro — Intro"
-line_start: 134177
-line_end: 134221
+line_start: 135087
+line_end: 135131
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -62,7 +62,7 @@ keywords:
 
 **First output.** A publication for the named uses, in one or more forms, that identifies the source, intended reader/use, what it preserves or omits, and how to return to the source. No ClaimGraph, formal profile, viewpoint bundle, evidence package, or four-face completion is required for this ordinary result.
 
-**Working publication move.** Try one expression of the current source for the intended uses. Split where a shared expression would hide a condition, demand too much work or fail at the point of use. Copy or conservatively arrange only source-backed claims. Try the work each reader is meant to do using the face and the sources available in time. For a choice, test what the reader can distinguish before acting (§5.6). If the source supplies only part of the commissioned answer, identify the supported contribution and look for the missing grounds in the available records. If a further judgement is needed, make it when entrusted to do so and distinguish it from the source account, or seek it from a party with the necessary knowledge, access or authority. Publish that contribution on its own when a permitted partial delivery serves the reader. For a commission on the complete set, keep the missing grounds visible before issuing it as complete. If a face will carry safety, release, evidence, cross-context, or other consequential reliance, strengthen only that face with the relations and records that the reliance needs.
+**Working publication move.** Try one expression of the current source for the intended uses. Split where a shared expression would hide a condition, demand too much work or fail at the point of use. Copy or conservatively arrange only source-backed claims. Try the work each reader is meant to do using the face and the sources available in time. For a choice, test what the reader can distinguish before acting (§5.6). If the source supplies only part of the commissioned answer, identify the supported contribution and look for the missing grounds in the available records. If a further judgement is needed, make it when entrusted and equipped to do so. Otherwise seek it from whoever can bring the necessary grounds and authority to bear. Distinguish any such judgement from the source account. Publish that contribution on its own when a permitted partial delivery serves the reader. For a commission on the complete set, identify any missing grounds and withhold the claim of completeness until every required contribution is supported. If a face will carry safety, release, evidence, cross-context, or other consequential reliance, strengthen only that face with the relations and records that the reliance needs.
 
 **Ordinary formality rule.** A source pointer, reader/use line, readable face and visible omissions can suffice for ordinary publication. For source-finding, follow the pointer with the access and time the recipient has. For explanation, derive the answer from the claims and connections available there and on the face, allowing the stated preparation (§5.6). Add formal identities only when the use depends on them.
 

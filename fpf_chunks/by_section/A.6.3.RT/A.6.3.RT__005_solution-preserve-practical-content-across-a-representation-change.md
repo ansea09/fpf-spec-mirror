@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:4"
 section_title: "Solution — preserve practical content across a representation change"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__005_solution-preserve-practical-content-across-a-representation-change.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:4 — Solution — preserve practical content across a representation change"
-line_start: 22678
-line_end: 22880
+line_start: 22839
+line_end: 23041
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -193,7 +193,7 @@ Both profiles retain the same EntityOfConcern. A correspondence by itself establ
 
 For example, one row per report may turn a second assessment into a second trial. If the next designer must regroup trials, recover which reports concern each trial (A.6.REL §4.2.1) and which features can affect the new test. A supplied table can already embody those choices. Trace a match back to the rule used and who chose it. For changing totals see C.29.1 §§4.4.1–4.4.2. For a change of notation or a diagram, show how to inspect an argument position or follow a dependency. Describe changes in salience, topology, apparent authority, calibration, interaction or use of signs where they affect the work.
 
-**What did I gain?** From the same starting material, can you [replace each new operation](https://fpf.tools/C.39:4.3.4.8) by familiar ones in the previous medium? Match the starting states. From every reachable match, show how to choose and carry out the replacement with the means and information then available. Preserve what users and the remaining operations can observe, choose and do, including on failure and reuse. Check that the replacement finishes where required and that the states still correspond after each possible outcome. Each replacement then supplies the start for the next in any finite construction in scope. The new arrangement may still help you discover the method or finish on time. Compare the work of finding, preparing, using and maintaining the inputs. A failed replacement identifies a step to investigate. Another way to the same result may remain.
+**What did I gain?** From the same starting material, can you [replace each new operation](https://fpf.tools/C.39:4.3.4.8) by familiar ones in the previous medium? Match the starting states. Give a rule for choosing and carrying out the replacement from the means and information then available. Try it together on every reachable match the user cannot tell apart at that choice. Where one operation becomes several, [try placing another permitted step between them](https://fpf.tools/A.3.3.TR:4.1). Could someone use an intermediate value, interfere with the replacement or lose an opportunity? Include those continuations unless you can exclude them or justify treating the replacement as one step. Preserve what users and the remaining operations can observe, choose and do, including on failure and reuse. Check that the replacement finishes where required and that the states still correspond after each possible outcome. Each replacement then supplies the start for the next in any finite construction in scope. The new arrangement may still help you discover the method or finish on time. Compare the work of finding, preparing, using and maintaining the inputs. A failed replacement identifies a step to investigate. Another way to the same result may remain.
 
 #### A.6.3.RT:4.5 - Preservation, loss, decode, and composition
 

@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:5 — Archetypal Grounding"
-line_start: 23909
-line_end: 23958
+line_start: 24078
+line_end: 24127
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -33,11 +33,11 @@ Did the manager wait because the stage was occupied? Neither the plan nor the lo
 
 #### A.6.3.RT.OE.LR:5.2 - Do we need both confirmations?
 
-A handover says “Both reviewers confirmed the date, so we used it.” The report names both people and connects both replies to the decision. Would withdrawing one reply change what the next editor could claim? Try two policies, each stating the complete condition for relying on that date. Under one, the editor may rely on it if and only if at least one of these reviewers confirms it. Under the other, the editor may rely on it if and only if both do. With both replies present, both policies authorise the same date.
+A handover says “Both reviewers confirmed the date, so we used it.” The report names both reviewers and connects both replies to the decision. Would withdrawing one reply change what the next editor could claim? Try two policies, each stating the complete condition for relying on that date. Under one, the editor may rely on it if and only if at least one of these reviewers confirms it. Under the other, the editor may rely on it if and only if both do. With both replies present, both policies authorise the same date.
 
 The first policy has two minimal grounds, one reply apiece. The second needs the pair. Keep the first reply alone. That separates the policies (§4.3). To hand over the first, say “You may rely on the date if and only if at least one of these two reviewers confirms it. Both reviewers confirmed this date.” To hand over the second, say “You may rely on the date if and only if both reviewers confirm it. Both reviewers confirmed this date.” Check that the next editor can find the policy actually in force.
 
-Suppose the second policy applied. One editor read the replies in succession. Another obtained the list of required reviewers independently of the replies and checked for a missing confirmation from each person on that list. When both reviewers are known and the replies concern the same date, the same sets of premises support the verdict. If a third reviewer becomes necessary, both replies can still be genuine and the set incomplete. To teach the second method, let the learner find out for the relevant date whose replies were needed before comparing names. To claim the first editor used that test, what evidence is there of the comparison? Even a correct answer to every withdrawal question would leave this open.
+Suppose the second policy applied. One editor read the replies in succession. Another obtained the list of required reviewers independently of the replies and checked each entry for the required confirmation. When both reviewers are known and the replies concern the same date, the same sets of premises support the verdict. If a third reviewer becomes necessary, both replies can still be genuine and the set incomplete. To teach the second method, let the learner find out for the relevant date whose replies were needed before comparing names. To claim the first editor used that test, what evidence is there of the comparison? Even a correct answer to every withdrawal question would leave this open.
 
 #### A.6.3.RT.OE.LR:5.3 - What led the designer to check the clearance?
 

@@ -6,12 +6,12 @@ section_id: "F.19:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__011_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:9 — Consequences"
-line_start: 155535
-line_end: 155542
+line_start: 156489
+line_end: 156496
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -38,5 +38,5 @@ Readers can trace a claim to the participants it concerns, see which mistake a w
 
 A repaired passage can give later authors an example of direct wording. It shows guards and lists where they serve the reader, without presenting defensive denials, false symmetry or exhaustive-looking catalogues as marks of precision.
 
-A routine edit needs a reread of the changed wording and its meaning-dependent context. If the meaning remains disputed or recovery depends on a reader’s response, the additional work follows §§4.5–4.6. Return the repaired text. Include the comparison where the receiving decision requires it (§4.6).
+For a routine edit, reread the changed wording with its context and check how far the change can affect the reader’s work (§4.6). If the meaning remains disputed or recovery depends on a reader’s response, the additional work follows §§4.5–4.6. Return the repaired text. Include the comparison where the receiving decision requires it (§4.6).
 

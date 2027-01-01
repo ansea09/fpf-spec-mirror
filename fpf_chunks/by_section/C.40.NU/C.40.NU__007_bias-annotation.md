@@ -6,12 +6,12 @@ section_id: "C.40.NU:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:6 — Bias-Annotation"
-line_start: 106826
-line_end: 106834
+line_start: 107536
+line_end: 107544
 dependencies:
   - "C.17"
   - "C.18"

@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 134897
-line_end: 135162
+line_start: 135809
+line_end: 136074
 dependencies:
   - "A.10"
   - "A.15"
@@ -163,7 +163,7 @@ A publication-side reviewer starts with five questions:
 4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and what, if anything, does its class change for the reader’s conclusion or action?
 5. Has the expression begun carrying another unsupported claim, relation, reliance or deliberately coarsened use that must return to its direct pattern?
 
-**How do I find a missing condition?** Trace the answer the reader needs back to the grounds the source gives for it. For an observation, how was the result obtained and what did it cover? For a choice, what reason does the source give? Take a condition on the observation, the inference or the choice. Hold the other grounds fixed where possible and ask what the source warrants if the condition fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the reader loses the grounds for the answer? Recover what distinguishes those situations and show the reader where to establish it.
+**How do I find a missing condition?** Trace the answer the reader needs back to the grounds the source gives for it. For an observation, how was the result obtained and what did it cover? For a choice, what reason does the source give? Take a condition on the observation, the inference or the choice. Hold the other grounds fixed where possible and ask what the source warrants if the condition fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the reader loses the grounds for the answer? Recover what distinguishes those situations and show the reader where to establish it. For a proposed instruction, check both directions. What does the source say has to hold for this use? Could the reader follow the instruction and still fail that test? Could it take away an option the source promises? Follow earlier choices through their later uses. If the author devised one way to supply what the user needs, identify what warrants that choice. Is there a reason why others must use the same way?
 
 A record can explain why somebody chose one method on one occasion. If readers must choose on another occasion, look for the rule connecting their circumstances to the alternatives while the choice is open. Can they establish which conditions hold and what follows in each branch without supplying a choice from the illustration? Give the general argument or a usable route to it. Where the source establishes only the earlier decision, state what is still missing for the later one.
 

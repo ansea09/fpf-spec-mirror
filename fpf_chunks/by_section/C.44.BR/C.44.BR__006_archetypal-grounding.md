@@ -6,12 +6,12 @@ section_id: "C.44.BR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:5 — Archetypal Grounding"
-line_start: 112612
-line_end: 112639
+line_start: 113381
+line_end: 113408
 dependencies:
   - "A.15.10"
   - "A.15.7"

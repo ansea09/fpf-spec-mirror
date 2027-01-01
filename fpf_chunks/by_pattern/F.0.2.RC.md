@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.RC.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
-line_start: 146548
-line_end: 146731
+line_start: 147495
+line_end: 147678
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -92,7 +92,7 @@ Use the smallest accurate disposition:
 | The contribution is recovered within the named scope. | Retain that bounded coverage claim and its source conditions. |
 | A warranted specialization preserves the source contribution under narrower conditions. | State the narrower use and what broader use is not supplied. |
 | Instructional or source-local detail is deliberately omitted but recoverable. | Give the source return; do not promise a self-contained use that depends on the omitted detail. |
-| An action, condition, relation, source qualification or return is missing or unavailable when needed. | Name the work the reader cannot recover and the smallest repair to content, relations or access. Identify any promise this defeats. |
+| An action, condition, relation, source qualification or return is missing or unavailable when needed. | Name the work the reader cannot recover and a repair to content, relations or access that would restore it. To claim the smallest repair, state the basis of comparison and show that this repair is no larger than any other adequate one. Identify any promise this defeats. |
 | The language contradicts the supported source or merges incompatible claims. | Return the contradicted claim or allocation to A.3.1.CC or F.0.2.MA. |
 | The basis is unavailable or too weak for the required reconstruction. | Keep the question unresolved, retain the usable remainder and name the missing source action. |
 
@@ -114,7 +114,7 @@ If the dependency boundary cannot be recovered, widen the affected inquiry. Loca
 
 For one contribution, a short answer can name the failed promise, supporting or missing passage, affected destination, retained results and next action. Retain a more detailed account only when another user must repeat, compare or rely on it. Its C.2.1 identity follows its claims, named coverage question and effective reference scheme, not a map identifier alone.
 
-If familiarity suggests an unstated step, remove that help. Show which premise or accessible instruction still warrants the step, or find another way the explanation supports. To establish a loss, show where the remaining directions allow a wrong conclusion or leave no justified way to act with the stated preparation. If the answer depends on an unknown skill, state that dependence. For a claim about what readers actually do unaided, use existing evidence of comparable work first. Seek a fresh response only when the commission requires one or when it could resolve a material question the available evidence leaves open. Give the reader the original commission and ordinary resources. Obtain the answer before suggesting a choice entrusted to them.
+If familiarity suggests an unstated step, remove that help. Show which premise or accessible instruction still warrants the step, or find another way the explanation supports. One wrong conclusion the directions allow defeats a promise of sound guidance even if a sound way remains. To show the reader has lost a promised choice, identify the option or combination they must still be able to obtain and explain why no available route preserves it with the stated preparation. For a choice due later, could they have kept all the promised options open until then? If the answer depends on an unknown skill, state that dependence. For a claim about what readers actually do unaided, use existing evidence of comparable work first. Seek a fresh response only when the commission requires one or when it could resolve a material question the available evidence leaves open. Give the reader the original commission and ordinary resources. Obtain the answer before suggesting a choice entrusted to them.
 
 ### F.0.2.RC:5 - Archetypal Grounding
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.17.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
-line_start: 152727
-line_end: 153906
+line_start: 153678
+line_end: 154857
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -124,7 +124,7 @@ Recover the naming objects needed for the declared reuse, then constitute a row 
 7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value. Its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Hold the name and the value fixed. Could two readers still need different rules for using the name, or could one citation need revision while the other remains valid? Recover which conditions govern each. Split unlike governed values or independently different uses into separate rows.
 8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. For availability, trace the selected edition through its expression and carrier to the intended audience under E.24.PUB. If admitting the row already gives those readers access, one act can serve both purposes. Otherwise identify the missing access or publication step. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
 
-Apply the static and regression checks to the affected row, then stop. The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
+Apply the static and regression checks to the affected row and the uses that depend on it (§§10–11). If the question is about several entries together, follow the citation through all of them before stopping (§14). The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
 
 ### F.17:5 - Minimal vocabulary
 
@@ -319,11 +319,11 @@ Use these checks before citing a row outside its immediate sheet.
 | UTS-SCR-01 | The row resolves to one C.2.1 row episteme whose EntityOfConcern is one exact governed value; it points separately to that value's kind, the pattern that defines or constrains it, and the exact F.18 naming-settlement episteme. |
 | UTS-SCR-02 | One row carries one naming decision and one governed value/use branch; mixed values or independently different uses are split. |
 | UTS-SCR-03 | Every local sense resolves to one exact by-value ReferenceScheme, local expression, and local-sense claim; id, description, source publication, card, or basis relation replaces none of them. |
-| UTS-SCR-04 | Each current card, cell and row meets a receiving need under F.14. Adequate ordinary wording or existing naming is reused where it supplies that result. |
+| UTS-SCR-04 | Each current card, cell and row meets a receiving need under F.14. Reuse adequate ordinary wording or existing naming when it supplies that result at no greater total cost over the intended uses (§4, step 2). |
 | UTS-SCR-05 | The Tech designation and any Plain designation agree with the exact current F.18 NameCard without becoming the governed value; aliases and rejected candidates remain separate. |
 | UTS-SCR-06 | Any cited `LocalSenseBasisRelation` has only its exact cell and basis episteme as participants; source-unit and publication facts remain qualifiers or neighboring objects. |
 | UTS-SCR-07 | With the same scheme and sense claim, another expression raises a designation question. Different sense claims within one scheme, or different schemes, warrant an F.9 test when the row needs a semantic correspondence. If the proposed use relies on a Bridge, check that it obtains and assess the separate use claim and reliance. Without that correspondence question, no Bridge or use claim need be added. |
-| UTS-SCR-08 | Any cited F.9 Bridge has exact endpoint cells and editions, an applicable relation-semantic profile, a true kind-defined predicate, and every required dependency. The separate affirmative C.2.1 use claim states direction, correspondence rule, and loss tolerance, with current A.10 or B.3 reliance. For a chain, check the combined effect under F.9 §14.7. A negative use claim rules out the proposed use. Missing grounds leave it open. Use only what current reliance supports. These findings concern use of the Bridge. |
+| UTS-SCR-08 | Any cited F.9 Bridge has exact endpoint cells and editions, an applicable relation-semantic profile, a true kind-defined predicate, and every required dependency. The separate affirmative C.2.1 use claim asserts that the Bridge is suitable in the stated direction under the given correspondence rule and loss tolerance, with current A.10 or B.3 reliance. For a chain, check the combined effect under F.9 §14.7. A negative use claim denies suitability. Check its grounds too. Where the evidence settles neither judgement, leave suitability open. Use only what current reliance supports. These findings concern use of the Bridge. |
 | UTS-SCR-09 | A system-role-kind row does not identify `SystemRoleKindDescription`, `SystemRoleAssignment`, capability, Method, or Work with the governed kind; a status row does not turn a status family, value, or window into a system-role kind. |
 | UTS-SCR-10 | Evidence, assurance, source, publication, description, relation, slot, interface, authority, and equivalence claims use the patterns that define, constrain, or test them rather than becoming row truth. |
 | UTS-SCR-11 | Row id, block, table position, source title, file, carrier, suffix, and filled-cell count create neither value identity nor row adequacy. |
@@ -357,7 +357,7 @@ One project has an exact local `DesignReviewerSystemRole` kind and another has a
 
 For example, suppose a joint handbook needs to cite each project's choice of name, local meaning and rule for classifying reviewers. The project rules describe the kinds but omit the naming decisions. Each project has recorded its decision on a local NameCard. The handbook needs a stable entry for each name that connects that decision to the applicable project rule. Given the exact inputs in §4 and no suitable entries, create two rows, one for each independently governed local reviewer kind. When making them available (E.24.PUB), check that the handbook's readers can reach both the rule and the decision from each entry. If a project keeps its card private, arrange permitted access or leave that citation unresolved. If an existing row covers one citation, reuse it and supply only the missing one. A request to identify who performed a particular review calls for evidence about that work and its performer at the scale claimed.
 
-The handbook can cite the two naming decisions independently. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that names direction, label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
+The handbook can cite the two naming decisions independently. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that the Bridge suits this use in the stated direction under the label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
 
 #### F.17:12.2 - Status label looks like a system-role-kind name
 
@@ -385,7 +385,7 @@ The UTS may expose selected names for these distinct values; it does not admit a
 
 A furnace team uses `batch` for one physically handled set of shafts that shares a heat-treatment run and traceability basis. A planning dashboard uses `batch` for a grouping of intended PlanItems. Spelling does not make these one governed value. If the comparison depends on physical identity or membership, obtain the production rule for tracing shafts through a run. Trace the actual load through production records or markings as that rule permits. If the plan specifies particular shafts, compare their identities and any replacements. A plan specifying only quantity and grade lets you check those conditions while leaving individual names open. A substitute shaft may have gone into the furnace without a change of plan. Use A.15.2 for the planning group and its relation to the intended PlanItems. If only the plan is available, leave the actual membership open.
 
-When the row gate is met, record separate rows for the distinct governed values. A needed semantic comparison may cite an obtaining F.9 Bridge and a separate affirmative C.2.1 claim stating direction, correspondence rule and tolerated loss with current reliance; those facts do not combine the values into one row.
+When the row gate is met, record separate rows for the distinct governed values. A needed semantic comparison may cite an obtaining F.9 Bridge and a separate affirmative C.2.1 claim that the Bridge suits this use in the stated direction under the correspondence rule and tolerated loss, with current reliance; those facts do not combine the values into one row.
 
 If either selected row edition must be made available, apply E.24.PUB separately. A `batch` row cannot turn a PlanItem grouping into a physical holon or make the physical batch a WorkPlan.
 
@@ -1058,7 +1058,7 @@ For example, *FPF Library Architectural Reference* and *Engineering Suite Archit
 
 Use these three rows to cite model refinement, its converse and the levels established by comparing models. B.5.MR gives the tests for the two model relations. The level row gives both directional readings of one order used in project documents and teaching.
 
-In the shared ReferenceScheme a model's completions satisfy its assertions. The inquiry and its interpretation determine the answer read from each completion, including probability claims when relevant. C refines A when at least one completion of C exists and every completion of C satisfies A under that interpretation. A is then an abstraction of C. Strictness requires an answer that A admits and C excludes. Within a chain established by this test, models with the same answers share a level for that inquiry. Models on different branches can give the same answer while imposing incompatible constraints.
+In the shared ReferenceScheme a model's completions satisfy its assertions. The inquiry and its interpretation determine the answer read from each completion, including probability claims when relevant. When language or detail differs, show how to read any admissible completion of C in the terms of A while preserving its answer to the inquiry. C refines A when at least one completion of C exists and every completion of C so read satisfies A under that interpretation. A is then an abstraction of C. Strictness requires an answer that A admits and C excludes. Within a chain established by this test, models with the same answers share a level for that inquiry. Models on different branches can give the same answer while imposing incompatible constraints.
 
 For each row, `UnificationThreadId` is `ModelComparisonDirections`, `GovernedValueKindRef` is `U.Kind` and `ReferenceScheme` has the value given above. The stable row designators are retained. `RowEditionId` for this edition is `2026-11-18`. Each sense cell gives its expression and local sense under the shared scheme.
 
@@ -1119,7 +1119,7 @@ Start with the term sheet when tracing a name to its meaning. The rows cite no F
 
 The adjective *scaleless* has several uses in Library.Reference:6.2.2. Cite the row for cross-scale reasoning when the argument explains how a constraint or effect at one scale matters at another (C.39.SA:4.1). Cite scale invariance when a relation keeps its form under a specified physical transformation in a stated regime (C.29.PO:4.4).
 
-When citing a change within one order or between structures, identify what the practitioner follows. [Library.Reference:7.3.2](https://fpf.tools/Library.Reference:7.3.2) distinguishes reasoning with several structural coordinates from the method of tracking them. Cite the position in the reasoning, the coordinate on a named scale, the operation that changes what is in view or the marker that makes the change apparent. Identify the objects and relation of the inquiry.
+When citing a change within one order or between structures, identify what the practitioner follows. [Library.Reference:7.3.2](https://fpf.tools/Library.Reference:7.3.2) distinguishes reasoning across structures, reasoning with several structural coordinates and the method of tracking what changes. For the first, cite the step that uses the organisation of more than one structure. For the second, identify the scales and the values needed together. Cite the position in the reasoning, the coordinate on a named scale, the operation that changes what is in view or the marker that makes the change apparent. Identify the objects and relation of the inquiry.
 
 ### F.17:12.5 - Bias-Annotation
 
@@ -1130,7 +1130,7 @@ F.17 blocks table-bias: a row does not make the named object real, global, reusa
 | Check | Passing condition |
 | --- | --- |
 | `CC-F17-1` | One exact governed value, its kind, the pattern that defines or constrains it, and the proposed row use were recovered before the row. |
-| `CC-F17-2` | Each current card, cell and row has a receiving need under F.14; an already adequate lighter treatment is reused. |
+| `CC-F17-2` | Each current card, cell and row has a receiving need under F.14; reuse an adequate alternative where it costs no more over the intended uses (§4, step 2). |
 | `CC-F17-3` | Row episteme, NameCard, designation expressions, governed value, reference, exact SenseCell, basis relation, and any F.9 Bridge remain distinct. |
 | `CC-F17-4` | Every cell resolves to an effective by-value ReferenceScheme, exact expression, and local-sense claim; no generic context field or selected structure substitutes for them. |
 | `CC-F17-5` | Every actual `LocalSenseBasisRelation` has exactly the cell and basis episteme as participants; descriptions, source units, publication occurrences, forms, and carriers stay separate. |
@@ -1208,7 +1208,7 @@ The OntoLex report establishes what the lexical representation can express. The 
 
 **Reopen.** Recompare when an equally small lexical entry or other presentation exposes the same decision, relevant use limits, and exact returns with less reader and maintenance effort; when a generated view drifts from its source; or when the current use needs linguistic distinctions or machine exchange omitted by the row. If the added reader projection no longer changes use, retain the simpler expression of the same content.
 
-Currentness rule: when `F.2`, `F.3`, `F.5`, `F.7`, `F.8`, `F.9`, `F.10`, `F.14`, `F.15`, `F.18`, `C.2.1`, `E.17.0`, `E.24.UK`, `E.24.PUB`, `A.1.1`, `A.2`, `A.2.1`, `A.2.7`, `A.6.5`, `A.10`, `B.3`, `E.10.D2`, or the pattern that defines or constrains the governed value changes the value, kind, membership or obtaining rule, designation, scheme, cell, basis relation, Bridge, bounded-use claim, reliance, status and system-role boundary, edition relation, reference typing, or publication boundary, recheck only the affected rows and worked examples.
+Currentness rule: when `F.2`, `F.3`, `F.5`, `F.7`, `F.8`, `F.9`, `F.10`, `F.14`, `F.15`, `F.18`, `C.2.1`, `E.17.0`, `E.24.UK`, `E.24.PUB`, `A.1.1`, `A.2`, `A.2.1`, `A.2.7`, `A.6.5`, `A.10`, `B.3`, `E.10.D2`, or the pattern that defines or constrains the governed value changes the value, kind, membership or obtaining rule, designation, scheme, cell, basis relation, Bridge, bounded-use claim, reliance, status and system-role boundary, edition relation, reference typing, or publication boundary, trace that change through the method for choosing and using a row and through the citations, rows and worked examples that depend on it (§11). Keep any earlier finding whose grounds still hold.
 
 ### F.17:15 - Relations
 

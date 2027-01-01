@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.UA.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
-line_start: 109766
-line_end: 109931
+line_start: 110486
+line_end: 110651
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,7 +75,7 @@ Start with one way the subject could have earned the old answer. Vary a fact tha
 
 For a condition with a definite truth value, first establish that at least one possibility fits. Ask which of the remaining possibilities meet the current criterion.
 
-* If **all** meet it, answer Yes. If **none** meet it, answer No. If both outcomes are possible, the old evidence cannot distinguish them. Seek an observation that distinguishes the two. After obtaining it, apply the test again to all possibilities still open. Resolving one pair can leave another. If another decision is due before that, [look for an action warranted across all remaining possibilities](https://fpf.tools/C.41:4.3).
+* If **all** meet it, answer Yes. If **none** meet it, answer No. If both outcomes are possible, the old evidence cannot distinguish them. If the answer is still needed, which differences can you observe in time? For a guaranteed answer, try a first check. For each result the next checker can recognise in time, including no reply where possible, keep all situations that can still give them that information. Can they settle the question? If not, try a check still available throughout that group. With a fixed number of checks left, allow one fewer after each check. A branch still open at the limit defeats that plan. Without such a limit, show why every branch will finish. Test the choices together where one checker cannot tell which earlier branch was taken (§4.3 and C.41.SR §4.2). Revisit the first choice if needed. On the job follow the resulting plan, checking what each finding still leaves open. Resolving one pair can leave another. If another decision is due before that, [look for an action warranted across all remaining possibilities](https://fpf.tools/C.41:4.3).
 * On an unchanged subject, if the new rule accepts everything the old one accepted, an old Yes carries over. If it accepts only things the old one accepted, an old No carries over. In the other direction, inspect the difference between the two rules. Could the subject lie there? An exact match to one description can even establish a mismatch to another when they demand incompatible values of the same property.
 
 **Which interval matters?** To establish a condition throughout a period, find what made it true initially and why it persisted through all admissible changes, including what could happen during an operation, or obtain evidence covering the period. Equal readings at the ends can hide a change followed by restoration. If the promise concerns what others could see, examine what reached them or was accessible between readings. To refute a claim about every occurrence, one established violation within its scope suffices. To extend a positive answer, establish what covers the other occurrences.
@@ -84,7 +84,7 @@ Keep evidence of effort and evidence of the intended result separate. Which obse
 
 #### C.41.UA:4.2 - Obtain and express the answer
 
-Perform or obtain the check needed. Use a direct observation, executable comparison or competent judgement according to the question. Where the mode is read-do, carry out the prompted work and then establish the result; where it is do-confirm, check the selected conditions of work already performed.
+Perform or obtain the check needed. For a claim about what follows from a rule, apply it to the facts the task supplies. To check a calculation, derive the warranted result or range from the original quantities and their units. Compare that with what the calculation gives. For a fact about the work, use observations or records of that work. Obtain any judgement the question calls for. Where the mode is read-do, carry out the prompted work and then establish the result. Where it is do-confirm, check the selected conditions of work already performed.
 
 If conditions change during use, ask when the recipient could still act on the answer to each open question. Work back through reporting and checking ([C.41.OF §4.1](https://fpf.tools/C.41.OF:4.1)). What could still be lost if this check waits? Where time is short, compare a limited check, help from another participant and a pause. Preserve essential work and communicate which questions remain open and what depends on them. A short check is useful if it can settle a consequential question in time. Which other obligations would it prevent you from meeting?
 

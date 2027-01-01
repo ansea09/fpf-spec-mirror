@@ -6,19 +6,16 @@ section_id: "A.7.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__014_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:12 — Relations"
-line_start: 31001
-line_end: 31009
+line_start: 31171
+line_end: 31179
 dependencies:
-  - "A.11"
   - "A.7"
-  - "A.7.1"
   - "A.7.2"
   - "A.7.CP"
-  - "A.8"
   - "C.19.2"
   - "E.24"
   - "E.24.UK"
@@ -37,6 +34,6 @@ keywords:
 - **Consumes:** `A.7.CP` claim content when load-bearing; uses `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs the reasoning-basis account under §4.4.
 - **Coordinates with:** `A.7.2` when a material cross-pattern premise conflict is current; neither method is the other's parent or source of premise truth.
 - **Returns to:** direct relation, local system-role-kind, assignment, System, state, capability, Method, Work, responsibility, evidence, temporal, structural, and domain patterns for the claim being repaired.
-- **Uses for new framework-pattern or U-kind proposals:** `E.24` or `E.24.UK`, with `A.8` and `A.11`. A.7.1 itself admits neither; local kinds and relations retain their subject rules.
+- **For a distinction needed beyond this use**, apply the subject rule, A.8 and A.11. Use E.24 to decide whether to introduce a durable ontic, E.24.UK for a proposed public U-kind and E.19 for admission or refresh of a pattern. This analysis alone admits none of them.
 - **Preserves:** `A.7` Distinction and `A.22.CGUS` admission law.
 

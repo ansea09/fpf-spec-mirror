@@ -6,12 +6,12 @@ section_id: "A.15.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:4 — Solution"
-line_start: 36550
-line_end: 36791
+line_start: 36728
+line_end: 36971
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -96,8 +96,8 @@ Proceed by logical dependency, not by a compulsory Work sequence:
 2. recover the result or use that makes the decision matter. For a systemic project question, A.1.STM first follows intended receiving changes at the operating time, including a possible future use, and traces how the system contributes. Where that contribution depends on the system acting as a part, identify the larger whole and how its parts function together. A non-system or non-project question retains its own subject and grounds;
 3. compare candidate subjects for the current decision. Distinguish the common product SoI from a local system-in-hand, including an organization being engineered. Distinct usable product supplies can have their own SoIs under A.1.STM:4.1; a separate organizational project retains the product-use basis. Then investigate construction and creation using that basis. Keep functioning, behaviour, interaction, causal participation, intended Work, actual Work, and Method enactment under their own governors;
 4. compare materially different solution forms, which may be Systems, Methods, epistemes, arrangements, or combinations;
-5. designate a project Method-of-interest only when that Method's identity, architecture, comparison, enactment, development, or maintenance is the question; and
-6. recover the Methods and arrangements used to develop it and the other Methods whose change affects the selected problem or solution.
+5. trace the proposed gain to the contribution that would make it possible. Try changing how the work is done, then what supports it. Would changing one Method suffice? Would its users also have to change another Method or the way they combine the two (C.39.MF §4)? Designate a project Method-of-interest only when that Method’s identity, architecture, comparison, enactment, development or maintenance is the question. If the project concerns how Methods work together, identify that relation.
+6. recover the Methods and arrangements for developing the proposed solution, including any Method or combination selected for development. Which other Methods, if changed, would affect the problem or the solution?
 
 Use a view that helps you make or justify the choice while it is still open. Start with the simplest one that suffices.
 
@@ -107,7 +107,9 @@ Use a view that helps you make or justify the choice while it is still open. Sta
 | Solution factory | Which materially different System, Method, episteme, arrangement, or combined candidates should remain, be selected, or be rejected? | A `ChoiceResult` with the current alternatives and the grounds supporting the result; include evidence needs and a reopen condition when the choice or its receiving use requires them. | The result records the choice. Candidate realization, an actual selecting Work occurrence, and any Method claim each need their own grounds. |
 | Factory of factories | Which provider Systems, Methods, capabilities, tools, assignments, organization arrangements, and cultural practices enable or distort the first two views? | One bounded platform or organization-change `ChoiceResult` and its receiving contribution claim. | A platform improvement is not project success without receiving contribution and outside consequence. |
 
-The development lemniscate is a didactic view of recurrent dependency and feedback among these questions. For a mantra or diagram, state whether the order shown is teaching order, logical dependency, Method unfolding, planned Work order, observed Work order, or feedback. Establish each ordering from its own grounds.
+**How do we return from use to the choice of problem?** Take a proposal that meets the agreed test. Follow it into use. Whose difficulty could remain, and what else could someone now attempt? Work back to the effect they need. Would changing how you deliver the solution suffice, or did the comparison leave that effect out? Reconsider the alternatives excluded on that basis. Establish who may change the terms. If the way proposals are found or tested keeps excluding a useful alternative, try changing that work (C.39.MF §4.1). Carry the resulting options back to the decision and check what would change for those affected. A change to the service that helps the team make these choices can itself become the subject of another project.
+
+The development lemniscate illustrates this feedback. For a mantra or diagram, state whether the order shown is teaching order, logical dependency, Method unfolding, planned Work order, observed Work order, or feedback. Establish each ordering from its own grounds.
 
 Return ordinary prose and add a small map when it helps the recipient trace how a choice or its grounds depend on the other choices. The account may be distributed across existing artifacts and may remain partly unresolved. A missing chooser, granularity, current option set, comparison basis, lawful choice result, direct-subject disposition, or receiving decision is a named stop or reroute—not an invitation to fill a project template. A missing performer basis or authority claim leaves only a selected claim that depends on it unresolved. An actual project occurrence enters section 4.1 and receives its identity only as admitted composite `U.Work`.
 

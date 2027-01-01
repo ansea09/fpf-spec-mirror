@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:intro — Intro"
-line_start: 12697
-line_end: 12701
+line_start: 12799
+line_end: 12803
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

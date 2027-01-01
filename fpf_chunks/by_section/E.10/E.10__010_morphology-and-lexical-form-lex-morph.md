@@ -6,12 +6,12 @@ section_id: "E.10:8"
 section_title: "Morphology and Lexical Form (LEX.Morph)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__010_morphology-and-lexical-form-lex-morph.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:8 — Morphology and Lexical Form (LEX.Morph)"
-line_start: 125467
-line_end: 125728
+line_start: 126349
+line_end: 126610
 dependencies:
   - "A.10"
   - "A.15"
@@ -311,7 +311,7 @@ A missing or failed attribution alone leaves independently admitted Work intact;
 
 #### E.10:8.10 - LEX-QA-1 - Using terms with the `-ility` and `-ilities` suffixes
 
-**Rule.** Tokens ending with **-ility** or **-ilities** or widely used quality names (**Availability, Reliability, Security, Safety, Scalability, Maintainability, Usability**, …) are **Quality‑Family labels**, not automatically CHR **Characteristics**.
+**Rule.** For a term ending in **-ility** or **-ilities**, first check what the practitioner means. *Probability*, *admissibility* and *ability* can concern a mathematical value, a condition or what someone can do. Use the rule for that subject. In an engineering quality claim, start with **Availability**, **Reliability**, **Security**, **Safety**, **Scalability**, **Maintainability** or **Usability** as a **Quality‑Family label**. Establish which aspects the claim depends on before naming a CHR **Characteristic**.
 
 **Authoring choice:**
 - Keep ordinary praise or quoted wording ordinary when it carries no FPF-governed claim; use C.16.Q if the evaluative meaning remains hidden.

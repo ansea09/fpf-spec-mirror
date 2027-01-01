@@ -6,12 +6,12 @@ section_id: "F.15:8"
 section_title: "Static conformance rules for local material"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__010_static-conformance-rules-for-local-material.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:8 — Static conformance rules for local material"
-line_start: 152083
-line_end: 152102
+line_start: 153034
+line_end: 153053
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -68,7 +68,7 @@ Each relied-on local-sense claim names its effective ReferenceScheme and exact e
 Each cell is the exact F.17 value `<ReferenceScheme by value, LocalExpression, LocalSenseClaim>`. No cross-local items, description fields, source labels, or selected Structures are merged into one cell.
 
 **SCR-F15-S4 (Two selected registers).**
-When Tech and Plain designations are current, both are the exact expressions selected by the same current F.18 NameCard for the same governed value and admitted use. Register difference does not create another value or sense.
+When a durable settlement covers both registers, check that the Tech and Plain expressions are the ones the same current F.18 NameCard selects for this governed value and use. Register difference does not create another value or sense.
 
 **SCR-F15-S5 (Minimal gloss).**
 A local gloss states the needed sense and includes a blocked use only when F.19's grounded-contribution test requires it. It does not smuggle behavior, permission, evidence, source authority, publication status, global sameness, or a check result.

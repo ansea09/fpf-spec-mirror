@@ -6,12 +6,12 @@ section_id: "F.19:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__013_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:11 — SoTA-Echoing"
-line_start: 155551
-line_end: 155569
+line_start: 156505
+line_end: 156523
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -49,5 +49,5 @@ keywords:
 | What can a generic statement establish? | Prasada, Khemlani, Leslie and Glucksberg, [*Conceptual distinctions amongst generics*](https://collaborate.princeton.edu/en/publications/conceptual-distinctions-amongst-generics/). Tessler and Goodman, [*The Language of Generalization*](https://arxiv.org/abs/1608.02926). | The experiments and models concern how people interpret generalizations. A property attributed to a kind may occur in only some members. The plural alone gives no frequency or guarantee for one member. | **Adopt** the distinction in §4.3.1. Ask what warrants the inference about this item (§5.2). Revisit when the field gives the expression an explicit quantifier or specifies exceptions. |
 | Who may choose and how far does the instruction reach? | [Aloni, *Free choice, modals, and imperatives*, examples 3–4](https://www.marialoni.org/resources/Aloni2007c.pdf#page=2). [Križ and Spector, *Interpreting plural predication*, §1](https://link.springer.com/article/10.1007/s10988-020-09311-w). | Having a choice of keys can call for a single keystroke. A statement about a group can admit exceptions that an explicit *all* would preclude. | **Adapt** in §§4.3.1 and 5.2. Test an expansive reading and a convenient one against the work. Neither test determines what was meant. Where a formal language defines an omission, use its convention, as in the [FRET tutorial on scope and timing just after Table 2](https://ntrs.nasa.gov/api/citations/20260003596/downloads/FRET_Tutorial_CR.pdf#page=11). |
 | How precisely must I identify the target? | [IKEA's KVIBY customer notice](https://www.ikea.com/us/en/customer-service/product-support/recalls/ikea-recalls-kviby-chest-of-4-drawers-for-repair-pub029181c1/) and [GS1 retail implementation guidance](https://ref.gs1.org/guidelines/2d-in-retail/), §4.4. | The historical knob replacement offer for the specified chest covered date stamps through 0817 (year and week). The 2016 notice on the same page covered all dates for that model. A model name alone loses the first boundary. GS1 explains what a lot or serial number adds to a trade item identifier. | **Adapt** both comparisons in §4.3.1 and §5.2. Derive the distinction from the job. A retail identifier can settle identity and still leave eligibility open. Recheck when the instruction changes or the reader can no longer find the distinguishing mark. |
-| What does a work record establish about the product? | [NASA Systems Engineering Handbook, Appendix C](https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/). | Retain consistent product terms. Distinguish a verifiable requirement on the product from a duty assigned to a person. Evidence that the person did the work can leave the outcome open. | **Adapt** in §§4.3.1 and 5.2. Compare what evidence would settle each claim before merging them. The handbook guides requirements writing. The applicable acceptance rule determines what counts as a pass. To judge how well a test covers the intended use, trace what the user will do and what others will experience (SYSE.2 §§4.1–4.2). Revisit if the criterion or the evidence recorded changes. |
+| What does a work record establish about the product? | [NASA Systems Engineering Handbook, Appendix C](https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/). | Retain consistent product terms. Distinguish a verifiable requirement on the product from a participant’s duty. Evidence that the participant did the work can still leave open whether the product meets the requirement. | **Adapt** in §§4.3.1 and 5.2. Compare what evidence would settle each claim before merging them. The handbook guides requirements writing. The applicable acceptance rule determines what counts as a pass. To judge how well a test covers the intended use, trace what the user will do and what others will experience (SYSE.2 §§4.1–4.2). Revisit if the criterion or the evidence recorded changes. |
 

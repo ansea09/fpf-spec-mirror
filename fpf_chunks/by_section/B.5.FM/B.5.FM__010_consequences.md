@@ -6,12 +6,12 @@ section_id: "B.5.FM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:9 — Consequences"
-line_start: 55535
-line_end: 55540
+line_start: 55784
+line_end: 55789
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

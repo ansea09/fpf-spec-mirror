@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.STRAT.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
-line_start: 83772
-line_end: 84038
+line_start: 84210
+line_end: 84478
 dependencies:
   - "A.10"
   - "A.15"
@@ -172,7 +172,7 @@ The note is neither the selected structure nor the relation, claim, publication,
 
 **Parts, extent and model abstraction.** To move from a part to its whole, identify what the proposed whole does or expresses and how the part contributes to it. Check which relation makes it a constituent of this kind of whole (A.1 §4.3). For installed equipment, use the assembly record and the connections in the installation to check what it is actually part of. “Review the installed instrument, then the rack assembly of which it is a component” makes that move. A spare instrument stored in the same rack would require a different account. “Use a simpler model of this instrument” can leave the assembly untouched. A system breakdown may define numbered *system levels* relative to a reference whole and a rule for assigning depth. With technical readers who use *holon*, *holon scale* identifies where in a specified part–whole relation the inquiry takes place. For another kind of whole, establish its own relation. A method can admit a sampling technique; records of a particular job can show that the crew used it on Friday. When the question is about size, state the physical quantity and basis of comparison. B.5.MR compares what two models admit for the same inquiry.
 
-“Separate the layers” could ask a team to separate responsibilities in the code or to put components on separate hosts. Several logical layers can run on one physical tier. Trace what the team needs to change or keep working. On paper, vary the division of responsibilities in the code and the placement on hosts separately where possible, then together. Compare what each arrangement would allow with the intended use and check whether a rule already fixes either choice. A stack diagram can show order of calls, dependence, or simply which techniques people use together. To infer precedence or support, identify the connection that gives that inference. [Microsoft, N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
+“Separate the layers” could ask a team to separate responsibilities in the code or to put components on separate hosts. Several logical layers can run on one physical tier. Trace what the team needs to change or keep working. On paper, vary the division of responsibilities in the code and the placement on hosts separately where possible, then together. Compare what each arrangement would allow with the intended use and check whether a rule already fixes either choice. A stack diagram can show order of calls, dependence, or simply which techniques are used together. To infer precedence or support, identify the connection that gives that inference. [Microsoft, N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
 
 Two occurrences of the same tagged sensor in different boxes can denote one sensor serving two systems. Check its identity and function in each. An inventory table and two system schematics can agree about that arrangement. Removing a duplicated icon, correcting an inaccurate inventory and installing a second sensor are different assignments. A.22:4.3a supplies the test for orientation in a representation.
 
@@ -216,6 +216,8 @@ Trace what the source says someone can do with the labelled thing. Try the next 
 
 C.30 placement does not decide the recovered meaning. After recovery, use the rule that defines, constrains, or tests the object or claim.
 
+**What does the gate control?** Follow one input through the rule. Does a score select a destination, scale a contribution, decide whether to update stored state or stop further work? Trace what each alternative leaves available to the next operation. A component skipped on this step may still supply its earlier state. Where destinations have limited capacity, keep the input fixed and vary the other requests that can arrive with it. Apply the rules for admission and overflow to the whole group. Could the preferred destination stay the same while a different result reaches the user? To design for simultaneous demands use [C.32.LCA §4](https://fpf.tools/C.32.LCA:4). To identify what actually reached the user use [C.30.TFS-REL §4](https://fpf.tools/C.30.TFS-REL:4).
+
 #### C.30.STRAT:4.5 - Worked cases
 
 | Wording | Repair |
@@ -255,7 +257,7 @@ Use ordinary wording or quotation when that is the intended result. Narrow or bl
 | Template element | `U.System` illustration | `U.Episteme` illustration |
 | --- | --- | --- |
 | Source-label cue | A neural-network source says an `expert block` sits above a `router layer`. | A publication note says a `cache layer` keeps a diagram or view current. |
-| Recovery result | Check what ‘above’ means in that source before inferring any routing direction. Learn which operation chooses the receiving submodel for a particular token. Under a top-one routing rule, compare the router’s scores for that token: the admitted submodel with the highest score receives it, subject to the stated tie and capacity rules. | Identify the revision in question from the work the diagram will support. A past installation may call for the revision used then, even if the source has since changed. Compare that revision with the one from which the cache entry was generated. For the question at hand, trace a connection from the source to the diagram. Check its participants, direction and any condition on its use. Use an intact copy of the right revision when every connection the answer depends on can be read this way. |
+| Recovery result | Check what ‘above’ means in that source before inferring any routing direction. Learn which operation chooses the receiving submodel for a particular token. For top-one routing, use the scores and tie rule to find the preferred expert. Check the other tokens competing for its capacity and the admission rule. On overflow, does the token go to another expert, wait or pass through a residual connection without that expert’s contribution? | Identify the revision in question from the work the diagram will support. A past installation may call for the revision used then, even if the source has since changed. Compare that revision with the one from which the cache entry was generated. For the question at hand, trace a connection from the source to the diagram. Check its participants, direction and any condition on its use. Use an intact copy of the right revision when every connection the answer depends on can be read this way. |
 | Next move | Use `A.6.M`, `A.6.F`, E.18, C.30.TFS-REL, G.5, or C.11 only for the recovered claim. | Use the episteme/publication route in C.30.STRAT:4.2, or A.19.SPR, A.3.3, C.27.TA, or C.27 only for the recovered claim. |
 
 ### C.30.STRAT:6 - Bias-Annotation

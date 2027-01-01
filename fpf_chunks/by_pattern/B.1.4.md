@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.4.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
-line_start: 47857
-line_end: 48142
+line_start: 48088
+line_end: 48377
 dependencies:
   - "A.14"
   - "A.15.1"
@@ -45,7 +45,7 @@ keywords:
 
 **What goes wrong if missed.** A reader may mistake an ordering for parthood, a planned sequence for performed work, a phase for a new whole, or temporal coverage for evidence currentness.
 
-**What this buys.** Determine what the order already settles and which timing differences matter. Can one additional precedence ensure that a usable alternative is available when needed? Can the person who must choose tell which one to use then (§2.1)? Use the same intervals to distinguish covered time from elapsed span.
+**What this buys.** Determine what the order already settles and which timing differences matter. Can one additional precedence ensure that a usable alternative is available when needed? Can whoever must choose identify a usable alternative in time (§2.1)? Use the same intervals to distinguish covered time from elapsed span.
 
 ### B.1.4:1 - Problem Frame
 
@@ -149,7 +149,11 @@ When a gap is possible and you have many proposals, let S be the final set of ma
 
 Compute the answer just once per proposed X. Retest a combination as a whole. Two changes that do nothing separately could complete the prerequisites together.
 
-**Can the participant choose a usable alternative?** Suppose the participant must name one at D. Take what they can tell about the order by then. If this adds only known precedences, add them and check that a history still exists. A particular alternative is assured exactly when the resulting order forces every prerequisite before D and D before any end of its use. Look for a chain in the required direction for each comparison. If a chain is missing, imposing the reverse order creates no cycle and gives a history in which this alternative fails. Repeat for each distinguishable state of information, including what the participant could learn from silence. A different state can permit a different choice. Where several orders still fit the same information, one choice must work across them all (C.27.RTA §§4.3–4.4). When could we guarantee that some alternative works and still be unable to name one? See the change of reports in §5.
+**Can the participant choose a usable alternative?** Suppose the participant must name one at D. Take what they can tell about the order by then. If this adds only known precedences, add them and check that a history still exists. A particular alternative is assured exactly when the resulting order forces every prerequisite before D and D before any end of its use. Look for a chain in the required direction for each comparison. If a chain is missing, imposing the reverse order creates no cycle and gives a history in which this alternative fails. Repeat for each distinguishable state of information, including what the participant could learn from silence. A different state can permit a different choice. Where several orders still fit the same information, one choice must work across them all (C.27.RTA §§4.3–4.4).
+
+**What could we order in advance to make one alternative dependable?** Suppose we have to name it now and may require one more event to precede another. Use only the order we can already enforce or count on at that choice. For each alternative list the missing chains just identified. To supply a missing chain from P to Q, work back from using the added link X before Y. X must be P or already follow P. Y must be Q or already precede Q. Every new chain must cross the added link. Try a common X and a common Y for all the missing chains of that alternative. Check that the added precedence can be enforced and creates no cycle. Then joining the old chains with that link supplies every missing comparison. No addition is needed if none is missing.
+
+When could we guarantee that some alternative works and still be unable to name one? See the change of reports in §5.
 
 **Back to the work.** For several required points with independently usable evidence, apply the test to each group in B.1.3 §4.5. A gap in any one defeats the promise. If durations, shared resources or other constraints exclude some sequences, a guarantee over the larger set still holds for the feasible ones. Check feasibility before promising delivery or using a proposed gap to refute it (A.22.CGUS). For missing events, ties or several possible ways to end use, establish the applicable cases first.
 

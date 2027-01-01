@@ -6,12 +6,12 @@ section_id: "A.19:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__007_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:5 — Solution"
-line_start: 40665
-line_end: 40903
+line_start: 40853
+line_end: 41099
 dependencies:
   - "A.10"
   - "A.15"
@@ -144,7 +144,15 @@ A useful bound need not be `Lipschitz <= 1`; its admissible value comes from the
 
 ##### A.19:5.1.8 - `CharacteristicSpacePredicate` (by-value)
 
-A `CharacteristicSpacePredicate` is a typed unary predicate over one declared space:
+**What do we want to know about the subject?** Before writing `P(x)`, state the judgement in the practitioner’s words. Whose work calls for this judgement? For a system, which behaviour matters in use? For an explanation, which conclusion should the reader be able to justify, and from what? Keep the same proposed test and change its grounds. Does failure rule out the use, prevent acceptance under an agreement or leave us without grounds for a conclusion? What else could settle that question? For a claim about an interaction, what must one participant supply for another to act? What rule, calculation or observation could establish that relation? If the condition concerns several participants, identify which can vary together and which must stay the same across the argument. One state as input can describe a relation among several participants. The use must still tell us whose properties went into the calculation and what the result says about them (§5.2.3).
+
+**Derive the test on the coordinates.** Consider the configurations possible in the intended use. Establish where the original criterion applies. For now suppose that it gives a definite answer on each configuration in question. Try to express each required condition in the chosen coordinates. If only the final decision matters, try combining the conditions on the configurations first. Different provisions can meet the same need. For each attainable state collect all configurations that give it. Where all qualify, mark the state as a pass. Where none qualifies, mark it as a failure. If no group is mixed, these marks reproduce the decision. This constructs a table for a finite list. For other domains derive a rule giving the common answer. A mixed group rules out **any** exact test on these coordinates alone. Recover a distinction the calculation lost, or change the question explicitly.
+
+**What can we still certify?** With the same grounds, accept only the states for which all the corresponding configurations qualify. This is the most permissive test on the attainable states that never accepts an unqualified configuration. Adding any other attainable state admits at least one such configuration. A refusal tells us that we lack a guarantee. The actual configuration may still qualify. To establish that qualification is impossible, show that **none** of the corresponding configurations qualifies. Where the original judgement itself can be inapplicable, settle applicability first (§5.3).
+
+**Who must supply the means?** Suppose a configuration qualifies when there is a way to operate it to the required standard. Even a pass for every configuration of a state can leave the operator without a way to proceed. Different ways may be needed in circumstances the operator cannot distinguish. If the job is to tell the operator what to do, first find the ways that meet the standard in each circumstance. For a choice due now, retain only those that work throughout each group the operator cannot tell apart in time. Can the operator carry out those choices with the controls and information available (§0)? The result can change when an observation becomes available before the choice. The test of the original configuration can stay exactly the same.
+
+**Declare the resulting test.** A `CharacteristicSpacePredicate` is a typed unary predicate over one declared space:
 
 > `P : D_P -> Boolean`, where `D_P` is a declared subset of `CS`.
 

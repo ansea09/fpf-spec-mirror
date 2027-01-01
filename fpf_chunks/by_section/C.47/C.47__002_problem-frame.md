@@ -6,12 +6,12 @@ section_id: "C.47:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.47/C.47__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.47 — Explain a Mathematical Method in Natural Language"
   - "C.47:1 — Problem frame"
-line_start: 113619
-line_end: 113626
+line_start: 114432
+line_end: 114439
 dependencies:
   - "A.6.3.RT.OE.LR"
   - "C.29"
@@ -23,7 +23,7 @@ keywords:
 
 **Use this when** explaining a mathematical method in natural language or recovering the mathematical reasoning behind an instruction.
 
-**Compare the practitioner’s reasoning with the mathematics, from the original question through to use.** What does one take for granted that the other must discover, choose or produce? Explain how to do that work. Read the mathematics back out of your words. What do they now allow?
+**What does the mathematics take as given that a practitioner has to discover?** Start with the original question. Compare the specialist’s reasoning with the mathematical argument. Which distinctions do specialists already make that the modeller must work out how to express? Show how specialists recognise what to model, how the argument works and what it lets them do. If the argument tests a finished proposal and readers have to devise one, show how to start the search. Read the mathematics back out of your words. What do they now allow? Which steps would readers still have to invent?
 
 For readers who already know the method, the result and its grounds may suffice.
 

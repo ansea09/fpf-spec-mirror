@@ -6,12 +6,12 @@ section_id: "E.17.AUD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:4 — Solution"
-line_start: 136156
-line_end: 136270
+line_start: 137069
+line_end: 137183
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -92,7 +92,7 @@ Those objects may matter, but mentioning them in the same note, sheet, or screen
 
 **Publication-unit boundary choice.** One subject, one move and a visible boundary with outside work suffice for an ordinary short note. A joint decision can require several subjects and moves in one readable unit. Keep their relation visible in the passage or in marked sections. For example, one section can specify which responses a catalog returns and another can test which of them checkout accepts. Readers need both to judge the interface. Mark the boundary with work, work planning, decisions, gates, reliance claims and neighboring pattern applications. If the unit undertakes one of them, use its governing rule.
 
-Choose the bounded item that carries the claim being made or effect being repaired. Do not choose a smaller boundary merely to hide a downstream overclaim, or a larger one merely to absorb several primary subjects into one unit.
+Start where the reader would use the claim. Work back to what fixes its meaning and force. Which earlier heading, rule, diagram or step supplies a condition? Keep following the reasoning if the reader has to use several sections together. Choose the bounded item that carries the claim being made or effect being repaired. Do not choose a smaller boundary merely to hide a downstream overclaim, or a larger one merely to absorb several primary subjects into one unit.
 
 A table row may be the unit when that row carries the claim; the whole table may be the unit when the table-level caption or comparison frame carries the claim. A dashboard tile, note, card, sheet, or screen block may be the unit only when that bounded item, not the whole carrier or interface, carries the live publication move.
 
@@ -129,7 +129,7 @@ When a wider repair needs these distinctions, use the seven questions to recover
 Treat ordinary labels such as `note`, `memo`, `sheet`, `table`, `screen`, `review`, and `status` as clues to presentation form. A label alone does not establish the kind of publication unit.
 
 Working rule:
-- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head through `Local Head Restoration`, then reread through the next judgement;
+- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head through `Local Head Restoration`, then follow the meaning through every judgement it affects;
 - if the local lexical head does not explain the instability, keep the publication unit stable in the whole-unit stabilization pattern. Adding another qualifier could hide the shift in interpretation;
 - cleaner or more formal wording cannot make an inadmissible downstream claim, effect, or comparison source relation admissible.
 

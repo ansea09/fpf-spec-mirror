@@ -6,12 +6,12 @@ section_id: "C.19.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:5 — Archetypal Grounding"
-line_start: 70583
-line_end: 70605
+line_start: 70942
+line_end: 70964
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -55,5 +55,5 @@ To establish what a particular application returned, identify the declared opera
 
 **Example of using one method for a local naming decision.** A team already distinguishes the agent that submitted a record from the agent that approved it. A column headed “owner” is used only to look up the submitter. The team traces the value written at submission and checks what an approval or later edit does to it. It confirms that the column still identifies the submitter even when another agent approved the record. The team labels the column “submitted by” in that view. This reversible change uses the existing distinction without opening a choice among methods. If another team later needs the approver too, check whether the records identify that agent independently. A new label can expose an existing distinction. Collecting a missing observation is a different job.
 
-**If the approver was never recorded,** look for evidence linking the approval to an agent, such as a witness who saw that person approve this record. If the evidence establishes only that it was approved, the approver’s identity remains open (§4.2).
+**If the approver was never recorded,** look for evidence linking the approval to an agent, such as a witness to the act or an independent trace of the approving service’s decision on this record. If the evidence establishes only that it was approved, the approver’s identity remains open (§4.2).
 

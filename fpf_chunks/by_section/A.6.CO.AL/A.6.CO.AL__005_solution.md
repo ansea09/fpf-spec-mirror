@@ -6,12 +6,12 @@ section_id: "A.6.CO.AL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.AL/A.6.CO.AL__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
   - "A.6.CO.AL:4 — Solution"
-line_start: 18800
-line_end: 18842
+line_start: 18935
+line_end: 18977
 dependencies:
   - "A.2.8"
   - "A.6.CO"
@@ -46,7 +46,7 @@ For other terms repeat the reasoning. A change can end one duty and start anothe
 
 #### A.6.CO.AL:4.2 - What is missing from the local account?
 
-Take each needed conclusion or action back to the last occasion when it would help. Include any earlier occasion on which notice or an answer is due. For that participant list the facts then available. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
+When would each conclusion or action still help? Work back from the effect to the time needed for a decision, including any preparation and communication. Check whether the limit itself counts. Include any separate duty to give notice or answer, even after the opportunity to act has passed. At each decision list the facts available to that participant. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
 
 [Group the possible courses](https://fpf.tools/A.6.RO:4.2) that the participant could not tell apart. If no course fits, revisit the records and the terms.
 

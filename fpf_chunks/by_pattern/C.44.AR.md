@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.AR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.AR — Evaluate Attentional Reliability in Work"
-line_start: 112866
-line_end: 113062
+line_start: 113635
+line_end: 113833
 dependencies:
   - "C.25"
   - "C.32.ACE"
@@ -36,7 +36,7 @@ Use this method to decide what to entrust to an agent, how to equip the agent or
 
 Express a claim about this [architecture characteristic](https://fpf.tools/C.32.ACS:4.2) as [a Q-Bundle](https://fpf.tools/C.44.AR:4.4) when several measures or provisions matter together. A change that helps an agent resist distractions can make that agent slower to notice a real change of goal. Measuring either alone can favour a design you could not use. The question concerns the agent, not how consistently a test scores the same performance.
 
-If someone needs help **now**, [help them redirect attention](https://fpf.tools/C.44.RG:4) first. If one reading under known conditions settles the practical question, [use that reading](https://fpf.tools/C.25:4.1). Do not turn a local improvement into a general test of a person.
+If someone needs help **now**, [help them redirect attention](https://fpf.tools/C.44.RG:4) first. If one reading under known conditions settles the practical question, [use that reading](https://fpf.tools/C.25:4.1). Limit the assessment to the capability the work calls for and the conditions the evidence covers. A local improvement may leave performance on other work open.
 
 ### C.44.AR:2 - Problem
 
@@ -53,13 +53,13 @@ More correct decisions per attempt can result from transferring the hardest choi
 
 #### C.44.AR:4.1 - Decide what you may have to rely on
 
-**What would you count on the agent to notice?** Describe a situation in the work. What else competes for attention, what becomes available, what should the agent pick out or keep in focus, and what observable response would help by when? What happens next to the people relying on it? Write this directly as a [test of the behaviour in use](https://fpf.tools/SYSE.2:4.0). Leave open how the agent could produce it. If the task is to notice without a hint, the test starts before the hint.
+**What would you count on the agent to notice?** Describe a situation in the work. What else competes for attention, what becomes available, what should the agent pick out or keep in focus, and what observable response would help by when? Who relies on that response? What could they still do by the time it reaches them? Write this directly as a [test of the behaviour in use](https://fpf.tools/SYSE.2:4.0). Leave open how the agent could produce it. If the task is to notice without a hint, the test starts before the hint.
 
 Start with a change you might make. Who would have to do what afterwards? Which provision could disappear or become unavailable? Which result or freedom of action must not be lost in exchange for a gain? Work back to a choice at which a difference in what someone singles out could affect that use. What would let the performer recognise the occasion and what would justify the response?
 
 Keep three questions separate.
 
-* What did the agent select and use **with the stated means**? A person can make an independent selection while consulting an available source. Did they have to recognise when to consult it? For a reminder, [who decided what to watch for](https://fpf.tools/C.44:4.6), what it would say and when it would appear? The performer may have done so earlier. Judge that choice on what they knew then. Following their own reminder can show that their arrangement worked. To judge fresh recognition, look for comparable work where the performer still had to spot the occasion.
+* What did the agent select and use **with the stated means**? An agent can make an independent selection while consulting an available source. Did the agent have to recognise when to consult it? For a reminder, [who decided what to watch for](https://fpf.tools/C.44:4.6), what it would say and when it would appear? The performer may have done so earlier. Judge that choice on what they knew then. Following their own reminder can show that their arrangement worked. To judge fresh recognition, look for comparable work where the performer still had to spot the occasion.
 * What did the participants **secure together**, including by removing a need for individual selection?
 * Can this performer do it **under changed support**, or do it on new work without help they formerly needed? First work out what the changed arrangement leaves the performer able to tell and do in time. To guarantee an adequate response, can the performer make one choice that works for all demands they cannot yet tell apart? Two incompatible demands in that group already rule this out ([C.44.RG §4.2](https://fpf.tools/C.44.RG:4.2)). Look for evidence of performance with the proposed support. Give the performer a fresh trial if still needed and permissible.
 
@@ -85,6 +85,8 @@ Look first at what the performer selected **before directed help**. Which featur
 
 Distinguish access to ordinary tools, help the agent elected to seek, a cue that selected the occasion, advice that supplied the distinction, a supplied answer and substitution of another decision maker. For a claim about choosing to seek help, using help well can be the success. For a claim about noticing without it, an assigned prompt, its timing or even informative silence can destroy the trial. State whose unaided choice if any was still observable. Do not withdraw required protection to obtain a reading.
 
+**Would the same evidence support a claim about the whole team?** Trace how the team selects what to investigate, which findings reach the decision and what it can change in response. If a member supplied a timely cue, that can be part of the team’s own way of controlling attention. It can also be help to the member who acted. Did the arrangement let the team discover what needed watching, or did the assignment already specify it? Apply the same distinction when a service retrieves material for an AI agent. Identify who selected what to retrieve and which choices remained after retrieval.
+
 Ask separately who devised the watch. Whose choice was the object, the sign to look for, the way to observe it or the time to check? Look for what suggested each choice before the help arrived. A first focus can be supplied. A switch can involve inventing a way to find out. Judge that invention on the earlier grounds available to its author even if someone else later acted on the signal.
 
 **Who redirected attention?** Find the earliest evidence of a lapse. When did someone notice it, intervene, resume work on the relevant object and obtain an effect? Use ranges if those are all you know. Look for one of these histories:
@@ -94,7 +96,7 @@ Ask separately who devised the watch. Whose choice was the object, the sign to l
 * another participant secured the result without returning the choice;
 * the decision or the effect came too late, failed or is still pending.
 
-A return and a late effect can both have happened. Do not erase the departure, and do not turn detection into its time of onset. A run of bad choices can reflect one continuing lapse or separate losses. Count episodes only where you can establish the connection. If the evidence starts with an alarm, look for earlier unannounced occasions. A missed observation leaves the history open. The same is true if the act of measuring could have supplied the answer.
+A return and a late effect can both have happened. Do not erase the departure, and do not turn detection into its time of onset. A run of bad choices can reflect one continuing lapse or separate losses. Count episodes only where you can establish the connection. If the evidence starts with an alarm, look for earlier unannounced occasions. If an observation is missing, which histories still fit the other evidence? If measuring could have suggested the answer, look for evidence of the performer’s choice before that suggestion. If no history fits, recheck the evidence and assumptions. Otherwise keep what follows in every remaining history and leave open what differs.
 
 For a helper follow the decision to intervene or refrain, whether the information was still current at receipt and what the performer used. Include relevant occasions when no help arrived and interruptions that served no need. Compare with what the helper could reasonably know then. A welcome answer after a cue does not establish that the cue was needed.
 
@@ -172,7 +174,7 @@ An editor adds a question about the challenged premise. This time the editor sco
 
 ### C.44.AR:6 - Bias-Annotation
 
-A service that logs its own alarms can miss the people it never serves. Obtain the starting population from the receiving work. Protect the people assessed against judgements drawn from choices they were never allowed to make. Include burdens shifted to helpers and to commitments without a vocal advocate. Compare the grounds for selection in the practice being assessed, allowing several valid responses and different ways of expressing them. Both a person and a machine can be tested for a change in what they use. This does not transfer a claim about how either acquires a skill.
+A service that logs its own alarms can miss the needs of those it never serves. Obtain the starting population from the receiving work. Before assessing a participant, find out which choices the work actually left to that participant. Protect people from judgements based on choices they were never allowed to make. Include burdens shifted to helpers and to commitments without a vocal advocate. Compare the grounds for selection in the practice being assessed, allowing several valid responses and different ways of expressing them. Both a person and a machine can be tested for a change in what they use. This does not transfer a claim about how either acquires a skill.
 
 ### C.44.AR:7 - Conformance Checklist
 

@@ -6,12 +6,12 @@ section_id: "F.15:15"
 section_title: "Closure conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__019_closure-conditions.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:15 — Closure conditions"
-line_start: 152358
-line_end: 152372
+line_start: 153309
+line_end: 153323
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -66,7 +66,7 @@ A finite slice is locally admissible for its named receiving use only when:
 4. every failed subject claim needed by the use is repaired and re-evaluated under its defining or testing rule, and the affected F.15 rule then passes before reuse;
 5. witness refs and any relied-on A.10/B.3 path are current for the exact result and use, without becoming the result;
 6. the optional record cites, but does not replace, applications/work, result claims, evidence, Bridge occurrences, descriptions, publication, or currentness;
-7. a non-admitted use is explicit when its rejected reading has an independent local ground and omitting the boundary would leave a different inference or action open under the conventions the reader can use (F.19); and
+7. the conclusion identifies any use the check had to rule out or leave unadmitted. Include a warning against a further reading when that reading has an independent local ground and omitting the boundary would leave a different inference or action open under the conventions the reader can use (F.19); and
 8. the closure statement identifies the exact slice versions, rule set, currentness basis and receiving use. For a conclusion that the checked items work together, show how the established relations support that conclusion within its required range.
 
 Closure is local. A later change reopens only the affected rule results and their dependents after contradiction checks. Existing results can answer the conformance question for their scope. An order to repeat the whole examination remains a separate obligation. A global conformance claim requires grounds for its full extent.

@@ -6,12 +6,12 @@ section_id: "A.1.STM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:5 — Archetypal Grounding"
-line_start: 5335
-line_end: 5462
+line_start: 5430
+line_end: 5557
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -81,7 +81,7 @@ The manager secures the outside commitment, assigns the bench to the two water-s
 
 **What would let the laboratory handle that day on its own?** That extra order alone does not justify permanent expansion. Suppose the owners now want all three results in an eight-hour shift whenever the same demands coincide. They express the new service as a test. Give the laboratory all three jobs with the agreed sample arrivals and require all three usable reports by their deadlines. Under the present methods each bench requires a qualified operator throughout. Adding a bench alone leaves one operator with twelve hours of work. An internal budget transfer buys means, without proving usefulness or earning customer income.
 
-**What should the owners commission?** To decide whether to keep the present methods, they could ask for a study of the proposed combination. A finding that no arrangement meets the deadlines could settle that question. To start accepting orders, establish what the laboratory can deliver under the combined load. Check the evidence against the promised arrivals and deadlines. Commission a demonstration if required or if it can resolve a remaining doubt. If they order only the bench, who will provide a second qualified operator? When can the laboratory count on that person?
+**What should the owners commission?** To decide whether to keep the present methods, they could ask for a study of the proposed combination. A finding that no arrangement meets the deadlines could settle that question. To start accepting orders, establish what the laboratory can deliver under the combined load. Check the evidence against the promised arrivals and deadlines. Commission a demonstration if required or if it can resolve a remaining doubt. If they order only the bench, who will provide a second qualified operator? When can the laboratory count on that operator, and can both benches run together under the proposed arrangement?
 
 The owners choose the demonstration with the present methods. The laboratory installs and configures another bench and qualifies a second operator for irrigation. Training takes two hours of the first operator’s time. On a day already committed for eight hours this needs cover. Arrange it before promising the new service date. In the trial the first operator completes the two water-supply jobs in order while the second runs the irrigation test. Check the samples, handovers, reports and deadlines as well as the occupied hours. Once the trial supports this claim, the manager checks both operators and benches are available for the next shift before accepting the combination. The project can close while the next pumps are still in design (§4.1.1).
 

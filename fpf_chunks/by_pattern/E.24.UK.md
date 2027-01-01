@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.UK.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
-line_start: 145145
-line_end: 145696
+line_start: 146080
+line_end: 146631
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -357,14 +357,14 @@ The PatternID locates the applicable rule content. C.3 states the membership and
 
 Use this conversion guide when a source ontology, schema, standard, class hierarchy, or top-level ontology uses words such as type, class, category, object type, entity type, kind, or subtype. BFO-style, ISO-style, OWL/RDF, database-schema, programming-language, and discipline-local type systems are source ontologies or representation regimes; they do not become FPF `U.*` names by translation.
 
-First recover the source construct by value. Follow a use of the term through a source rule, query or worked case. Change one feature of a candidate in thought. Trace whether the source would now exclude the candidate, reject an encoding or disallow an operation on it. Check that reading against the applicable source definitions and exceptions (F.0.1). Recover the following distinctions where they matter.
+First recover the source construct by value. Follow a use of the term through a source rule, query or worked case. Try changing one feature of a candidate in thought. If the source couples features, compare admissible combinations. Hold the others fixed only where the rules permit it. Trace whether the source would now exclude the candidate, reject an encoding or disallow an operation on it. Check that reading against the applicable source definitions and exceptions (F.0.1). Recover the following distinctions where they matter.
 
 - source name and source ontology or schema;
 - source identity rule, membership rule, extent rule, or recognition rule;
 - source relations such as is-a, part-of, realizes, participates-in, depends-on, or equivalent local relations;
 - intended source use: classification, query, modeling, exchange, validation, reasoning, implementation, or documentation.
 
-Recover what the receiving practitioner must decide from those source distinctions. For a question about membership, test which individuals satisfy the criterion in each practice. For a question about composition, establish which constituents form a whole of the specified kind. For a question about models at different levels of abstraction, fix the inquiry and identify what each model allows or rules out. A source hierarchy may combine several relations. Map each one used in the inference and give the grounds for any conclusion that crosses them. One local classification needs only its applicable criterion and facts.
+Recover what the receiving practitioner must decide from those source distinctions. For a question about membership, identify the individuals compared and where both criteria apply. If membership here is meant to warrant membership there, take any qualifying individual here and show why it must satisfy the other criterion there. Look for one that fails it. Check the reverse separately when needed. Where an individual has several permitted counterparts, establish which must qualify for the intended inference. For a question about composition, establish which constituents form a whole of the specified kind. For a question about models at different levels of abstraction, fix the inquiry and identify what each model allows or rules out. A source hierarchy may combine several relations. Map each one used in the inference and give the grounds for any conclusion that crosses them. One local classification needs only its applicable criterion and facts.
 
 Select the FPF object for each contribution the receiving work needs:
 
@@ -438,7 +438,7 @@ In each closed replay, the `E24UK-*` reference identifies the admission-result e
 2. **Coverage.** `U.Structure` supplies the one base identity. The two specialization conditions add stable action-facing membership to that same individual; neither needs an independent root or an identity-dependence relation to a context-like bearer.
 3. **Membership and near-misses.** A.22 first identifies `PressControlUse_S` from exact constituents `PressControlModel-5`, `Press-3`, and `PressControllerCode-17`; selected obtaining `ModelApplicabilityRelation`, `ModelUseRelation`, and `ModelExpressionCoherenceRelation` occurrences; an exact applied safety-control constraint claim whose proposition refers to the claim scope used by that selection; and the named use “decide whether operating use and controller-code maintenance belong to one bounded model-use organization.” That claim may state a proposition about the scope or its A.2.6 membership predicate; neither the bare scope nor the membership outcome is the constraint claim. Only then may the same `PressControlUse_S` satisfy `BoundedModelUseStructure`.
 
-   The supplier-to-billing proposal sets out `SupplierUse_S`, `BillingUse_S`, direction, required fit, permitted loss and claim scope. It supplies neither an applicable predicate and facts establishing the crossing `SupplierToBillingTranslation_R` nor a selection establishing `SupplierBillingCrossing_S` as the structure for this analysis. Withhold those two assertions in this case. To investigate an actual bill, trace an item to the supplier entry or entries that could have supplied it. To assess the proposal before use, obtain the billing rule and the proposed mapping. If either is missing, state which comparison it prevents. Where both are specified, find what distinguishes charges and compare the mapped entries for suppliers’ records that call for different charges. If the translation erases that distinction, identify any other information the clerk can use in time. Without such information the proposed method cannot guarantee the right charge. To warrant the guarantee, show how to obtain it throughout the proposed range. Compare the rules used on both sides and look for evidence of the actual translation under those rules (A.1.1 §4.6). A manually entered item might give the same bill.
+   The supplier-to-billing proposal sets out `SupplierUse_S`, `BillingUse_S`, direction, required fit, permitted loss and claim scope. It supplies neither an applicable predicate and facts establishing the crossing `SupplierToBillingTranslation_R` nor a selection establishing `SupplierBillingCrossing_S` as the structure for this analysis. Withhold those two assertions in this case. To investigate an actual bill, trace an item to the supplier entry or entries that could have supplied it. To assess the proposal before use, obtain the billing rule and the proposed mapping. If either is missing, state which comparison it prevents. Where both are specified, find what distinguishes charges and compare the mapped entries for suppliers’ records that call for different charges. If the translation erases that distinction, identify who determines the charge and what other information could distinguish those entries for them in time. Without such information the proposed method cannot guarantee the right charge. To warrant the guarantee, show how to obtain it throughout the proposed range. Compare the rules used on both sides and look for evidence of the actual translation under those rules (A.1.1 §4.6). A manually entered item might give the same bill.
 
    If a crossing obtains, it can serve as a selected relation. To establish positive membership, identify the structure itself by all four A.22 discriminators and show that it meets §4.2a, including the several bounded model-use constituents. `PressControlTeam`, a `BillingContext` label, `ContextMap_v3` as a `U.View`, its diagram and its publication supply no such grounds on their own.
 4. **Eight tests and settlement.** Governed base-structure and bounded-model-use individuals, A.22 identity and positive bounded-model-use membership witnesses, action-facing model-use needs, non-duplication, A.22 as direct locus, the relevant settlements, and by-value reliance are present.

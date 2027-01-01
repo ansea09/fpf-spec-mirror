@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OCN.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
-line_start: 105836
-line_end: 106123
+line_start: 106546
+line_end: 106833
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -43,7 +43,7 @@ Use an adequate specialist method directly. If you have enough alternatives for 
 
 ### C.40.OCN:2 - Problem
 
-Someone can show a need and someone else a working method, yet the method may work only where the need has already been met. Even a useful result within reach of one practitioner can be out of reach of the person who would use it. Where exactly do need and means meet, and what would have to change for them to meet elsewhere?
+Someone can show a need and someone else a working method, yet the method may work only where the need has already been met. Even a useful result within reach of one practitioner can be out of reach of the intended user. Where exactly do need and means meet, and what would have to change for them to meet elsewhere?
 
 ### C.40.OCN:3 - Forces
 
@@ -61,7 +61,7 @@ Someone can show a need and someone else a working method, yet the method may wo
 
 Work from either end. From a receiving difficulty, derive what someone would have to supply. From available means, derive which effects a practitioner could obtain. **Bring the answers together under the same conditions.** For each proposed contribution, keep the circumstances in which the change matters and those in which the holder can make it with the support available. Carry the circumstances shared by both into the next step. If the two cannot coincide, trace what prevents the contribution from reaching the user where and when it would help. Try changing the means or the use. Where a proposal would change agreed terms, check whose consent it needs. Use the terms in force until the change takes effect. Set the proposal aside if the obstacle remains. A known overlap establishes a possible use within those conditions. If overlap is unknown, ask what would establish it (§§4.3–4.5).
 
-The investigator, the holder whose work could change, the receiver of the contribution and those supplying evidence can be different people or systems. One person can also explore a change for their own use. Locate these roles closely enough to identify the work, horizon and protected conditions. Who will actually perform the work can remain open.
+The investigator, the holder whose work could change, the receiver of the contribution and those supplying evidence can be different agents. One agent can also investigate a change for its own use. If a team takes several roles, what reaches each member in time? Locate these roles closely enough to identify the work, horizon and protected conditions. Who will actually perform the work can remain open.
 
 | Ordinary term | Meaning in this Method | Nearest tempting overread |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ Start from a qualified demand or problem account when one exists. If the reason 
 
 Begin in the direction the receiving question leaves open. Work from an affected use towards possible support, from a technology towards other applications, or from a desired characteristic towards ways of obtaining it. Seek another direction where it could change the answer or a range of alternatives was commissioned. For each lead, record its source and the difference that could matter.
 
-**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? In a work record or an attempt you can observe, look for the same effect obtained without that condition (C.40.NU §4.2). What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? Check the proposed difference with the people doing the work or with evidence from it ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
+**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? In a work record or an attempt you can observe, look for the same effect obtained without that condition (C.40.NU §4.2). What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? With the proposed effect available, try the dependent step under the receiver’s conditions. Repeat the reasoning without it, allowing other means the receiver can use. Which new result, saving or choice follows? For an unsettled premise about their work, check with those doing it or use evidence from the work ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
 
 | Search move | Question that changes a candidate |
 | --- | --- |
@@ -175,7 +175,7 @@ When choosing which opportunity or question to consider next, declare the receiv
 
 **Which question is worth answering?** Take the next choice that could close a route. Hold the known facts fixed and find plausible answers that would change what can still be offered or what the receiver could use. Who could tell those answers apart before the choice? Compare the gain with delay, effort, risk and displaced work (C.11.DUA, A.15.9). Include what investigating could itself change or foreclose. Return the unresolved condition when we lack authority or the answer would come too late or cost too much. A proposed inquiry places no order.
 
-**Have we explored enough for this choice?** Ask the people affected what still troubles them about the proposed directions. If they are unavailable, look for unmet conditions in the work itself and keep any unconfirmed preferences open. What would change if an omitted consideration mattered, a forecast were wrong or two demands coincided? Where you can, work through the change with them. Otherwise compare its consequences under each plausible assumption that affects the choice. If it alters the next worthwhile action or reveals another use, revise the account and test that difference. If it leaves the next step intact, reserve the issue for the choice it could affect. People may reach clarity while a necessary fact remains unknown. They may also be ready to investigate and still disagree about what to choose. State what can be done now and what the person responsible must still settle (§5.2).
+**Have we explored enough for this choice?** Ask those affected what concerns or unmet conditions they see in the proposed directions. If they are unavailable, look for unmet conditions in the work itself and keep any unconfirmed preferences open. What would change if an omitted consideration mattered, a forecast were wrong or two demands coincided? Where you can, work through the change with them. Otherwise compare its consequences under each plausible assumption that affects the choice. If it alters the next worthwhile action or reveals another use, revise the account and test that difference. If it leaves the next step intact, reserve the issue for the choice it could affect. People may reach clarity while a necessary fact remains unknown. They may also be ready to investigate and still disagree about what to choose. State what can be done now and what the responsible party must still settle (§5.2).
 
 #### C.40.OCN:4.7 - Return the opportunity and reopen the affected premise
 
@@ -194,7 +194,7 @@ Use a short account when it carries the needed distinctions. These are content p
 
 The account may return a qualified candidate, a conditional candidate with a missing premise, a rejected direction with its reason, or an unresolved frame. It can stop without a recommendation. A source bibliography, score or diagram alone is none of these results.
 
-Start at the changed premise. Recover each use of it, including uses in advice, access to evidence and the reason for keeping material. Which conclusions still have independent grounds? With changed permissions, ask separately who can inspect each source and which operations they can perform with it. Reconstruct what each surviving way can establish on the material it can still use. Does excluding part of the material also exclude the people or conditions for whom the opportunity mattered? If so, restrict the claim or seek another source. Earlier work remains part of the history.
+Start at the changed premise. Recover each use of it, including uses in advice, access to evidence and the reason for keeping material. Which conclusions still have independent grounds? With changed permissions, ask separately who can inspect each source and which operations they can perform with it. Reconstruct what each surviving way can establish on the material it can still use. Does excluding part of the material leave any intended users or relevant conditions without support in the remaining evidence? If so, restrict the claim or seek another source. Earlier work remains part of the history.
 
 Keep a stepping stone whose next use has independent grounds. If only the lost use justified keeping it, find another use worth its cost or release it when permitted. Drop optional questions that can no longer change the choice, its grounds or another intended use. Discharge commitments or have them validly changed, reporting any obstacle. Use C.40.RQ for the affected opportunity. A recurring omission across different inquiries can call for revising the method itself. Use G.11 to refresh the source basis.
 

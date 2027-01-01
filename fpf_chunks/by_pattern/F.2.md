@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.2.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
-line_start: 147218
-line_end: 147428
+line_start: 148165
+line_end: 148375
 dependencies:
   - "A.11"
   - "A.7"
@@ -97,7 +97,7 @@ Name the source and edition, locate the passages that support the meaning, and r
 
 Ask: **“How does this source express the meaning?”**
 
-Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; where the Tech wording presupposes unfamiliar knowledge, use familiar terms for the same action, relation or object in the Plain designation. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into a source rule and its exceptions. Check both directions. Under the same assumptions, does each version still warrant the other's conclusions throughout the required range? A case admitted by just one defeats that comparison. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
+Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; where the Tech wording presupposes unfamiliar knowledge, use familiar terms for the same action, relation or object in the Plain designation. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into the source rules and exceptions that use it. If it replaces an operation, follow what a reader with the intended preparation can actually work out from its inputs. Which choices, grounds and intermediate results must still be available at the next step? Check both directions. Under the same assumptions, does each version still warrant the other's conclusions throughout the required range? A case admitted by just one defeats that comparison. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
 
 #### F.2:6.3 - Move C — Fence the result
 

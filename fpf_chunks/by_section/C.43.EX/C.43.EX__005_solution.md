@@ -6,12 +6,12 @@ section_id: "C.43.EX:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:4 — Solution"
-line_start: 111654
-line_end: 111742
+line_start: 112419
+line_end: 112507
 dependencies:
   - "C.28.CM"
   - "C.28.MR"
@@ -109,5 +109,5 @@ This argument rules out guaranteed separation within the time covered. Other rep
 
 State what the surviving accounts explain together. Separate what the design permits, what the operating rule would do under a change and what the performer actually used on this occasion. A report may have entered the calculation without altering the command. To attribute the change in the command to that report, show what would have differed without its contribution, including any substitute. To attribute a particular implementation, find evidence at the disputed connection. If all proposed mechanisms fail, revisit the timing, the proposed controlled quantity and the missing influences.
 
-Return the remaining alternatives to the person relying on the explanation. Would they all permit the same next action? If so, [use what they establish together](https://fpf.tools/C.43:4.2) for that action. Which differences still matter to the explanation itself? If removing a signal or slowing an update works under only some of them, take that difference to [the change of controller](https://fpf.tools/C.43.CT). Identify the observation worth obtaining before the change destroys it. If the change must proceed and we still need an explanation, [choose the intervention and the observation together](https://fpf.tools/C.28.IE:4). If the evidence cannot be obtained in time, keep the dependency open and say which choices still have grounds. Revisit a conclusion when the mode, information, authority or operating range on which it rests changes.
+Return the remaining alternatives to the recipient relying on the explanation. Would they all permit the same next action? If so, [use what they establish together](https://fpf.tools/C.43:4.2) for that action. Which differences still matter to the explanation itself? If removing a signal or slowing an update works under only some of them, take that difference to [the change of controller](https://fpf.tools/C.43.CT). Identify the observation worth obtaining before the change destroys it. If the change must proceed and we still need an explanation, [choose the intervention and the observation together](https://fpf.tools/C.28.IE:4). If the evidence cannot be obtained in time, keep the dependency open and say which choices still have grounds. Revisit a conclusion when the mode, information, authority or operating range on which it rests changes.
 

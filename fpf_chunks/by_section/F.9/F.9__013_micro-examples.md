@@ -6,12 +6,12 @@ section_id: "F.9:11"
 section_title: "Micro-examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__013_micro-examples.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:11 — Micro-examples"
-line_start: 149716
-line_end: 149725
+line_start: 150665
+line_end: 150674
 dependencies:
   - "A.10"
   - "A.13"
@@ -61,7 +61,7 @@ The labels below are readable aliases. An actual case resolves exact F.17 cells 
 
 1. **Participant versus Agent.** To test `Partial-overlap`, compare the parties represented in the BPMN collaboration with those bearing the responsibilities in PROV, under readings that identify parties in a common population. Establish all three cases in §6.1. The diagram element itself may represent a responsible party. A separate claim may affirm use of the label "actor" in one orientation table under a rule that preserves the stated participation distinction. That claim creates no local system-role kind or assignment occurrence.
 2. **Process design versus Activity occurrence.** A `Design-spec-to-run-occurrence` Bridge may explain the semantic connection. A separate claim can bound an explanatory use; it does not identify a run occurrence from a design artefact.
-3. **Observation versus SLO fulfilment.** A `Measurement-evidence-for` Bridge can relate the exact senses. A separate claim asks whether the observation sense is suitable for interpreting one named SLO comparison. A.10 handles ordinary evidence reliance; when an actual named assurance claim is current, B.3 supplies its bounded result for that use.
-4. **Subtype across OWL and a curated taxonomy.** An `Equivalence` Bridge obtains only under a profile whose relation condition includes the required class-level invariants. A separate claim asks whether one exact type-structure row may use that Bridge under its stated rule and zero material-loss tolerance.
+3. **Observation versus SLO fulfilment.** A `Measurement-evidence-for` Bridge can relate the exact senses. Check whether that Bridge suits the proposed use of the observation in one named SLO comparison. State what the check warrants (§4.2). A.10 handles ordinary evidence reliance; when an actual named assurance claim is current, B.3 supplies its bounded result for that use.
+4. **Subtype across OWL and a curated taxonomy.** An `Equivalence` Bridge obtains only under a profile whose relation condition includes the required class-level invariants. For the type-structure row you propose, test whether the Bridge suits that use under the stated rule and zero material-loss tolerance. State the judgement separately or identify what remains open (§§4.2, 12.3).
 5. **Accuracy in metrology versus data quality.** A `Partial-overlap` Bridge can make the shared word intelligible. A bounded-use claim may affirm that the label is suitable in one explanatory table without addressing transfer of measurement methods or values. Judge each proposed transfer separately.
 

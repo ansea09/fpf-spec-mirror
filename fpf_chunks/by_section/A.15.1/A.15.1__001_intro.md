@@ -6,12 +6,12 @@ section_id: "A.15.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:intro — Intro"
-line_start: 34493
-line_end: 34535
+line_start: 34669
+line_end: 34711
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ keywords:
 
 **Primary reader.** Engineers, operators, process owners, modelers, auditors, and FPF authors who need to establish what happened as performed Work and which claims the available evidence supports.
 
-**First useful object and short-account rule.** If you start from a log, find what makes an entry appear. Trace it back to the job, object and occasion. Could the same entry arise before performance or without it? Look for a trace produced by the action itself or ask someone who could observe it what happened and when. For example, dispatch may generate an inspection entry. Check whether a reading attributed to that inspection could have come from a test run or a copy. Name the candidate dated action and keep the evidence needed by §4.1 recoverable. A Work-only account may stop after admission. Add another enactment, containment, attribution or neighboring claim only when the receiving use needs it; §4.6 routes result, change, production, delivery and judgment claims.
+**First useful object and short-account rule.** If you start from a log, find what makes an entry appear. Trace it back to the job, object and occasion. Could the same entry arise before performance or without it? If it could, compare what each possible history would leave in the other records. If the difference still matters, look for a trace produced by the action itself or ask someone who could observe it what happened and when. For example, dispatch may generate an inspection entry. Check whether a reading attributed to that inspection could have come from a test run or a copy. Name the candidate dated action and keep the evidence needed by §4.1 recoverable. A Work-only account may stop after admission. Add another enactment, containment, attribution or neighboring claim only when the receiving use needs it; §4.6 routes result, change, production, delivery and judgment claims.
 
 Use the following route:
 

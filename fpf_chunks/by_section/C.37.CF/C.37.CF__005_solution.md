@@ -6,12 +6,12 @@ section_id: "C.37.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:4 — Solution"
-line_start: 95745
-line_end: 95831
+line_start: 96314
+line_end: 96400
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -33,7 +33,7 @@ Trace the work from what that reader has at the start to the result they need. A
 
 **When does the reader reach the rule?** Start before the choice of a row, branch or section. Determine which situations the entry condition admits. Within them, apply the instruction. For the others, find the rule that governs instead. If a row opens only when a test passes, even “if and only if” inside that row may leave a failed test without a decision. Compare the domain of the original rule with the domain reached in the procedure. A convention that excludes every unlisted permission could already settle the remaining cases. Check whether it applies here. To preserve a definition, use the entry to say when the question arises and the instruction to say how to decide it both ways (§5.1). [Check which operations the account supplies](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1).
 
-Use A.6.3.RT when a change of representation language or reasoning medium affects the operation. For a formal rule and its explanation in words, [try to recover the work from each](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Within one language and medium, use the relevant comparison of wording, narrative or omitted distinctions. A reader can explain a formula exactly and still put the wrong events into it. Follow the choice of subject through the calculation and back to the work, as in §5.4. Try changing the notation while keeping the interpretation fixed. Then keep the notation and test another reading of what its terms denote. If the reader has to devise a way to calculate or act, check where each text gives them that move. These findings establish what is available to compare. Improved performance needs its own evidence. If the Method's reusable semantics also changed, retain the A.3.1.MV identity/variant question and bound the description comparison accordingly.
+Use A.6.3.RT when a change of representation language or reasoning medium affects the operation. For a formal rule and its explanation in words, [try to recover the work from each](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Within one language and medium, use the relevant comparison of wording, narrative or omitted distinctions. A reader can explain a formula exactly and still put the wrong events into it. Follow the choice of subject through the calculation and back to the work, as in §5.4. Try changing the notation while keeping the interpretation fixed. Then keep the notation and test another reading of what its terms denote. Where possible keep both the notation and the model fixed and change how the reader reasons ([C.47 §4.2](https://fpf.tools/C.47:4.2)). Can someone who can check a proposed answer also find one? Take away the proposed answer. From the required result work back to an operation that could supply it. What would let the reader find that operation, obtain its inputs and know when to stop? A procedure can supply the search and still settle a choice the reader needs to learn to make. These findings establish what is available to compare. Improved performance needs its own evidence. If the Method's reusable semantics also changed, retain the A.3.1.MV identity/variant question and bound the description comparison accordingly.
 
 #### C.37.CF:4.2 - Choose the smallest informative contrasts
 
@@ -72,13 +72,13 @@ Before interpreting a correct answer, recover what each reader received. Include
 
 **Did a demonstration change the content?** [Set the illustrative details aside](https://fpf.tools/E.8:4.2.1.3). What could make the demonstrated answer fail within the intended range? From the general account and the stated preparation, justify the answer throughout or derive when and how to choose another operation. If only the demonstration supplied the decisive condition or inference, restore that contribution in the general explanation. To study the effect on actual performance, compare work with the same general explanation and different access to the demonstration. An observed benefit on the demonstrated task can leave independent use elsewhere open.
 
-Does the account show how to construct a rule for a discipline? Start with an operation in that discipline. Trace what it needs to a relation in the general method. Show how to find the participants and conditions of that relation in the material at hand. Derive a rule another practitioner could apply and justify its scope. Where two readings fit, vary a condition on which their prescriptions differ. Check where the account supplies the way to make each modelling choice. If you had to invent a way to choose, supply it as your addition.
+Does the account show how to construct a rule for a discipline? Start with an operation in that discipline. Trace what it needs to a relation in the general method. Show how to find the participants and conditions of that relation in the material at hand. Derive a rule another practitioner could apply and justify its scope. Where two readings fit, look for a change the job allows that would make their advice or its grounds differ (§4.4). If you establish that neither can differ anywhere in the intended use, keep the common conclusion. Check where the account supplies the way to make each modelling choice. If you had to invent a way to choose, supply it as your addition.
 
 To credit someone with constructing the rule, look for work in which the relevant choices were still theirs. In a trial for that purpose supply the general method and the disciplinary material and leave those choices open and ask for a rule and its justification. A justified construction can already cover the variations in the commission. Fresh numbers for an already specified calculation test a different skill. B.5.MR:4.3 explains how to assess a claim that someone used a transdisciplinary principle (L3) to construct a repeatable rule for a discipline (L2).
 
 For selection of the general approach, start before naming it. From the claim or action in the request derive what it would require. Find which entry in the text points from that need to the relevant concept, what objects and relations to seek and how to establish them. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. For evidence of independent selection, examine separate occasions when the request left the approach open. In a trial, give a new request with the help permitted in the work. Leave the type and decisive records to the reader. Include an unfamiliar field when the claim covers that transfer.
 
-To learn where readers get stuck, compare what they can report or explain with what they do. Check the order. A question before the attempt can teach the move. Asked afterwards, it can elicit something the reader learnt from the attempt. Where reports give only separate totals for the same people, work out how many must have had both outcomes and how many could have (§5.5, A.6.3 §4.5).
+To learn where readers get stuck, compare what they can report or explain with what they do. Check the order. A question before the attempt can teach the move. Asked afterwards, it can elicit something the reader learnt from the attempt. Where reports give only separate totals for the same participants, work out how many must have had both outcomes and how many could have (§5.5, A.6.3 §4.5).
 
 A missing basis leaves the affected conclusion open. A result under changed conditions can support that use within the conditions examined.
 

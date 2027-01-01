@@ -6,12 +6,12 @@ section_id: "F.9.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:5 — Archetypal Grounding"
-line_start: 150190
-line_end: 150221
+line_start: 151139
+line_end: 151170
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -60,7 +60,7 @@ A teacher wants a reader to recognize a recurrence. In this constructed comparis
 
 #### F.9.1:5.5 - The `nonEquivalent` warning
 
-An affirmative bounded-use claim says that the Bridge is suitable for placing two senses in the same comparison table. A separate negative claim rejects the proposed substitution use. A `nonEquivalent` note on the negative substitution claim can explain why the comparison heading gives no basis for replacement. The label does not make the Bridge `Disjoint`, set `CL=0`, negate another use, or prohibit a future use with different direction, rule, and tolerance.
+An affirmative bounded-use claim says that the Bridge is suitable for placing two senses in the same comparison table. A separate claim rejects substituting one term for the other because the first applies in a case the second excludes and the substitution must preserve applicability. A `nonEquivalent` note can point to that difference and explain why the comparison heading gives no basis for replacement. The label does not make the Bridge `Disjoint`, set `CL=0`, negate another use, or prohibit a future use with different direction, rule, and tolerance.
 
 #### F.9.1:5.6 - Anti-case: the gloss comes first
 

@@ -6,12 +6,12 @@ section_id: "C.39.MC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:5 — Archetypal Grounding"
-line_start: 102946
-line_end: 103003
+line_start: 103605
+line_end: 103662
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -66,7 +66,7 @@ Suppose checking the restricted evidence consumes a one-time authorisation. A pu
 
 Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. For the eligibility question alone you can stop checking it after the second failure. Replacing just one test leaves the other failure.
 
-**What must we tell the developer?** Here k = 1. Five messages suffice. Report that all three checks passed, name the sole failure or report multiple failures. Suppose any combination of results is possible, the developer has no other evidence of today's results and each check has an easier replacement that all candidates can pass. Today’s verdict separates a pass from any failure. Replacing the sole failed check separates that message from any other failure message. We need all five. If the developer already knows which tests failed, the need to transmit those findings disappears.
+**What must we tell the developer?** Here k = 1. Five messages suffice. Report that all three checks passed, name the sole failure or report multiple failures. Suppose any combination of results is possible, the developer has no other evidence of today's results and each check has an easier replacement that all candidates can pass. Today’s verdict separates a pass from any failure. Replacing the sole failed check separates that message from any other failure message. We need all five for the verdict. If the developer must also be able to name every remaining failure after any one replacement, we need eight distinct messages. Each test can stay in force. Two sets of failures that differ on that test must remain distinguishable when it stays. Reporting which of the three tests failed covers all eight sets. If the developer already knows which tests failed, the need to transmit those findings disappears.
 
 **Change what one revision can do.** Suppose the only possible revision replaces the equipment and changes the time allowance together. The new tests will settle both questions. Assume the team keeps the same standard of accuracy and the earlier accuracy finding still holds with the new equipment. After a failure on time, the team can skip the old equipment test. It still needs the accuracy result if the new tests could both pass. If it had already found failures on both time and equipment, stopping there would lose the answer about accuracy. One change to a source can affect several findings.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SOURCE-SET-SPACE-SUBSTRATE.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
-line_start: 41540
-line_end: 41944
+line_start: 41738
+line_end: 42146
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -256,6 +256,10 @@ Use them when:
 - or one bridge-loss note is the reason the relation is qualified.
 
 These qualifiers help explain the relation. They do not replace the recoverable source basis, the search-side and outcome-side spaces, or the declared relation and its applicable limitations. The source basis may be one set or the composition described in §4.7.
+
+**Can we follow the search in the new coordinates?** Suppose a finite search has known starts and moves and each candidate maps to one position. If the reports start at the beginning and cover every move, keep the permitted starts that give the first reported position. At each step take the permitted successors of the candidates still possible, then keep only those giving the next reported position. If reports can skip moves, allow every intervening sequence consistent with the reporting rule, including before the first report. Include any history and remaining budget that constrain the next move. This retains exactly the possible ends of that reported path when all permitted starts and moves are covered. Each survivor extends an allowed beginning, and every realisation of the path survives each step. Checking pairs of positions separately can switch candidates in the middle without a permitted move.
+
+To predict the position one move later under a given randomised search rule with known transition probabilities, add the chances of all successors mapped to it, for each possible current state. If the totals for each destination agree across all the states that the position can represent, the position suffices for this prediction. If the totals differ, retain the underlying state or average using a justified distribution over the possible states. Include stopping as an outcome. Repeat the comparison after each further move. To predict the next reported position instead, follow each possible course up to the next report, allowing for skipped moves and delay. Add the probabilities of courses giving the same next report. Include the chance of no further report. This calculation needs grounds for the chances of reporting as well as moving. If they are unknown, keep what follows across all reporting rules still possible. The distances between positions alone give neither the moves nor their chances.
 
 The substrate cites the qualifier definition on which it relies. A view can introduce a qualification that concerns only its representation. To compare an alternative source-to-outcome mapping, declare a separate substrate or mark the alternative as hypothetical. When evidence changes where an existing mapping applies, reconsider the conclusions you control. A change to a shared declaration belongs to its authorized maintainer. Follow the mapping actually in force for the use and retain earlier grounds where they still apply.
 

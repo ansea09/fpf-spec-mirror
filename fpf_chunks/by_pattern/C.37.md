@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 95144
-line_end: 95455
+line_start: 95713
+line_end: 96024
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -117,7 +117,7 @@ For a factual answer, start with what would establish or rule out the claim. For
 
 **Which sources would suffice?** For a question about a fact, keep any answer already established. If several answers remain possible, trace them back to differences in the subject. Imagine obtaining the same reports from those sources in two situations that call for different answers. To rely on the sources for an exact answer, rule out every such pair and show how to recover the answer from the reports. For a choice, if no action on a complete finite list works throughout, take each action in turn and keep one situation in which it fails. What could distinguish the situations behind those objections? Follow the production of the account back to where that difference was still visible. Look for another record of it or an independent way to establish it. Check what can be matched across records and what the receiver can actually read.
 
-To choose what to provide in advance, ask what success requires. For a promised share or chance of success, test one feasible rule against that condition and any individual guarantees ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). To guarantee success in every case, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. If nothing works in one possible situation, better information alone cannot secure that guarantee.
+To choose what to provide in advance, ask what success requires. For a promised share or chance of success, test one feasible rule against that condition and any individual guarantees ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). To guarantee success in every case, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action in time and the choices fit together. If several participants contribute, can each do their part using just what reaches them by their own deadline (C.32.LCA §4.4)? If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. If nothing works in one possible situation, better information alone cannot secure that guarantee.
 
 Try dropping a source and merging the situations that the receiver could then confuse. Test proposed omissions **together**. Retain independent corroboration or specific authority when the rule requires it. If obtaining a report can change what the receiver can still do, [include that change](https://fpf.tools/C.39:4.3.4.12).
 
@@ -195,7 +195,7 @@ When retention is needed:
 
 * To recover **what was eligible**, apply the rule then in force to the alternatives and conditions at that point. Which proposals were still open? A draft may already have been withdrawn.
 * To recover **what was chosen and why**, find the [choice that took effect](https://fpf.tools/A.15:4). Trace the premise from the source available then into the comparison the chooser [actually made](https://fpf.tools/A.10:4.6). Recomputing the same answer from another source can justify it today while leaving that history open.
-* To **choose again under a changed rule**, return to the first operation the change could affect. If it changes which alternatives reach the chooser, [recover the inputs before that selection](https://fpf.tools/A.10.1:4.4). If it changes what people would propose, the old submissions alone cannot tell you what will arrive.
+* To **choose again under a changed rule**, return to the first operation the change could affect. If it changes which alternatives reach the chooser, [recover the inputs before that selection](https://fpf.tools/A.10.1:4.4). If it changes what participants would propose, the old submissions alone cannot tell you what will arrive.
 
 Where the record falls short, keep the missing distinction or a way to recover it in time. If neither is possible, say which question remains open. A reference can suffice if it keeps the necessary material accessible.
 

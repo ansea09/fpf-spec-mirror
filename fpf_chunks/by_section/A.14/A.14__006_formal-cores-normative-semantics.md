@@ -6,12 +6,12 @@ section_id: "A.14:5"
 section_title: "Formal cores (normative semantics)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__006_formal-cores-normative-semantics.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:5 — Formal cores (normative semantics)"
-line_start: 33754
-line_end: 33849
+line_start: 33928
+line_end: 34023
 dependencies:
   - "A.1"
   - "A.15"
@@ -73,7 +73,7 @@ Several expressions of one episteme can have different text lengths, pagination 
 * **POR‑4 (Kind integrity).** x and y must share the same **measure kind** and **unit** (or a declared conversion).
 * **POR‑5 (Boundary compatibility).** For physical wholes, the whole’s boundary encloses the union of its portions; cross‑boundary “leaks” are interactions, not portions.
 
-Check POR-2 separately for the chosen measure. For an admitted disjoint decomposition `y = x ⊔ r` under POR-3, `μ(y) = μ(x) + μ(r)`. A nonnegative remainder gives `μ(x) ≤ μ(y)`. If `μ(y)` is finite and both terms are positive, this proves `0 < μ(x) < μ(y)`. Where the decomposition is unavailable, justify the comparison separately.
+Check POR-2 separately for the chosen measure. To test a proposed portion, delimit x and the remainder r independently of the amount sought. Establish that they cover y without overlap and that the measure adds over this division (C.13 §4.1.1). This gives `μ(y) = μ(x) + μ(r)` even before deciding which measured parts qualify as portions. A nonnegative remainder gives `μ(x) ≤ μ(y)`. If `μ(y)` is finite and both terms are positive, this proves `0 < μ(x) < μ(y)`. Where the decomposition is unavailable, justify the comparison separately.
 
 If a proposed proper part has zero measure or the same measure as the whole, use a measure that distinguishes the portion and remainder, or retain the separately justified part relation under its own pattern.
 

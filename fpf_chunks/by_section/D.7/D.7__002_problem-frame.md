@@ -6,12 +6,12 @@ section_id: "D.7:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:1 — Problem frame"
-line_start: 116145
-line_end: 116152
+line_start: 116968
+line_end: 116975
 dependencies:
   - "C.32.LCA"
   - "C.43"

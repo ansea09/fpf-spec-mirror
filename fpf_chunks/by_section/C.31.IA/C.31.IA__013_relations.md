@@ -6,12 +6,12 @@ section_id: "C.31.IA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__013_relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:12 — Relations"
-line_start: 87323
-line_end: 87328
+line_start: 87798
+line_end: 87803
 dependencies:
   - "C.31"
   - "C.32"

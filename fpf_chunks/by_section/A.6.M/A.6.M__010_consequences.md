@@ -6,12 +6,12 @@ section_id: "A.6.M:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:9 — Consequences"
-line_start: 28105
-line_end: 28119
+line_start: 28275
+line_end: 28289
 dependencies:
   - "A.10"
   - "A.20"

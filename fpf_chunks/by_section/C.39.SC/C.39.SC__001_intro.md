@@ -6,12 +6,12 @@ section_id: "C.39.SC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:intro — Intro"
-line_start: 98717
-line_end: 98722
+line_start: 99306
+line_end: 99311
 dependencies:
   - "A.17"
   - "A.18"

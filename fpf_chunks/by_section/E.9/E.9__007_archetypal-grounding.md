@@ -6,12 +6,12 @@ section_id: "E.9:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:5 — Archetypal Grounding"
-line_start: 123691
-line_end: 123727
+line_start: 124563
+line_end: 124599
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,7 +67,7 @@ A short decision account can now carry the useful result:
 
 These paragraphs supply the bounded content decision; they are not answers copied into every inspection row. Its exact grounds are the existing E.8 explanation, the stipulated supplier guarantees and the performed comparison. The related conversion operation remains unchanged. No new date kind, source-independent interpretation or general record schema is selected. A changed supplier guarantee reopens the affected interpretation; an actual reader failure would reopen the explanation or its support.
 
-Now South changes to mixed orders without row-level information. Consider a new South row containing `03/04/2026`. “The source order for this row is unknown” can be a valid investigation result. “Convert this row using day/month/year” would require the missing premise. The author can still settle the content decision to preserve the earlier results, represent the new unknown and stop that row's conversion pending a trustworthy interpretation. The missing date order does not prevent explaining that boundary. It does prevent choosing between March 4 and April 3 from this record alone. If the proposed public method instead promised to convert every row without obtaining such information, the author would have to change that promise or stop the dependent decision.
+Now South changes to mixed orders without row-level information. Consider a new South row containing `03/04/2026`. “The source order for this row is unknown” can be a valid investigation result. “Convert this row using day/month/year” would require the missing premise. The author can still settle the content decision to preserve the earlier results, represent the new unknown and stop that row's conversion pending a trustworthy interpretation. The missing date order does not prevent explaining that boundary. It does prevent choosing between March 4 and April 3 from this record alone. If the proposed public method instead promised to convert every row without obtaining such information, the author would have to stop the dependent decision until the missing support was secured or whoever could change the promise agreed to revise it.
 
 Suppose South then supplies a verified date of April 3 for that specific row. That is also the date the same characters gave in the earlier South files. What did the new evidence restore? The reader can use that date for this row. For the next South row with the same characters and no such evidence, either interpretation is still possible. The author can show how to use a separately confirmed result while keeping the instruction to stop an unresolved conversion. Restoring the old supplier-wide rule would give readers a way to make an unwarranted choice on the very next row.
 

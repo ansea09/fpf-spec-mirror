@@ -6,12 +6,12 @@ section_id: "A.20:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:4 — Solution"
-line_start: 45376
-line_end: 45491
+line_start: 45584
+line_end: 45699
 dependencies:
   - "A.10"
   - "A.15"
@@ -127,7 +127,7 @@ For a `StructuralReinterpretation` use, receive the A.6.4 arrow r and q, a C.2.1
 
 A.20 returns only a `ConstraintValidityResult` for that named internal constraint. That result may enter the case basis for the separate A.6.4 current-case judgement; the current facts remain separate, and the result reidentifies neither r nor q and records no application. It leaves `EntityOfConcernRef` as an entity reference and adds no `KindBridge` or UTS row. An isomorphism or lens, including reverse `put` and Put-Get or Get-Put laws, enters only as a separately current reversibility claim under its own governor.
 
-When several inputs receive one description, first find the answers each input allows. For a choice of action, an input with no acceptable action defeats a guarantee over the range. If you can identify that input as the actual one, you have established infeasibility here. Even without identifying it, you can conclude infeasibility here if at least one case still fits the evidence and none of the cases that fit admits an acceptable action. More detail alone cannot then supply an action. If you must act, resolve the conflict or supply the missing means. If each admits an answer but none works throughout the group, the description alone loses a distinction the use requires. If an answer is common to the group, can the receiving operation produce it? Compare its actual returns with the allowed intersection. Where the operation can give a common answer, correct a wrong return without refining the description. If the job also calls for reconstructing the source, check which further distinctions that takes.
+When several inputs receive one description, first find the answers each input allows. For a choice of action, an input with no acceptable action defeats a guarantee over the range. If you can identify that input as the actual one, you have established infeasibility here. Even without identifying it, you can conclude infeasibility here if at least one case still fits the evidence and none of the cases that fit admits an acceptable action. More detail alone cannot then supply an action. If you must act, resolve the conflict or supply the missing means. If each admits an answer but none works throughout the group, the description alone loses a distinction the use requires. If an answer is common to the group, can the recipient obtain it in time? For a guarantee based on the description alone, find a way of using the receiving operation that returns an answer in the common set on every required occasion. A possible correct return still allows failure. If the recipient can choose a reliable way already, correct the use of the operation. Otherwise reconsider the operation, the available means or the information it can use. For a finding about one actual return, compare it with what that case requires, applying §4.3 if the case is uncertain. If the job also calls for reconstructing the source, check which further distinctions that takes.
 
 Use F.9 separately only when the current claim also needs an obtaining semantic correspondence between two F.17 local senses. Keep its bounded-use claim, optional `CL`, evidence, and reliance separate; A.20 creates none of them.
 

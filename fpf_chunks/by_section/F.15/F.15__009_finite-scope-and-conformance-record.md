@@ -6,12 +6,12 @@ section_id: "F.15:7"
 section_title: "Finite scope and conformance record"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__009_finite-scope-and-conformance-record.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:7 — Finite scope and conformance record"
-line_start: 152032
-line_end: 152082
+line_start: 152983
+line_end: 153033
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -72,7 +72,7 @@ FiniteHarnessScope:
   SelectedStructureRefs[]?:
   SelectedStructureDescriptionRefs[]?:
   TriggeredRuleRefs[]:
-  ExcludedClaimsAndNearestNonUses[]?: # only when F.19 admits the grounded boundary
+  ExcludedClaimsAndNearestNonUses[]?: # state required scope limits and apply F.19 to any extra warning
 
 ```
 
@@ -97,7 +97,7 @@ UnificationConformanceRecord:
   PublicationFormRefs[]?:
   PresentationCarrierRefs[]?:
   CurrentnessRelationRefs[]?:
-  NonAdmittedUses[]?: # only when F.19 admits the grounded boundary
+  NonAdmittedUses[]?: # include required negative findings and apply F.19 to any extra warning
   ReopenTrigger:
 ```
 

@@ -6,12 +6,12 @@ section_id: "E.11.FIND:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:6 — Bias-Annotation"
-line_start: 129356
-line_end: 129359
+line_start: 130258
+line_end: 130261
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -23,5 +23,5 @@ keywords:
 
 ### E.11.FIND:6 - Bias-Annotation
 
-Your own vocabulary favours practices like yours. An expert’s quick correction can hide a whole operation from you. Ask how another participant handles the same difficulty without that expert. An agent confined to a public index may be very good at finding passages in that index. Establish what the person or agent could see, whom they could ask and what their answer leaves for somebody else to do.
+Your own vocabulary favours practices like yours. An expert’s quick correction can hide a whole operation from you. Ask how another participant handles the same difficulty without that expert. An agent confined to a public index may be very good at finding passages in that index. Establish what each participant could see, whom they could ask and what their answer leaves for somebody else to do.
 

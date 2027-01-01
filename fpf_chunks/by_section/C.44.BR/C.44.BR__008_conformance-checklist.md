@@ -6,12 +6,12 @@ section_id: "C.44.BR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:7 — Conformance Checklist"
-line_start: 112644
-line_end: 112651
+line_start: 113413
+line_end: 113420
 dependencies:
   - "A.15.10"
   - "A.15.7"

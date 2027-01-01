@@ -6,12 +6,12 @@ section_id: "C.30:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:2 — Problem"
-line_start: 82117
-line_end: 82139
+line_start: 82555
+line_end: 82577
 dependencies:
   - "A.1"
   - "A.10"
@@ -88,7 +88,7 @@ Engineering teams use "architecture" for several different things:
 
 These uses are all useful in ordinary engineering speech, but they cannot carry the same FPF claim. The core distinction is the one used across FPF: actual subject-relation occurrences; the A.22 structure selected from them; the `ArchitectureRelation` that may obtain between that structure and one holon; a C.2.1 claim about the holon, relation, or structure; the Description episteme or view; the representation and publication objects; and any project decision about changing architecture are different objects.
 
-**Start with the work behind the names.** If you have a diagram, take one link. Read its legend or check the convention against a documented connection. If you have only a difficulty with the work, find where the job stalled or the outcome fell short. Trace what was needed there and how it could have been supplied. For a proposed service with no attempt yet, start from what it must provide. If the diagram or the work suggests an exchange, look for what the parties send, receive and use. For a proposal, try arranging that exchange. For a claim about existing work, check the records or watch an occurrence. The four questions below can then remind you which claims you can make.
+**Start with the work behind the names.** If you have a diagram, take one link. Read its legend or check the convention against a documented connection. If you have only a difficulty with the work, find where the job stalled or the outcome fell short. Trace what was needed there and how it could have been supplied. For a proposed service with no attempt yet, start from what it must provide. If the diagram or the work suggests an exchange, look for what the parties send, receive and use. For a proposal, try arranging that exchange. For a claim about existing work, first derive what the established configuration and evidence imply (§4.1). If the question remains open, what record or observation could distinguish the arrangements? The four questions below can then remind you which claims you can make.
 
 1. Are we recovering an actual architecture relation, considering a candidate structure, or only reading a representation?
 2. For an actual architecture claim, which subject relations obtain and which A.22 structure is selected from them?

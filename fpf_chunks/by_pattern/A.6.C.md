@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.C.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
-line_start: 17989
-line_end: 18526
+line_start: 18096
+line_end: 18633
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -177,13 +177,13 @@ When unpacking contract-like wording or deciding what the terms and acts togethe
 
 **Find out what has taken effect.** Identify what has to be established, for whom and as of when. If a decision depends on it, who must decide and by when? Identify the terms in force and the events, if any, that triggered particular duties. Establish when each change took effect and which work it covers. Where someone made a request, compare it with those terms. Did the provider undertake anything new in response? If the provider changes, [who still owes work on cases already open, and on which clock?](https://fpf.tools/A.2.8:4.3)
 
-Trace the finding or decision back to what it depends on and when each contribution matters. For each contribution check the terms for any undertaking to supply it and identify who owes what to whom. Check whether the terms allow a different way of providing the same result. Establish which tasks are due even if they yield no usable result and which choices the terms reserve for someone else. A contribution can enter the work, supply a condition for acceptance and be due under a separate undertaking. Establish each connection on its own grounds. For composition of the work use B.1.5.EW §4.2. For separate undertakings see §5.4.
+Trace the finding or decision back to what it depends on and when each contribution matters. For each contribution check the terms for any undertaking to supply it and identify who owes what to whom. Check whether the terms allow a different way of providing the same result. Establish which tasks are due even if they yield no usable result and who retains each choice under the terms and how long it must stay open. A contribution can enter the work, supply a condition for acceptance and be due under a separate undertaking. Establish each connection on its own grounds. For composition of the work use B.1.5.EW §4.2. For separate undertakings see §5.4.
 
 **Which cases are we checking?** [Derive the covered occasions from the undertaking](https://fpf.tools/F.12:4) before matching them to reports. One occurrence may give rise to several reports or leave none. Recover the event that starts each obligation and what would discharge it. When the undertaking calls for a timely opportunity to act, [trace what the recipient could still change](https://fpf.tools/C.41.OF:4.1). Distinguish the information provided, the choice it enabled and the work that followed. See §§5.3–5.4.
 
 **Was the promised result accepted?** Compare what was promised, what the provider actually produced and what the provider declared ready. What, if anything, did the authorised party accept, and on which terms? If the results differ, find out whether the parties agreed to a substitution and what became of the original obligation. When did delivery occur? When was notice given? When did the recipient learn of the result? Check each event the rule needs. One act can have several effects.
 
-**When did acceptance take effect?** If the rule recognises tacit acceptance, identify whose conduct counts and what made it count here. If an event by itself has the prescribed effect, establish the event and the rule. This does not establish that a person assented, even tacitly. For each way to accept that the terms recognise, find the last required event or elapsed period and anything that can prevent or reverse the effect. Distinguish a condition that postpones acceptance from a right that continues after it. Use an earlier decision only where the terms allow it and it covers the result, recipient and conditions at issue. If a fresh decision is required, establish that it was made. If acceptance confers a right, when can the recipient first exercise it and for how long? See §5.5.
+**When did acceptance take effect?** If the rule recognises tacit acceptance, identify whose conduct counts and what made it count here. If an event by itself has the prescribed effect, establish the event and the rule. That effect alone leaves assent open. Whose conduct would express assent, even tacitly, and on whose behalf would it count? For each way to accept that the terms recognise, find the last required event or elapsed period and anything that can prevent or reverse the effect. Distinguish a condition that postpones acceptance from a right that continues after it. Use an earlier decision only where the terms allow it and it covers the result, recipient and conditions at issue. If a fresh decision is required, establish that it was made. If acceptance confers a right, when can the recipient first exercise it and for how long? See §5.5.
 
 **Which period does the right cover?** Identify the work or results to which it applies and the dates the terms use to include them. The period covered can start before the recipient can exercise a right. What, if anything, must they do first (§5.5)?
 
@@ -443,7 +443,7 @@ A buyer asks for a repair proposal. The supplier counters with an offer to deliv
 
 Now vary the terms the parties adopt. If the buyer can accept a proposal only with an expert opinion, the opinion is a prerequisite for acceptance. If the supplier undertakes to arrange a consultation, it must arrange it even if the buyer can accept the proposal without the opinion. Both clauses can apply together. In neither case need the expert be authorised to accept the proposal for the buyer. And if the parties adopted the counteroffer instead, even an adverse assessment can complete the order for an assessment.
 
-Suppose the expert is to warn the supplier in time to change its plans. An early forecast can discharge that undertaking while the outcome remains unknown. Check what was still open to the supplier when the forecast arrived (§4.1). A warning delivered after the last chance to revise comes too late. Ignoring a timely warning does not make it late.
+Suppose the expert is to warn the supplier in time to change its plans. An early forecast can discharge that undertaking while the outcome remains unknown. Check what was still open to the supplier when the forecast arrived (§4.1). What could the supplier still arrange then? Include time to decide, notify those doing the work and put the new plan into effect. Delivery by the stated date can still be too late for that purpose. A supplier can also ignore a timely warning.
 
 **Which terms should we seek from the expert?** For a new order the buyer requires a proposal with a signed opinion by day 10. Given a signed opinion by day 7, the supplier promises to include it and deliver the proposal within two days of receiving it. Otherwise the supplier remains free to wait. The expert controls when the supplier receives the opinion and whether it is signed. Assume all dates are counted from the same start. Receipt by the supplier of a signed opinion by day 7 suffices. Allow a later or unsigned opinion and the supplier could keep its terms without delivering by day 10. Even a signed opinion on day 8 would leave delivery optional. Check the expert’s ability to meet day 7 before commissioning the work (§4.3.1).
 

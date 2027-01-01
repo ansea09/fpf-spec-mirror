@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.CRC.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
-line_start: 65027
-line_end: 65250
+line_start: 65314
+line_end: 65537
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -157,7 +157,7 @@ An ordinary comparison sentence or existing calculation can carry this result wh
 
 Which plan would give us `B`? If we can adopt it, [include that alternative](https://fpf.tools/PSDA.5:4.5) with its costs and commitments. If the current plan still qualifies, we can gain `B − A` by replanning alone. In either case compare the proposal with the best plan using the old means. The difference `D − B` can be negative even when the proposal improves on current output. Compare the two capacities at their best only if `D` too is the best attainable output. If the old plans have no best member or finding one is costly, bound their outputs. If the upper bound falls below `D`, the proposal beats every plan with the old means on output. Check costs and other protected results separately.
 
-**How far can we count on a rate per unit?** Suppose the best use of the old means delivers `B`. For every increase `x` under consideration, suppose we can show that no plan can deliver more than `B + p x`. For a maximization problem, minimize the negative of output. With strong duality and an attained dual optimum, relaxing a constraint by `x` lowers the bound on that minimum by its optimal multiplier times `x` (§11). Reversing the sign gives the upper bound on output. Use matching units and the same objective and other constraints. If several optimal multipliers are available, each gives a bound. For the proposed change use the tightest you can establish (§5.3). A local estimate alone gives us no such guarantee. To claim the full gain `p x`, find one feasible plan that reaches the bound.
+**How far can we count on a rate per unit?** Suppose the best use of the old means delivers `B`. For every increase `x` under consideration, suppose we can show that no plan can deliver more than `B + p x`. For production that adds across activities, find how much each available activity produces and how much of each resource it uses per run. Try assigning nonnegative weights to the resources so that the weighted consumption covers the output for every method. Multiply each comparison by the nonnegative number of runs planned for that activity and add. Output cannot exceed weighted resource use. If use also adds across activities, it cannot cost more in these weights than the weighted sum of the resource limits. If the old plan reaches it and just one limit rises by `x`, the weight on that limit gives `p`. If the old plan falls short of the bound, include the gap in the upper bound on the gain. For a dual bound with the same change to the right side of a resource limit, minimize the negative of output. With strong duality and an attained dual optimum, relaxing a constraint by `x` lowers the bound on that minimum by its optimal multiplier times `x` (§11). Reversing the sign gives the upper bound on output. Use matching units and the same objective and other constraints. If several optimal multipliers are available, each gives a bound. For the proposed change use the tightest you can establish (§5.3). A local estimate alone gives us no such guarantee. To claim the full gain `p x`, find one feasible plan that reaches the bound.
 
 Work back from that target. If every plan still needs another stage with a fixed limit of `L` units of output, we need `B + p x ≤ L`. For `p > 0` this allows at most `(L − B) / p` extra units at that rate. Check every limit. To find the limit directly, make `x` a choice in the plan. How far can we increase it while respecting the limits, fulfilling the obligations for the period and delivering `B + p x`? Check whether we can attain the limiting size itself. If we can mix two feasible plans in any proportion and obtain the same weighted averages of their capacities and outputs, reaching the bound at both ends proves it throughout the interval. The weighted average of the two bounds is the bound for the mixed plan. For indivisible changes check the available sizes. A bound can exclude a promised gain at one of those sizes even when the rate alone cannot tell us what we will gain. A plan that falls short settles only what **that plan** can do.
 

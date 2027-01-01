@@ -6,12 +6,12 @@ section_id: "E.18.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:4 — Solution"
-line_start: 138876
-line_end: 139122
+line_start: 139795
+line_end: 140041
 dependencies:
   - "A.10"
   - "A.15"
@@ -123,7 +123,7 @@ Each Method, qualifying MethodDescription, WorkPlan, work-entry result, dated Wo
 
 Begin with the alternatives the recipient is considering. If the recipient needs to find a way forward, work back from the required result. Try changing who supplies a missing contribution or when it becomes available (A.22.CGUS §4.1). For each candidate, follow the operation to the inputs it needs and the restrictions the larger undertaking imposes. Trace the necessary conditions to where they hold, and ask which differences among possible cases change the answer. For two stages that must join, both may be individually enabled yet their outputs may belong to incompatible configurations. Check the configuration when the recipient needs the joint continuation. When one established condition already excludes that continuation, that fact can settle the question. An ordinary explanation can also identify what remains unknown. Use it directly when sufficient.
 
-[Find when the conditions must hold together](https://fpf.tools/A.22.CGUS:4.1.1). For a choice depending on a test, determine what the decision maker can know by then. A test that returns an inconclusive result can activate a specified alternative. When no message arrives, establish what the rule permits in silence. For a guaranteed choice, take all the cases the decision maker still cannot distinguish. Rule out each action that would be unauthorised or block completion in any of them. Check the remaining choices with the information available at each later decision, including whether they ensure completion in time (A.22.CGUS §4.1). If every permitted choice fails in at least one of those cases, the proposed arrangement cannot guarantee completion. If the evidence leaves a choice open, state what remains to be established. To find a remedy, try making the difference visible earlier or changing the preparation so that one response works across the cases (§4.0). Take any proposed change of commitment to those entitled to decide.
+[Find when the conditions must hold together](https://fpf.tools/A.22.CGUS:4.1.1). For a choice depending on a test, determine what the decision maker can know by then. A test that returns an inconclusive result can activate a specified alternative. When no message arrives, establish what the rule permits in silence. For a guaranteed choice, take all the cases the decision maker still cannot distinguish. Rule out each action that would be unauthorised or block completion in any of them. At each later choice, group the possible courses again by what that participant can tell at that point. Courses the first participant could distinguish may now require one instruction. Work out the instructions together. After changing an earlier choice, check which courses and messages are now possible and whether the instructions still ensure completion in time (A.22.CGUS §4.1). If every available response fails in some case still possible at that choice, the earlier instructions that can lead there cannot guarantee completion. Try changing them. Rule out the guarantee for the arrangement only when every permitted set of instructions can fail. If the evidence leaves a choice open, state what remains to be established. To find a remedy, try making the difference visible earlier or changing the preparation so that one response works across the cases (§4.0). Take any proposed change of commitment to those entitled to decide.
 
 Use the numbered recovery branch below only when a named use depends on the identity and qualification of the unfolding organization as an E.18.3 structure. Comparison, publication and stronger reliance retain their own requirements for the claims made. That recovery preserves the membership and current-result distinctions; it is not a prerequisite for understanding or correcting an ordinary route-like card.
 

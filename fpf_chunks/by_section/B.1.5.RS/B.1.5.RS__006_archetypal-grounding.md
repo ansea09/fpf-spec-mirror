@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:5 — Archetypal Grounding"
-line_start: 48915
-line_end: 48972
+line_start: 49150
+line_end: 49207
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -48,7 +48,7 @@ The change from “estimate the quantity” to “support this decision” makes
 
 Could snapshots replace continuous observation as a group responds to its leader? A snapshot can show the pose at the instant of capture. Establishing that the group held it throughout the interval requires further grounds.
 
-Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. For each replacement, check both what the participants could coordinate in time and what the observations would still establish about their performance (§4.3).
+Could a cue appear and its response window close between snapshots? For the proposed schedule, identify what the participant must decide at each opportunity, including whether to wait. Which possible courses could give the participant the same snapshots and timing information by then? What response, including any permitted wait, could still work in time on every one of those courses? If none works throughout, those observations alone cannot guarantee coordination. Two possible courses requiring incompatible responses suffice to show this, but even if every pair admits a response the whole group may admit none. Check that the participants can carry out their choices together (§4.3). A difference visible only after the window closes may still explain a failure. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. For each replacement, check both what the participants could coordinate in time and what the observations would still establish about their performance (§4.3).
 
 Suppose either way of observing the group gives the evidence needed. Recording snapshots saves one minute in isolation. But continuous recording leaves the camera ready for the next test, saving five minutes of setup there. With the tests back to back and no other change, switching to snapshots costs four minutes overall. If the next test uses another camera either way, the one-minute saving remains. Which test must follow (§4.3)?
 

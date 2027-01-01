@@ -6,12 +6,12 @@ section_id: "C.22.1:9"
 section_title: "Worked moment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__010_worked-moment.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:9 — Worked moment"
-line_start: 71977
-line_end: 72016
+line_start: 72338
+line_end: 72377
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -73,7 +73,7 @@ For larger offers with one trial and a strict ranking, [§7.2](https://fpf.tools
 
 A first passes after 2 hours and 120 calls, B after 6 hours and 480 calls. Both finish at 85/100. These are observed costs to first pass. Neither minimum cost nor a budget guaranteeing another pass follows. Could A do it in 120 calls without a supplier choosing its configuration for this task? Start before that choice and count its calls too, for both setups. To infer acquisition, establish prior performance under comparable conditions. A failure followed by a pass brackets the observed change between checks.
 
-**Transfer?** Use the same 100 cases of an adjacent family before and after. A rises from 60 to 70 passes. At least ten former failures now pass and at most all forty. Either fits. Retain sixty or thirty earlier successes respectively. B stays at 60 yet might have gained and lost forty. Match individual results (C.2.2:4.3). For causes account for repeated testing, other training and help (§8). Retention beyond the run and a repeatable new solution class remain untested.
+**Transfer?** Suppose the same 100 cases of an adjacent family were evaluated before and after. A rises from 60 to 70 passes. At least ten former failures now pass and at most all forty. Either fits. Retain sixty or thirty earlier successes respectively. B stays at 60 yet might have gained and lost forty. To find the actual changes, match individual results (C.2.2:4.3). To judge the whole adjacent family, establish which other cases these results can cover (§8). For causes account for repeated testing, other training and help (§8). Retention beyond the run and a repeatable new solution class remain untested.
 
 If A had different prior exposure, reopen that comparison. Keep the observed histories. Choosing a setup requires the selector’s rule.
 

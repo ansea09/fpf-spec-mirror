@@ -6,12 +6,12 @@ section_id: "A.7:5"
 section_title: "Solution — The Clarity Lattice (normative distinctions & vocabulary)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__007_solution-the-clarity-lattice-normative-distinctions-vocabulary.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:5 — Solution — The Clarity Lattice (normative distinctions & vocabulary)"
-line_start: 30512
-line_end: 30658
+line_start: 30682
+line_end: 30828
 dependencies:
   - "A.1"
   - "A.10"
@@ -117,7 +117,7 @@ When “we updated the spec” matters, identify what changed. Did the claims, E
   - **PhaseOf** — a proper temporal restriction of the same continuing individual, admitted under A.14 and its direct identity rule; Work parts use A.15.1.
   - **System-role assignment** — a System is the `HolderSystemSlot` value in one obtaining occurrence of a directly admitted `U.SystemRoleAssignment` species.
 
-To use a list to establish membership, compare the rule for adding or removing an entry with the rule for joining or leaving the group. For a count, fix the instant or period and what counts as one member. Use the events that confer or end membership to check for missing, premature, obsolete and duplicate entries. Count each qualifying member once. If the rule makes entry itself effective, verify that the roster is the one it designates and that the entry took effect. Formal inclusion alone establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
+To use a list to establish membership, compare the rule for adding or removing an entry with the rule for joining or leaving the group. For a count, fix the instant or period and what counts as one member. Check the starting membership and the events that confer or end it for missing, premature, obsolete and duplicate entries. Count each qualifying member once. If those facts are incomplete, compare the counts in the histories consistent with the evidence and the rules. When at least one fits and the count is the same throughout, it is established even if who belongs remains open (A.6.REL §4.2). If the rule makes entry itself effective, verify that the roster is the one it designates and that the entry took effect. Formal inclusion alone establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
 
 #### A.7:5.7 - Match composition to its subject
 

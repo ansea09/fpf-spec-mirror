@@ -6,12 +6,12 @@ section_id: "F.15:13"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__015_archetypal-grounding-worked-cases.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:13 — Archetypal Grounding - worked cases"
-line_start: 152255
-line_end: 152320
+line_start: 153206
+line_end: 153271
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -85,7 +85,7 @@ A service owner can ask what status a service-management scheme assigned for Jul
 
 F.15 result:
 
-* SCR-F15-S14 requires F.10 for the status family/value, target, scope, window, source condition, and intended use, or the exact defining or testing rule for the current status claim.
+* SCR-F15-S14 requires F.10 for the status family/value, bearer, target, scope, window, source condition, and intended use, or the exact defining or testing rule for the current status claim.
 * If the comparison uses a semantic correspondence, check it under SCR-F15-S12 and S13. To use the uptime measurement to judge service fulfilment, check the applicable measurement and acceptance rules. A shared label or row establishes neither claim.
 * Observation evidence and A.10 reliance are not the status value, comparison result, assurance claim, or F.15 result.
 * Use B.3 only when an actual named assurance claim is current. If a direct rule requires that claim for this use, recover it first; materiality or slice membership alone establishes no assurance claim.
@@ -110,7 +110,7 @@ F.15 result:
 * RSCR-F15-E9 keeps the prior occurrence fixed and identifies the exact later endpoint/profile candidate.
 * RSCR-F15-E10 requires the Equivalence predicate and dependencies to be true for a separately identified occurrence; new witnesses or `CL` do not suffice.
 * The constrained-fragment substitution is a separate bounded-use claim with its own rule, tolerance, polarity, and reliance.
-* For the C.29 comparison, identify which OWL classes correspond to which formal concepts. In the chosen formal context compare the sets of objects under each concept, or compare their attributes in reverse inclusion order (F.7 §11.4). For OWL entailment, class inclusion must hold in every model of the ontology. Check that the ontology has a model before treating the inclusion as evidence of a meaningful restriction. What warrants carrying an inclusion from one account to the other? Test both directions inside the stated fragment. If the proposed correspondence concerns adjacency itself, test that predicate separately. In a finite diagram of immediate neighbours, find how the drawing indicates which concept has the larger extent. Follow paths in that direction to recover strict order, including cases with no direct edge. Account for equality separately. C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
+* For the C.29 comparison, identify which OWL classes correspond to which formal concepts. In the chosen formal context compare the sets of objects under each concept, or compare their attributes in reverse inclusion order (F.7 §11.4). For OWL entailment, class inclusion must hold in every model of the ontology. Check that the ontology has a model. For a claim that the subclass can have members, also find a model with such a member. A class empty in every model is included in every class. What warrants carrying an inclusion from one account to the other? Test both directions inside the stated fragment. If the proposed correspondence concerns adjacency itself, test that predicate separately. In a finite diagram of immediate neighbours, find how the drawing indicates which concept has the larger extent. Follow paths in that direction to recover strict order, including cases with no direct edge. Account for equality separately. C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
 
 #### F.15:13.5 - Peak-hours status proposal
 
@@ -119,6 +119,6 @@ A team proposes `PeakHoursAvailabilityStatus` as a new family because one existi
 F.15 result:
 
 * SCR-F15-S14 fails if F.10 or the applicable status rule shows only a changed window or use.
-* RSCR-F15-E11 compares the exact family/value, target, scope, window, source condition, and use rather than the suffix.
+* RSCR-F15-E11 compares the exact family/value, bearer, target, scope, window, source condition, and use rather than the suffix.
 * Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, keep the family. Establish the applicable value from results for the new window and state that window with it. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
 

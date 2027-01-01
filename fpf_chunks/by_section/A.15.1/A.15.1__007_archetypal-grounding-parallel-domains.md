@@ -6,12 +6,12 @@ section_id: "A.15.1:6"
 section_title: "Archetypal grounding (parallel domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__007_archetypal-grounding-parallel-domains.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:6 — Archetypal grounding (parallel domains)"
-line_start: 34801
-line_end: 34903
+line_start: 34977
+line_end: 35079
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ The following constructed cases use stipulated project facts and the full §4.1 
 #### A.15.1:6.0 - Work admission in two change cases
 
 - **Transformation with unresolved Work admission:** `LunarTideRise-2026-07-27` may be identified under A.3.4 as a Transformation of the exact water body over the stated interval. The supplied account leaves Work admission unresolved: it has not established an actual performer `U.System` with an A.13 agency basis for the tidal action, a Method that the performer followed, or containment of the complete occurrence under a declared local Work-to-System rule. If Work recognition matters to the receiving use, return to the missing premises under the full §4.1 admission test. Keep any independently supported Transformation claim.
-- **Self-directed Work.** In this model a person contains two distinct components under A.14, the System regulating a stretch and the limb being stretched. Suppose the System meets the local criterion for regulating the stretch towards its target under the given conditions and holds the covering assignment (§4.0). For five minutes it actually follows the assisted-stretch Method within the person’s boundary. With the stipulated construction and containment facts (§§4.1, 6), this establishes Work. A separate F.6 attribution relates it to that assignment. The case facts meet the local predicate for stretching the limb. In the A.6.1 application, the affected-limb argument is bound to that same limb. The binding alone would not establish that it was stretched. Neither claim requires a primitive self-relation. Recover the actual parts and relations afresh for another action.
+- **Self-directed Work.** In this model a person contains two distinct components under A.14, the System regulating a stretch and the limb being stretched. Suppose the System meets the local criterion for regulating the stretch towards its target under the given conditions and holds the covering assignment (§4.0). For five minutes it actually follows the assisted-stretch Method within the person’s boundary. With the stipulated construction and containment facts (§§4.1, 6), this establishes Work. Suppose also that the System performed this stretch as the task entrusted to it under that assignment. This is the further fact used for the F.6 attribution. The case facts meet the local predicate for stretching the limb. In the A.6.1 application, the affected-limb argument is bound to that same limb. The binding alone would not establish that it was stretched. Neither claim requires a primitive self-relation. Recover the actual parts and relations afresh for another action.
 
 These branches test admitted facts, not human resemblance. A non-human or molecular-scale System can perform Work when its A.1 admission, A.13 local kind and criterion, classification, obtaining assignment for the scope, working situation, and window, evidence adequate for those core claims, exact performance history, actual enacted Method, extent, and containment facts under at least one declared local Work-to-System rule combine with the occurrence's A.1:4.2 construction to satisfy the full §4.1 test; unfamiliar agency is not a reason to reject it. If a receiving use also claims the exact assignment under which that Work was performed, check F.6 separately after admission. Add an A.13 characteristic profile only for a Grade, autonomy or profile claim, a criterion-dependent characteristic, or a named assurance use.
 

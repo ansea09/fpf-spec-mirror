@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 62131
-line_end: 62211
+line_start: 62400
+line_end: 62480
 dependencies:
   - "A.17"
   - "A.18"
@@ -99,9 +99,9 @@ For a reader who can already use those evaluation questions, the existing ration
 
 #### C.2.8:5.5 - Who chose the cases and who supplied the criteria?
 
-A teacher and a learner arrange a lesson. Either can make either of two choices, with exactly one person making each choice. Record who chose the cases (A) and who supplied the criteria (B). For each lesson we can also ask whether the same person did both (S). For an actual lesson, look for who proposed the cases, who could replace them and whose choice settled which ones to use. For B identify who supplied the criteria for this lesson. Check separately who devised them and who chose which ones to use if those questions matter. Match both contributions by lesson. If the participants chose jointly, the assumed two single choices need revision. A record of who taught the lesson alone would leave all four assignments open under these rules (§4.3).
+A teacher and a learner arrange a lesson. Take them as two distinct participants. Either can make either contribution, with just one participant making each contribution. Record who chose the cases (A) and who supplied the criteria (B). For each lesson we can also ask whether the same participant did both (S). For an actual lesson, look for who proposed the cases, who could replace them and whose choice settled which ones to use. For B identify who supplied the criteria for this lesson. Check separately who devised them and who chose which ones to use if those questions matter. Match both contributions by lesson. If they chose the cases or supplied the criteria jointly, revise the assumption of a single contributor for each. A record of who taught the lesson alone would leave all four assignments open under these rules (§4.3).
 
-**What if I can inspect two fields?** Any two of A, B and S determine the third. Compare A and B to obtain S. Given A and S, keep the person in A if S says “same”, otherwise take the other person. Given B and S, apply the same rule starting from B to recover A. With more participants, “different” may leave several candidates. If the third question concerned an independent choice with two possible answers, all eight lists could occur. Two bits together would then fail even though the possible answers to each pair of questions look exactly as before (§4.6).
+**What if I can inspect two fields?** Any two of A, B and S determine the third. Compare A and B to obtain S. Given A and S, keep the participant in A if S says “same”, otherwise take the other participant. Given B and S, apply the same rule starting from B to recover A. With more participants, “different” may leave several candidates. If the third question concerned an independent choice with two possible answers, all eight lists could occur. Two bits together would then fail even though the possible answers to each pair of questions look exactly as before (§4.6).
 
 **What if I can read just one bit for the question asked?** I need three fields for guaranteed answers to all three questions. Suppose I have room for two. Each assignment is equally likely and the request is independent of the assignment. Reading A or B alone leaves the chances of “same” and “different” equal. Storing A and S instead of A and B saves `Pr(S asked) − Pr(B asked)` bits per question on average under §4.6. I would keep B in preference to S if asked about B more often.
 

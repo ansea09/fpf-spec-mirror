@@ -6,12 +6,12 @@ section_id: "C.29.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:4 — Solution"
-line_start: 80848
-line_end: 80940
+line_start: 81286
+line_end: 81378
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -85,7 +85,7 @@ among available candidates. The two cases again exhaust the choices. Earlier cho
 Trace a particular input when its result is wanted or the state, order or output meaning is unclear. For a whole class derive the result from the operations.
 
 * For a loop, try describing the answer for the part already processed. For a running count this can be “after reading the first `j` items, `s` counts the successes among them”. Both numbers may change. Check the statement before the first iteration. Assume it holds at the start of an iteration and show why it holds again when that iteration ends. Such a statement is a **loop invariant**. Derive the answer from it and the exit condition. If that leaves something missing, try including the missing relation and check the stronger statement from the start. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
-* For a finite composition substitution may suffice. For randomization give the probability argument. Relate sampling assumptions and sample count to the error claimed.
+* For a finite composition substitution may suffice. For randomization give the probability argument. Work back from the error you need to avoid. For a guarantee about absolute error, one available argument uses its square. Whenever the error magnitude reaches a positive tolerance, the squared error is at least the tolerance squared. Elsewhere it is nonnegative. Divide an upper bound on the expected squared error by the tolerance squared to bound the probability of that event. How large a sample would make this fraction small enough? For a fixed positive number of independent readings with the same mean and finite variances, add their variances and divide by the square of the count to get the variance of the average. This is the expected squared error in estimating their common mean. If `V` is a finite upper bound on each variance, their sum is at most the count times `V`, so the expected squared error is at most `V` divided by the count. For equal variances, taking `V` equal to that variance gives equality. To keep the probability of reaching the tolerance at most `α > 0`, divide `V` by the product of `α` and the squared tolerance. Round the sample count up and use at least one reading. Recheck it if readings share a source of error, the quantity to estimate differs from their mean or the stopping rule depends on the readings (§5.5).
 * For a continuing interaction, identify the responses due on particular occasions and what has to hold throughout. Check each that applies, including the intervening states where they matter. Show what lets the next step take place.
 
 A trace covers that case. Tests can expose failures or support empirical findings. For a device or finite precision arithmetic, check how far the exact argument carries (§4.5 and C.29.3).

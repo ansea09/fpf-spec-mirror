@@ -6,12 +6,12 @@ section_id: "B.5.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:4 — Solution"
-line_start: 54469
-line_end: 54564
+line_start: 54716
+line_end: 54811
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -89,11 +89,11 @@ If you can choose how to ask, fix one way to form the request from what the send
 
 **Can we recover all the results from one?** Look for a change that preserves the defining conditions and takes one permitted result to another. Can the recipient perform it with what remains? For two results, retaining the reply and applying a known operation that exchanges them gives both from either. For a finite family of reusable results with decidable equality and a finite list of single-input transformations with decidable applicability and definite outputs, start with the reply. Apply each transformation to each newly obtained result where it applies, retaining only new results. This stops because each result needs processing once. A first missing result along any sequence would have been obtained when we processed its predecessor. The collection therefore contains everything reachable by these transformations. Does it exhaust the required family from every permitted start? Where operations consume their inputs, check that one execution can supply the required collection (§4.3).
 
-**When may we discard a duplicate?** Before discarding one result as a duplicate, check what the recipient must still be able to tell apart, including which objects they must receive. Check also that each transformation is available on both or neither and gives equal results where available (MATH.2 §4.3). Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
+**When may we discard a duplicate?** Before discarding one result as a duplicate, check what the recipient must still be able to tell apart, including which objects they must receive. For the finite construction above, if the job requires exact answers and availability after every step, group results by those answers and available operations. For each available operation, separate members that lead to different groups. Repeat until no split is needed. The groups then agree on answers and available steps after any sequence, one step at a time (MATH.2 §4.3.1). Where the objects themselves are due, preserve their identities. Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
 
 **What must we prepare before the reply?** Suppose one choice of extra inputs has to serve a finite list of possible replies, all distinguishable in time to choose how to finish. The preparation leaves the possible replies unchanged. Under the conditions in §4.3, find the alternative sets of additions for each reply. If one reply has no sets, that reply defeats the guarantee. Otherwise take one set for each reply and form the union, trying every combination. Again drop duplicates and strict supersets. Any preparation that works must contain one sufficient set for each reply, hence one of these unions. Covering a union suffices because the recipient can choose the corresponding construction on receiving the reply (§5.2).
 
-When the recipient must choose a step before distinguishing the replies, group the possible replies by what the recipient will know at that step. For each group find a single action that leaves a way to finish throughout the group. Check the choices together. If later the same person or a successor cannot tell which earlier path was taken, use one instruction wherever their information is the same. The availability of a different construction for each reply alone leaves this open ([C.39.SA §4.3](https://fpf.tools/C.39.SA:4.3)).
+When the recipient must choose a step before distinguishing the replies, group the possible replies by what the recipient will know at that step. For each group find a single action that leaves a way to finish throughout the group. Check the choices together. If later the same agent or a successor cannot tell which earlier path was taken, use one instruction wherever their information is the same. The availability of a different construction for each reply alone leaves this open ([C.39.SA §4.3](https://fpf.tools/C.39.SA:4.3)).
 
 **Can we count on finishing if we try again?** Suppose the list of situations is finite, the performer knows which situation holds at each step and each situation records everything that affects success, available steps and possible outcomes. Each offered step finishes and has at least one possible outcome. Mark the situations in which the required result is already in hand. In each round add those in which the performer can choose a step whose every allowed outcome was marked before this round. Keep such a step. Where the method dictates the step, test that step with all its possible outcomes.
 

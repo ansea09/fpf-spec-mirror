@@ -6,12 +6,12 @@ section_id: "E.4:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4/E.4__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.4 — FPF Ecosystem Architecture: Framework Families, Products and DPF Suites"
   - "E.4:1 — Problem frame"
-line_start: 117106
-line_end: 117113
+line_start: 117929
+line_end: 117936
 dependencies:
   - "C.20"
   - "C.33"
@@ -47,7 +47,7 @@ keywords:
 
 ### E.4:1 - Problem frame
 
-This pattern helps FPF users, framework authors and stewards answer any of these questions as they create, extend or use an FPF-grounded pattern ecosystem. What belongs to FPF itself, to the FPF Core or to a domain or local framework? Which records carry relation and edition claims? Which patterns define publication, access, naming, source, currentness and quality work?
+This pattern helps FPF users, framework authors and stewards answer any of these questions as they create, extend or use an FPF-grounded pattern ecosystem. How do principles and methods from different patterns guide a single design? What belongs to FPF itself, to the FPF Core or to a domain or local framework? Which records carry relation and edition claims? Which patterns define publication, access, naming, source, currentness and quality work?
 
 Primary `EntityOfConcern`: the FPF-grounded pattern ecosystem for one named ecosystem question. For a first answer, name the question and classify the likely case. Point to the pattern that addresses it, or state which distinction is missing. Open a complete ecosystem-architecture record only when the answer must settle durable architecture or support later reliance.
 

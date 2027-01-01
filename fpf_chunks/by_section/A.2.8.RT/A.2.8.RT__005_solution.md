@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:4 — Solution"
-line_start: 10244
-line_end: 10269
+line_start: 10342
+line_end: 10369
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"
@@ -25,9 +25,9 @@ keywords:
 
 #### A.2.8.RT:4.1 - Ask what would count as a refusal
 
-Start with the conduct at issue, its object, the parties and the occasion. Who could say no to whom? Try each direction separately. Recover the applicable arrangement, its reach, the facts bringing it into force and any competing grounds. Include rights that apply without an individual grant. For each party ask:
+Start with the conduct at issue, its object, the parties and the occasion. Who could say no to whom? Try each direction separately. Recover the applicable arrangement, its reach, the facts bringing it into force and any competing grounds. Include rights that apply without an individual grant. Before relying on a list of requests, ask whom the rule protects. Who might be unable to make a request under the proposed arrangement? Is asking a condition of the duty, one way to exercise a right or a way to call attention to a duty already in force? For each party ask:
 
-- If they refrain or act, **whose claim** could they fail to meet? For a claim held against another, name what the other owes this holder, including any condition, choice of means or duty to refrain. A beneficiary of good conduct need not be the person to whom it is owed.
+- If they refrain or act, **whose claim** could they fail to meet? For a claim held against another, name what the other owes this holder, including any condition, choice of means or duty to refrain. The conduct may benefit someone other than the holder of the claim.
 - If they choose to act, **whose demand to refrain** could they disregard as unfounded? A liberty relative to another in this respect means no duty to that other to refrain. It supplies no claim to their help. Check duties towards others and any requirement for positive authority separately.
 - By doing what could they **change** these positions, and whose position would change? Identify the power and the corresponding exposure to change. If a party is immune to this attempted change by this actor, the actor lacks that power over them. A duty not to exercise an effective power is different: check both the effect and the breach.
 
@@ -45,5 +45,7 @@ Trace each surviving claim to its current counterpart. A replacement performer m
 
 Apply [A.2.8.PER](https://fpf.tools/A.2.8.PER:4.1) for the permission finding actually needed. Ask whether one course can meet the applicable terms together. Duties to different parties may compete for the same act or means. Find the overlap in scope or time, including a partial overlap. Keep what can be honoured outside the conflict. Apply established precedence or obtain a decision from someone competent to resolve the overlap. Where unresolved, identify what is justified on every remaining reading and preserve the chance to challenge or comply before it is lost.
 
-If the holder cannot act, work back from the last useful occasion. Is a duty of assistance unmet, a designation missing, proof unavailable to the deciding party or an effective means absent? Pursue the relevant claim, obtain the missing act, change [how authority is checked](https://fpf.tools/A.21.AU:4) or arrange the means. Do not infer a duty to supply those means merely from the liberty. Where the task was only to determine the positions, return that answer without exercising anyone's right.
+**Who may choose the time?** Try changing when the holder acts while meeting the other conditions. Would refusing that time breach a duty to the holder? Can the other party set a different time or only propose one? Whose agreement, if any, would make the change effective, and when? Ask separately about the act, receipt of the decision and any check. A right to receive a decision by a deadline can leave the exact time of delivery open. A promise to let the holder act at a chosen time may still leave the service free to decide when to check.
+
+**Could the holder exercise the right?** When could the act still have the intended effect? Check any separate deadline for exercising the right. Work back through recognition, decision and performance. Which acts, if any, are reserved to the holder? What counts as that holder’s own act under the rule? Could the holder or an authorised representative complete the acts open to each in time? Is a duty of assistance unmet, a designation missing, proof unavailable to the deciding party or an effective means absent? Pursue the relevant claim, obtain the missing act, change [how authority is checked](https://fpf.tools/A.21.AU:4) or arrange the means. Do not infer a duty to supply those means merely from the liberty. Where the task was only to determine the positions, return that answer without exercising anyone's right.
 

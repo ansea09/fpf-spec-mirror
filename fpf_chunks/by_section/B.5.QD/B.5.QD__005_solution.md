@@ -6,12 +6,12 @@ section_id: "B.5.QD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:4 — Solution"
-line_start: 56259
-line_end: 56389
+line_start: 56508
+line_end: 56642
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -52,7 +52,11 @@ If an inference lacks a step, ask for it. If an operation succeeds, where else w
 
 **Can a hidden change reveal a missing operation?** Suppose the reports give totals for specified groups of quantities. For each quantity introduce one unknown change. Set the sum of changes within each reported group to zero. To investigate a particular missing total over unrestricted real quantities, set the sum over its group to one. Solve these simultaneous linear equations. Any change affecting that total could be scaled to give one, so inconsistency rules out all such changes under these assumptions. With restrictions on values, seek a nonzero difference allowed by the restrictions. Two possible arrangements with identical reports and different required totals establish that the reports cannot settle the question.
 
-Now suppose each permitted operation adds the same amount to every member of one such group and leaves the rest alone. Use the hidden changes as weights on the quantities. Every operation changes the weighted total by the amount added times the sum of the weights in its group, hence by zero. A desired operation that changes this total requires another means. Look for a group whose weights do not sum to zero. Measuring it distinguishes the two arrangements. Allowing a nonzero uniform change on it breaks this particular restriction. Either result can leave other obstacles. The two lists of groups can differ. Check the cancellation for the list that governs each inference (§5.3).
+Now suppose each permitted operation adds the same amount to every member of one such group and leaves the rest alone. Use the hidden changes as weights on the quantities. Every operation changes the weighted total by the amount added times the sum of the weights in its group, hence by zero. A desired operation that changes this total requires another means. Look for a group whose weights do not sum to zero. Measuring it distinguishes the two arrangements. Allowing a nonzero uniform change on it breaks this particular restriction. Either result can leave other obstacles.
+
+**Can the reason no hidden change exists give us the operation?** For finitely many quantities and groups over the unrestricted reals, eliminate the unknown changes one at a time. Keep track of which multiples of the original equations you add or subtract. If elimination gives zero equal to a nonzero number, the equation for the wanted group must have entered with a nonzero multiplier. It alone had a nonzero right side. Scale the multipliers together until the wanted group has multiplier −1. On the left all terms cancel. So the remaining groups with their multipliers give exactly the wanted sum. Use the same combination on the reports. If the same groups can instead be changed by arbitrary signed amounts, add the corresponding multiplier throughout each group. The changes at each position add to one inside the wanted group and zero elsewhere, since those are its coefficients in the sum. If no contradiction arises, set free changes to zero and solve back for the others to obtain the hidden change.
+
+The two lists of groups can differ. Work with the list governing each inference. Check whether the arithmetic and intermediate changes are allowed (§5.3).
 
 Use variations that have a reason in the work. The following are common ways to construct them.
 

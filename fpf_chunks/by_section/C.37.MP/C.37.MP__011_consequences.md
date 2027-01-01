@@ -6,12 +6,12 @@ section_id: "C.37.MP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__011_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:9 — Consequences"
-line_start: 95681
-line_end: 95686
+line_start: 96250
+line_end: 96255
 dependencies:
   - "A.10"
   - "A.3.1"

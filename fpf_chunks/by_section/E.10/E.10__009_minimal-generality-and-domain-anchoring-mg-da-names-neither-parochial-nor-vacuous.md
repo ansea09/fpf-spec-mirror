@@ -6,12 +6,12 @@ section_id: "E.10:7"
 section_title: "Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__009_minimal-generality-and-domain-anchoring-mg-da-names-neither-parochial-nor-vacuous.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:7 — Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
-line_start: 125336
-line_end: 125466
+line_start: 126218
+line_end: 126348
 dependencies:
   - "A.10"
   - "A.15"
@@ -98,7 +98,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 #### E.10:7.4  - Global tests (apply after 7.2 and 7.3)
 **MG-DA-T1 (Reach of the designation).** For a `KernelToken`, check the grounds for the common meaning under MG-K1. For a local or discriminator token, check that the definition distinguishes its intended value under the relevant scheme. A contrast is useful when the alternative would change identification or use.
 
-**MG-DA‑T2 (Object‑of‑talk).** Choose a head noun that identifies the subject area unambiguously. Avoid free-floating metaphors. Try the short name in the instruction or claim people will use. If it could prompt action on the drawing when the equipment must change, or suggest a vertical rank when the question concerns what a whole includes, choose the noun, verb and necessary qualifier together (F.18:4.3.1).
+**MG-DA‑T2 (Object‑of‑talk).** Choose a head noun that identifies the subject area unambiguously. Avoid free-floating metaphors. Try the short name in the instruction or claim as each intended recipient will use it. If it could prompt action on the drawing when the equipment must change, or suggest a vertical rank when the question concerns what a whole includes, choose the noun, verb and necessary qualifier together (F.18:4.3.1).
 
 **Test what the short form leaves open.** From the wording, the material available at that point and the preparation you can assume, work out which first operations and stopping points the instruction allows. For a familiar turn of phrase, also try the first operation it suggests. What would it act on and when might the reader stop? A prediction about which operation they will try first is a separate claim. Check it against evidence of actual attempts when it matters (C.45 §4.3). Read the words as covering every case they suggest, even without *all*. Look for a promise or burden that goes beyond the job. Then try to finish with just one convenient case. Check for anything left unproved or undone. With the cases fixed, try counting the most obvious sign of completion as success. Could that sign appear while the work still falls short, or could the work succeed without it? Use the job, the source or the applicable rule to settle what counts and who may choose. Show how the reader can tell in time where the difference matters. Keep a short form that already does the job. For an ordinary phrase use this comparison in [F.19 §4.3.1](https://fpf.tools/F.19:4.3.1). A local wording repair can end there.
 

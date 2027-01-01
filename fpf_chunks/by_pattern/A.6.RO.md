@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RO.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
-line_start: 19193
-line_end: 19442
+line_start: 19352
+line_end: 19601
 dependencies:
   - "A.4"
   - "A.6"
@@ -41,7 +41,7 @@ Every supplier could keep its promise and the recipient could still be unable to
 
 * A supplier can save work by relying on another report. The other supplier may be counting on the same saving.
 * Naming the version can let the recipient use a shorter report. The notice can arrive after the decision.
-* A single course of action may suit several different findings. The next person may need to know which finding justified it.
+* A single course of action may suit several different findings. The next recipient may need to know which finding justified it.
 * Asking for more detail can expose something that must stay private. Restricting the choice of report may suffice.
 
 ### A.6.RO:4 - Solution
@@ -159,7 +159,7 @@ If you can limit **combinations** instead, try the same reasoning with each comp
   If the provider knows all that other evidence in time and knows the required exact answer, the count simplifies for finite cases. For each body of other evidence, count the different answers still possible. At least that many distinct outcomes are needed or two different answers would look alike. Number the answers separately within each group of cases sharing that evidence. Both parties know which numbering applies. With all assignments allowed, the largest count suffices, since the same numbers can serve again in every other group (§5.1).
 
   If some notices are forbidden or would disclose too much, test the **whole assignment**, including what bystanders could learn. Splitting a group can break a promise of confidentiality. If sending a notice competes with acting on it, compare [what can be done within the shared reserve](https://fpf.tools/C.26.3.OR:4.6).
-* **Can the recipient carry out the decision?** Trace what the actual instructions or program allow for every permitted combination. A common argument can cover many combinations. To establish actual performance, use records of the work and seek further observation only if it could resolve a material gap. Allow time to identify the reports, compare them and act. If a commitment has to be made earlier, or someone else has to decide later, choices that work separately may be incompatible. Work back from what [must remain possible](https://fpf.tools/C.39:4.3.4.12) and check the choices together, including any reliance on the same people or equipment. Even after different starts, [each participant needs a rule they can follow on their own evidence](https://fpf.tools/C.32.LCA:4.4.2).
+* **Can the recipient carry out the decision?** Trace what the actual instructions or program allow for every permitted combination. A common argument can cover many combinations. To establish actual performance, use records of the work and seek further observation only if it could resolve a material gap. Allow time to identify the reports, compare them and act. If a commitment has to be made earlier, or someone else has to decide later, choices that work separately may be incompatible. Work back from what [must remain possible](https://fpf.tools/C.39:4.3.4.12) and check the choices together, including demands on the same performers, services or equipment. Even after different starts, [each participant needs a rule they can follow on their own evidence](https://fpf.tools/C.32.LCA:4.4.2).
 * **Does changing the offer change the work?** If the choices alter the possible events, the evidence from retained options or the resources for using it, derive [what could happen under each arrangement](https://fpf.tools/A.3.3:4.4.1) afresh. A conflict under one arrangement need not persist under another (§5.3).
 
 Find who can revise the terms and establish what has actually taken effect. On a further change, return to the distinctions that relied on the changed report. Could a new option be confused with one still in use? Could a new question require an observation the provider is about to stop making?
@@ -226,7 +226,7 @@ A binding offer, by contrast, changed the meeting choices themselves. A shorter 
 
 ### A.6.RO:6 - Bias-Annotation
 
-The person negotiating a shorter report can usually see the cost of preparing it. A later investigator may be the only person to notice what was lost. Include that use if it is owed. A need for a verdict does not of itself warrant asking everyone for the underlying records.
+Whoever negotiates a shorter report may know what it costs to prepare. A later investigator may be the first to discover what was lost. Include that use if it is owed. A need for a verdict does not of itself warrant asking everyone for the underlying records.
 
 ### A.6.RO:7 - Conformance Checklist
 

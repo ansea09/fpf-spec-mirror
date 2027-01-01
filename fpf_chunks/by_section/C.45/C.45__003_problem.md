@@ -6,12 +6,12 @@ section_id: "C.45:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:2 — Problem"
-line_start: 113077
-line_end: 113082
+line_start: 113848
+line_end: 113853
 dependencies:
   - "A.15.11"
   - "A.16.1"

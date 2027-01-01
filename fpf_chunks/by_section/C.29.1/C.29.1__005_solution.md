@@ -6,12 +6,12 @@ section_id: "C.29.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:4 — Solution"
-line_start: 79912
-line_end: 80445
+line_start: 80333
+line_end: 80882
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -218,6 +218,12 @@ There can be at most as many groups as objects. Each split is necessary. Availab
 
 If only certain combinations can be supplied, compare admissible combinations with the same summaries directly. Replacing just one argument may be impossible.
 
+**What if the next state is random?** Suppose a finite set of states is divided into disjoint groups and the system follows one fixed Markov transition law. From each state we know the probabilities of the next state, and the past adds nothing once we know the present state. We want one rule predicting the probabilities of the next group from the present group alone, valid from every starting state. For each starting state and target group, add the probabilities of the transitions from that state into the group. Compare these totals for states in the same starting group. Any difference rules out the rule we want. Starting in one state or the other would require different predictions from the same information.
+
+If the totals agree within each group, use them as its transition probabilities. After any group history of positive probability the weights of the present states may change. Averaging equal totals still gives the same prediction. If totals disagree within the present group, its smallest and largest totals for each target group bound that target’s probability. For a known starting distribution, keep the weights of the states in the observed group and divide by their sum. Pass these weights on according to the transition law and repeat at each observed group. A zero sum calls for checking the model and record. If the question is only whether the probability of a given group reaches a threshold, compare the totals for that target from states in the same present group with the threshold. If all give the same verdict, so does any weighted average. Different verdicts rule out a common answer when every start is allowed. Different probabilities alone need not do so.
+
+For one prediction about the original groups, divide each starting group by its list of totals. Equal lists suffice. **Do we want the same rule to work on the finer groups themselves at every step?** Recompute the totals for the new target groups and split again until nothing changes. Each split adds a group and there are only finitely many states. Every adequate partition retaining the original distinctions must separate states with different totals for an original group. Otherwise adding its finer probabilities would give equal totals. After each forced split the same argument applies to the new groups. This gives the coarsest refinement with its own transition law. Can the observer identify these finer groups, and can the device retain them? A probability law need not reveal which group the system entered. [Follow the possible paths](https://fpf.tools/C.39:4.3.5) through the observations. If the surviving states span several required groups, what would reveal the difference in time?
+
 **Can I write the next note from the one I kept?** I may be working alone, replacing a note each time I learn something. If I design each note from the full history, my second design can require something I have already erased.
 
 Ask what you must still be able to do after erasing the earlier note. Imagine making a table with one row for each possible beginning and a column for each way the input could continue. Enter the required final answer in each cell. With a complete table, a row is an instruction for answering from the remaining inputs. Give identical rows the same mark. When the next input arrives, keep only the columns starting with it. Drop that input from the column headings. The answers that remain form a row in the next table. Use the mark for that row. You need never recover the earlier inputs.
@@ -362,7 +368,7 @@ Suppose you know the size `n` of a collection and a list of `m` features. For ea
 
 **Recover the groups without listing every combination.** Start with one group of n. Introduce the features one by one. Each group stands for an exact set of the features introduced so far. We know its size without knowing its members. To split the occupied groups on a new feature X, visit their sets T in increasing order of size.
 
-1. For each group whose set contains a feature outside T, pick one such feature and request it once per member of that group. This list fits by construction. Every match uses up **all** members of those groups, since nobody else qualifies.
+1. For each group whose set contains a feature outside T, pick one such feature and request it once per member of that group. This list fits by construction. Every match uses up **all** members of those groups. No member outside them has a requested feature, and each listed place takes a distinct member.
 2. The maximum number of X's you can add counts the members with X among groups whose sets are contained in T. Every such member is free. Subtract the counts with X already found for proper subsets of T. This gives the split of T itself. Keep the old groups until the pass is complete.
 
 For a group of size t, the known subtotal plus any trial count from 0 through t gives the length of the X part to try. A shorter list always fits if a longer one fits. Test the middle count and keep the half still possible. At most `⌈log₂(t + 1)⌉ ≤ t` answers suffice. Summed over the groups this gives at most `mn` answers in all. A list can have n places. Budget for finding subsets, forming lists and solving the assignments. If you can inspect the members, tally directly.
@@ -391,11 +397,21 @@ Include the cost of matching IDs to contributions when reporting group losses.
 
 For later queries on feature groups, count up to `H` per source within each group. Cross out named sources. Each remaining count is exact or already meets `H`.
 
-**Must you produce the evidence?** Fix the test again. Source `i` supplied `bᵢ` qualifying records. After notice you must produce any `h ≥ 1` distinct survivors. How few records can you keep? First check that the full collection guarantees `h`. Then try a cap of one per source, then two, and so on. At the first cap `t` with `Σᵢ min(bᵢ, t) ≥ h + k·t`, keep exactly `h + k·t` within the cap. At most `k·t` can go. [Section 5.10](https://fpf.tools/C.29.1:5.10) shows how concentrating supplies can raise the cost of that promise.
+**Must you produce the evidence?** Fix the test again. Source `i` supplied `bᵢ` qualifying records. Keep a selection `S` now. After withdrawals you have to identify and present `h ≥ 1` distinct survivors by a deadline. How few records can you keep? First establish what you will learn about the withdrawals before you have to choose the records. Can you see which are gone? Could an unavailable record still look usable? Include what access to the records themselves reveals.
+
+**If you will know the losses**, require `min_E |S ∖ L(E)| ≥ h` over the possible events or combinations `E`, where `L(E)` contains the records lost. You need that many survivors in every case and can choose them when you know which they are, provided there is time to retrieve and present them. Count overlaps in [combined losses](https://fpf.tools/C.18:4.4.1) once.
+
+For disjoint groups where any set of up to `k` sources can withdraw in full, first check that the full collection guarantees `h`. Then try a cap of one per source, then two, and so on. At the first cap `t` with `Σᵢ min(bᵢ, t) ≥ h + k·t`, keep exactly `h + k·t` within the cap. At most `k·t` can go. [Section 5.10](https://fpf.tools/C.29.1:5.10) shows how concentrating supplies can raise the cost of that promise.
 
 Why is this shortest? Sort any adequate selection by decreasing group size. Let `s` be the size of group `k + 1`. Losing the largest `k` must leave at least `h`. Trimming those `k` to `s` therefore leaves at least `h + k·s` before losses. Thus `s` passes the test, `s ≥ t` and no shorter list suffices.
 
-For a proposed selection `S`, require `min_E |S ∖ L(E)| ≥ h` over allowed events or combinations `E`. Use the actual loss `L(E)`. If it is the union of individual losses, count overlaps once (C.18 §4.4.1). The cap proof assumes disjoint source groups.
+**If the notice leaves several losses possible**, suppose you must name the records yourself without trying one first. For each notice use all the evidence you can obtain together by then. Cross out every record that could be lost in **any** of the circumstances you still cannot distinguish. Two records may have to be crossed out even if they cannot both be lost. You must keep at least `h` outside that union for each possible state of your information. A record you name must survive every loss still possible there. Conversely, you can name any `h` of those you kept outside the union if you can identify and deliver them in time.
+
+**Find the smallest stock for those notices.** Suppose the records and possible reports form known finite lists. What you learn by the deadline is fixed for each situation, whichever stock you keep. Include that information in the report. Assume there is time to identify and deliver any selection of survivors once you have the report. For each possible report list the records certain to survive it. If any list is shorter than `h`, even keeping everything fails. Otherwise choose a list with fewer than `h` records selected so far and add enough from it to make up the difference. Try each way of doing so, counting a record on every list to which it belongs. Stop each branch once every list has enough. For one solution keep a shortest selection. If the recipient is to choose among all shortest selections, keep all ties. Why can the search find every one of them? Fix any adequate stock that contains our choices so far. It contains enough unchosen members of this list to fill the gap. One branch adds only members of that stock, so we can repeat the argument. Each addition is permanent and the stock is finite. If it was a smallest adequate stock, we cannot stop with a proper subset of it.
+
+Sometimes we can reuse the cap calculation. Suppose losses only occur by whole source. Strike out every source that could have withdrawn on a given report, including known withdrawals. Suppose each report crosses out at most `r` sources. Any selection surviving `r` arbitrary full withdrawals suffices. If every set of `r` sources can be the set crossed out for some report, this also gives the minimum under the same delivery conditions. For that report none of those sources can be relied on, even if only one can actually withdraw. With fewer possible sets, failure at that cap can leave a cheaper selection or even the feasibility of the offer open. Check the lists for the actual reports.
+
+What if the records themselves reveal whether a source has withdrawn? Adding one record could tell us which *other* record to present. We could rule out a sufficient selection if we discarded every record in doubt before considering what we would learn by keeping it. Whenever the choice affects what we can tell, derive the reports anew for each selection. If you may check first, [plan the check and the handover together](https://fpf.tools/C.2:4.3). In a finite search, try selections in order of increasing size. To establish a minimum, find a timely plan and rule out every permitted way to use a smaller selection. If the recipient is to choose among all smallest stocks, finish comparing selections of that size and keep every selection that works, with a way to use it.
 
 **What if one record can serve several tests?** We will learn the test and which records were withdrawn. Any test can follow any set of up to `k` withdrawals. We can produce exactly the survivors we kept. Their qualifications remain known and unchanged. We must present `H` distinct qualifying records or all that survive if fewer.
 
@@ -411,7 +427,7 @@ For a demand of one, [B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3) asks what th
 
 **What if costs differ?** Reaching further can cost more than the saving in other records. For nonnegative additive prices per record, the cover just found gives an upper bound. Price the cheapest way to meet each demand separately. The largest of these costs gives a lower bound. If the choice stays open, try a minimum-cost integer circulation solver. Number the positions `1…n`. Make nodes `0…n`. Give each interval `[l,r]` an arc `l−1 → r` of capacity one at its cost. Add free arcs `i → i−1` carrying at least the demand at `i` and at most the number of records. Conserve flow at each node. Take intervals carrying one unit. Across the cut before `i`, the return flow equals the number selected covering `i`. Conversely, each selected interval can send one unit back along its span. Check the selection against the original tests.
 
-For losses affecting several records together use the actual loss test above. Allowing us to skip some positions changes the problem.
+For losses affecting several records together check what survives and which survivors you can identify under each permitted notice. Allowing us to skip some positions changes the problem.
 
 **Which sources must I check while I still can?** Now the records are in hand. Each is either confirmed or depends on one uncertain source. Each inquiry checks one source. Approval validates all its records where applicable. Refusal invalidates all. All combinations of approvals can occur. Later, for any setting and any threshold from 1 to *H*, you must say whether enough distinct records qualify and produce that many if so.
 

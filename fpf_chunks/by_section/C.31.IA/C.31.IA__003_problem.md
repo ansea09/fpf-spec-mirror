@@ -6,12 +6,12 @@ section_id: "C.31.IA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__003_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:2 — Problem"
-line_start: 87142
-line_end: 87145
+line_start: 87617
+line_end: 87620
 dependencies:
   - "C.31"
   - "C.32"
@@ -24,5 +24,5 @@ keywords:
 
 ### C.31.IA:2 - Problem
 
-A shared dependency tells us where to look. It may leave several ways of dividing the work. Tying everyone to one change can cost a team the chance to improve its part now. Splitting wherever one team can go first can leave people unable to work together after the second change.
+A shared dependency tells us where to look. It may leave several ways of dividing the work. Tying everyone to one change can cost a team the chance to improve its part now. Splitting wherever one team can go first can leave the teams unable to work together after the second change.
 

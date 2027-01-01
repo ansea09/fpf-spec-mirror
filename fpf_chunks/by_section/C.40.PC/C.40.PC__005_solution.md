@@ -6,12 +6,12 @@ section_id: "C.40.PC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:4 — Solution"
-line_start: 106924
-line_end: 106992
+line_start: 107634
+line_end: 107702
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -30,7 +30,7 @@ keywords:
 
 #### C.40.PC:4.1 - Recover the receiver's situation
 
-Find a piece of work that prompted the request or might benefit from the proposal. What was possible there, with the help actually available? Include the cost of coping, delays, refusals and work that never started. Records of completed work can leave all four out. Ask the people who could have started it and look for the decision or condition that stopped them. Could they [raise the obstacle without first satisfying the disputed condition](https://fpf.tools/IS.6:4.1)?
+Find a piece of work that prompted the request or might benefit from the proposal. What was possible there, with the help actually available? Include the cost of coping, delays, refusals and work that never started. Records of completed work can leave all four out. Find who could have started it. Look for the decision or condition that stopped them, in the work or by asking those involved. Could they [raise the obstacle without first satisfying the disputed condition](https://fpf.tools/IS.6:4.1)?
 
 Who or what is to change? Who would supply the result, and who would use it later, for what purpose and over what period? Even when one person does all three jobs, ask what they could do on the next occasion with the help then available. Suppose a replacement supplied the same result today. Would anything still be missing? If a particular person, team or system must acquire an ability, find the later work that calls for it and what they must then do for themselves (§5.1).
 
@@ -48,7 +48,7 @@ Ask those affected what each account leaves out. Vary whose work has to change, 
 
 #### C.40.PC:4.3 - Establish what makes the problem worthwhile
 
-Compare what would happen over the same period if the problem persisted and if the missing result became available. Include what people could do instead and whose work would be displaced. Who gains, who bears the burden and which protections must hold in either case? Trace the difference to a consequence the people concerned value or a requirement that binds them.
+Compare what would happen over the same period if the problem persisted and if the missing result became available. Include what those involved could do instead and whose work would be displaced. Who gains, who bears the burden and which protections must hold in either case? Trace the difference to a consequence the parties concerned value or a requirement that binds them.
 
 What would reverse that judgement? Start with the most favourable credible account of continuing as before. If the benefit depends on how often a difficulty occurs or how many people face it, recover the population at risk before selection and the evidence for the rate. What would leave the recipient just as well off? When gains and costs add on a common scale, hold the service fixed. From the gain over continuing as before, subtract all additional costs except the price in question, counting each effect once. With everything else fixed as the price varies, the remainder is the break-even price. Recalculate if a different price would change the terms or the work (§5.2). A negative remainder rules out breaking even at any nonnegative price. Keep separate constraints where trade-offs are inadmissible. Use C.40.OC when the comparison itself needs work.
 
@@ -79,7 +79,7 @@ Suppose the recipient got exactly what was proposed or promised. Hold the rest o
 
 Compare the feasible cases with neither contribution, each on its own and both together. Identify any combinations the work rules out before inferring which contribution is needed. If the combination works and every feasible way of omitting either contribution within this approach fails, retain both. If the work already succeeds without them, compare the gain from changing it with the extra cost. If one or both suffice alone, compare each sufficient arrangement with continuing as before and with the other sufficient arrangements. Including both may add cost or interfere with the work. If even the combination falls short, keep track of any gain it makes. What still stands in the way? If it makes no difference, revisit the proposed connection. A different way of working could avoid the dependence altogether (§5.1).
 
-Where the explanations predict different events, ask about the first such event or examine its record. Where they agree, that observation cannot choose between them. Mark what the evidence supports and what remains conditional, disputed or hypothetical. [C.39.INV §4.1](https://fpf.tools/C.39.INV:4.1) develops the substitution when you need to construct another means.
+Which implication would separate the explanations? If that difference still matters, trace it to evidence you can obtain in time, even if the first event went unrecorded. If both allow the same events, do they imply different chances of observing them? Where those chances have grounds, compare the predictions for what you can actually observe, including which events get recorded (C.40 §4.2.8). A finding can favour one account without settling which holds. If neither the possible records nor their warranted chances distinguish the accounts, what can you still offer on either account? Mark what the evidence supports and what remains conditional, disputed or hypothetical. [C.39.INV §4.1](https://fpf.tools/C.39.INV:4.1) develops the substitution when you need to construct another means.
 
 **What did trying the offer make visible?** Trace a newly possible action or a remaining obstruction to the work it would change. Ask who would value that change even if someone achieved it by other means. Set the offer aside and [form the new question](https://fpf.tools/C.40.CD:4.2). Would answering it change what counts as a satisfactory delivery? If so, treat the new criterion as a proposal. Compare what the earlier offers, including those you set aside, would achieve under each reading (§§4.2–4.4). A promising use can justify asking the recipient. It gives you no authority to change the order (§5.1).
 

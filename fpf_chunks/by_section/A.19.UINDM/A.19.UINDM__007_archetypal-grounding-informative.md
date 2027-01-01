@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:5"
 section_title: "Archetypal Grounding (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__007_archetypal-grounding-informative.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:5 — Archetypal Grounding (informative)"
-line_start: 43924
-line_end: 43958
+line_start: 44128
+line_end: 44162
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -28,7 +28,7 @@ keywords:
 
 Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Could that change what the recipient can conclude, justify or report (§4.2)? If so, use A.19.CHR:4.5.1 to locate where that distinction disappears. Check that the profiles really are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
+If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. With the other evidence the recipient can use held fixed, could that change what they can conclude, justify or report (§4.2), or which method they can choose or develop next? If so, use A.19.CHR:4.5.1 to locate where that distinction disappears. Check that the profiles really are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 

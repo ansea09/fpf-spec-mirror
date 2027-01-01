@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.1.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
-line_start: 47057
-line_end: 47258
+line_start: 47279
+line_end: 47482
 dependencies:
   - "A.1"
   - "A.10"
@@ -141,6 +141,8 @@ Apply a graph test only where its correspondence holds. Adjacency alone establis
 
 1. Mark what the intended maker can use at the start. When all inputs of an operation are marked, mark its product. Keep the first justification for each mark. If one construction suffices, stop at the goal and follow the marks back. For a large collection count missing inputs per operation. Process each first mark once, including initial ones. With lists of uses, one visit per input occurrence suffices. Mark products of operations with no inputs at the outset.
 2. To rule out a construction, include all permitted operations and continue until nothing new follows. Any first missing product in a construction would have had all its inputs marked. A cycle alone gives no first product.
+
+**Could we make the means of production too?** For each proposed operation that needs a means we lack, put the availability of that means among its inputs. What would make it usable here? Trace the work of obtaining it, including any conditions of access, qualification or installation. Under the same assumptions, add those operations and try the construction again. Every new mark still has a way of obtaining it from earlier ones. If making a tool requires that tool in working order, look for a different way to start. If you invent another operation, reconsider any impossibility that depended on the previous list being complete.
 
 **Can we preserve every construction's result?** Suppose a future job can supply exactly the inputs of any old operation and request even an intermediate result. Use the same meanings for inputs and outputs. Treat a standing supply as an operation with no inputs. Write `N(I)` for everything the successor can obtain from its standing supply and inputs `I`. For each old operation `I → y`, test `y ∈ N(I)`. A failure with all permitted ways considered gives a lost job. Success on every operation suffices. In any old construction substitute the new ways in the order the old results became available.
 

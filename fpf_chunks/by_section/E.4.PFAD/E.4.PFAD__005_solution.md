@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:4 — Solution"
-line_start: 118427
-line_end: 118669
+line_start: 119258
+line_end: 119506
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -78,7 +78,7 @@ Keep the architecture question open when exact ownership remains unresolved, a c
 
 If none of these decisions and no receiving use are present, take the exploratory result as the answer. For a boundary that later work needs, compare the applicable alternatives and record the resulting answer and rationale in one `E.9` DRR. Give a commissioned recommendation to its recipient. To treat an answer as adopted, establish the governing decision under §4.4. The cheap exit and the architecture decision are alternative entry outcomes.
 
-Start a comparison of products from the work the recipient needs. Establish the direct subject of each alternative, such as a service arrangement, a Method, a framework or the carrier a person must receive. Hold the receiving question and conditions fixed. For each alternative, retain the distinctions needed to establish its result and the choices the recipient would still have to make. Where the alternatives concern different kinds of thing or composition scales, show how each bears on the same decision.
+Start a comparison of products from the work the recipient needs. Establish the direct subject of each alternative, such as a service arrangement, a Method, a framework or the carrier the recipient must obtain. Hold the receiving question and conditions fixed. For each alternative, retain the distinctions needed to establish its result and the choices the recipient would still have to make. Where the alternatives concern different kinds of thing or composition scales, show how each bears on the same decision.
 
 Use a quality-management, service-management, publication, or content-management scheme to test a possible distinction. Use the FPF pattern for the direct subject to settle its kind. If an unresolved kind can change the selected answer, keep the product proposed and make that kind the next decision question.
 
@@ -101,9 +101,9 @@ State which claims are observed, source-supported, estimated or still hypotheses
 | A human using an AI tool | The relevant capabilities of each, who retrieves, interprets, chooses, performs and checks, how results pass between them, and tool access, waiting and human oversight | Compare the proposed division with the relevant human-only and AI-only alternatives where those alternatives are allowed. Assisted output does not establish the human's acquired capability, and assigning a check to a person does not supply the ability to check. |
 | An AI performer | What the selected system can recover and do under its actual context, retrieval, tools, permissions and computation budget; available retained state and any external checking | Compare with its existing performance and supplied context. A brief cue can restore use of an already available method; a longer pattern can supply missing distinctions. A model label establishes neither. |
 
-These are common arrangements, not an exhaustive role taxonomy or three mandatory editions. A learner can later need only a reminder. An experienced practitioner can need the full reasoning when conditions change.
+For a team or organisation, trace who can obtain each input, make each choice and act on the result. What has to pass between them? Can it arrive in time, and how do their contributions count as a decision or performance of the whole? Use the arrangements above as examples. Other divisions of work are possible, and none of these comparisons requires three editions. A learner can later need only a reminder. An experienced practitioner can need the full reasoning when conditions change.
 
-If the intended result is the person's independent judgement, keep that result in the comparison instead of substituting a good answer delivered by the tool. If the intended result is obtaining the answer from a provider, do not require every recipient to learn the provider's Method.
+If the intended result is a participant’s independent judgement, compare what that participant can decide. Check which choices a tool or another participant has already made for them. If the intended result is obtaining the answer from a provider, do not require every recipient to learn the provider's Method.
 
 Separately name the subject whose state, relations or capability the Method is intended to change, and any distinct recipient of its result. Changing a teacher from a human to an AI system can leave the human learner and intended result unchanged. Replacing that learner with a robot changes the targeted participant and may require a different domain Method.
 
@@ -131,7 +131,7 @@ C.11.CRC compares complete configurations rather than summing isolated pattern m
 
 A useful ordinary calculation is one-time acquisition and setup, plus recurring cost over the horizon, plus consequential change and retirement costs. Count shared development once at the chosen population boundary. State any allocation to individuals. Do not charge an author's investment in full to every reader, count the same correction both as expected loss and paid rework, or amortize over an invented infinite audience.
 
-Human time, compute, money, delay and serious non-compensable losses need not collapse into one score. Use ranges or break-even conditions when a point estimate would pretend to knowledge.
+Human time, compute, money, delay and serious non-compensable losses need not collapse into one score. Where costs can be added on the same basis, compare the extra shared cost with what the change saves each participant over the period, after paying for learning and support. If every participant, including the first, saves the same positive amount and shared costs stay fixed, divide the extra shared cost by that saving. For a saving overall, the actual number of participants must exceed that threshold. If the change lets a participant undertake work that was previously out of reach, first compare the same jobs, then account for what each arrangement would let them undertake, gain and give up. Where the answer depends on uncertain costs or demand, find when the choice would change.
 
 Compare acceptable result quality and constraints together with these costs. Lower cost for a different or inadequate result is not a saving. Past learning is part of the available starting capability. Further learning can create benefits beyond this one application. State those future uses as supported expectations or hypotheses.
 
@@ -185,9 +185,15 @@ Compare the present distribution with plausible regrouping, including the alread
 
 A residual comparison can therefore return one missing operation, a new composition, a whole field or several fields. Conversely, an available field framework may already supply the required language, including its relations, so that a bounded extension or better entry is enough. Keep these outcomes open until the comparison settles them.
 
+**Are we deciding on several publications together?** Start with the work each reader must be able to finish, including work that crosses the proposed boundaries. Locate the first contribution each account would have to obtain from elsewhere. How would the reader recognise the need, obtain a usable result and apply it? If each author could omit the same step on the assumption that another would explain it, decide where the explanation will be available (C.32.MWA §4.3). If a source outside the publications already supplies it on the required terms, show where to turn. If it remains missing, say which use must wait. A decision can settle a smaller undertaking while leaving the wider choice open.
+
+Try preparing the publications. Which results must one author have before another choice can be justified? Trace each such premise back to what would establish it. If that takes you back to an answer still to be justified, seek independent grounds or develop the linked answers together and check them on grounds outside that circle. A reader may need both texts even when neither author has to wait for the other. For independent choices, start with each author’s part in every version that must stay available. Include any other choices that the agreement permits. Can readers use every mixture this permits (C.31.IA §4.4)? For a switch from one edition to another, check which mixtures and transitions readers can encounter under the permitted release order (C.31.IA §§4.2, 4.5). What must stay in agreement? Which choices can the individual authors still make? If the choice to develop a publication has already been made, give its author the grounds and the conditions for reopening it. If the author is to judge whether the publication is warranted, let that judgement affect the selection.
+
+Estimate the work of recovering sources, writing, reviewing and revising each proposed contribution at the precision the choice needs (§4.1.1). Count common work once and include the cost of revisiting all its uses. What could still be offered if the expected support for updates fell through? Reconsider the division where the combined demands would make a promised use impracticable.
+
 A pattern whose internal sections address several separately usable problem/result families is a candidate for repartition, even if its old identifier is stable. Length alone establishes neither that defect nor the right split.
 
-When professional Method coverage can change point 5, the same compact framework answer projects five connected claim groups from points 1, 3, 4, 5, 7, and 8. Keep these claims in that answer and its one ordinary `E.9` DRR. Fill each group to the grain that changes first use, using a representation suited to the case, before DPF authoring:
+When professional Method coverage can change point 5, the same compact framework answer projects five connected claim groups from points 1, 3, 4, 5, 7, and 8. Keep these claims in that answer and its one ordinary `E.9` DRR. Before assigning the writing, keep the detail each group needs for the first use and for the other work the framework must support. Readers can apply a given method without knowing how to devise it. If they must also learn to revise it, where will they learn what justified its design and which changes would invalidate that reasoning? Choose a representation suited to the work.
 
 1. **Practice claims and first use:** identify every bounded practice claim or promised contribution by its subject and scope. Distinguish a claim about existing practice from a proposed practice, and state what is supported, refuted or unresolved. Name the practitioner, recurring or anticipated difficulty, sought result, first use, stop or wrong-turn return, qualification window and any decision that depends on the result. Include only non-use boundaries admitted by `F.19`'s grounded-contribution test.
 2. **Project and Method positions:** name the direct project subjects, use and environment, materially different solution forms, and Methods under their actual operational, system-change, solution, Method-of-interest, or Method-development relations. Keep incumbent Work, development or trial Work, candidate-practice Work, and intended Work distinct.
@@ -211,7 +217,7 @@ Plan a representative trial when an applicable rule or commitment calls for one,
 
 Incumbent-practice and actual trial-Work claims remain independently grounded; candidate-practice Work and Agents are asserted only when their own admission conditions obtain.
 
-For every selected question, name its receiving pattern and the exact bounded practice claim or claims whose values change first use. If a required group or claim-to-question binding is absent at that grain, return a bounded PFAD gap to the architecture decision for completion before DPF authoring. A completed `C.32.MWA` synthesis is used only when several selected structures do not line up one-for-one, and `E.23.CDI` only when capability development changes the answer.
+For every selected question, name the pattern that needs the answer and the specific claims about practice on which it depends. Suppose the authors did exactly what their assignments call for. Starting from the original task, what would practitioners still have to invent that the framework was to teach them? Trace that step to a source they can use, assign it to an author or state which use must wait. If a required group or a link between a question and the claim it needs is missing, return that issue to the architecture decision before DPF authoring. A completed `C.32.MWA` synthesis is used only when several selected structures do not line up one-for-one, and `E.23.CDI` only when capability development changes the answer.
 
 The answer is one identified claim-bearing episteme under C.2.1 and is recorded, with its rationale, in one ordinary E.9 DRR. Establish which decision under the governing terms made that answer effective. A choice by the authorized body may itself adopt it. If the choice was advisory, preserve the recommendation as such and identify the decision still due. Give E.4.DPF the exact accepted answer when development relies on it.
 

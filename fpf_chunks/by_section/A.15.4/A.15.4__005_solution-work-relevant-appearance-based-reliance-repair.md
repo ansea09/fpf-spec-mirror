@@ -6,12 +6,12 @@ section_id: "A.15.4:3"
 section_title: "Solution - Work-Relevant Appearance-Based Reliance Repair"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__005_solution-work-relevant-appearance-based-reliance-repair.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3 — Solution - Work-Relevant Appearance-Based Reliance Repair"
-line_start: 35931
-line_end: 36062
+line_start: 36107
+line_end: 36238
 dependencies:
   - "A.10"
   - "A.13"
@@ -138,7 +138,7 @@ Keep the reason for an unresolved repair claim precise under A.6.RCD: use `missi
 
 **Can the affected party obtain a correction in time?** When apparent authority could affect an assignment, status, access, responsibility, release, compliance claim or safety, establish the route for challenging the claim before relying on it. Follow the disputed claim to the action that could cause harm. Use the review procedure to identify who can challenge it and where. Check which reasons for the decision are available. If necessary, ask which facts, interpretation or authority it rested on. Compare the answers you have with the grounds on which the reviewer can change or reopen it. Check whether a challenge can proceed without the missing reasons. Use those grounds to select evidence or an argument the reviewer can consider.
 
-For each consequence still preventable, work back from the last opportunity to prevent it. Allow time for the remedy, notification, reconsideration and submission of evidence. Under the access conditions of each source, who can keep the grounds available until they can be considered? If access ends earlier, arrange an earlier review or secure a permitted account that the reviewer can use. If neither works, identify what will be lost. If timely review is in doubt, who can suspend the disputed step or provide interim relief? Check how the answer will reach the affected party and anyone still relying on the earlier decision [even after access changes](https://fpf.tools/A.15.4:3.1).
+For each consequence at issue, when would the remedy still prevent it? Would taking effect exactly at the limit suffice? Work back from those times through the remedy, notification, reconsideration and submission of evidence. Can the participants meet the applicable deadlines together? If they cannot meet one proposed time, could a different timing or another remedy still work? Under the access conditions of each source, who can keep the grounds available until they can be considered? If access ends earlier, arrange an earlier review or secure a permitted account that the reviewer can use. If neither works, identify what will be lost. If timely review is in doubt, who can suspend the disputed step or provide interim relief? Check how the answer will reach the affected party and anyone still relying on the earlier decision [even after access changes](https://fpf.tools/A.15.4:3.1).
 
 To claim a duty of later review or repair, establish its bearer, the predicate and the basis that institutes the duty. Check allocation and permission separately. An unresolved duty limits that assertion, while a challenge can continue under its own established conditions.
 

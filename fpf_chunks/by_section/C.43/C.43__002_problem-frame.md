@@ -6,12 +6,12 @@ section_id: "C.43:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:1 — Problem frame"
-line_start: 110719
-line_end: 110738
+line_start: 111441
+line_end: 111460
 dependencies:
   - "A.12"
   - "C.11"

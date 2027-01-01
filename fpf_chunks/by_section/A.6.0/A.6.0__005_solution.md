@@ -6,12 +6,12 @@ section_id: "A.6.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:4 — Solution"
-line_start: 19981
-line_end: 20298
+line_start: 20140
+line_end: 20457
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -152,7 +152,7 @@ Those operation parameters do not become `RelationSignature` SlotSpecs or SlotKi
 
 #### A.6.0:4.5 - Declare dependencies
 
-Trace the justification of a law back through the terms and other laws it uses. Where does this declaration first rely on another for their meaning? Test those sources, including any combinations proposed for removal. Open a `SignatureManifest` only after this test. Add an import when removing one named provider would leave this declaration unable to interpret a required non-local term or unable to replay one of its stated laws; name the provider and the exact required term or law.
+Trace the justification of a law back through the terms and other laws it uses. Where does this declaration first rely on another for their meaning? When several sources could supply a premise, distinguish proposing a declaration from recovering one already used. For a proposal, try an admissible provider for a needed premise. Trace that provider’s own dependencies. If the choices conflict, revisit them. One consistent set that supplies all the premises under SM-1 to SM-4 below suffices to exhibit a proposal. For an existing declaration identify which provider the reference scheme selects. Test removal with the remaining declarations and their meanings fixed, including any combination of removals proposed. Switching to an alternative may require a new declaration (§4.10). Open a `SignatureManifest` only after this test. Add an import when removing one named provider would leave this declaration unable to interpret a required non-local term or unable to replay one of its stated laws; name the provider and the exact required term or law.
 
 Add a provide entry when this declaration introduces a named term or law and one named dependent declaration relies on it. A background citation, similar vocabulary, shared publication, list membership, or convenient replay order is not a dependency.
 

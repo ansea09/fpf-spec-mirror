@@ -6,12 +6,12 @@ section_id: "A.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:4 — Solution"
-line_start: 33391
-line_end: 33476
+line_start: 33565
+line_end: 33650
 dependencies:
   - "A.10"
   - "A.12"
@@ -55,7 +55,7 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 
 **Who settled the choice?** If the job includes choosing a Method, which alternatives were still open when the participant acted? Trace what took effect back through the contributions that settled it. In an organisation, recover the rule for adoption and the acts that met it. In a distributed controller, follow the commands through the rule that combines or overrides them. Who determined what got considered, made a selection or stopped it? A decision can belong to the whole under its rule even when no member could take it alone. If the same result could come from a choice already supplied, look for a proposal or action [before that help](https://fpf.tools/C.46:4.2). Leave the attribution open if the evidence fits both histories.
 
-**What can we leave to that participant?** When the job requires a guarantee, name the result, deadline and conditions. For each action available at a given observation, find what could follow in every situation the participant cannot distinguish in time. Allow for others’ responses, default actions and disturbances. Include failure to finish. For a single decision, retain the actions that work throughout. Can the participant select one in time at each possible observation? For repeated decisions, [construct a course of action](https://fpf.tools/C.43:4.3) with a response for each observation history it can encounter. To show a choice between incompatible results, find a course securing each from the same starting conditions. A result that follows whatever the participant does gives no evidence of that choice.
+**What can we leave to that participant?** When the job requires a guarantee, name the result, deadline and conditions. For each action available at a given observation, find what could follow in every situation the participant cannot distinguish in time. Allow for others’ responses, default actions and disturbances. Include failure to finish. For a single decision, retain the actions that work throughout. Can the participant select one in time at each possible observation? For repeated decisions, [construct a course of action](https://fpf.tools/C.43:4.3) using only what the participant can still tell at each decision. Where different histories now look alike, give them the same response. Check the responses together through every outcome. To show a choice between incompatible results, find a course securing each from the same starting conditions. A result that follows whatever the participant does gives no evidence of that choice.
 
 **Whose participation is needed for a guarantee?** [Derive the decisions participants can take together](https://fpf.tools/C.32.LCA:4.4). If they can secure the result together, can the others still secure it when one participant is free to choose any response consistent with existing commitments? Include ways of achieving it that bypass the original arrangement. Say what counts as support. Without a guarantee, there may still be a way to succeed without that participant’s support. To establish that support is indispensable, exclude every such way. To show that the participant can prevent an otherwise attainable result, find one course open to that participant that defeats every permitted response under the stated conditions. Who *may* change the Method or the assignment depends on the [terms in force](https://fpf.tools/C.32.LCA:4.2). For corporate decisions, [check the rights and routes to adoption](https://fpf.tools/CGOV.2:4.3).
 
@@ -63,7 +63,7 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 
 Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any set that includes every marked outcome includes every possible outcome of that new course. If no such course exists, take just the marked outcomes as acceptable. The predecessor could guarantee an acceptable outcome and the successor cannot. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters. To act on a known objective with a finite table of courses and outcomes, keep a successor course whose entire row meets that objective. You need not be told the predecessor’s choice. If the table is unavailable, establish how the successor can find and adopt a suitable course in time before relying on the comparison for that task.
 
-**Can we leave the choice open until later?** Separate plans for different requests can depend on incompatible preparations. [Find one preparation](https://fpf.tools/C.32.LCA:4.4.2) before the requests can be distinguished. Keep it only if the successor can still meet each possible request from every situation it can leave, using the information then available. Include how the successor will [notice the need to revise](https://fpf.tools/C.43:4.6) if nobody will ask.
+**Can we leave the choice open until later?** Separate plans for different requests can depend on incompatible preparations. [Find one preparation](https://fpf.tools/C.32.LCA:4.4.2) before the requests can be distinguished. For each request that must remain open, trace the situations that preparation could leave. Can the successor meet it from all of them? Check the responses together wherever the successor cannot yet tell which request or situation it faces. Include how the successor will [notice the need to revise](https://fpf.tools/C.43:4.6) if nobody will ask.
 
 This keeps a useful ordinary word without creating a universal `Agent` or `AgentialRole` kind. Classification by the local kind does not establish an assignment or performed Work. An episteme cannot be this assignment’s holder because the holder must be a `U.System`. Support each core fact under its own criterion, using characteristic results when that criterion requires them. A characteristic-only claim about an admitted System need not add an assignment.
 

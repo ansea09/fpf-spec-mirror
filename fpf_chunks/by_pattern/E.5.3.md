@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.3.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.5.3 — Unidirectional Dependency between FPF Families"
-line_start: 121432
-line_end: 121510
+line_start: 122273
+line_end: 122351
 dependencies:
   - "E.4"
   - "E.5"
@@ -53,7 +53,7 @@ Read a dependency arrow from the member that needs content for a stated use to t
 
 Each row lists permitted suppliers. Use the ones needed for the member’s stated work. A guide can take a definition directly from Core. An intermediary is needed when its contribution is required for that use.
 
-To uncover an unstated import, trace what the receiving instruction actually relies on to the supplier. Try removing that contribution. A permitted substitute can keep the task possible. Check whether the instruction as written still requires the original source. If several substitutes cover the same need, try losing them together. Distinguish content that defines the task from a resource needed to perform it. An earlier result may still satisfy the instruction when a fresh performance is no longer possible.
+To uncover an unstated import, trace what the receiving instruction actually relies on to the supplier. Try removing that contribution. A permitted substitute can keep the task possible. Check whether the instruction as written still requires the original source. If several substitutes cover the same need, try losing them together. Before concluding that the instruction can stand on its own, try obtaining its premises from the permitted suppliers alone. A choice between two forbidden sources still depends on forbidden help. Distinguish content that defines the task from a resource needed to perform it. An earlier result may still satisfy the instruction when a fresh performance is no longer possible.
 
 The acyclicity rule applies within each family as well as across families. Reject a member importing itself. Before adding another import, follow the proposed supplier’s imports in the arrangement that would result. If a path reaches the receiving member, the new import would close a cycle. For a set of changes, check each added import with all the other imports that would remain or take effect with it. Include dependencies the text requires even when they are absent from the list (§9). Keep Core meanings independent of Tooling, Pedagogy and domain or local frameworks (E.10 V-1, E.4). Linters and other executable checks of Core conformance belong in Tooling. Core states the conditions they check. For Core, DPF and LPF editions, apply the edition rules in E.4.PFR:3.4. An LPF may depend directly on a DPF, and either may depend directly on Core. E.4.DPF also permits a DPF to rely on a contribution from another DPF when it fits the receiving use. The discipline to which a Method belongs, the order of chapters and the level of abstraction of a model each need their own grounds (E.4:4.2.2, B.5.MR).
 

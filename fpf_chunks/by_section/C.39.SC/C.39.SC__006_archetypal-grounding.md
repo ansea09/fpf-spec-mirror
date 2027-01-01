@@ -6,12 +6,12 @@ section_id: "C.39.SC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:5 — Archetypal Grounding"
-line_start: 98843
-line_end: 98874
+line_start: 99436
+line_end: 99467
 dependencies:
   - "A.17"
   - "A.18"
@@ -36,7 +36,7 @@ For a different use of the same comparison, suppose both crates have left for th
 
 **Can we omit who made each entry (§4.3.1)?** Suppose any number of entries can share a reference. The registrar wants every size and depot pair recorded under a common reference. Try `size(r,s,p)` and `depot(r,d,q)`, with the recorder last. Reports omitting the recorder give `(r,s)` and `(r,d)`. Match on `r` and return `(s,d)`. Expanding the rows supplies both entries regardless of who made them.
 
-Now require the same recorder. Use `p` twice in the trial. The reports stay the same. Expanding them allows different recorders. With just these entries, one person could make both or two people could make one each. Only the first case qualifies the pair. A rule ensuring one recorder per reference would restore the inference.
+Now require the same recorder. Use `p` twice in the trial. The reports stay the same. Expanding them allows different recorders. What counts as one recorder here? Two operators could act for the same registry. Once the unit is clear, the reports still fit both one recorder making both entries and two recorders making one each. Only the first case qualifies the pair. A rule ensuring one recorder per reference would restore the inference.
 
 #### C.39.SC:5.2 - Can I take the same conclusion out of both branches?
 

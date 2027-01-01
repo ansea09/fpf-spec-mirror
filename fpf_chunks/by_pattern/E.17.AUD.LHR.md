@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.LHR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
-line_start: 136384
-line_end: 136718
+line_start: 137297
+line_end: 137631
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 **Use this when.** A familiar word has an unclear FPF kind or locally declared meaning in a note, memo, review unit or table, or in a paragraph chiefly about episteme publication. Start here when that word is the source of the ambiguity and the need to stabilize the primary subject of the whole unit has yet to be established.
 
-**First check.** Try each plausible reading where the reader first needs the phrase. What would the reader infer or do, and on what grounds? If the difference matters, follow §3.4. If the same warranted conclusion suffices, keep it.
+**First check.** Try each plausible reading where the reader first needs the phrase. What would the reader infer or do, and on what grounds? If the same warranted conclusion completes the task on every reading, keep it. Otherwise follow the difference through the remaining argument (§3.4).
 
 **What goes wrong.** The next three sentences inherit the ambiguity of one word. Reviewers argue about taste because the unit leaves them to guess whether it names a description, a carrier, a publication unit, a carried move, a governing pattern, or wider work.
 
@@ -62,7 +62,7 @@ keywords:
 
 The local result is the repaired head, its kind and reading, the primary entity or relation when one is active, the action or question under repair, and the boundary with outside work.
 
-**Success condition.** Try the plausible readings in the next inference or action. If the sentence and context suffice to identify what is at issue and what follows, stop. A difference that could change the answer calls for grounds to choose a reading or a statement of what remains open. Use `E.17.AUD.OOTD` for unresolved shifts across the unit.
+**Success condition.** Try the plausible readings wherever the intended judgement depends on this expression. Trace them through the argument even if the next inference or action is the same. Stop the local repair when the wording and context settle the needed interpretation. A difference that could change the answer calls for grounds to choose a reading or a statement of what remains open. Use `E.17.AUD.OOTD` for unresolved shifts across the unit.
 
 **When another approach applies.** Use another approach when:
 - the same publication unit still has unstable primary-subject or carried-move reading after local repair and now needs one stable answer to what it is about, what move it carries, and what remains outside;
@@ -185,7 +185,7 @@ Use this order when one local lexical head is carrying too much:
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
 5. restore any action or question the phrase carries. Read the claim with the clarified name in place. If the sentence still attributes a different action or relation from the one its grounds support, correct what it says about the named subject too (§5.2).
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;
-7. Read through the decision. Settle the interpretation separately from the claim it expresses.
+7. Follow the repaired meaning to the conclusion or action the reader needs, including any later change it governs. If a change of subject or question still goes unexplained, return to the passage as a whole (E.17.AUD.OOTD §4.1). Settle the interpretation separately from the claim it expresses.
 
 A qualifier can suffice when it recovers the intended meaning from the evidence and context.
 Treat this order as one local repair aid, not as a canonical flow.
@@ -353,7 +353,7 @@ Used badly, it can become one more vocabulary exercise. If the publication unit 
 | The common sense of a word is not enough when the local context points to a rarer or narrower reading. | Word-sense disambiguation practice treats sense recovery as context-sensitive; long-tail WSD work shows why common-sense defaulting fails. | Blevins and Zettlemoyer (2020); Blevins et al. (2021); source maturity = analogy-only source use | Try the familiar reading and any competing one suggested by the sentence. Check each against the surrounding work and its sources. Keep a conclusion they all warrant when that suffices. | Reject common-usage defaulting as proof that the local FPF sense has been recovered. | `E.17.AUD.LHR:3.2 Row 2`; `E.17.AUD.LHR:5.2`; `E.17.AUD.LHR:5.4` | **Adapt as analogy.** Do not import machine-learning benchmarks as authoring rules. |
 | Human-readable local heads should improve comprehension rather than merely sound tidy. | Identifier and label clarity practice treats names as comprehension aids whose bad choices can mislead readers. | Hofmeister et al. (2017), identifier-name comprehension study; source maturity = empirical analogy only | Try the shorter name in the sentence and through the next judgement. Keep it if readers can still identify the relevant entity or relation, the action and what remains outside the passage. | Reject a nicer label when it changes kind, scope, authority, or downstream use. | `E.17.AUD.LHR:3.2`; `E.17.AUD.LHR:5.1`; `E.17.AUD.LHR:5.6` | **Adapt lightly.** Use clarity to aid local repair, not to justify renaming stable FPF heads. |
 | A working pattern should make the first useful move teachable and critique-ready, not merely correct in hindsight. | Pattern-writing practice emphasizes clear template usage, concrete consequences, and critique-ready worked guidance. | Iba (2021), [How to Write Patterns](https://hillside.net/plop/2021/plopourri/PLoP21_PLOPOURRI_Iba_Methodology4.pdf) (PLoP 2021) | Start where the reader would have to guess what to inspect, accept or do. Trace that uncertainty back to a phrase (§3.4). Try a local repair and read on to see whether the difficulty persists. | Reject a skeleton-only pattern that leaves the local repair action to reviewer intuition. | `E.17.AUD.LHR:3.2`; `E.17.AUD.LHR:5.1`; `E.17.AUD.LHR:5.4` | **Adopt.** Teach how to locate the difficulty before showing a repair. |
-| Review quality improves when criteria are explicit instead of left to taste. | Pattern-validation practice pushes toward explicit criteria and documented review checks. | Riehle, Harutyunyan, and Barcomb (2025), [Pattern Discovery and Validation Using Scientific Research Methods](https://doi.org/10.1007/978-3-662-70810-1_6), with the [authors' 2021 preprint](https://arxiv.org/abs/2107.06065). | Read the repaired sentence in the next inference. If it settles the meaning, stop the wording repair. A disputed comparison still needs its own grounds. If the subject or action still shifts across the passage, reconsider the unit. | Reject style-debate closure when the repair disposition is still not named. | local-repair threshold; `E.17.AUD.LHR:3.2 Row 5`; `E.17.AUD.LHR:5.2`; `E.17.AUD.LHR:5.4`; `E.17.AUD.LHR:5.5`; `E.17.AUD.LHR:5.6` | **Adopt.** Keep the criteria lightweight but explicit. |
+| Review quality improves when criteria are explicit instead of left to taste. | Pattern-validation practice pushes toward explicit criteria and documented review checks. | Riehle, Harutyunyan, and Barcomb (2025), [Pattern Discovery and Validation Using Scientific Research Methods](https://doi.org/10.1007/978-3-662-70810-1_6), with the [authors' 2021 preprint](https://arxiv.org/abs/2107.06065). | Follow the repaired sentence through each use the reader’s conclusion depends on. If it settles the meaning, stop the wording repair. A disputed comparison still needs its own grounds. If the subject or action still shifts across the passage, reconsider the unit. | Reject style-debate closure when the repair disposition is still not named. | local-repair threshold; `E.17.AUD.LHR:3.2 Row 5`; `E.17.AUD.LHR:5.2`; `E.17.AUD.LHR:5.4`; `E.17.AUD.LHR:5.5`; `E.17.AUD.LHR:5.6` | **Adopt.** Keep the criteria lightweight but explicit. |
 
 ### E.17.AUD.LHR:9 - Relations
 

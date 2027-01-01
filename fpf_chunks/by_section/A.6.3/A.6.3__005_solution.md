@@ -6,12 +6,12 @@ section_id: "A.6.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:4 — Solution"
-line_start: 21659
-line_end: 21785
+line_start: 21820
+line_end: 21946
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -117,7 +117,7 @@ Plain `correspondence model` may name that claim-bearing episteme. It is not a p
 
 The viewing declaration cites the source epistemes and correspondence claims on which Y depends. If Y asserts facts about a correspondence episteme, evidence, or evaluation result, those assertions belong to Y's claim content and follow C.2.1's identity rule. The cited objects remain independently identified, and the assertions still require the support specified by the viewing law.
 
-**What must be the same across several claims?** Suppose a reader needs one configuration that meets several criteria. Check what each link establishes. If it identifies only a design element, trace that element into the configurations that use it. Establish from the design or from evidence of operation which of those complete configurations meet the criterion under the conditions in question. Check what else has to be the same across the tests. If one setting must serve throughout, compare configuration and setting together. If each test permits a fresh setting, check that the performer can select and apply it with the information and time then available. Start with the candidates shown to meet the first criterion. For each further criterion keep only those shown to meet it too. Any survivor meets them together. A missing link can leave a candidate’s eligibility open. To establish that none qualifies, cover all possible candidates and show that each fails at least one criterion (C.37.MM §4.2).
+**What must be the same across several claims?** Suppose a reader needs one configuration that meets several criteria. Check what each link establishes. If it identifies only a design element, trace that element into the configurations that use it. Establish from the design or from evidence of operation which of those complete configurations meet the criterion under the conditions in question. Check what else has to be the same across the tests. If one setting must serve throughout, compare configuration and setting together. If each test permits a fresh setting, check that the performer can select and apply it with the information and time then available. Can those choices be made independently? Where they share a limit or an earlier choice affects a later one, take each candidate to include a single way of setting up and responding through all the tests. Extend the possible arrangements one test at a time, keeping every continuation still possible under the earlier choices ([C.37.MM §4.2](https://fpf.tools/C.37.MM:4.2)). Where the same evidence must guide a decision, try the same response across those possibilities (§4.1). Start with the candidates shown to meet the first criterion. For each further criterion keep only those shown to meet it too. Any survivor meets them together. A missing link can leave a candidate’s eligibility open. To establish that none qualifies, cover all possible candidates and show that each fails at least one criterion (C.37.MM §4.2).
 
 **What if we have only totals?** Decide what counts as one candidate. For tests of the configurations themselves, count each configuration once. If one setting must pass every test of a configuration, count each permitted configuration–setting pair once instead. The bounds then count pairs. To count the configurations for which some setting works throughout, group the successful pairs by configuration and count each group once. Totals alone can leave this grouping unknown. Totals that allow a fresh setting for each test may not answer the question. Among the same `N` distinct candidates, `nᵢ` meet criterion `i`. How many meet them all?
 

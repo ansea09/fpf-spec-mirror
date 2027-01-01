@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.2.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
-line_start: 114912
-line_end: 115076
+line_start: 115735
+line_end: 115899
 dependencies:
   - "A.1"
   - "A.15"
@@ -121,7 +121,7 @@ Material systems and epistemes can be affected EntitiesOfConcern. For an epistem
 | --- | --- | --- |
 | A Method helps one team meet its target while increasing risk for another team or for users. | Affected holons, any independently current assignment, Method, actual Work when present, expected consequences, evidence, and each responsibility, commitment, permission, authority, or participation relation that the concern relies on. | `D.3` conflict description |
 | A city service gains capacity while access for night-shift workers in one district may worsen. | Identify the service, who can use it at the relevant hours, how the proposed change affects access, and whose responsibilities or value claims it engages. | `D.3` conflict description |
-| A technical standard improves interoperability but excludes a minority device, language, publication form, or data source. | Locate the clause in the edition that people use. Trace who adopts or relies on it, which systems it affects and whose choices, access or costs could change. Follow the effects over time, including those that could outlast the standard. | `D.3`, with `C.2.1` and `E.17` as needed |
+| A technical standard improves interoperability but excludes a minority device, language, publication form, or data source. | Locate the clause in the edition in use. Trace who adopts or relies on it, which systems it affects and whose choices, access or costs could change. Follow the effects over time, including those that could outlast the standard. | `D.3`, with `C.2.1` and `E.17` as needed |
 | An overall result meets its target while the outcome for a particular group is unknown. | Recover who entered the count, which outcome was measured, and whether the result supports the claim about that group. | `D.5`, with `C.28` when a causal claim matters |
 | An architecture move reduces residual at one composition scale while creating cross-scope residual elsewhere. | Architecture structure, selected scopes, residual, affected value concerns. | `C.30.ILC`; use `D.3` if ethical conflict is live |
 
@@ -145,7 +145,7 @@ If a decision on the restriction follows, compare its expected protective contri
 | --- | --- | --- |
 | Local improvement treated as sufficient | A proposal benefits one party while imposing costs elsewhere. | Trace where the work, risk or loss goes and why it matters to those affected. |
 | Fixed ladder bias | A hierarchy such as individual, team and society is imposed on an affected population. | Identify actual composition, membership, use or exposure. Establish responsibility where the judgement relies on it. |
-| System-only bias | Ethical inquiry is limited to material systems and misses epistemes, standards, publications, or descriptions. | Trace a change in what the episteme says or makes available to the people whose work or access depends on it. Explain why the difference matters under the relevant value premise. If composition matters, locate the affected part in the whole, as with a clause in a standard (§3). |
+| System-only bias | Ethical inquiry is limited to material systems and misses epistemes, standards, publications, or descriptions. | Trace a change in what the episteme says or makes available to those whose work or access depends on it. Explain why the difference matters under the relevant value premise. If composition matters, locate the affected part in the whole, as with a clause in a standard (§3). |
 | Architecture absorbs ethics | A cross-scope residual is treated only as architecture because it has a structural shape. | Use `C.30.ILC` for the architectural residual. Trace who might bear the loss and why it matters. If ethical claims conflict, use `D.3` to describe the tension and `D.4` to compare responses. |
 
 ### D.2:6 - Conformance Checklist

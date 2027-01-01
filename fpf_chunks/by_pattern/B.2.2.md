@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.2.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
-line_start: 50117
-line_end: 50336
+line_start: 50352
+line_end: 50573
 dependencies:
   - "A.1"
   - "A.10"
@@ -129,7 +129,9 @@ When the candidate is recognized as `U.System`, state each additional result-sys
 - evidence under its subject pattern; use `A.10` when a replayable source-to-use account is needed, `B.3` for a named assurance use or binding requirement, and `B.3.5` only when its additional relation-assurance profile is elected;
 - temporal claims under their patterns, with `C.27.TA` for temporal properties, `C.27` for what they support, `A.3.3` for a dynamics model and `A.19` for a characteristic-space claim.
 
-For component evidence, follow :4.5. Establish each changed result-system fact under its subject pattern.
+**Who answers for the joint result?** Recover the rule or undertaking that assigns that responsibility. For individual duties, test each party’s terms under A.2.8. Apply the terms to the same possible conduct of the assembly. Could every participant fulfil those duties and the assembly still fail? Trace the gap to the interaction, decision or external contribution the duties leave open. Check who, if anyone, has an obligation covering that gap and who can secure the missing contribution. To design the arrangement, take any proposed change back to the parties entitled to make it. An ability to intervene alone establishes no duty.
+
+To decide how far evidence about components supports a claim about the new system, use §4.5. Establish each changed result-system fact under its subject pattern.
 
 #### B.2.2:4.3 - System Trigger Interpretation
 

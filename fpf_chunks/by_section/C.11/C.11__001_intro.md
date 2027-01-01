@@ -6,12 +6,12 @@ section_id: "C.11:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__001_intro.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:intro — Intro"
-line_start: 64376
-line_end: 64385
+line_start: 64645
+line_end: 64654
 dependencies:
   - "A.10"
   - "A.13"
@@ -58,5 +58,5 @@ keywords:
 
 **At a glance.** `C.11` is the choice-calculus pattern for the moment when options exist and the working question is which option to choose, including whether another probe is worth its cost before commitment.
 
-The alternatives may include a policy or a trajectory. Use C.43 when the practitioner must also construct alternatives, connect a choice to later observations and actions, or revise the course during execution.
+The alternatives may include a policy or a trajectory. Use C.43 to devise and revise a course of action as observations come in. If the problem itself is in doubt, [suppose the proposed change succeeds](https://fpf.tools/PSDA.1:4.2). Whose difficulty could remain? If every proposal works, [what other means could serve the same purpose](https://fpf.tools/PSDA.5:4.2)? Return to the comparison when you have the options it needs (§4.4).
 

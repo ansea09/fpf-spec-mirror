@@ -6,12 +6,12 @@ section_id: "C.44.AR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.AR/C.44.AR__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.44.AR — Evaluate Attentional Reliability in Work"
   - "C.44.AR:3 — Forces"
-line_start: 112888
-line_end: 112894
+line_start: 113657
+line_end: 113663
 dependencies:
   - "C.25"
   - "C.32.ACE"

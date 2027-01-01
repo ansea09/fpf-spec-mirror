@@ -6,12 +6,12 @@ section_id: "C.40.NP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:5 — Archetypal Grounding"
-line_start: 109105
-line_end: 109132
+line_start: 109825
+line_end: 109852
 dependencies:
   - "C.18"
   - "C.19"
@@ -46,7 +46,7 @@ Both versions of another instruction say “approve the order”. Who may do so?
 
 The editor asks someone at another firm to try the check. That editor cannot share the purchasing rules or the orders. She may report that the role allowed to approve changes with the amount, and she may test proposed wording locally. She finds a failure just above a spending limit. What changed there? She holds the order type and wording fixed and checks two amounts on opposite sides of the limit. The rule assigns different approvers. The permission to act changes although the words being compared do not.
 
-Her report lets the first editor add a check. Follow the instruction to the rule that grants authority. Keep the wording fixed and compare permitted orders that differ in a condition the rule uses, such as the amount. Hold the other conditions fixed where possible. If some must vary together, check the authorised person for each combination. If the authorised person changes, trace how the person handling the order can obtain the applicable rule and the facts it uses in time. For a spending limit, derive who may approve on either side and at the limit itself. Colleagues who choose their own review practices can try it on refund limits. The person who sets the firm’s editing procedure can decide whether to require it. If the other firm had reported only that the check failed, the first editor would still have to distinguish a missing rule from missing access to it. A useful next question is which differences the second editor could reveal without exposing the orders ([§4.3](https://fpf.tools/C.40.NP:4.3)).
+Her report lets the first editor add a check. Follow the instruction to the rule that grants authority. Keep the wording fixed and compare permitted orders that differ in a condition the rule uses, such as the amount. Hold the other conditions fixed where possible. If some must vary together, check who can approve each combination. How can whoever handles the order obtain the applicable rule and the facts it uses in time? If approval requires several decisions, how do they take effect together? For a spending limit, derive who may approve on either side and at the limit itself. Colleagues who choose their own review practices can try it on refund limits. To make the check compulsory, take the proposal to those entitled to set the firm’s editing procedure and establish whether they adopted it. If the other firm had reported only that the check failed, the first editor would still have to distinguish a missing rule from missing access to it. A useful next question is which differences the second editor could reveal without exposing the orders ([§4.3](https://fpf.tools/C.40.NP:4.3)).
 
 #### C.40.NP:5.3 - A proved bound makes a new mathematical problem attainable
 

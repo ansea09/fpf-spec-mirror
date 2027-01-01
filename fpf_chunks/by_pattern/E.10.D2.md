@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D2.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
-line_start: 127967
-line_end: 128389
+line_start: 128859
+line_end: 129281
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -121,7 +121,7 @@ For one named describing use, state the exact viewpoint P it selects when that s
 
 ##### E.10.D2:4.1.3 - Specification-use admission
 
-Use a `...Spec` name for a use that meets the conditions in C.2.1:6. Identify the episteme, the checkable claims, the means of checking them and any viewpoint on which reliance depends. For each criterion in use, trace the distinction it makes to what the proposed check can establish. Which observations or deductions would warrant each finding? Where the check leaves that distinction open, limit the use or obtain another check. A proposed specification can guide a trial. To rely on it as binding for a party, identify the agreement, rule or authorized act that makes those criteria apply to that party and use. If the checking conditions are absent, use description for the account and present proposed criteria as proposals.
+Use a `...Spec` name for a use that meets the conditions in C.2.1:6. Identify the episteme, the checkable claims, the means of checking them and any viewpoint on which reliance depends. For each criterion in use, trace the distinction it makes to what the proposed check can establish. Which observations or deductions would warrant each finding? Try keeping everything the check would show fixed while changing whether the criterion is met. Where several findings are needed together, can the checks be made on the required subject under compatible conditions? Give the basis for combining their results. Where the check leaves that distinction open, limit the use or obtain another check. A proposed specification can guide a trial. To rely on it as binding for a party, identify the agreement, rule or authorized act that makes those criteria apply to that party and use. If the checking conditions are absent, use description for the account and present proposed criteria as proposals.
 
 
 ##### E.10.D2:4.1.4 - Model-use structure

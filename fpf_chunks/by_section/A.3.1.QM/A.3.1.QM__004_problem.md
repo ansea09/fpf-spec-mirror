@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__004_problem.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:2 — Problem"
-line_start: 12013
-line_end: 12018
+line_start: 12115
+line_end: 12120
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

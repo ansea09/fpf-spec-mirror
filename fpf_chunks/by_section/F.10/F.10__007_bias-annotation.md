@@ -6,12 +6,12 @@ section_id: "F.10:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__007_bias-annotation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:6 — Bias-Annotation"
-line_start: 150551
-line_end: 150564
+line_start: 151500
+line_end: 151513
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -52,7 +52,7 @@ F.10 addresses five recurring biases:
 * **family/bridge explanation bias:** a family edge, shared spelling, row, Card, or Bridge replaces the exact interpretation relation and rule; and
 * **system-role drift:** an evidence, status, standard, or clause use is treated as proof that its bearer is a `U.System`, has a local system-role classification, or holds a system-role assignment.
 
-Recover the target and direct result. What rule assigns a status to that target? Apply it before relying on a display or using the status for another purpose.
+Which object has the status and what does it concern? If the bearer and target differ, check what connects them. Apply the rule for assigning that status to this bearer with respect to this target, using any direct result it requires, before relying on the display or considering another use (§§4.2–4.3).
 
 None of those use facts establishes System admission, a local system-role classification, or an assignment. Recover System admission and any local system-role classification separately. If an assignment is claimed, identify its obtaining occurrence and declared species, with the independently admitted System as holder.
 

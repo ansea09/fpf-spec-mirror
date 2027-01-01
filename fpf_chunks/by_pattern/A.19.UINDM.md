@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.UINDM.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
-line_start: 43771
-line_end: 44062
+line_start: 43975
+line_end: 44266
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -73,7 +73,7 @@ Engineering teams routinely need to decide “which characteristics count as ind
 
 Resolve the indicator policy against the characteristic-space basis and return the selected positions with their Characteristic, Scale and original relative order. Keep their values unchanged. If the policy is absent or an unresolved choice could change the set of returned positions, apply the declared abstain behavior. An evidence-gated policy also needs its CG-Spec and effective MinimalEvidence.
 
-Use the operation and guard declarations below for eligibility and bindings. Audit keeps the selected editions and the bearer, scope/window, evidence basis and intended use needed for replay. A receiving use adds relation references only for relations it relies on. Gate decisions, publication and telemetry follow their own patterns; methods for choosing indicators can be supplied through G.2 and extension declarations. To propose a policy, start with the judgements and reports required of the recipient. For each judgement, trace the conclusion to the facts it depends on. Vary those facts as the work permits, together where necessary. Which differences must the recipient detect to justify the conclusion? For a report, follow each entry back to the observations that would warrant it. Match these needs to positions and scales. Check which observations can be obtained in time and what to do if some are missing. Try omitting positions together (§4.2). If no combination suffices, identify what even the full profile cannot tell you. Obtain a declared policy before applying the operation.
+Use the operation and guard declarations below for eligibility and bindings. Audit keeps the selected editions and the bearer, scope/window, evidence basis and intended use needed for replay. A receiving use adds relation references only for relations it relies on. Gate decisions, publication and telemetry follow their own patterns; methods for choosing indicators can be supplied through G.2 and extension declarations. To propose a policy, start with the judgements and reports required of the recipient. For each judgement, trace the conclusion to the facts it depends on. Vary those facts as the work permits, together where necessary. Which differences must the recipient detect to justify the conclusion? For a report, follow each entry back to the observations that would warrant it. Match these needs to positions and scales. Check which observations can be obtained in time and what to do if some are missing. Try omitting positions together (§4.2). If even the full profile leaves the answer open, locate the missing distinction. If the profile would settle it but cannot be obtained in time, which combinations can be obtained together? Try each against the required answers and any other information available at the decision (A.19 §0). If none works, identify the limit on acquiring or using the readings. Obtain a declared policy before applying the operation.
 
 #### A.19.UINDM:4.1 - Operation declaration (normative)
 
@@ -167,7 +167,7 @@ When attribution matters, trace the policy choice to the instruction, setting or
 
 #### A.19.UINDM:4.2 - Interpretation notes (informative)
 
-* **IndicatorSet selects basis positions.** A Characteristic reference can match several positions with different Scales. S identifies the selected positions in the space declaration; each resolves uniquely through that basis. Obtain or reuse their values under the corresponding measurement/evaluation rule and retain the position and Scale in the profile. UINDM computes no measurement or conversion. To check whether fewer indicators will do, hold the readings at the retained positions fixed and vary the omitted readings together across attainable profiles. If any required answer, report or comparison changes, [recover the lost input](https://fpf.tools/A.19.CN:4.1) before reducing the selection.
+* **IndicatorSet selects basis positions.** A Characteristic reference can match several positions with different Scales. S identifies the selected positions in the space declaration; each resolves uniquely through that basis. Obtain or reuse their values under the corresponding measurement/evaluation rule and retain the position and Scale in the profile. UINDM computes no measurement or conversion. To check whether fewer indicators will do, hold fixed the retained readings and anything else the recipient can rely on at that decision. If the profile must stand alone, use only its retained readings. Vary the omitted readings together over the attainable profiles still compatible with that information. If a required answer, report or comparison changes, [retain enough to resolve the difference](https://fpf.tools/A.19.CN:4.1) before reducing the selection.
 
 * **Subspace views are derived, not mandatory.** If a project needs a subspace view, treat it as a derived support view `CS|_S`, with `S = IndicatorSetSlot` over the base `CS = CharacteristicSpaceSlot`. Restrict its ordered basis and any state `x|_S` to S without reordering the retained positions. Do not add a new mandatory output to the kernel signature; declare a separate support-view result only when needed, and justify any extension claim under §7 item 9.
 
@@ -180,7 +180,7 @@ When attribution matters, trace the policy choice to the instruction, setting or
 
 Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Could that change what the recipient can conclude, justify or report (§4.2)? If so, use A.19.CHR:4.5.1 to locate where that distinction disappears. Check that the profiles really are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
+If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. With the other evidence the recipient can use held fixed, could that change what they can conclude, justify or report (§4.2), or which method they can choose or develop next? If so, use A.19.CHR:4.5.1 to locate where that distinction disappears. Check that the profiles really are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 

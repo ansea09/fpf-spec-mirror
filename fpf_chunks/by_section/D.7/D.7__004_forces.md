@@ -6,12 +6,12 @@ section_id: "D.7:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:3 — Forces"
-line_start: 116159
-line_end: 116165
+line_start: 116982
+line_end: 116988
 dependencies:
   - "C.32.LCA"
   - "C.43"

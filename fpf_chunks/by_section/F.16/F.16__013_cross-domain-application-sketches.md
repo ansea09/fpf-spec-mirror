@@ -6,12 +6,12 @@ section_id: "F.16:12"
 section_title: "Cross-domain application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__013_cross-domain-application-sketches.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:12 — Cross-domain application sketches"
-line_start: 152628
-line_end: 152653
+line_start: 153579
+line_end: 153604
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,11 +60,11 @@ Identify the products returned by each query under its own rules and match the p
 
 #### F.16:12.2 - System role and RBAC role
 
-**Situation and claim.** To distinguish assignment of work from permission to act, ask who has been given the task and who is allowed to perform the operation. In this case the same System has an operator assignment and permissions grouped by an RBAC role. Trace what happens to each if a colleague takes over the work.
+**Situation and claim.** To distinguish assignment of work from permission to act, ask who has been given the task and who is allowed to perform the operation. In this case the same System has an operator assignment and permissions grouped by an RBAC role. When another System takes over the work, trace what happens to the assignment and to each permission.
 
 Recover the local system-role kind under A.2 with C.3 and the exact assignment under A.2.1. For claimed dated Work, recover the performer's A.13 core and independently admit the Work under A.15.1; add F.6 only for precise attribution through that same obtaining assignment. F.4 supplies a kind description only when one is needed.
 
-Resolve *role* under E.10.ROLE and F.0.1 §5.2.5. Apply the governing access policy to the grouping and A.2.8.PER to each claim of granted permission before and after the handover. Check any separation-of-duties constraint. Whether either person actually has access is a further question (F.9 §12.2). A table row or shared spelling establishes neither sameness nor disjointness.
+Resolve *role* under E.10.ROLE and F.0.1 §5.2.5. Apply the governing access policy to the grouping and A.2.8.PER to each claim of granted permission before and after the handover. Check any separation-of-duties constraint. Whether either System actually has access at the time of use is a further question (F.9 §12.2). A table row or shared spelling establishes neither sameness nor disjointness.
 
 #### F.16:12.3 - Method description, Work, and service promise
 

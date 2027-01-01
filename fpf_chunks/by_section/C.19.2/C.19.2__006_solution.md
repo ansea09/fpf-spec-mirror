@@ -6,12 +6,12 @@ section_id: "C.19.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:4 — Solution"
-line_start: 70517
-line_end: 70582
+line_start: 70876
+line_end: 70941
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -46,7 +46,7 @@ Before choosing how to proceed, identify what the application involves.
 4. **Performer and work:** when a claim identifies particular dated configuration or application `U.Work`, recover the admitted performing `U.System` through A.13 and independently admit the Work under A.15.1, including its enacted Method under A.3.1. Add F.6 afterward only when the present use needs precise assignment-bound attribution. In a short account, expose assignment identity, species, participants, or attribution detail only when the use relies on them, attribution is ambiguous, or source wording must be repaired.
 5. **Problem-facing result:** the domain, engineering, assurance, architecture, or other subject-pattern result inspected after the work.
 
-A person or an AI system can read these instructions and also perform the work. To attribute a particular performance, establish who actually carried it out.
+Who used the instructions? Who did the work? The same agent can do both. If the work was shared, establish what each participant did and how the contributions combined.
 
 #### C.19.2:4.2 - Select the application branch
 
@@ -70,16 +70,16 @@ When only part of the result is known, vary what the evidence leaves open. For e
 
 When a participant questions an existing or proposed guarantee or a restriction on how to obtain it, identify who relies on it and what could go wrong without it. Use `C.11.DUA` to appraise its contribution, burden and current force. Evaluate candidates under the terms in effect for this use. You can estimate the effect of a proposed change now. Use the revised terms for actual selection once the governing parties or authority put them into effect.
 
-**When does repeated use repay the setup?** Compare eligible ways of supplying the same results. Starting at the present decision, subtract the remaining setup efforts, including any switching work. Call the extra effort for the proposed change `F`. Count the work of everyone affected, shared work once. For each further use subtract the effort with the change from that without it. The sum of these savings less `F` is the net effort saved in the chosen horizon. Compare other consequences separately. Can you afford the initial effort when it falls due?
+**When does repeated use repay the setup?** Compare eligible ways of supplying the same results. Starting at the present decision, include any switching work in the setup still needed on each path. From the setup effort with the change subtract the setup effort without it. Call the difference `F`. Count the work of everyone affected, shared work once. For each further use subtract the effort with the change from that without it. The sum of these savings less `F` is the net effort saved in the chosen horizon. Compare other consequences separately. Can you afford the initial effort when it falls due?
 
 For `F > 0` and constant saving `s > 0` per use, the first number of uses covering the extra effort is the least integer at least `F/s`, since `n` uses save `n × s`. Equality recovers the investment. With no positive saving, repetition cannot recover a positive setup cost. For an expected-effort decision with fixed `F`, fixed `s` and the same uncertain number of uses on either path, the expected saving is `s` times the expected count less `F`. If the change affects demand, learning, maintenance or which work is completed, compare the whole continuations (C.11.CRC). To reconsider after setup, start again with what remains to be done and what the current configuration now makes possible (C.42).
 
 Use the comparison directly if that is all the recipient needs. Apply `C.11` for a local choice (§4.2). If the evidence or the holder’s priorities leave a requested choice open, return the supported comparison, the outstanding question and who can settle it. A completed `ChoiceResult` has one of four forms:
 
-- `choose now` names the selected option or a set the task accepts, distinguishing ties from incomparability;
-- `reject current set` returns to a named candidate-generation pattern or closes with no current application;
-- `probe again` identifies a feasible probe, its budget and the expected improvement that warrants its cost, risk and delay (C.11 §4.2.2),
-- `reroute` names the neighboring question and its subject pattern.
+- `choose now` names the selected option or a set the task accepts, distinguishing a tie, incomparability and uncertainty about either.
+- `reject current set` gives the reason each option fails. If work continues, identify the next question (C.11 §4.2.4).
+- `probe again` identifies a feasible inquiry within budget, what it could settle and why the gain warrants its cost, risk and delay under the applicable rule (C.11 §4.2.2).
+- `reroute` applies when the comparison shows that the choice as framed no longer answers the question the work requires. Give the new question, the result needed, how to obtain it, which grounds still apply and when to reconsider. Keep a settled decision if only its implementation remains. If the comparison could not start, identify what was missing (C.11 §4.4).
 
 These four dispositions cover the current `C.11` results. “Configure the rich basis”, “adapt again” and “use a lighter method” describe options or plans. When several ways remain, establish which one to use before relying on a particular application.
 

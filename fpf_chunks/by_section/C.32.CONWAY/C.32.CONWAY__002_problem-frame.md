@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:1 — Problem frame"
-line_start: 90210
-line_end: 90348
+line_start: 90705
+line_end: 90843
 dependencies:
   - "A.10"
   - "A.12"
@@ -53,9 +53,9 @@ keywords:
 
 ### C.32.CONWAY:1 - Problem frame
 
-Use this pattern when you need to know **how the organization of design shapes the system people can design**. Which alternatives could the teams explore under the present division of work? To make a different architecture possible, which decisions should people be able to make independently and which must they work out together? [Start with the design work](https://fpf.tools/C.32.CONWAY:4.1.1).
+Use this pattern when you need to know **how the organization of design shapes which systems the designers can develop**. Which alternatives could the teams explore under the present division of work? To make a different architecture possible, which decisions should they be able to make independently and which must they work out together? [Start with the design work](https://fpf.tools/C.32.CONWAY:4.1.1).
 
-Conway’s law concerns the communication structure of the organization that designs a system. The inverse Conway maneuver uses a desired architecture to guide how people organize that design work. This pattern also covers a wider question. How does another arrangement for producing, testing, using or changing a system constrain the architecture? You can also investigate the design of a theory. Trace a conclusion to the premises one account needs from another, then find who can revise the shared assumptions (§4.1.1). Establish the particular influence in each case.
+Conway’s law concerns the communication structure of the organization that designs a system. The inverse Conway maneuver uses a desired architecture to guide the organization of design work. To apply this reasoning to a team using AI, trace one design choice. Which alternatives could the service propose? Who could question the assumptions or accept a change? A proposed alternative can reach a designer without the service having authority to adopt it. Check what each actually did before crediting either with that choice. This pattern also covers a wider question. How does another arrangement for producing, testing, using or changing a system constrain the architecture? You can also investigate the design of a theory. Trace a conclusion to the premises one account needs from another, then find who can revise the shared assumptions (§4.1.1). Establish the particular influence in each case.
 
 For a claim about two architectures, identify the exact holon and selected `U.Structure` on each side. Distinguish an obtaining C.30 `ArchitectureRelation` from a proposal or other modal `ArchitectureClaim`. A Work arrangement, communication structure, constraint or candidate-synthesis result can also influence a candidate. Identify it in its own terms. Establish separately who performed any actual work.
 
@@ -67,10 +67,10 @@ Typical starting points include the following.
 - An AI-agent toolchain is intended for Work on project products, but its control and evidence boundaries do not fit the changed product architecture.
 - The architect needs to compare reorganizing design work with revising the system, changing both or retaining a mismatch whose consequences the project can accept.
 
-A design group can make all the decisions assigned to it while a decisive question about the whole remains outside every assignment. Conversely, decisions that appear independent on paper can keep bringing people back to the same joint problem. Establish the dependency and how the designers handle it. A correspondence between structures alone tells you little about how well the system will work.
+A design group can make all the decisions assigned to it while a decisive question about the whole remains outside every assignment. Conversely, decisions that appear independent on paper can keep drawing the designers back to the same joint problem. Establish the dependency and how the designers handle it. A correspondence between structures alone tells you little about how well the system will work.
 
 
-If someone has suggested an alternative, start there. To look for one that may have been overlooked, pick a result the system must deliver. Try moving part of the work across a boundary or changing what passes through it. If no division has been proposed yet, try one under §4.1.1. Trace the decisions people would have had to make to explore your design. Which earlier choice, if any, would the designers have had to reopen? [Who could bring the affected designers together while that decision was still open?](https://fpf.tools/C.32.CONWAY:4.1.1) There may never have been a proposal. For an actual change, identify what changed, then establish the acting system, role assignment and dated Work where applicable. Separately identify any architecture or other source of influence and the relation by which it influenced the choice.
+If someone has suggested an alternative, start there. To look for one that may have been overlooked, pick a result the system must deliver. Try moving part of the work across a boundary or changing what passes through it. If no division has been proposed yet, try one under §4.1.1. Trace the decisions the designers would have had to make to explore your design. Which earlier choice, if any, would the designers have had to reopen? [Who could bring the affected designers together while that decision was still open?](https://fpf.tools/C.32.CONWAY:4.1.1) There may never have been a proposal. For an actual change, identify what changed, then establish the acting system, role assignment and dated Work where applicable. Separately identify any architecture or other source of influence and the relation by which it influenced the choice.
 
 [Who can propose a different interface?](https://fpf.tools/C.32.CONWAY:5.1) Follow the decision through two design groups. [Try the same reasoning on a theory](https://fpf.tools/C.32.CONWAY:5.2). For a constraint on what the plant can qualify, [follow the change through testing and acceptance](https://fpf.tools/C.32.CONWAY:5.3).
 
@@ -107,7 +107,7 @@ A first useful result explains how the designers came to consider one option or 
 
 To describe a change in that frame, recover the synthesis question, intended use, independently identified changed referent and typed influence source. State the source-side and transformed-side structures available for the question, and keep a missing structure explicit rather than inventing it. For an architecture side, distinguish an obtaining C.30 ArchitectureRelation from modal ArchitectureClaim content. For proposed changes add current criteria or provisional characteristic heads, applicable candidate forms and the next needed result. Include evidence and a window when the claim uses them. [Record an exact pair](https://fpf.tools/C.32.CONWAY:4.2) only when the direct relation between the two actual architectures is established. Where the constraint remains unresolved, say what is missing. See [the first account of the plant and the field modules](https://fpf.tools/C.32.CONWAY:5.3).
 
-Extend the frame below only for the claims at issue. Add acting systems, exact role assignments and dated work for the claims that use them. For comparison, include gains and losses. In `preservedStructure` name the connections people could still use and explain how. In `lostOrHiddenStructure` distinguish a connection the design removes from one the account leaves out. Include an exact pair, a mathematical treatment under C.29, network links, publication or further reasons to return to the source when the use calls for them. Reconsider the affected claims if the referent, architecture pair or pressure changes.
+Extend the frame below only for the claims at issue. Add acting systems, exact role assignments and dated work for the claims that use them. For comparison, include gains and losses. In `preservedStructure` name the connections each participant could still use and explain how. In `lostOrHiddenStructure` distinguish a connection the design removes from one the account leaves out. Include an exact pair, a mathematical treatment under C.29, network links, publication or further reasons to return to the source when the use calls for them. Reconsider the affected claims if the referent, architecture pair or pressure changes.
 
 ```text
 ArchitectureInfluenceTransformedArchitectureCorrespondenceFrame@Project:

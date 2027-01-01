@@ -6,12 +6,12 @@ section_id: "C.11.DUA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:1 — Problem frame"
-line_start: 65456
-line_end: 65469
+line_start: 65749
+line_end: 65762
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -35,7 +35,7 @@ keywords:
 
 ### C.11.DUA:1 - Problem frame
 
-**Use this when** a report, expert answer, review comment, rule or checklist asks somebody to act, wait, investigate or supply evidence, but it is unclear how that demand helps their present question or whether they can carry it out.
+**Use this when** a report, expert answer, review comment, rule or checklist asks somebody to act, wait, investigate or supply evidence, but it is unclear how that demand helps their present question or whether they can carry it out. Does “we would expect a study” say what would change the assessment, predict that someone will investigate or tell the recipient to wait? Work out [which question the statement answers](https://fpf.tools/C.11.DUA:4.1).
 
 If the advice could change the very evidence you need, start [before the first question or suggestion](https://fpf.tools/C.11.DUA:4.2.2).
 

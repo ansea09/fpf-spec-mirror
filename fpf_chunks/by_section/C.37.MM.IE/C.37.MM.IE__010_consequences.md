@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__010_consequences.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:9 — Consequences"
-line_start: 96321
-line_end: 96324
+line_start: 96898
+line_end: 96901
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

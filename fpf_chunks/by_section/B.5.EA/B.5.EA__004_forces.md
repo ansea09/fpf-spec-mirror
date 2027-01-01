@@ -6,12 +6,12 @@ section_id: "B.5.EA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__004_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:3 — Forces"
-line_start: 52994
-line_end: 53003
+line_start: 53233
+line_end: 53242
 dependencies:
   - "B.5"
   - "B.5.4"

@@ -6,12 +6,12 @@ section_id: "A.16:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:4 — Solution"
-line_start: 39364
-line_end: 39464
+line_start: 39546
+line_end: 39646
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -119,7 +119,7 @@ Add an `EpistemePublicationRelation` occurrence only when bounded availability m
 
 #### A.16:4.5 - Work crossing and actual relation changes
 
-A `formalize` or `operationalize` move can just re-express content. Take the same question and admissible inputs in both forms. Look for an input on which one rule would admit an answer the other excludes. Try the reverse direction too. For a threshold, check equality at the boundary. Even if the answers agree throughout, trace each input back to what the user can identify or obtain. Could the user apply the right test to the wrong subject? Show how to follow the source back to the subject and check the required matches before applying the rule (§5.1). Compare the rules of expression (C.2.3 §4.3), which answers each model allows (B.5.MR §4.2), and what the operator has to work out (A.6.3.RT.OE.LR §4.4.1). If the move needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
+A `formalize` or `operationalize` move can just re-express content. Take the same question back to the work before either form was chosen. Find what each form lets the recipient supply from the facts available then. Does either require filling in a value still unknown, or leave out a case in which the other gives an answer? Establish the correspondence on the inputs to be compared. Look for an input on which one rule would admit an answer the other excludes. Try the reverse direction too. For a threshold, check equality at the boundary. Even if the answers agree throughout, trace each input back to what the user can identify or obtain. Could the user apply the right test to the wrong subject? Show how to follow the source back to the subject and check the required matches before applying the rule (§5.1). Compare the rules of expression (C.2.3 §4.3), which answers each model allows (B.5.MR §4.2), and what the operator has to work out (A.6.3.RT.OE.LR §4.4.1). If the move needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
 
 A recipient may already have authority to act. Establish any change of authority, responsibility, permission or commitment separately under A.2, A.2.1 and the governing pattern. Identify the participants in that relation's roles, including any required giving and receiving admitted systems and the `U.SystemRoleAssignment` occurrences through which they participate. Specify the object or action, scope, effective interval and any required act of assignment, institution, revocation or supersession.
 

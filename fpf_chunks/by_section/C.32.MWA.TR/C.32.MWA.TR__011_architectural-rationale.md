@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__011_architectural-rationale.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:10 — Architectural Rationale"
-line_start: 92675
-line_end: 92680
+line_start: 93204
+line_end: 93209
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"

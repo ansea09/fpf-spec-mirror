@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:4 — Solution"
-line_start: 62353
-line_end: 62487
+line_start: 62622
+line_end: 62756
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -133,7 +133,7 @@ For a route or unfolding expression, identify the object before selecting its ru
 | work plan, work readiness, or performed work | A.15 family |
 | evidence, assurance, gate, decision, architecture, publication, or currentness-refresh claim | the subject pattern for that claim |
 
-Recover the relation the route expression conveys. Direct inspection of a graph object needs no separate represented target or lens account. If the team relies on a path to plan work, recover what supplied each link. Check the construction rule for generated links and the source information or authorship where reliance depends on it. Does it show a reference between records, a supply the next job needs or an order someone prescribed? Compare it with the instructions in force and the supplies people can actually obtain. More generally trace each link you rely on to its intended subject. Use the subject pattern to check what the representation conveys and what it leaves open. Use C.29 for a separate mathematical representation or transfer issue; adequate local mathematics or an unambiguous rendering can suffice without a C.29 record.
+Recover the relation the route expression conveys. Direct inspection of a graph object needs no separate represented target or lens account. If the team relies on a path to plan work, recover what supplied each link. Check the construction rule for generated links and the source information or authorship where reliance depends on it. Does it show a reference between records, a supply the next job needs or an order someone prescribed? Compare it with the instructions in force and what each performer can actually obtain in time. For a proposed sequence, start with the possible initial conditions. Carry forward the results the first job can leave, with the resources still available, and use those same results and resources to try the next job. Continue from what remains possible. Two links may use the same name for intermediate states that cannot follow one another. A feasible sequence answers whether the work could go that way. For a promised result, also [find rules the performers can use with what each knows at the time and that work together through every outcome the plan allows](https://fpf.tools/C.47:4.3). More generally trace each link you rely on to its intended subject. Use the subject pattern to check what the representation conveys and what it leaves open. Use C.29 for a separate mathematical representation or transfer issue; adequate local mathematics or an unambiguous rendering can suffice without a C.29 record.
 
 #### C.2.P.DR:4.4 - Method, algorithm, mechanism, plan, and work settlement
 

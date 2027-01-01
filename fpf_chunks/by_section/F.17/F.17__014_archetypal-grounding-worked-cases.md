@@ -6,12 +6,12 @@ section_id: "F.17:12"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__014_archetypal-grounding-worked-cases.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:12 — Archetypal Grounding - worked cases"
-line_start: 153024
-line_end: 153799
+line_start: 153975
+line_end: 154750
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -61,7 +61,7 @@ One project has an exact local `DesignReviewerSystemRole` kind and another has a
 
 For example, suppose a joint handbook needs to cite each project's choice of name, local meaning and rule for classifying reviewers. The project rules describe the kinds but omit the naming decisions. Each project has recorded its decision on a local NameCard. The handbook needs a stable entry for each name that connects that decision to the applicable project rule. Given the exact inputs in §4 and no suitable entries, create two rows, one for each independently governed local reviewer kind. When making them available (E.24.PUB), check that the handbook's readers can reach both the rule and the decision from each entry. If a project keeps its card private, arrange permitted access or leave that citation unresolved. If an existing row covers one citation, reuse it and supply only the missing one. A request to identify who performed a particular review calls for evidence about that work and its performer at the scale claimed.
 
-The handbook can cite the two naming decisions independently. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that names direction, label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
+The handbook can cite the two naming decisions independently. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that the Bridge suits this use in the stated direction under the label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
 
 #### F.17:12.2 - Status label looks like a system-role-kind name
 
@@ -89,7 +89,7 @@ The UTS may expose selected names for these distinct values; it does not admit a
 
 A furnace team uses `batch` for one physically handled set of shafts that shares a heat-treatment run and traceability basis. A planning dashboard uses `batch` for a grouping of intended PlanItems. Spelling does not make these one governed value. If the comparison depends on physical identity or membership, obtain the production rule for tracing shafts through a run. Trace the actual load through production records or markings as that rule permits. If the plan specifies particular shafts, compare their identities and any replacements. A plan specifying only quantity and grade lets you check those conditions while leaving individual names open. A substitute shaft may have gone into the furnace without a change of plan. Use A.15.2 for the planning group and its relation to the intended PlanItems. If only the plan is available, leave the actual membership open.
 
-When the row gate is met, record separate rows for the distinct governed values. A needed semantic comparison may cite an obtaining F.9 Bridge and a separate affirmative C.2.1 claim stating direction, correspondence rule and tolerated loss with current reliance; those facts do not combine the values into one row.
+When the row gate is met, record separate rows for the distinct governed values. A needed semantic comparison may cite an obtaining F.9 Bridge and a separate affirmative C.2.1 claim that the Bridge suits this use in the stated direction under the correspondence rule and tolerated loss, with current reliance; those facts do not combine the values into one row.
 
 If either selected row edition must be made available, apply E.24.PUB separately. A `batch` row cannot turn a PlanItem grouping into a physical holon or make the physical batch a WorkPlan.
 
@@ -762,7 +762,7 @@ For example, *FPF Library Architectural Reference* and *Engineering Suite Archit
 
 Use these three rows to cite model refinement, its converse and the levels established by comparing models. B.5.MR gives the tests for the two model relations. The level row gives both directional readings of one order used in project documents and teaching.
 
-In the shared ReferenceScheme a model's completions satisfy its assertions. The inquiry and its interpretation determine the answer read from each completion, including probability claims when relevant. C refines A when at least one completion of C exists and every completion of C satisfies A under that interpretation. A is then an abstraction of C. Strictness requires an answer that A admits and C excludes. Within a chain established by this test, models with the same answers share a level for that inquiry. Models on different branches can give the same answer while imposing incompatible constraints.
+In the shared ReferenceScheme a model's completions satisfy its assertions. The inquiry and its interpretation determine the answer read from each completion, including probability claims when relevant. When language or detail differs, show how to read any admissible completion of C in the terms of A while preserving its answer to the inquiry. C refines A when at least one completion of C exists and every completion of C so read satisfies A under that interpretation. A is then an abstraction of C. Strictness requires an answer that A admits and C excludes. Within a chain established by this test, models with the same answers share a level for that inquiry. Models on different branches can give the same answer while imposing incompatible constraints.
 
 For each row, `UnificationThreadId` is `ModelComparisonDirections`, `GovernedValueKindRef` is `U.Kind` and `ReferenceScheme` has the value given above. The stable row designators are retained. `RowEditionId` for this edition is `2026-11-18`. Each sense cell gives its expression and local sense under the shared scheme.
 
@@ -823,5 +823,5 @@ Start with the term sheet when tracing a name to its meaning. The rows cite no F
 
 The adjective *scaleless* has several uses in Library.Reference:6.2.2. Cite the row for cross-scale reasoning when the argument explains how a constraint or effect at one scale matters at another (C.39.SA:4.1). Cite scale invariance when a relation keeps its form under a specified physical transformation in a stated regime (C.29.PO:4.4).
 
-When citing a change within one order or between structures, identify what the practitioner follows. [Library.Reference:7.3.2](https://fpf.tools/Library.Reference:7.3.2) distinguishes reasoning with several structural coordinates from the method of tracking them. Cite the position in the reasoning, the coordinate on a named scale, the operation that changes what is in view or the marker that makes the change apparent. Identify the objects and relation of the inquiry.
+When citing a change within one order or between structures, identify what the practitioner follows. [Library.Reference:7.3.2](https://fpf.tools/Library.Reference:7.3.2) distinguishes reasoning across structures, reasoning with several structural coordinates and the method of tracking what changes. For the first, cite the step that uses the organisation of more than one structure. For the second, identify the scales and the values needed together. Cite the position in the reasoning, the coordinate on a named scale, the operation that changes what is in view or the marker that makes the change apparent. Identify the objects and relation of the inquiry.
 

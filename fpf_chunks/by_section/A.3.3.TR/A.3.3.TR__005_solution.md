@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:4 — Solution"
-line_start: 14643
-line_end: 14746
+line_start: 14745
+line_end: 14848
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -81,7 +81,7 @@ Two readings can arrive together even though the subject changed between measure
 2. For a delayed reply, apply its constraint at the time of measurement. Follow the intervening changes again if needed. Allow the decision maker to use the reply only from the time it was available. If the request itself changes the subject, include that change. A later request can depend only on what its sender could tell at the time.
 3. Carry forward every restriction from earlier steps that can still affect the outcome, including the remaining allowance for lost replies. Keep all timings consistent with the evidence. If no history fits, check the observations and the rule of change before using either.
 
-**Could the same record call for incompatible actions?** Take everything the decision maker can tell at the choice. Bring together all the histories that would look the same then. To guarantee the result, find one action that works for every history in this group. Repeat for each group (C.43 §§4.2–4.3). If none works, keep histories that together rule out every action. Before rejecting a real arrangement, check that these histories are possible under its actual timing, observations and constraints. Ask which step allowed the histories to diverge without the decision maker learning of it. Could another order of requests avoid that step? To rule out a whole family of schedules, show how each can still produce a group with no common action (§5.5).
+**Could the same record call for incompatible actions?** Take everything the decision maker can tell at the choice. Bring together all the histories that would look the same then. To guarantee the result, find one action that works for every history in this group. Repeat for each group. Can the decision maker implement those choices together? If one setting governs several responses, try the available settings across all the groups they govern (C.43 §§4.2–4.3). If no single action works throughout a group, keep histories that together rule out every action. Before rejecting a real arrangement, check that these histories are possible under its actual timing, observations and constraints. Ask which step allowed the histories to diverge without the decision maker learning of it. Could another order of requests avoid that step? One way to exclude a family of schedules is to show how each can still produce a group with no common action (§5.5). Where only the combination fails, show why each schedule defeats every permitted way of linking the responses.
 
 **Try losing the last reply.** Suppose one final choice remains. Fix everything the decision maker could learn by then apart from the last reply. In each situation still possible, could the decision maker face the same silence at the deadline? Suppose so, and suppose losing the reply leaves the available actions and their effects unchanged. Any rule that guarantees success must cope with that silence. The action it takes then would work even if the reply arrived. If there is no such action, you can rule out every last request for which the same argument holds. Check this condition again after a different sequence of replies. An earlier loss might guarantee the next delivery.
 

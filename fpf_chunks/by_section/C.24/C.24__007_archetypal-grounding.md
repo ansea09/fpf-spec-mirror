@@ -6,12 +6,12 @@ section_id: "C.24:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__007_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:5 — Archetypal Grounding"
-line_start: 73740
-line_end: 73843
+line_start: 74101
+line_end: 74204
 dependencies:
   - "A.10"
   - "A.15"
@@ -113,7 +113,7 @@ If the timestamp unit or week boundary is missing, recover that interface or rec
 
 In this constructed repair case, `ci_route_choice_09` fixes the action: produce a candidate patch and run the targeted tests. The proposed `ci_patch_plan_09` orders `EditCandidateMethod_2` and `TargetedTestMethod_7`, has an upper duration bound of 25 minutes, and stops for replanning if the reproduction changes or the tests fail twice. Adoption here requires a supported guarantee that the repair fits the enactment time left after route probing.
 
-Before adopting that plan, the maintainer probes whether the failure can be reproduced reliably enough to guide the patch. For this case, `MinimalReproductionMethod_5` requires the same failure in two consecutive runs on the fixed repository revision, with the trace and reproduction evidence collected on that revision. One such run has completed. The enactment budget covers both this route probing and the planned repair.
+Before adopting that plan, the maintainer checks what counts as reproducing the failure. For this case, `MinimalReproductionMethod_5` requires the same failure in two consecutive runs on the fixed repository revision, with the trace and reproduction evidence collected on that revision. One such run has completed. Another matching run would meet this condition if it is the next run. To count on the failure recurring during the repair, find what produces it and whether those conditions will still hold then. The enactment budget covers both this route probing and the planned repair.
 
 ```text
 CheckpointReturn:

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.SR.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
-line_start: 109932
-line_end: 110119
+line_start: 110652
+line_end: 110841
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -53,7 +53,7 @@ The reconciliation problem is to recover those connections at useful granularity
 
 > **Mantra — from local answers to a shared result**
 >
-> What must work together? What did each person or instrument establish, about what and when? Can we rely on all of it at once? What else must hold? Whose work or observation could settle that? What changed, and who needs to know while they can still act?
+> What must work together? What did each participant establish or each instrument show, about what and when? Can we rely on all of it at once? What else must hold? Whose work or observation could settle that? What changed, and who needs to know while they can still act?
 
 Use B.1.5 for Method composition and A.15.10 for recovery after change. Here the question is how to connect conclusions from the contributing work and identify what the recipient can rely on.
 
@@ -61,7 +61,7 @@ Use B.1.5 for Method composition and A.15.10 for recovery after change. Here the
 
 Identify the result or next action that consumes answers from the contributing work, whether performed by different participants or by one participant. Recover for each relevant claim its subject, description or criterion, observation conditions and grounds. Recover the meaning of each local label. Could two people give the same answer about different properties, or different answers because they used different criteria? State the condition each answer establishes (§5).
 
-Keep the operating subject, its condition, an observation and a record of it distinct. Recover the small shared account needed for this reliance: which result and occasion the claims concern, their sources and conditions, what changed, what remains unknown and who needs the answer in time. Follow the requirements for keeping and disposing of records. Where a later use needs a record, arrange for permitted access to the claim, its meaning and the conditions and time it covers. Keep people or technical systems performing work distinct from descriptions, materials and observations used in it.
+Keep the operating subject, its condition, an observation and a record of it distinct. Recover the small shared account needed for this reliance: which result and occasion the claims concern, their sources and conditions, what changed, what remains unknown and who needs the answer in time. Follow the requirements for keeping and disposing of records. Where a later use needs a record, arrange for permitted access to the claim, its meaning and the conditions and time it covers. Keep the agents performing the work distinct from the descriptions, materials and observations they use.
 
 **Reconcile while plans can still change.** Bring together what each participant proposes to use, supply or reserve. Could each promise rely on the same uncommitted capacity? [Test their joint demands](https://fpf.tools/C.40.JF:4.3). Return the earliest conflict to those who can change the plans. Reassess their revised commitments together, including any work already triggered by the first announcement.
 
@@ -71,9 +71,11 @@ If someone declines or cannot be reached, recover what was promised. For a quest
 
 Choose the communication arrangement for its consumers. An exchange can suffice when the participants can settle the shared question now. Use an existing operating view when later participants need to recover the subjects, grounds and changes. Add a separate retained account only for a consequential reliance that neither the exchange nor that view can support. Include updates and reconciliation between copies in its cost.
 
-**Can each participant choose what to do next from that view?** Start with a move they are entitled to make without waiting for an instruction. What must they know to start it? Put that information where they can interpret it in time. Consider changes since the last update, including actions others could already have taken. Could the same display still invite a move that is no longer available? If so, arrange earlier notice, confirm at the point of use or secure the opportunity until then. If several people can act on the same information, [try their permitted choices together](https://fpf.tools/C.32.LCA:4.4). A report that suffices for the coordinator can leave someone else unable to act (§5).
+**Can each participant choose what to do next from that view?** Start with a move they are entitled to make without waiting for an instruction. What must they know to start it? Put that information where they can interpret it in time. Consider changes since the last update, including actions others could already have taken. Could the same display still invite a move that is no longer available? If so, arrange earlier notice, confirm at the point of use or secure the opportunity until then. If several participants can act on the same information, [try their permitted choices together](https://fpf.tools/C.32.LCA:4.4). A report that suffices for the coordinator can leave someone else unable to act (§5).
 
 **What is missing from the report?** [Follow the work due](https://fpf.tools/C.41:4.1), including the contributions nobody has mentioned. Silence alone establishes neither failure nor a reason for omission. Find out when someone last examined the matter and what could have changed since. Who can supply grounds for a conclusion now? Who can undertake the work it calls for? To judge whether a recipient who accepted an answer could produce it, examine their own work with the support they would have then. If attention must move elsewhere, [arrange a return before the answer loses its use](https://fpf.tools/C.44:4.3).
+
+**How does the team keep track while everyone is busy?** Take a commitment and keep every routine report unchanged. Could an input still arrive too late or a participant lose the authority to act? Look for a change which could defeat that commitment without attracting a complaint. Who could recognise its first signs? Who undertakes to watch for it? Who could notice it in time, who can act and who checks that their actions still fit? An assignment can leave the first participant waiting for information that only the second could obtain. When must the response take effect? Would a response at the limit still help? Work back through the time needed to act, to coordinate, to pass on the finding and to notice it ([C.41.OF §4.1](https://fpf.tools/C.41.OF:4.1)). Try the same arrangement while the most urgent issue holds everyone’s attention. If a change could go unnoticed too long, move a check earlier, agree who can take over or protect the threatened choice in advance ([C.44 §4.2](https://fpf.tools/C.44:4.2)). A checklist filled in afterwards can tell you what its contributors reported. To assess the team’s control of attention, find out who chose what to watch and what they noticed and used while the choice was still open ([C.44.AR §4.2](https://fpf.tools/C.44.AR:4.2)).
 
 #### C.41.SR:4.2 - Test how the contributions support the whole
 
@@ -81,7 +83,7 @@ Choose the communication arrangement for its consumers. An exchange can suffice 
 
 **Is some complete alternative feasible?** Establish that at least one situation fits the evidence. If none does, examine the conflict before drawing a conclusion. For each remaining situation, which alternatives would meet all the conditions? If every situation admits at least one, some way exists in each. If none admits any, the answer is No. For instance, one prerequisite shared by all alternatives rules them all out if it fails in every situation still compatible with the evidence. If some situations admit a solution and others do not, look for evidence that would settle the difference. Tell the decision maker what the local answers already establish.
 
-**Can we choose how to proceed?** Several alternatives can cover all situations while each fails somewhere. If someone has to commit now, find a way that works across the situations they cannot yet distinguish. It may include obtaining information and choosing later where the terms permit. [Check who can choose what together](https://fpf.tools/C.32.LCA:4.4). A promise to support a choice by the recipient requires keeping every promised option available until that choice. If you can wait for more evidence, group the situations again by what the person making the next commitment will know then. Could that person face the same choice without knowing which earlier arrangement was made? Try one instruction for each set of circumstances that person still cannot tell apart. Check those instructions together, including the resources each earlier arrangement leaves. If none work together, revisit the earlier choices too (§5.1).
+**Can we choose how to proceed?** Several alternatives can cover all situations while each fails somewhere. If someone has to commit now, find a way that works across the situations they cannot yet distinguish. It may include obtaining information and choosing later where the terms permit. [Check who can choose what together](https://fpf.tools/C.32.LCA:4.4). A promise to support a choice by the recipient requires keeping every promised option available until that choice. If you can wait for more evidence, group the situations again by what the participant making the next commitment will know then. Could that participant face the same choice without knowing which earlier arrangement was made? Try one instruction for each set of circumstances that participant still cannot tell apart. Check those instructions together, including the resources each earlier arrangement leaves. If none work together, revisit the earlier choices too (§5.1).
 
 Start with the work behind the entries, whatever their arrangement. Trace what a performer needs, what enables or limits the work and which contributions must reach the next participant. Check each proposed connection against those conditions. For a report of completed work, distinguish what was described from what actually reached the recipient. Nesting in a checklist can also reflect who reports to whom. For physical composition, identify the actual part and whole. What does each observation establish for each conclusion? [Trace separate judgements to their sources](https://fpf.tools/C.41.QC:4.2). Two assessments of the same observation still leave us with one observation. For independent observations, establish how each was obtained. Trace changes in a shared premise to every claim using it.
 
@@ -89,7 +91,7 @@ The construction of an encompassing Method determines which local Methods it adm
 
 Separate three kinds of gap. A missing performer or resource returns to enabling and coordination work. An unknown subject condition returns to an observation or judgement. A conflict between claims first calls for comparing their subjects, meanings, times and grounds; if those match, investigate the substantive disagreement. Do not resolve a conflict by averaging labels or accepting the newest entry.
 
-What might the fixed questions have missed? Ask the people whose work meets at each point what has changed, what concerns them and what they now need from one another. When a service reports a change, find which contributions depend on it. Who can judge its effect? Who can respond? Follow each consequential concern to the decision and the resulting work. Leave local choices to those competent and authorised to make them. Communicate changes while others can still adjust.
+What might the fixed questions have missed? At each point where contributions meet, check what has changed and what each participant now needs from the others. Ask those involved about changes and concerns their reports may miss. When a service reports a change, find which contributions depend on it. Who can judge its effect? Who can respond? Follow each consequential concern to the decision and the resulting work. Leave local choices to those competent and authorised to make them. Communicate changes while others can still adjust.
 
 #### C.41.SR:4.3 - Recover after change or interruption
 
@@ -177,7 +179,7 @@ For the shared conclusion being used, inspect:
 | Everyone uses “ready” with a different meaning. | Recover the local claims before summarizing. |
 | A missing assignment and an unknown result share one status. | Name whether the next contribution is enabling work or an observation. |
 | Every change restarts every checklist. | Follow the changed premise through reliance and retain sufficient unaffected grounds. |
-| A master form displaces local views that participants need. | Keep the local views people need. Try sharing fewer details. Could each participant still draw the required conclusions and act in time, even after others act (§§4.1–2)? |
+| A master form displaces local views that participants need. | Keep the local views each participant needs. Try sharing fewer details. Could each participant still draw the required conclusions and act in time, even after others act (§§4.1–2)? |
 
 ### C.41.SR:9 - Consequences
 

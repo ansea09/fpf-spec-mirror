@@ -6,12 +6,12 @@ section_id: "C.39.RQ:5"
 section_title: "Archetypal Grounding — Derive release criteria while leaving the choice of procedure open"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-derive-release-criteria-while-leaving-the-choice-of-procedure-open.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:5 — Archetypal Grounding — Derive release criteria while leaving the choice of procedure open"
-line_start: 102591
-line_end: 102682
+line_start: 103244
+line_end: 103335
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -105,7 +105,7 @@ When both examiners have the governing version, the timing determines the only a
 
 **Can we choose the next check in time?** Suppose the aim and conclusion now agree by construction. The two plans use different delivery systems. For unaided recognition the platform must keep the checklist closed until the learner submits a first attempt. For assisted use the tutor must supply the checklist before the attempt. The two providers each run a rehearsal. The user requires evidence only for the plan selected. The examiner can inspect one of two independent records before deciding. The platform log settles whether access was withheld. The tutor’s register settles whether the checklist was supplied in time. Either provision can succeed or fail independently of the other and of which plan is selected.
 
-If the examiner knows the aim before requesting a record, request the platform log for the first plan and the register for the second. With correct records available in time, this settles the delivery question in both cases. If the choice of record must be made before the aim is known, either choice can miss the relevant failure. Even knowing the aim later cannot recover the missing entry. What if one person sees the aim and another requests the record? Pass on which record to request before the choice closes (§4.1.1).
+If the examiner knows the aim before requesting a record, request the platform log for the first plan and the register for the second. With correct records available in time, this settles the delivery question in both cases. If the choice of record must be made before the aim is known, either choice can miss the relevant failure. Even knowing the aim later cannot recover the missing entry. What if one agent sees the aim and another requests the record? Check what the requester can already tell. If both plans remain possible, arrange for the request to be guided by the aim in time, for instance by sending the name of the record to request (§4.1.1).
 
 These records settle delivery during rehearsal. The learner could still have seen the checklist elsewhere. Showing it now to find out whether the learner recognises the omission can teach the very comparison at issue. What evidence of the first attempt is still available ([A.3.1.WT §4.1.2](https://fpf.tools/A.3.1.WT:4.1.2))?
 

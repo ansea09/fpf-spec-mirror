@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
-line_start: 71385
-line_end: 71854
+line_start: 71744
+line_end: 72213
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -149,7 +149,7 @@ Stop here when the problem still needs framing (C.22.2), there is no current sel
 
 Return to the smallest affected TaskSignature position when its receiving question, exact target, effective ReferenceScheme, ClaimScope, `TaskKind`, task-family reference, characteristic meaning, scale, unit, polarity, reference plane, unknown status, evidence-use relation, freshness condition, or edition changes. Recheck the F.9 endpoint senses, Bridge predicate, bounded-use claim, or reliance result only when that exact dependency changed. Keep the upstream `ProblemCard` and downstream selection history unchanged unless that exact change invalidates them under their own subject patterns.
 
-**Changing a criterion.** Trace the revised criterion to the property it tests. Check whether the earlier evidence or a justified conversion establishes that property accurately enough. If one earlier reading is compatible with values on both sides of the new limit, seek better evidence or leave that judgement open (§6E). Revise the affected bindings and reassess only results that depend on the change. Keep earlier judgements for their original use.
+**Changing a criterion.** Trace the revised criterion to the property it tests. Check whether the earlier evidence or a justified conversion establishes that property accurately enough. Combine the earlier readings with other applicable evidence, keeping shared influences together ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Do any cases still fit? If none do, resolve the conflict. If both verdicts still fit, seek evidence that could distinguish them or leave that judgement open (§6E). Revise the affected bindings and reassess only results that depend on the change. Keep earlier judgements for their original use.
 
 #### C.22:5.0b - Apparatus proportionality
 
@@ -340,7 +340,7 @@ The SCR change record retains current editions and actual edition increments of 
 
 ### C.22:6 - Archetypal Grounding (Tell–Show–Show)
 
-What must a task description let the recipient decide? Group the tasks the chooser cannot tell apart in time. For an exact list of eligible methods, check that the lists agree within each group. For one usable method, check whether the same choice works throughout the group (§5.2). In A and B, trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the person choosing a solver must know about the task. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
+What must a task description let the recipient decide? Group the tasks the chooser cannot tell apart in time. For an exact list of eligible methods, check that the lists agree within each group. For one usable method, check whether the same choice works throughout the group (§5.2). In A and B, trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the selector needs about the task and can obtain in time. If it returns a shortlist, who makes the next choice? What grounds must reach that agent with the list? If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
 
 **A. Differential equations (continuous systems, solver choice).**
 

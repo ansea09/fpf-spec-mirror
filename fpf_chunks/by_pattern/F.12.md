@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.12.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
-line_start: 150879
-line_end: 151267
+line_start: 151828
+line_end: 152218
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -142,7 +142,7 @@ A SchemeSenseCell addresses a local meaning. The evaluation concerns what was pr
 ### F.12:6 - The binding, as eight practical rules
 
 **R1 — Match the promise to delivery.**
-Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Check what an unmatched case could change. Resolve it or bound its effect for the judgement at hand (R4). Carry out any investigation the terms require. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? Was the provider bound to supply an existing result or perform the work anew? In the latter case establish that performance too ([§9.4](https://fpf.tools/F.12:9.4)). If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
+Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Check what an unmatched case could change. Resolve it or bound its effect for the judgement at hand (R4). Carry out any investigation the terms require. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? Was the provider bound to supply an existing result or perform the work anew? In the latter case establish that performance too ([§9.4](https://fpf.tools/F.12:9.4)). If the order leaves the method of judgement to the evaluator, ask which differences in performance would change the required verdict, including failure to deliver. Select evidence that can distinguish those cases (§6.2). Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
 
 **R2 — Establish what the evidence concerns.**
 Ask whether the evidence directly concerns the promised outcome in its window. A receipt naming the recipient and the promised edition may establish delivery. For a measured characteristic, check whether the observation and measurement model directly concern that characteristic. If they do, use C.16 for measurement and A.10 for evidence use. Commands, approvals and MethodDescriptions can establish a separately promised command, approval or document when the evidence supports it. A claim about a subsequent outcome needs grounds for that outcome.
@@ -225,7 +225,7 @@ The terms may be clear while some facts that determine eligibility are still mis
 
 **What will the next evaluator need?** Take the cases with the same success criterion and unchanged weights. For a given record, find one account consistent with it and all the other evidence the evaluator will have. If none fits, resolve the conflict. Can another such account reverse the verdict? If one can, the evidence cannot settle it. Otherwise the first verdict holds throughout. For a guarantee, [check every record that could arise](https://fpf.tools/C.29.1:4.4.1).
 
-For positive total eligible weight, consider which minimum shares the next evaluator might have to test. Two possible shares give different verdicts exactly for minima above the smaller and at most the larger. The record and available evidence suffice if no allowed minimum separates any two shares still possible. To answer for **every minimum from zero to one**, they must therefore determine the share itself. Conversely the exact share settles all those tests. Keeping the total eligible weight and the weight of successes suffices. For unit weights keep the two counts. Apply the terms for an empty group or zero total weight separately. If eligibility can change, return to §6.1. [Which information can an earlier pass or failure hide](https://fpf.tools/F.12:9.6)?
+For positive total eligible weight, consider which minimum shares the next evaluator might have to test. First suppose any allowed minimum can be applied to the same record with the same other evidence, whatever the true share. Two possible shares give different verdicts exactly for minima above the smaller and at most the larger. The record and available evidence suffice if no allowed minimum separates any two shares still possible. To answer for **every minimum from zero to one**, they must therefore determine the share itself. Conversely the exact share settles all those tests. Keeping the total eligible weight and the weight of successes suffices. For unit weights the two counts suffice. If the minimum is known before the report is made, a verified answer for that minimum may suffice for that use alone. If the choice of minimum itself reveals information, compare only the shares still possible with that minimum and the other evidence. Apply the terms for an empty group or zero total weight separately. If eligibility can change, return to §6.1. [Which information can an earlier pass or failure hide](https://fpf.tools/F.12:9.6)?
 
 **For your own evaluation**, trace each disputed case to the condition that would make it count. Check which other cases the same approval, period or event would include or exclude. When groups depend on each other, one answer can settle several contributions at once. Recompute the attainable range under each answer, observing the joint conditions. The largest individual contribution can then point you to the wrong question. If the evidence permits no consistent account, resolve the conflict before relying on the calculation. For a duty to reply in an individual case, establish separately who was bound and on what grounds (A.2.8).
 
@@ -242,6 +242,8 @@ For a share of elapsed time, take the positive duration in scope as denominator.
 Include all covered time even when no delivery Work took place. Match any such Work to the period it served. For an account of evaluation Work identify the evaluator and the observations used. For the exact A.6.1 application bind the inputs in scope to the declared result ([§9.1](https://fpf.tools/F.12:9.1)).
 
 If the observation model already concerns the promised characteristic, there is no proxy relation. If synthetic probes measure a different characteristic, identify the rule relating it to the promised characteristic, such as access from a user’s location. State which regions or degradations the probes leave uncovered and how that limits use of their evidence. Without a defining or testing rule return `missing-governor`. If the rule exists, apply it and limit the verdict to what the probe evidence supports.
+
+**What do successful probes tell us about time lost?** Suppose each of finitely many spot checks establishes availability at that instant for the service in question. If changes are unrestricted, the service could be down for nearly the whole period and still pass every check. Look for a constraint on outages. If independent evidence limits unavailability to at most $k$ intervals in one continuous period, mark the confirmed instants of availability. The gaps run from the start to the first check, between checks and from the last check to the end. With no checks the whole period is one gap. A continuous outage cannot straddle a confirmed instant of availability. Even several outages in one gap can use at most its length. Add the lengths of the $k$ longest gaps, or all gaps if there are fewer. If the sum fits an inclusive allowance for total downtime, the time limit is met. A larger sum alone leaves the actual duration open. Could earlier reports, change records or a limit on how long an outage can last settle the decision? Apply a promise about the share of successful **checks** to those checks directly.
 
 #### F.12:7.2 - Latency percentile
 
@@ -433,7 +435,7 @@ Use A.10 for descriptive provenance and bounded reliance, B.3 only for an actual
 
 #### F.12:15.3 - Didactic distillation
 
-> “Find the terms that apply. Who was owed what, and when? Start with the cases those terms cover, including any that might be missing from the work log. Ask what would establish the promised act, outcome or continued ability to choose. For a choice left open, check whether one course of preparation could still cover all choices the provider could not yet distinguish, allowing different responses as information arrived (§4). Check an indicator against what it stands for. Apply the agreed rule and see whether the remaining uncertainty could change the verdict. Report the result, its scope and any separate status the rule warrants.”
+> “Find the terms that apply. Who was owed what, and when? Start with the cases those terms cover, including any that might be missing from the work log. Ask what would establish the promised act, outcome or continued ability to choose. For a choice left open, start with what the provider had actually prepared. Throughout the time the right held, could the provider honour every permitted choice, including any obligations on silence, by one rule using what it could tell at each step (§4)? Check an indicator against what it stands for. Apply the agreed rule and see whether the remaining uncertainty could change the verdict. Report the result, its scope and any separate status the rule warrants.”
 
 ### F.12:End
 

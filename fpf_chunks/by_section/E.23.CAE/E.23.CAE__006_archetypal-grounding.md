@@ -6,12 +6,12 @@ section_id: "E.23.CAE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:5 — Archetypal Grounding"
-line_start: 143426
-line_end: 143457
+line_start: 144361
+line_end: 144392
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -50,7 +50,7 @@ For `configurationOrSupportUnavailable`, establish which required record, access
 
 **Situation.** A continually updated model or robot previously expressed a task function or policy and later appears to forget it. A benchmark drop can reflect parameter change, task/context routing, function activation, interface state, sensing, actuation, support configuration, or a demand outside the tested envelope.
 
-**Probe.** Hold parameters fixed during the probe where feasible. Choose a contrast that distinguishes the remaining explanations (§4.2, step 5). Depending on the alternatives, compare performance with and without a qualified task cue or routing intervention, or vary cue reliability, state feedback, blocked versus interleaved order or transition statistics. Return to the earlier condition without further update when needed. For unaided use take the uncued observation before any reminder. For a robot, keep sensing, controller state, actuation, calibration, tool, and environment conditions explicit.
+**Probe.** Hold parameters fixed during the probe where feasible. Choose a contrast that distinguishes the remaining explanations (§4.2, step 5). Depending on the alternatives, compare performance with and without a qualified task cue or routing intervention, or vary cue reliability, state feedback, blocked versus interleaved order or transition statistics. Return to the earlier condition without further update when needed. For unaided use take the uncued observation before any reminder. When the claim turns on how learners use context, specify which cues and histories each can use. Compare a rule that uses an inferred context with one that ignores the relevant distinction (§4.2, step 5). Derive what each should do under the proposed cue and transition rules. Could earlier work already settle the comparison? If the predictions are the same under those conditions, find out where they differ before arranging another trial. To assess transfer beyond those training conditions, reserve relevant contexts from training and selection. Keep performance on return, interference with an earlier policy and success in the reserved contexts separate. For a robot, keep sensing, controller state, actuation, calibration, tool, and environment conditions explicit.
 
 If the earlier function or policy reappears under a qualified activation condition, availability under that condition is supported and simple global loss is weakened. Function vectors, context inference, routing, controller state, continual-learning algorithms, and parameter overwrite remain model-specific explanations.
 

@@ -6,12 +6,12 @@ section_id: "C.22:5"
 section_title: "Solution — Problem CHR, TaskSignature, and assignment relation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__007_solution-problem-chr-tasksignature-and-assignment-relation.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:5 — Solution — Problem CHR, TaskSignature, and assignment relation"
-line_start: 71480
-line_end: 71693
+line_start: 71839
+line_end: 72052
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -55,7 +55,7 @@ Stop here when the problem still needs framing (C.22.2), there is no current sel
 
 Return to the smallest affected TaskSignature position when its receiving question, exact target, effective ReferenceScheme, ClaimScope, `TaskKind`, task-family reference, characteristic meaning, scale, unit, polarity, reference plane, unknown status, evidence-use relation, freshness condition, or edition changes. Recheck the F.9 endpoint senses, Bridge predicate, bounded-use claim, or reliance result only when that exact dependency changed. Keep the upstream `ProblemCard` and downstream selection history unchanged unless that exact change invalidates them under their own subject patterns.
 
-**Changing a criterion.** Trace the revised criterion to the property it tests. Check whether the earlier evidence or a justified conversion establishes that property accurately enough. If one earlier reading is compatible with values on both sides of the new limit, seek better evidence or leave that judgement open (§6E). Revise the affected bindings and reassess only results that depend on the change. Keep earlier judgements for their original use.
+**Changing a criterion.** Trace the revised criterion to the property it tests. Check whether the earlier evidence or a justified conversion establishes that property accurately enough. Combine the earlier readings with other applicable evidence, keeping shared influences together ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Do any cases still fit? If none do, resolve the conflict. If both verdicts still fit, seek evidence that could distinguish them or leave that judgement open (§6E). Revise the affected bindings and reassess only results that depend on the change. Keep earlier judgements for their original use.
 
 #### C.22:5.0b - Apparatus proportionality
 

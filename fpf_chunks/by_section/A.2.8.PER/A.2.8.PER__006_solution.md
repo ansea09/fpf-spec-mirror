@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:4 — Solution"
-line_start: 9932
-line_end: 10140
+line_start: 10030
+line_end: 10238
 dependencies:
   - "A.10"
   - "A.13"
@@ -173,7 +173,7 @@ For a `beneficiarySystemRoleAssignmentRef` grant, establish that the named assig
 
 Test the action and beneficiary predicates over this Work, grant, action specification and the relevant performers and capacities. If either predicate fails, the exercise relation does not obtain. Cite a separate evaluation or evidence item when an assurance use requires it.
 
-If an action requires several distinct grants, check coverage under each and the rule requiring them together. Each exercise relation still refers to one grant. The exercise relation obtains only when those two predicates hold, the grant obtains throughout the exercise interval, and the work remains in scope. The work is a satisfier of permitted action content. Judge any obligation-satisfaction or discharge claim under the separate evaluation or compliance rule (A.2.8:4.6). The work consumes the grant only when the named policy explicitly makes it single-use or quota-bound.
+If an action requires several distinct grants, check coverage under each and the rule requiring them together. Each exercise relation still refers to one grant. The exercise relation obtains only when those two predicates hold, the grant obtains throughout the exercise interval, and the work remains in scope. The work is a satisfier of permitted action content. Judge any obligation-satisfaction or discharge claim under the separate evaluation or compliance rule (A.2.8:4.6). The work consumes the grant only when the named policy explicitly makes it single-use or quota-bound. In that case find what counts as a use and when it counts. Trace all calls on the same allowance in the order in which they take effect. Apply the policy to concurrent claims together. At each change work out what remains for another exercise and which actions already under way remain covered. If the order is uncertain, compare the orders the facts and rule allow ([A.2.8.RT §4.2](https://fpf.tools/A.2.8.RT:4.2)). Exhaustion can be certain even when the identity of the last qualifying user is open.
 
 To conclude that a grant went unused, cover the whole period in question. Which actions by which beneficiaries, representatives or groups could have counted? Look for any matching exercise, including one that exhausted the grant earlier. If the known Work fails the test and the evidence leaves another exercise possible, the question remains open.
 

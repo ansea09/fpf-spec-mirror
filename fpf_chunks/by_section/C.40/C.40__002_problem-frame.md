@@ -6,12 +6,12 @@ section_id: "C.40:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__002_problem-frame.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:1 — Problem frame"
-line_start: 103076
-line_end: 103096
+line_start: 103735
+line_end: 103755
 dependencies:
   - "C.11"
   - "C.18"
@@ -27,7 +27,7 @@ keywords:
 
 You can develop alternatives before you know their eventual use. You can also design the search itself or reconstruct what earlier attempts produced. For **knowledge accumulation in search**, start at §4.2. See [how the methods work together](https://fpf.tools/Library.Reference:9.1.1.1) when a new explanation changes which variants to seek.
 
-To develop a variant, make a feasible change, examine the difference and retain what the next use needs. To design the search, work out how to generate, distinguish and use the alternatives. To reconstruct a search, look for evidence of the actual attempts. Each question has its own grounds for stopping.
+To develop a variant, make a feasible change, examine the difference and retain what the next use needs. To design the search, work out how to generate, distinguish and use the alternatives. To find work that [requires a particular move](https://fpf.tools/C.40:4.6.1), look for jobs that would defeat the ways around it. To reconstruct a search, look for evidence of the actual attempts. Each question has its own grounds for stopping.
 
 Sections 4.5–4.12 develop conditional uses:
 

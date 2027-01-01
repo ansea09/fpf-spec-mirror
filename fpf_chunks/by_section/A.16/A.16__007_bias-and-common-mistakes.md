@@ -6,12 +6,12 @@ section_id: "A.16:6"
 section_title: "Bias and common mistakes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__007_bias-and-common-mistakes.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:6 — Bias and common mistakes"
-line_start: 39503
-line_end: 39518
+line_start: 39685
+line_end: 39700
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -68,6 +68,6 @@ A.16 biases authors toward typed movement and away from “it naturally matured.
 - **Status bundle.** Do not call route selection, endpoint admission, publication, current use, and actual authority one state.
 - **Hidden Work.** Formal wording, a gate-facing form, or an operational hook establishes no Work or Work result.
 - **Endpoint substitution.** A.16 identifies the pattern that governs the later use. That pattern determines whether its conditions are met.
-- **Old formality-only climb.** Give the move, facet change, route selection, identity case and any change of use. For each way the intended reader could do the job before the rewrite, show how to do it now with the same preparation and access, or identify the additional skill or source needed (§4.5). A clearer threshold can leave the reader unable to tell which observation to compare with it.
+- **Old formality-only climb.** Give the move, facet change, route selection, identity case and any change of use. Start with any preparation and access that sufficed before. Show how the reader can still do the job, keeping the choices or particular reasoning the task requires. If an old way is lost, seek another on the same grounds before concluding that the reader needs an additional skill or source (§4.5, A.6.3.RT.OE.LR §4.5.1). A clearer threshold can leave the reader unable to tell which observation to compare with it.
 - **Hidden-lineage laundering.** If an endpoint claim depends on earlier move publications that cannot be recovered anywhere in the publication chain, treat the history as incomplete until those records or an adequate A.16.0 account are supplied.
 

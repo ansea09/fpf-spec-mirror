@@ -6,12 +6,12 @@ section_id: "A.19.UNM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__006_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:4 — Solution"
-line_start: 43386
-line_end: 43629
+line_start: 43588
+line_end: 43833
 dependencies:
 keywords:
   - "CV→NCV"
@@ -260,6 +260,8 @@ C.16 governs the measurement and calibration, when used. Check the method's doma
 For a value comparison, first use the transformed values and their declared preservation/loss basis. Ask whether that basis retains every distinction the comparison requires. If it does not, keep the original values, refine the normalization or return the missing distinction. To refine a function that merges inputs, fix one output and compare the answers required for inputs that yield it. For a table, group rows by output. For a formula, set the result equal to that output and solve for the inputs over the admitted range. Try keeping alongside each output the distinction the question still requires, for example whether the input strictly exceeds a cutoff. Check whether such a change is admissible or needs a new declaration. Where the answers differ, apply the permitted alternatives to those inputs and keep as candidates the ones that distinguish them. Check input availability, the declared invariants and the required distinctions across the intended domain (§§4.0–4.2).
 
 Form classes only when their set-level result is useful. For an operation on classes, check output compatibility and partial-operation availability. For a query, check class constancy. Name a `NormalizationFix` only when an already justified class use needs a representative. A representative-selection policy and additional evidence cannot repair a false compatibility theorem.
+
+**How can I restore just enough detail for repeated use?** Suppose a finite set of values has finitely many specified partial functions of one argument returning values in that set. Start with the classes of the proposed normalization. Split each by the exact answers required now. Within each remaining class compare the inputs for each function. Separate them when only one permits the operation or when the outputs fall in different current classes. Repeat until nothing splits. Each split increases the number of classes, which cannot exceed the number of inputs. Now a class determines every permitted next operation and its result class, so the answers survive any finite sequence. Any refinement supporting all those operations and answers must make every split. The first splits protect the answers themselves. Later splits preserve availability or distinctions already shown necessary. Check whether the resulting refinement can be implemented and admitted under the selected policy (§4.1).
 
 #### A.19.UNM:4.5 - P2W and transformation-flow integration note (normative-by-reference)
 

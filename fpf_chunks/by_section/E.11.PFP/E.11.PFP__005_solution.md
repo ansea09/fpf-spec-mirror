@@ -6,12 +6,12 @@ section_id: "E.11.PFP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:4 — Solution"
-line_start: 130570
-line_end: 130660
+line_start: 131472
+line_end: 131564
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -80,6 +80,8 @@ Place the one authoritative logical pattern index after those public-unit entrie
 Across all segments, every published pattern body has exactly one row, every current `PatternRef` row resolves to exactly one complete body, and no PatternID or reserved locator appears twice.
 
 Explicit `PlannedCatalogEntry` rows reserve future locators under E.8 H-10; they are outside the current-pattern row/body bijection and supply no available pattern or current dependency. A Part label groups rows for navigation; it is not a pattern row, a semantic parent, or another index.
+
+What does `Status` tell readers here? Explain what each label means in this edition and where its value comes from. Where reliance depends on a status, identify whose decision or rule gives it that effect and when it applies (F.10 §§1, 4). Try keeping the title and method fixed and changing the status. What could the reader open, use or be obliged to check first? A publisher may release a pattern for trial use only. The release tells readers which text to open. The restriction tells them how far they may rely on it. If the distinction affects the reader’s choice, explain the conditions or point to them in time for that choice. For limits shared by the whole edition, one explanation can suffice if it reaches readers who need it even when they receive a row on its own. A blank cell by itself makes no claim.
 
 PatternID, title, Part, and `§` position remain separate even when one row displays them together. PatternID supplies the stable public address within the named framework; the title explains the pattern; Part and `§` show where the current edition places it. Within each Part, the ToC rows and pattern bodies follow the same order. That order need not ascend by PatternID, and moving or retitling a pattern does not by itself change its PatternID.
 

@@ -6,12 +6,12 @@ section_id: "B.5.4:End"
 section_title: "B.5.4:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__014_b-5-4-end.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:End — B.5.4:End"
-line_start: 57838
-line_end: 57839
+line_start: 58091
+line_end: 58092
 dependencies:
   - "A.7.1"
   - "B.5"

@@ -6,12 +6,12 @@ section_id: "F.9:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__005_forces.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:3 — Forces"
-line_start: 149491
-line_end: 149501
+line_start: 150438
+line_end: 150448
 dependencies:
   - "A.10"
   - "A.13"
@@ -59,7 +59,7 @@ keywords:
 
 | Force | Tension to resolve |
 | --- | --- |
-| Locality versus reuse | Senses are context-local, yet people need common labels and comparison points across contexts. |
+| Locality versus reuse | Senses are local to a context. Participants may need common labels and points of comparison across contexts. |
 | Simplicity versus fidelity | Few Bridge kinds are teachable; too few hide material semantic differences. |
 | Relation truth versus practical use | A correspondence can obtain while a proposed direction, rule, or tolerance is unsuitable. |
 | `senseFamily` continuity versus explanation | Some relations compare senses within one family; others explain a cross-family connection without making them substitutable. |

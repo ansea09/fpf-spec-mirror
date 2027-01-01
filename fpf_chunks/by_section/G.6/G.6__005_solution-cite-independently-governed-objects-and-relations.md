@@ -6,12 +6,12 @@ section_id: "G.6:4"
 section_title: "Solution — cite independently governed objects and relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__005_solution-cite-independently-governed-objects-and-relations.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:4 — Solution — cite independently governed objects and relations"
-line_start: 159220
-line_end: 159387
+line_start: 160176
+line_end: 160343
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -150,7 +150,7 @@ To choose the contents of a slice, work back from the inference its recipient mu
 
 **What follows from a path?** Suppose two records point to the same conclusion. If both are required, withdrawing either defeats this argument. If either suffices, withdrawing one leaves another way to the conclusion. An unlabelled drawing can look identical in the two cases. Recover the connections from the calculation, instructions or reasoning that governed the work. For a historical question also establish which evidence the performer actually used.
 
-**How to check many such dependencies.** Consider a finite calculation with no circular steps, where extra support cannot defeat an inference. You can represent alternative and joint derivations as a Boolean circuit, as in [ProvSQL’s Boolean interpretation of query provenance](https://provsql.org/docs/user/semirings.html). Mark each premise available or unavailable for the argument under examination. Use AND where all inputs are needed and OR where any one suffices. For other such rules with finitely many premises, list all sufficient combinations or just the minimal ones. For a short list of premises, try subsets in order of increasing size, starting with the empty set. Apply the inference rule to each. Once a subset suffices, skip all its supersets if you need only the minimal combinations. Each sufficient combination includes a minimal one, and adding premises to a sufficient combination keeps it sufficient. Require all members of a minimal set together (AND) and accept any such set (OR). Work forward from the premises. Each step then tells you whether the cited derivation is available, within the alternatives represented. Reuse the same mark at every occurrence of a shared premise. If support is uncertain, compare the combinations consistent with the evidence. Failure to derive the claim this way does not by itself refute it. If new material can overturn a conclusion, apply the rule for that evidence as well (§4.5).
+**How to check many such dependencies.** Consider a finite calculation with no circular steps, where extra support cannot defeat an inference. First check that each step depends only on which of its premises are available. Can each premise serve all the places you intend to use it, with the same meaning and under compatible conditions? If two individually justified steps can require different values of the same unknown, fix one admissible combination throughout the calculation and repeat across the remaining possibilities. You can represent alternative and joint derivations as a Boolean circuit, as in [ProvSQL’s Boolean interpretation of query provenance](https://provsql.org/docs/user/semirings.html). Mark each premise available or unavailable for the argument under examination. Use AND where all inputs are needed and OR where any one suffices. For other such rules with finitely many premises, list all sufficient combinations or just the minimal ones. For a short list of premises, try subsets in order of increasing size, starting with the empty set. Apply the inference rule to each. Once a subset suffices, skip all its supersets if you need only the minimal combinations. Each sufficient combination includes a minimal one, and adding premises to a sufficient combination keeps it sufficient. Require all members of a minimal set together (AND) and accept any such set (OR). Work forward from the premises. Each step then tells you whether the cited derivation is available, within the alternatives represented. Reuse the same mark at every occurrence of a shared premise. If support is uncertain, compare the combinations consistent with the evidence. Failure to derive the claim this way does not by itself refute it. If new material can overturn a conclusion, apply the rule for that evidence as well (§4.5).
 
 Use this compact record:
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:4 — Solution"
-line_start: 18681
-line_end: 18732
+line_start: 18810
+line_end: 18867
 dependencies:
   - "A.6.C"
   - "A.6.CO"
@@ -48,9 +48,13 @@ Find the earliest choice that depends on knowing who is available, acceptable an
 
 Combine these arrangements if needed. At each transfer establish who can start [without waiting for the result they must help produce](https://fpf.tools/A.6.CO:4.2.1). What does each acknowledgement establish? Where one party translates the order, can the next [act correctly on every meaning still possible](https://fpf.tools/F.9:4.2)? Apply the final recipient's acceptance terms to the actual performer and to any assurance another party could supply. For a claim about what the recipient actually accepted, check the decision or conduct that counts under those terms.
 
+**Can each intermediary make both transfers?** For one request along a finite chain, list the ways each agent can receive, use and pass on the contribution. In each way keep the timing of both transfers, any assurance, waits and how long the input stays usable. Suppose the lists are finite, only neighbours constrain one another and the parties can arrange any sequence of compatible choices.
+
+Keep the last agent’s choices that meet the recipient’s terms. Working backwards, keep an earlier choice exactly when it fits at least one retained choice at the next handover. Each retained choice has a way to finish through such a neighbour. Every way to finish needs one. Starting with an available first choice that survives, follow the matches forwards. Separate matches at each handover could require the same intermediary to work in two incompatible ways. If the sequence cannot be arranged in advance, a shared resource links distant steps or a participant must remain free to choose, [check the courses together](https://fpf.tools/A.6.CO.NET:4.4).
+
 #### A.6.CO.NET:4.3 - One effect, one performer or a choice?
 
-What could happen on one request, allowing for refusals, delays and old copies? Start with the cases the sender cannot distinguish before sending. For each case find all the members who would receive and act on an invitation in time. Separately include those who might still act too late. Check repeated invitations and people reached along two routes.
+What could happen on one request, allowing for refusals, delays and old copies? Start with the cases the sender cannot distinguish before sending. For each case find all the members who would receive and act on an invitation in time. Separately include those who might still act too late. Check whether two routes or addresses reach the same member. Will a repeated invitation cause a second action?
 
 **Can the sender invite a fixed set?** Suppose each invitation arrives in time. In each case identify the members who would act once if invited. Nobody else acts and the list of invitees does not change these responses. Include the possibility of no willing member if that is allowed. To secure at least one action, choose a permitted list meeting every possible set of willing members. For a finite group, take an uncovered case, try adding a willing member from it and repeat. If the invitations cannot be completed to a permitted list, go back and try the other choices. When all cases are covered, any permitted completion works. To secure exactly one, each intersection must contain exactly one member. This works because the intersection is exactly who will act.
 
@@ -77,4 +81,6 @@ When several requests may arrive together, [test assignments together](https://f
 Try the replacement through every connection the other members need. For each affected recipient, use the terms to identify the options owed, including unused ones. Trace actual reliance in the work. Consult the recipient where its answer could settle a remaining question about use or plans. Can it still choose, verify and obtain the same result? Try the reverse substitution too before claiming interchangeability. A change of internal assignment can leave the result intact while invalidating an assurance about who produced it.
 
 Protect the transition as well. Find what the departing member alone can recognise, complete, withdraw or correct. Follow [old requests through the mixed arrangements](https://fpf.tools/C.31.IA:4.1). Can the newcomer rely on the old acceptance or does someone have to agree again? Who remains responsible for earlier work? If the first member sends a result after the second has taken over, establish who can still act on it and what they can recognise about the work already done. Recover an unfinished case [without the former member](https://fpf.tools/C.32.MWA.TR:4.5). If no arrangement works, consider an overlap, completion by the former member, a narrower future offer or new terms. Before others build on a feature unique to the replacement, check which [later changes that would rule out](https://fpf.tools/C.32.MWA.RL:4.2).
+
+**Could we do without the intermediary?** Trace its warning, its power to assign a replacement and the means of doing so separately. Who can still learn enough to act, who may call on a substitute and who can actually supply the work in time? Could the former provider still act too? [Compare the arrangements before the first choice they could change](https://fpf.tools/Library.Reference:1.4.29).
 

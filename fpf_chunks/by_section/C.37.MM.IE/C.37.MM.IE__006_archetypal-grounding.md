@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:5 — Archetypal Grounding"
-line_start: 96276
-line_end: 96303
+line_start: 96851
+line_end: 96880
 dependencies:
   - "B.5.MR"
   - "C.36.RP"
@@ -29,6 +29,8 @@ A plan editor offers portrait or landscape on the page panel and a border on or 
 The only installed commands work as follows. Changing the border preserves the title block. Changing orientation preserves it on an unbordered page but exchanges the blocks on a bordered page. Reselecting does nothing. Each panel alone can restore either of its settings and the whole source.
 
 Start in portrait without a border. Add a border and then switch to landscape: the block changes. Switch first and add the border afterwards: the original block remains. The print settings agree. The office cannot promise the same source. By [§4.2](https://fpf.tools/C.37.MM.IE:4.2) the commands force two members at the same settings into one group. If the office installs a command that also preserves the block on bordered pages and can choose it instead, it can form one group per block. All eight sources now have a place.
+
+What if each drafter may use either of two orientation commands on every change? One always preserves the block. The other always exchanges the blocks when the orientation changes. Both leave the source alone on reselection. With the border command unchanged, either installation on its own restores the source. But switch to landscape with one command and back with the other. The portrait now has the other title block. To let drafters change tools freely, [check the replies together](https://fpf.tools/C.37.MM.IE:4.3).
 
 #### C.37.MM.IE:5.2 - What must survive a switch to a summary?
 

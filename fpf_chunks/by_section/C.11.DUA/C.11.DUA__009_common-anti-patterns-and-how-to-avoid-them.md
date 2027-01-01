@@ -6,12 +6,12 @@ section_id: "C.11.DUA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 65773
-line_end: 65785
+line_start: 66078
+line_end: 66090
 dependencies:
   - "A.10"
   - "B.5.2"

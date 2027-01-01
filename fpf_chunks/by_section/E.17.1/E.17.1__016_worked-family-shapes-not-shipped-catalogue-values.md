@@ -6,12 +6,12 @@ section_id: "E.17.1:15"
 section_title: "Worked family shapes, not shipped catalogue values"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__016_worked-family-shapes-not-shipped-catalogue-values.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:15 — Worked family shapes, not shipped catalogue values"
-line_start: 133656
-line_end: 133689
+line_start: 134566
+line_end: 134599
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -67,5 +67,5 @@ A project may likewise consider local variables `r_theory`, `r_experiment`, `r_i
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
 
-Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. To assess a proposed change, match the operation to be moved with the operation covered by the rule. Check which dates that office may change. Place the operation at the proposed time. Could its prerequisites be met by then? Can the people and equipment still cover the affected work together within the required windows? Check what the accounts establish and seek any missing durations or availability in the schedule and allocations. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. To assess a proposed change, match the operation to be moved with the operation covered by the rule. Check which dates that office may change. Place the operation at the proposed time. Could its prerequisites be met by then? Can the participants and equipment still cover the affected work together within the required windows? Can each participant decide and act in time with what they will learn of the change? Check what the accounts establish and seek any missing durations or availability in the schedule and allocations. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 

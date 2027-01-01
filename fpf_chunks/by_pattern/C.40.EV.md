@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.EV.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
-line_start: 108840
-line_end: 109034
+line_start: 109556
+line_end: 109752
 dependencies:
   - "C.18"
   - "C.19"
@@ -69,7 +69,7 @@ Which sources are still available for comparison? Establish how they were chosen
 
 Hold the conditions of development and use common across sources. Then vary the conditions of development while keeping the test of the resulting performance fixed. Which change could reveal different ways of producing the same result? Include the partners needed during development. Could successors obtain them again? Compare which variants arise and how often before selection. An excess there can persist even when all variants have equal chances of passing.
 
-Now keep each preparation fixed and vary the conditions of use. If each succeeds in its usual setting, what happens when the settings are exchanged? One contrary result can disprove universal superiority. To establish a reversal, show opposite rankings in two settings. Account for the prior selection of the participants, what they brought with them and what they learnt during the comparison.
+Now keep each preparation fixed and vary the conditions of use. If each succeeds in its usual setting, what happens when the settings are exchanged? Check what the proposed advantage covers. One admissible loss defeats a promise to win every encounter. To refute a claim of a higher chance of success in every setting, establish a setting where the chance is no higher. A single loss can still fit a higher chance of success. To establish a reversal, show opposite rankings on the same criterion in two settings. Account for the prior selection of the participants, what they brought with them and what they learnt during the comparison.
 
 If the better performer changes with the setting, compare keeping both specialists with developing one adaptable performer before giving up either line. When could you recognise the setting and deploy the right specialist? How soon could one adaptable performer adjust, given the evidence and support then available? Include the cost of keeping both ready or changing over, the effect of repeated switches and what must still work in either setting.
 
@@ -91,7 +91,9 @@ Follow a difference to the first choice it could affect. Start with the attempts
 
 **When could selection favour an unfinished solution?** If only the complete result counts, compare which starts can reach it by learning. Allow up to `n` trials, continuing after each failure. If trials are independent and each has the same chance `p` for a given start, the chance of at least one success is `1 − (1 − p)ⁿ`: all trials must fail to miss it. A start that leaves a workable completion open can now earn credit over one that precludes it. If feedback can change or cut short the search, multiply, for each trial number up to `n`, the chance of still having no success **given no earlier success**. Include runs that have already stopped without success: they cannot now succeed. A zero factor settles the product. Subtract the product from one for the chance of succeeding at least once. Check how success, time taken and other costs enter selection. If all starts now pass and receive the same shares as before, higher performance has supplied no change in shares.
 
-For one continuing agent, ask instead which slower changes survive its faster adjustments. When do those changes alter what it could learn or vary next? [Check what the retained state preserves](https://fpf.tools/C.40:4.2.5). To claim population change you also need the links between contributors and recipients.
+For one continuing agent, ask which slower changes survive its faster adjustments. When do they alter what it could learn or vary next? [Check what the retained state preserves](https://fpf.tools/C.40.LG:4.5). To explain a population change by [selection and transmission](https://fpf.tools/C.40:4.2.5), trace the links between contributors and recipients.
+
+**Could a slow change guide the next fast adjustment?** In a [model of multilevel learning](https://fpf.tools/Foundational.Reference:7.3), trace what an interaction changes, how long the difference persists and which part of the agent could read it to predict the next response of the system or its surroundings. Fix the current input, proposed action and forecast horizon. If two histories leave the same accessible information but require different exact forecasts, that information cannot determine the answer. [One estimate within tolerance](https://fpf.tools/A.3.3.PI:4.2) or one adjustment might still serve both. Follow the proposed prediction rule with and without access to the trace. Would the forecast change? Would that alter the action? To credit this learning process for an observed change, establish how the agent acquired and used the information and consider rival explanations.
 
 #### C.40.EV:4.4 - Separate changes in the contributors' shares from changes along the lines of descent
 

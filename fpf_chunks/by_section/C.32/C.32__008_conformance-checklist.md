@@ -6,12 +6,12 @@ section_id: "C.32:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__008_conformance-checklist.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:7 — Conformance Checklist"
-line_start: 88113
-line_end: 88125
+line_start: 88606
+line_end: 88618
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,5 +72,5 @@ keywords:
 | `CC-C32-5` | Compressed, generated or view-derived candidates carry a source-return condition when omitted distinctions change their receiving use. | Keeps dependent source-use or decision claims tied to recoverable grounds. |
 | `CC-C32-6` | Archive, front, pool-treatment, G.5 result declaration, publication availability, local choice, and decision uses have named patterns for the next questions. | Keeps synthesis separate from downstream receiving claims. |
 | `CC-C32-7` | Each configuration explains how its selected structures work together toward the required result and which dependencies constrain it. | Makes the synthesis usable beyond a list of parts. |
-| `CC-C32-8` | When a source limits which designs people can explore or how they can realise one, consult [C.32.CONWAY §4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1) before relying on Conway’s law, mirroring or the inverse maneuver. Identify the kind of source and the direct relation or precise provisional status. Recover the C.30 relation or modal claim for each architecture involved, including both for a correspondence. Establish acting, Work and transformation facts separately. | Distinguishes a constraint on the design search from one on the use of a design and allows for both. |
+| `CC-C32-8` | When a source limits which designs can be explored or how the designers can realise one, consult [C.32.CONWAY §4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1) before relying on Conway’s law, mirroring or the inverse maneuver. Identify the kind of source and the direct relation or precise provisional status. Recover the C.30 relation or modal claim for each architecture involved, including both for a correspondence. Establish acting, Work and transformation facts separately. | Distinguishes a constraint on the design search from one on the use of a design and allows for both. |
 

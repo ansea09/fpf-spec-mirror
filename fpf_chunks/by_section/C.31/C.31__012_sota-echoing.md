@@ -6,12 +6,12 @@ section_id: "C.31:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__012_sota-echoing.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:11 — SoTA-Echoing"
-line_start: 86651
-line_end: 86670
+line_start: 87123
+line_end: 87143
 dependencies:
   - "A.10"
   - "A.17"
@@ -50,6 +50,7 @@ keywords:
 | --- | --- | --- | --- | --- |
 | [Parnas on decomposition](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html) | Group processing stages or hide a changeable decision? A single decision can run through many stages. | Adopt the search for such decisions **before** dividing the work. Adapt the test to the recipient's choices (§4.1.1). | A name or a hierarchy of calls can conceal dependence on a format or order. | Try changing the decision while the recipient keeps every promised option. Reopen the boundary if the recipient must still know the decision (§5.1). |
 | [Olteanu, Koch and Antova, §6.1](https://www.cs.cornell.edu/~lantova/papers/icdt2007_long.pdf#page=26) | Prime factorization of finite relations. | §4.1.1 derives forced joins when all acceptable designs must remain available. [C.31.IA §4.4](https://fpf.tools/C.31.IA:4.4) develops the comparison for a restricted offer. | Observed designs alone need not delimit support. | Establish the range before excluding a mix. |
+| [Parnas on decomposition](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html) and [Kenig and Mizrahi, §1](https://doi.org/10.4230/LIPIcs.ICDT.2025.8) | Which decisions should be shared when the teams are fixed? | §4.1.1 adapts Parnas's distinction between system decisions and work left to the modules. We derive the lists of differences from failed transfers. Meeting every list is the hitting set problem as defined by Kenig and Mizrahi. | The test covers advance agreement on actual design decisions. A different interface or further negotiation changes the problem. | Trying one familiar agreement can cost less. Search when it would commit a valuable choice too early. Keeping only the needed settings may help, but even listing all failures can be costly. |
 | [Haeupler and colleagues, §2](https://arxiv.org/pdf/1105.2397#page=3) and [Goranci, Henzinger and Peng, §1](https://arxiv.org/pdf/1702.01136#page=2) | Cycle detection and reachability between selected vertices. | In §4.1.1 keep the paths relevant to independent changes. | Preserving reachability alone can lose duration. | Look for a way back before admitting a step. |
 | [Design structure matrices](https://dsmweb.org/design-structure-matrix-dsm/) | Where would joint design help? Clustering reveals dense internal ties. | Adopt grouping by typed dependencies (§4.5), then test for lost options (§4.1.1). | A single external dependency can obstruct every replacement. | On unexpected propagation look for missing entries and joint conditions that pairs alone cannot show. |
 | [Cabigiosu and Camuffo, *Measuring Modularity*](https://doi.org/10.1109/TEM.2016.2614881) | Would another product measure suggest the same organization? The measure can affect the inference about suppliers. | Adopt comparing measures for the actual use (§§4.3, 4.5). | One index cannot establish how the groups work together. | When measures suggest different repairs, trace the design decision to the groups (§4.1.1). |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.14.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
-line_start: 131746
-line_end: 132201
+line_start: 132656
+line_end: 133111
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -121,7 +121,7 @@ Where episteme-publication-heavy or transform-heavy patterns need a compact onto
 - the modeling substrate or mathematical lens when one is load-bearing;
 - the publication face or working text by which the claim is presented.
 
-Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. When readers use a formula to reason or construct something, give them the formula or an equally usable way to perform that step (§5.3). Read any paraphrase back into the argument. What does it let the reader choose, on which information, and what conclusion follows? Restore any premise, operation or alternative lost in the change of expression. The formal proof may belong in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
+Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. When readers use a formula to reason or construct something, give them the formula or an equally usable way to perform that step (§5.3). Read any paraphrase back into the argument. What does it let the reader choose, on which information, and what conclusion follows? Restore any premise, operation or alternative lost in the change of expression. If the reader needs a way to find or adapt the solution and the proof supplies it, bring that operation and its grounds into the working explanation. Trace it from what the practitioner has before seeing the answer (C.47 §4.3). The full proof may belong in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
 
 When empirical evaluation is current, put the ordinary subject claim first. Keep a proposed evaluation distinct from completed performance; use `U.WorkPlan` when the receiving question requires coordination of future Work, and retain the actual Method and any relied-on MethodDescription edition.
 

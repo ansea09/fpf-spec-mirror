@@ -6,12 +6,12 @@ section_id: "C.40.CU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__005_solution.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:4 — Solution"
-line_start: 105600
-line_end: 105710
+line_start: 106302
+line_end: 106420
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -53,7 +53,13 @@ If the present material and known conditions already support the receiving use, 
 
 #### C.40.CU:4.2 - Construct a worthwhile receiving use
 
-Start from the change the construct can produce or reveal. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). In an account or an attempt you can examine, follow what changes in the material, signal or behaviour. Where does someone try to obtain the change, prevent its opposite or detect it? What stalls or has to be repeated without it? Treat a possible connection as a lead. For a use already in view, what would the next operation need from the response?
+Start from the change the construct can produce or reveal. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). In an account or an attempt you can examine, follow what changes in the material, signal or behaviour. Where does someone try to obtain the change, prevent its opposite or detect it? What stalls or has to be repeated without it? Treat a possible connection as a lead.
+
+**What is the affordance?** In design the word can name a construct selected for a function. In ecological accounts the question is what a particular agent can do in these surroundings ([A.6.A §4.3](https://fpf.tools/A.6.A:4.3)). To connect the two, start with the change needed in use. Which operation could produce it, and what would let this agent perform it here? For each condition, look for something that could supply it. What can the agent already do? What would a component have to provide, alone or in interaction with its surroundings ([C.32 §4](https://fpf.tools/C.32:4))? Fit those contributions together. Can the agent perform the operation under those conditions? Keep the construct and change the agent or the surroundings. Which actions are still possible? The opportunity can precede selection. A designer can also select a construct that the intended agent cannot use.
+
+To work back from an unexpected action, find what in the arrangement made that action possible. Which of those conditions could you reproduce to serve another use? Check what the change would demand of the next agent (§4.6).
+
+For a use already in view, what would the next operation need from the response?
 
 Compare the range, precision, timing and duration required there with those the construct can supply. If the effect cannot produce the intended change, could observing it still settle another decision? Work back from that decision to the distinction required ([§5.2](https://fpf.tools/C.40.CU:5.2)). C.40.CD develops the changed problem and C.39.RO makes the construction reusable.
 
@@ -115,11 +121,13 @@ Recover what made the successful enactment possible: preparation, inputs, operat
 
 Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Could the receiver do the work now if we restored access or enabled an existing capability? Where a required skill is missing, find a way to acquire it. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access. When the work and the way to learn it affect one another, [develop them together](https://fpf.tools/C.40.JD:4.1).
 
-What help will be available when the work changes? Follow the instructions with the information, operations and help the receiver will have. At a change that calls for a different action, show how the receiver could recognise the change and select that action in time. If you also need to know whether this performer does so, check comparable earlier work with that help. If the evidence leaves a consequential doubt, observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
+What help will be available when the work changes? Follow the instructions with the information, operations and help the receiver will have. Try a change affecting the action, the grounds for repeating it or what the next performer must provide. Show how the receiver could use the available evidence to act and give any explanation due in time. Could the old action still work on other grounds? What, if anything, would the receiver have to distinguish? If you also need to know whether this performer does so, check comparable earlier work with that help. If the evidence leaves a consequential doubt, observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
 
 **Why did the performer change course?** What evidence reached them before they chose? Which of it did they use? Look for a difference between acting on the change and following a suggestion that happened to fit. Recover what the performer considered, ruled out or tried at the time. If both explanations still fit, leave the reason open. A fresh attempt in which the explanations predict different choices can test present ability. A claim about the earlier choice still needs grounds about that occasion ([§5.1](https://fpf.tools/C.40.CU:5.1)). Credit execution, recognition and adaptation separately. Joint success can qualify the arrangement when the same help will be available.
 
-When a shared term matters, start with the decision the participants need to make together. For one handoff, check what the sender's classification tells the receiver to do with this item. People can understand the same term and take different actions because their jobs differ. Completing the handoff on the agreed terms can settle that joint task. If the item must also meet an acceptance criterion, check it against that criterion.
+When a shared term matters, identify the decisions that have to fit together. For one handoff, check what the sender's classification tells the receiver to do with this item. Two participants can use the same criterion and take different actions because their jobs differ. Completing the handoff on the agreed terms can settle that joint task. If the item must also meet an acceptance criterion, check it against that criterion.
+
+**What if the participants have yet to develop the distinction?** Find the object they both work on. How can each recognise it again when the next operation begins ([F.0.2.OA §4.3](https://fpf.tools/F.0.2.OA:4.3))? From each side, work out what would happen next and what the other participant would need to notice. Compare those expectations with what the object and the two operations allow. Where the handoff could fail, vary the feature that would change the next action. Try showing it, changing the signal or revising the distinction together. Could the sender now tell when to give each signal? Follow the signal to the receiver. Could they tell when and how to act on either side of the change? If several ways of reaching this point still look alike to them, what can they do that works throughout? Keep local meanings that still work together. If the distinction will be needed again, preserve how each party can recognise it and use it. To see who now makes the distinction, examine each participant’s work before anyone else supplies the answer. To tell whether they learnt to do it, compare what they could do earlier and now with comparable help. Check whether a change in the work, the signals or the help could account for the difference.
 
 For a **shared criterion**, apply the agreed rule to the same facts. If classifications still differ, recover which facts and instructions each used, who can decide and what approval the work requires. Repair a delivery if the discrepancy affected it. Otherwise repeat only when performance is owed or needed as evidence. To distinguish two possible criteria, look for a case one accepts and the other rejects. Try violating a necessary condition of one while satisfying the other. If there are several ways to pass, rule them all out on the rejecting side. Try the reverse as well. Use an input the participants can actually encounter. An observed decision can rule out a conflicting prediction while leaving other criteria possible. For agreement over a class, show that neither criterion admits any input there that the other rejects. Distinguish the rule participants should use from the rule their actions support.
 

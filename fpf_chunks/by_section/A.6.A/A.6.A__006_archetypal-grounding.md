@@ -6,12 +6,12 @@ section_id: "A.6.A:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__006_archetypal-grounding.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:5 — Archetypal Grounding"
-line_start: 27111
-line_end: 27162
+line_start: 27281
+line_end: 27332
 dependencies:
   - "A.15"
   - "A.16"
@@ -61,7 +61,7 @@ Read an affordance-like sentence as a question about its intended meaning. The r
 
 The operations team is considering a rollback of release R41 on this cluster during the current window. Its runbook describes the proposed method. The alarm signals a service condition under a detection rule. What intervention, if any, does the incident policy permit here? Check whether the alert record and error budget series supply the evidence it calls for over the relevant period.
 
-Can the team complete that rollback in this window? Check the incident policy and authority. For feasibility trace the runbook from the current release. Work back from the required finish through operation times, allowing for any earlier deadlines. Fit the operations together with the people, access and equipment actually available. For a guarantee, check that the team can choose each step in time even when an earlier result is still unknown (A.3.2.DE §4.1.1). Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
+Can the team complete that rollback in this window? Check the incident policy and authority. For feasibility trace the runbook from the current release. Work back from the required finish through operation times, allowing for any earlier deadlines. Fit the operations together with the performers, access and equipment actually available. For a guarantee, check that the team can choose each step in time even when an earlier result is still unknown (A.3.2.DE §4.1.1). Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
 
 If the receiving operational review uses `VP.OperationsControl`, resolve its `U.ViewpointRef` under `OperationsControlScheme_2026`. `OperationsRollbackView_9` remains an independently identified C.2.1 episteme and a `U.View` only if its E.17.0 conformance obtains. These are optional, separately established references, not additional requirements to understand the alarm sentence.
 

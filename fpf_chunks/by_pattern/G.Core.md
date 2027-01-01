@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.Core.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
-line_start: 155593
-line_end: 156033
+line_start: 156547
+line_end: 156987
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -211,7 +211,7 @@ When more than one channel is used, retain every channel's independently require
   ⟩
   ```
 
-  Compare the editions, observations or applicable conditions behind the signal. A deadline for using evidence can pass with no change in the evidence itself. Trace each change to the results that depended on the earlier condition, including any selection that excluded a proposal because of it. For example, find the comparison that used the earlier test result and check whether it still qualifies under the revised conditions. For each established cause and affected scope, identify the result that relied on what changed. Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
+  Compare the editions, observations or applicable conditions behind the signal. A deadline for using evidence can pass with no change in the evidence itself. Trace each change to the results that depended on the earlier condition, including any selection that excluded a proposal because of it. What could now enter the comparison? If screening each candidate separately under the new rule can only remove entries, the old list may already give you everything you need to check the survivors. Where an earlier exclusion could now matter, look for the missing evidence from before screening. Check whether the change can also affect who comes forward (A.10.1 §4.4). Follow changes together when they affect a common result (G.11 §4). For example, find the comparison that used the earlier test result and check whether it still qualifies under the revised conditions. For each established cause and affected scope, identify the result that relied on what changed. Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
 
 ##### G.Core:4.3.2 - Governing-definition model
 

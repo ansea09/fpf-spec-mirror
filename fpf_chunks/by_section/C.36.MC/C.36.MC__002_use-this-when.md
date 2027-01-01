@@ -6,12 +6,12 @@ section_id: "C.36.MC:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__002_use-this-when.md"
-commit_sha: "de15024943881132b766518167456654e7b1f59d"
+commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:0 — Use This When"
-line_start: 114273
-line_end: 114301
+line_start: 115096
+line_end: 115124
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -26,7 +26,7 @@ keywords:
 
 How did this group come to work this way? Where practitioners use a similar method, did they learn it from one another, draw on a common source or arrive at it independently? The answers may differ from step to step. What changed as they learnt it? Which parts can new members recognise, use and pass on when their predecessors leave? Use this pattern to establish what is in a group's repertoire, trace its history or decide how to sustain or change it.
 
-If you have seen the practice, start with a feature you recognise in the work. If only a school or repository is named, look in a lesson, worked example or revision for a task and a choice it calls for. Trace that choice in practitioners’ work where available. Compare how they prepare, choose a procedure and respond to difficulties. With only the materials, identify the proposed way of working and leave its use open. A shared choice or a difference in the reasons for it gives you a feature to trace, even before you know its origin. Trace it back to the choices that produced it and forward to the next occasion for learning it ([§4.6](https://fpf.tools/C.36.MC:4.6)). Receipt can settle a question about passing on material. For a claim of capability, find out which decisions the recipient can make and adapt with the help that will remain. To test independent choice, leave that choice open (§4.4). To make a practice recoverable by others, use §4.5.
+If you have seen the practice, start with a feature you recognise in the work. If only a school or repository is named, look in a lesson, worked example or revision for a task and a choice it calls for. Trace that choice in practitioners’ work where available. Compare how they prepare, choose a procedure and respond to difficulties. With only the materials, identify the proposed way of working and leave its use open. A shared choice or a difference in the reasons for it gives you a feature to trace, even before you know its origin. Trace it back to the choices that produced it and forward to the next occasion for learning it. When one organisation learns from another, how did the contributions of their members become part of each organisation’s practice ([§4.6](https://fpf.tools/C.36.MC:4.6))? Receipt can settle a question about passing on material. For a claim of capability, find out which decisions the recipient can make and adapt with the help that will remain. To test independent choice, leave that choice open (§4.4). To make a practice recoverable by others, use §4.5.
 
 Stop when you can answer the question at the scale it concerns. One finding about transmission, selection or retention may suffice. To explain continuity through a change of membership, establish how successive participants could acquire, use and pass on the way of working. Reuse a test result when it answers the question. Carry out any separately required test. Derive a missing test in §4.1.
 
