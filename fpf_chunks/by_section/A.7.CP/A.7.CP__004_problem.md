@@ -6,12 +6,12 @@ section_id: "A.7.CP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.CP/A.7.CP__004_problem.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
   - "A.7.CP:2 — Problem"
-line_start: 31447
-line_end: 31456
+line_start: 31621
+line_end: 31630
 dependencies:
   - "A.7"
   - "A.7.1"

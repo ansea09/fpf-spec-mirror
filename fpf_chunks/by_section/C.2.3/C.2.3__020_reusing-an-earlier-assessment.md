@@ -6,12 +6,12 @@ section_id: "C.2.3:19"
 section_title: "Reusing an earlier assessment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__020_reusing-an-earlier-assessment.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:19 — Reusing an earlier assessment"
-line_start: 61146
-line_end: 61159
+line_start: 61340
+line_end: 61353
 dependencies:
   - "A.16"
   - "A.18"

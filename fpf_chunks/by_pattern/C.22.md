@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
-line_start: 71744
-line_end: 72213
+line_start: 72157
+line_end: 72626
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -46,7 +46,7 @@ Use C.22 to constitute one CHR-grounded `U.Signature` and, when a receiving use 
 
 Use this pattern when one stabilized problem-side episteme must be related to a selector-facing `TaskSignature` for eligibility, acceptance, or policy-governed selection. Typical cases include solver choice, method-family eligibility, QD archive selection, open-ended generator selection, or specialization claims that need a declared task family or work target.
 
-Which facts about this problem could change the eligibility, acceptance, comparison, selection or the grounds the recipient must give? For a first description, take each condition the recipient must check and look up the task facts it uses (§5, step 3). Build a sufficient A.6.0 TaskSignature without selecting a method in advance. Remove redundant positions (§5.2) and assign the declaration to the problem-side episteme for this use.
+Which facts about this problem could change the eligibility, acceptance, comparison, selection or the grounds the recipient must give? For a first description, work back from what the recipient needs to do. What would let them take that step? Could a result pass all the proposed checks and still leave them unable to proceed in time or give the required grounds? Include the conditions this reveals when they belong to the task. Where the problem itself needs revision, return to C.22.2. For each condition the recipient must check, find the task facts it uses (§5, step 3). Build a sufficient A.6.0 TaskSignature without selecting a method in advance. Remove redundant positions (§5.2) and assign the declaration to the problem-side episteme for this use.
 
 If problem framing remains contested or stale, use `C.22.2`. If a sufficient signature and assignment already exist and the current question is selection, use `G.5`. If a method is selected and dated enactment is being prepared, use `A.15.2`.
 

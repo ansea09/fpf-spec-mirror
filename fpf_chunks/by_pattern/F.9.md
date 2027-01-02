@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.9.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
-line_start: 150383
-line_end: 151030
+line_start: 151656
+line_end: 152303
 dependencies:
   - "A.10"
   - "A.13"

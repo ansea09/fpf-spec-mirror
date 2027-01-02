@@ -6,12 +6,12 @@ section_id: "A.6.CO.FIX:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__008_conformance-checklist.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
   - "A.6.CO.FIX:7 — Conformance Checklist"
-line_start: 19197
-line_end: 19202
+line_start: 19371
+line_end: 19376
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

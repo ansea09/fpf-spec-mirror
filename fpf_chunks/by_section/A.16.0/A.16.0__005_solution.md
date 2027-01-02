@@ -6,12 +6,12 @@ section_id: "A.16.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:4 — Solution"
-line_start: 39795
-line_end: 39921
+line_start: 39973
+line_end: 40103
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -98,7 +98,11 @@ Use the `LanguageStateMoveTrajectory` account form when at least one of the foll
 
 Use the distinctions in §§4.0a–4.2. Include the relevant earlier and sibling editions and their position claims. Name each established link, such as `derivedFrom`, `supersedes`, `forkedFrom`, `mergedFrom` or `retiredWithSuccessor`. A supported `retiredWithoutSuccessor` is a claim about the retired episteme. Keep the moves (§4.4), still-live rivals, loss and return conditions with the branch they concern. Identify the next use and any separate transfer of responsibility (§4.6). State any branch-specific authority or bridge condition the reader needs (§4.9).
 
-**Where did a choice disappear?** Work back from the published proposal. What alternatives reached each contributor, and what did each pass on? A version comparison can locate an omission. To establish who noticed a discrepancy or selected a remedy, compare what reached that participant with what they did before any later suggestion ([A.3.1.MR:4.2.1](https://fpf.tools/A.3.1.MR:4.2.1)). If someone must reopen the choice, find the omitted alternative or how to produce it again. For successive checks on unchanged proposals, [C.40:4.2.1](https://fpf.tools/C.40:4.2.1) shows when even final outcomes locate the refusal. First establish which proposals entered and whether every survivor was published.
+**Where could a choice have disappeared?** For a published proposal, work back from the text. What alternatives reached each contributor, and what did each pass on? A version comparison can locate an omission. To infer where a refusal occurred from final outcomes alone, establish which proposals entered, which checks they faced and whether every survivor was published ([C.40:4.2.1](https://fpf.tools/C.40:4.2.1)).
+
+**Could we have missed a decision between two matching editions?** Start with the work that depended on the account. When could someone act? When was reconsideration due, even if nobody submitted a revision? Find those occasions from the work, its terms and changes in the subject. Did a reason to reconsider arise? At each such point, which alternatives and grounds could reach the participant in time? An option could disappear and return before the next publication. Trace what actually reached each participant and what they did at each step. To credit someone with an independent choice, look at their work before a suggestion, a selection of material or a correction supplied **that choice** ([A.3.1.MR:4.2.1](https://fpf.tools/A.3.1.MR:4.2.1)). Who noticed, who proposed a comparison, who made it and who acted on it? One agent could have done all four.
+
+Where records leave gaps, try following each possible course through the whole interval. Could the same proposal, participant and attempt account for the successive reports where the claim requires that continuity? A separate match for each pair of reports can switch from one attempt to another. For a finite search, keep [the possible histories](https://fpf.tools/A.19.SOURCE-SET-SPACE-SUBSTRATE:4.8) through the time of use. If none fits, check the records and assumptions. Otherwise retain what holds throughout and name the evidence that could settle any remaining difference. To reopen a choice, find the omitted alternative or how to produce it again. You may be able to do that even if you never learn who left it out.
 
 #### A.16.0:4.4 - Recorded move-family discipline
 The `LanguageStateMoveTrajectory` account form records the `A.16` move family: `notice`, `stabilize`, `route`, `projection`, `formalize`, `operationalize`, `reopen`, `sketchBackoff`, `respecify`, and `retire`.

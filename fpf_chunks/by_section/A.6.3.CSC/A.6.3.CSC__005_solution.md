@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 22090
-line_end: 22243
+line_start: 22264
+line_end: 22417
 dependencies:
   - "A.15"
   - "A.20"
@@ -148,7 +148,7 @@ For a coarsening chain `X -> Y1 -> Y2`, retain both source-to-result relations a
 
 When I shorten my own notes, I may leave out the very fact that would prompt me to look again. Try writing the instruction to return. Could I follow it with the short account and what I will know **before** I have to ask for the source?
 
-**Find what could call for a check.** Which conclusion does the recipient want to keep using? Which changes could defeat the argument for it? Compare the cases with the source still open. Where a premise fails, look for another sufficient argument (B.5.RR §4.3). Where the short account leaves the answer open, work out what to retrieve or what new evidence to seek (§4.5).
+**Find what could call for a check.** Which conclusion does the recipient want to keep using? Which changes could defeat the argument for it? Compare the cases with the source still open. Where a premise fails, look for another sufficient argument (B.5.RR §4.3). Where the short account leaves the answer open, work out what to retrieve or what new evidence to seek (§4.5). If the recipient is to continue development, a sound conclusion may stand while a new option opens up. Did we leave anything out because we could do nothing with it? If so, find the constraint that stopped us. How could the recipient learn that it had eased while there was still time to [resume the search](https://fpf.tools/C.40:4.2.10)?
 
 **Give the recipient a way to tell.** Suppose that at a fixed time the recipient must either rely on the short account or request a check. Allow time to obtain and use the reply (C.27.RTA §4.4). Take a case that requires checking. What could the recipient know by then from the account, earlier work and any notices? If a notice can be late, consider what the recipient will know without it. For each way this case could appear, write the instruction using those observations. It must call for a check in **every case that would look the same**. Repeat for each case that needs checking.
 

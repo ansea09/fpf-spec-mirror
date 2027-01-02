@@ -6,12 +6,12 @@ section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:0 — Use this when"
-line_start: 155913
-line_end: 155952
+line_start: 157186
+line_end: 157225
 dependencies:
   - "A.19.SPR"
   - "A.6.P"

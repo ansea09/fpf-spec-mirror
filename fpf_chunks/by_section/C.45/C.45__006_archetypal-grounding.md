@@ -6,12 +6,12 @@ section_id: "C.45:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__006_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:5 — Archetypal Grounding"
-line_start: 114081
-line_end: 114132
+line_start: 115304
+line_end: 115355
 dependencies:
   - "A.15.11"
   - "A.16.1"

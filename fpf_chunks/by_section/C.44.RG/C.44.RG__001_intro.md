@@ -6,12 +6,12 @@ section_id: "C.44.RG:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.RG/C.44.RG__001_intro.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.44.RG — Redirect Attention When Work Drifts from the Goal"
   - "C.44.RG:intro — Intro"
-line_start: 113456
-line_end: 113461
+line_start: 114679
+line_end: 114684
 dependencies:
   - "A.6.CO"
   - "C.43"

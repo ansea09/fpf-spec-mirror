@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.P2S.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
-line_start: 89416
-line_end: 89939
+line_start: 89875
+line_end: 90402
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -216,6 +216,10 @@ Second, the flow starts inside the boundary or disappears into relation rows. An
 Apply the smallest useful part of the action sequence below. Create or update `ProblemToStructureArchitecturingFlowCard@Project` only when its record is useful for that work. The numbered presentation guides attention; it is not by itself a claim about the order, identity, or occurrence of project Work or actual transformations. When the applicable rule in another pattern fully answers the current question, use that pattern and stop there. Continue P2S only while the connected project-local architecturing flow remains the object of the question.
 
 Before selecting internal structure, state the expected receiving change, the beneficiary or relying use, its operating time and relevant encompassing functioning, and the hypothesis by which the proposed result could support that use. In a systemic product account, recover the SoI, its extended enterprise and agreements under A.1.STM:4.1, and its actual or intended boundary. Trace the system's contribution to use through the functioning wholes of which it is a part. Explain how the parts of the encompassing whole function together and derive the system's required contribution before moving inward to construction or backward to creation.
+
+**What if we have yet to decide what to make?** Which step would the recipient like to take or justify? Try it with what they have. If they already succeed, look for what they would like to change or keep. Where do they hesitate, put in extra work or need something they cannot yet get? Try supplying just enough there to let them proceed. Vary what the surroundings provide within the intended use. If the step can still fail, what else might it need? Could one change work across all the possibilities still open? If the choice depends on the cause, look for evidence that would distinguish the relevant possibilities in time. If you also owe an explanation, preserve any evidence the change could erase and establish what it supports about the cause. [Decide what to ask of the proposed whole](https://fpf.tools/A.1.USE:4) and what others must supply.
+
+For an explanation, what could the recipient conclude, about what and on which grounds? For a method, could the practitioner carry out the operations together with the means available? An explanation can warrant a choice without teaching anyone how to carry it out. A practitioner can also obtain the effect while its explanation remains open. Keep each result the recipient needs. Try supplying it another way. What, if anything, requires a particular means? You can finish with a clearer question about use if that was the work you took on.
 
 A creator, owner or larger project is not a containing System by that fact. A merely intended system stays in plan or description content. A.1 and A.1.SCR govern actual-system recognition; A.15.6 recovers the project Work, designation and local subject.
 

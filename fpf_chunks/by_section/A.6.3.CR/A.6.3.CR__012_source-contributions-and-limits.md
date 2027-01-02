@@ -6,12 +6,12 @@ section_id: "A.6.3.CR:11"
 section_title: "Source contributions and limits"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__012_source-contributions-and-limits.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:11 — Source contributions and limits"
-line_start: 22757
-line_end: 22769
+line_start: 22931
+line_end: 22943
 dependencies:
   - "A.15"
   - "A.3.2.DE"

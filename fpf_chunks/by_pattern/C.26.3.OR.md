@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.OR.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
-line_start: 76363
-line_end: 76594
+line_start: 76784
+line_end: 77015
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

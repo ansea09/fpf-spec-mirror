@@ -6,12 +6,12 @@ section_id: "C.39.SQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:4 — Solution"
-line_start: 100633
-line_end: 100812
+line_start: 101812
+line_end: 101996
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -113,7 +113,12 @@ For an observed tendency, identify the population, opportunities, selection, com
 
 This reasoning identifies a **risk**. For a question about actual use, first look for comparable work with the relevant wording and help. If a fresh comparison could settle a consequential question still open, give comparable readers the job and the wording before the explanation that gives the answer. Observe the first choice, its consequences, later feedback and any rescue. With the same sign, role and task, compare histories in which the sign accompanied different actions. Independently vary the partner's response to the same opening. What does the recipient correct now? Return to the original job. How do they respond to the sign next time without that help (Library.Reference:7.3.3.1)? Compare alternative wording with prior usage, access and assistance accounted for. Reading the alternative second may teach the distinction. Use independent first exposures or account for that learning. Report the observed choices at their actual reach. Assigning the effect to the name or to its history needs evidence separating rival causes.
 
-**Could a successor find the reasoning?** Start both from a field question and from a proposed change to a premise. Follow the short explanation to the practitioner's own long mantra, the connected questions that guide the whole operation (C.39.SMS:4.5). Which choice does the reader still have to invent without grounds? Trace it back to the argument. If a specialist supplied a connection, ask who owed it. A learner expected to devise it still needs an opportunity without that hint. Where specialist help was part of the arrangement, judge what they accomplished together. A missing route to a sound argument, an absent argument and a task that has already made the choice require different repairs. Separate what an informed reader can reconstruct from what an unprompted reader actually did.
+**Could a successor find the reasoning?** Start both from a field question and from a proposed change to a premise. If the successor has to find the question or the change, set it aside. What could alert them in their own work?
+
+* If one practice lacks a way to establish or change a condition, [look for another that could supply it](https://fpf.tools/C.39.SMS:4.2.1). Which change in the first practice would matter? Work back from it to an operation worth trying in the second. What did either school rule out for lack of what the other can now supply? Could the old way of choosing what to investigate even have brought the proposal up for consideration?
+* If the practices can use the same reasoning independently, [work back from each conclusion](https://fpf.tools/C.39.SMS:4.3.2). Which step could the successor justify in both practices from each one's own premises?
+
+Could the successor find the connection before anyone points it out? Follow the short explanation to the practitioner's own long mantra, the connected questions that guide the whole operation (C.39.SMS:4.5). Which choice does the reader still have to invent without grounds? Trace it back to the argument. If a specialist supplied a connection, ask who owed it. A learner expected to devise it still needs an opportunity without that hint. Where specialist help was part of the arrangement, judge what they accomplished together. A missing route to a sound argument, an absent argument and a task that has already made the choice require different repairs. Separate what an informed reader can reconstruct from what an unprompted reader actually did.
 
 **Why do several questions lead here?** Take each difficulty back to the work that could have raised it. What can the practitioner recognise and resolve independently? An argument about the work can reveal a difficulty before anyone encounters it. Where you can establish one, compare the method the job needs with the one offered, including how to reach and use it as part of a larger job ([E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5)). Where the work needs more, repair the method or its explanation first. If the only ground for a question is the passage from which someone composed it, ask what the [problem frame and problem](https://fpf.tools/E.8:4.1.5) support. Narrow the question to that promise or remove it. A phrase can lead readers to the right passage without being evidence that anyone has faced the difficulty.
 

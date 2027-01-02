@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.5.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
-line_start: 116451
-line_end: 116735
+line_start: 117680
+line_end: 117966
 dependencies:
   - "A.10"
   - "B.3"
@@ -109,6 +109,8 @@ The frame organizes the audit account. Include relied-on evidence and any strong
 #### D.5:2.1 - Who could be missing from the count?
 
 **Start before selection.** Identify the affected parties, decisions or occasions the claim covers independently of who could apply, get a decision or report a loss. For a promise of service, start with the terms of eligibility and look for an independent source covering those entitled. Compare who could reach each step with who would leave a record there. If that source also needs an application, it too may miss those whose entitlement you need to check. Follow each party or case as far as the evidence allows and identify where their outcomes could first go unrecorded. Repeat for each proposed procedure. The same recorded total can describe different populations. For a claim about people, trace both their own dealings with the service and [what others did that affected them](https://fpf.tools/D.2:2). One event can affect several people. For each person, which of the events affecting them, alone or together, count as a loss? Before seeking identifying details, check whether [different matches between records and people](https://fpf.tools/SIE.5:4.1) would change the verdict. A complaint establishes that someone complained. To count losses, find out what connects a loss to its discovery and report. An established failure to provide access can itself count against a promise of access even when the later outcome is unknown.
+
+**Who chose what to audit?** One case with adequate evidence can establish a violation, even if it came from a supplied list. To credit the auditor with detecting it, establish what the selection disclosed and what the auditor still had to notice. If the conclusion depends on which losses the selection could miss, trace how decisions, exceptions and refusals entered the records. Could the party under review also keep a loss out of view? What could expose such a loss independently of that selection? To judge the service’s ability to detect violations, include those that might never reach the auditor. Which other part of the service could catch them in time?
 
 **How many of the known discrepancies could fall in this group?** Among `N` decisions counted once each, `d` disagree with the reference. We know that `n` decisions concern the group but not how many of those `n` disagree. Put as many discrepancies as possible outside the group. Only `N − n` fit there, so at least `max(0, d − (N − n))` must be inside. At most `min(d, n)` fit inside. For any integer `k` between those limits, place `k` discrepancies inside and `d − k` outside. Both fit. This proves attainability when those totals and binary outcomes are the only restrictions. Divide by `n` for the group rate only when `n > 0`.
 

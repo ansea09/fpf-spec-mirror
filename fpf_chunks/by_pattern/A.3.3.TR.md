@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.TR.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
-line_start: 14708
-line_end: 15005
+line_start: 14880
+line_end: 15177
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"

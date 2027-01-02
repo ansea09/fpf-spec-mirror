@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.1.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.5.1 — DevOps Lexical Firewall"
-line_start: 121958
-line_end: 122039
+line_start: 123189
+line_end: 123270
 dependencies:
   - "E.5"
 keywords:
@@ -39,7 +39,7 @@ An incidental tool dependency can force a Core concept to be revised when the to
 Apply the **Lexical Firewall** to the subject the text governs:
 
 1. **Keep abstract definitions independent of incidental machinery.**
-   A Core definition **SHALL NOT** make an unrelated tool, file format, command or deployment arrangement necessary to identify or use its conceptual subject. Follow a result back to the inputs and operations the tool uses. Where you can, try the same task with a different tool or by hand. Where you must choose a unit, rounding rule or other setting, check what the tool supplied silently and whether the task requires that choice. Describe the subject and any required conditions directly. Place the implementation in Tooling.
+   A Core definition **SHALL NOT** make an unrelated tool, file format, command or deployment arrangement necessary to identify or use its conceptual subject. Follow a result back to the inputs and operations the tool uses. Where you can, try the same task with a different tool or by hand. Even when the answers agree, what choices did the tool make along the way? Trace a setting or exclusion back to what the work requires. If readers must choose the unit, rounding rule or range of alternatives, [show what could guide them](https://fpf.tools/E.8:4.2.1.1). Preserve an applicable convention they can already use. Describe the subject and any required conditions directly. Place the implementation in Tooling.
 
 2. **Retain the syntax needed to test conformance of a concrete subject.**
    When a rule governs a publication form, protocol or grammar, it **MAY** state the exact syntax needed to apply that subject's conformance condition. Name the subject and its edition or use boundary. The exception applies only where replacing the syntax with a conceptual alias would remove an operative condition.

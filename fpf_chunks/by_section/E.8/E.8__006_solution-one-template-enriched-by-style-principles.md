@@ -6,12 +6,12 @@ section_id: "E.8:4"
 section_title: "Solution — One template, enriched by style principles"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__006_solution-one-template-enriched-by-style-principles.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:4 — Solution — One template, enriched by style principles"
-line_start: 122791
-line_end: 123480
+line_start: 124022
+line_end: 124715
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -430,6 +430,10 @@ Under `C.2.8`, identify the useful structure to recover and the preparation, ope
 A short problem–solution instruction can serve recall or a familiar application; its success does not establish that it supports learning, adaptation or combination. Canonical headings and additional words likewise do not establish sufficient content.
 
 **Start where the reader still needs a way to proceed.** Say what they want to do or understand and why it matters. Stop at your first instruction to assume a fact, make a choice or keep something available. Look at what the reader has just before that instruction. Trace what you used to get past it. A source may teach readers how to find something, or assume they already have it. Credit it for the steps it supplies. When readers must find it themselves, show how to begin.
+
+**What can readers take as settled?** Take the first judgement you supplied. What would entitle practitioners to rely on it here? If they can, start with what they still need to do. They may be ready to finish. They may still owe an independent check. When readers have to make the judgement, keep the facts, tools and guidance they can count on. If they must spot the need themselves, what in their work could alert them before anyone suggests it? Could the need arise even if nobody asked, objected or reported a failure? Show how to find the grounds and what to try where they run out.
+
+Follow each start the job allows through the next use and the reason to stop. Does a later instruction still assume an event that need never occur? If readers need different advice, how could they tell which to use before learning the answer? When they cannot yet tell, look for a step they can take across all the situations still possible. To prepare an entry for several kinds of reader, [work out what to show them together](https://fpf.tools/E.11.DSG:4.4).
 
 Where several schools contribute, [compare what each teaches practitioners to find](https://fpf.tools/C.39.SMS:4.1) before settling on a common question. Even when their conclusions agree, [try doing the work with them](https://fpf.tools/C.39.SMS:4.1.1). A fact you gave everyone at the start may be one school’s most useful discovery. Put the reader at the first choice in each approach. Show how to recognise which starting material they have and how to obtain what that approach still needs. If one takes for granted what another teaches, try using that contribution at the step where it is needed. Test the proposed explanation by using it to recover the approaches separately. Explain how to tell which can settle the question still open and when to use them together.
 

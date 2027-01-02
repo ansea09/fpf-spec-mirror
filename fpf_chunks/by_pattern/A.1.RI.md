@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.RI.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
-line_start: 3829
-line_end: 4038
+line_start: 3848
+line_end: 4057
 dependencies:
   - "A.1"
   - "A.3.3.PI"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.1.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
-line_start: 138821
-line_end: 139459
+line_start: 140085
+line_end: 140728
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -67,6 +67,10 @@ keywords:
 Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Check that the card names a use and says what would count as improvement or how to test acceptance ([C.22.2 §2.1](https://fpf.tools/C.22.2:2.1)). Start with the finding or action the card calls for. Trace it back to what each participant would have to contribute. Where the card leaves that open, use §§4.0 and 4.2 to find a question whose answer could change the work or its justification.
 
 Distinguish method selection, planning, dated work, actual change and interpretation. For each question carry the supported answer or what leaves it open. Where answers must work together, show what they justify together.
+
+**What does the accepted distinction change?** Look for two situations that differ in what the card asks you to preserve. Would the same action serve both, even where the same law and means apply? Follow its consequences through the work to the recipient's use. The action may still serve both while the evidence needed to judge success differs. Keep the difference where it first matters and check that those who must act on it can tell in time. If the distinction makes no difference for this use, explain why.
+
+If you lack a way to produce or establish the effect, [Principles-to-Work](https://fpf.tools/C.39.PTW:4) helps you devise and justify one. If you have a general method and still need to know what this job will take, [refine the method and the plan together](https://fpf.tools/C.39.MWP:4). Bring the supported proposal or the reason it fails back to the same distinction. A failed proposal can leave the agreed problem intact. If even achieving the specified effect would miss the intended use, trace where that use was lost and reopen the formulation when the loss originates there.
 
 Distinguish the accepted ProblemCard, the subjects of the questions answered by the cited patterns, and the materials that describe those claims. The **accepted ProblemCard** is the `EntityOfConcern` of a materialized P2W note. The note is identified under `C.2.1` by its ClaimGraph, the accepted card, and its effective reference scheme; its ClaimGraph names the receiving use and designates a separately identified viewpoint or model-use structure only when the claim uses that object and its organization changes how the receiving claim is interpreted.
 
@@ -474,7 +478,7 @@ For a planning continuation (§5.1, item 2), cite any planned filling through it
 
 4. **Result interpretation without a generic result.** The sentence *the work result proves the approach worked* leaves the result question unresolved. Apply `A.6.P.WMR`; carry each concrete returned claim or blocker on its own continuation. No returned item becomes a generic result or production value merely because the source used the word *result*.
 
-5. **Functional explanatory order.** A source diagram places formal declaration, principle framing, mechanism, normalization, method selection, planning, performed work, and measurement in one readable order. Treat each as a possible question, apply its defining pattern only when that question is current, and carry the separate returned values or stops. Display order supplies no project sequence or authority.
+5. **Functional explanatory order.** A source diagram places formal declaration, principle framing, mechanism, normalization, method selection, planning, performed work, and measurement in one readable order. Treat each as a possible question, apply its defining pattern only when that question is current, and carry the separate returned values or stops. Display order supplies no project sequence or authority. For the reasoning behind the order see [Principles-to-Work §4.8](https://fpf.tools/C.39.PTW:4.8). For the effect of the accepted distinction see §1 above.
 
 6. **Interface split before P2W use.** A port limit constrains an integration. Which flows use that port and when? Use the answer with the limit (§5.4). Planning, work, evidence, gate, function and architecture each need their own grounds.
 
@@ -667,6 +671,7 @@ Which result can the next decision actually use? The comparisons below support p
 
 - `E.18` defines and tests the selected `TransformationFlowStructure`, its participant positions and resolved connection positions q, flow valuations, crossings and local state bindings. Each q resolves through rho to one selected internal relation occurrence r; establish r under its direct predicate and occurrence-identity rule. Apply `A.20` for a current internal constraint-validity claim and `A.21` for a current gate profile application, check mapping or gate decision; cite those separate results only when the P2W continuation uses them.
 - `C.22.2` defines and tests the accepted problem-side record and problem-side claims related to the carried distinction.
+- [C.39.PTW](https://fpf.tools/C.39.PTW:4) returns grounds for acting on a principle and limits on what the result establishes. [C.39.MWP](https://fpf.tools/C.39.MWP:4) returns a feasible combination of method and provision or what stands in its way. Use §4.2 to carry what each answer changes for the accepted problem through to the work and its interpretation.
 - `A.6.P` supplies recovery and readable statement of each direct relation. `A.6.REL` defines and tests direct obtaining, occurrence individuation, and receiver-conditioned use of any reusable `RelationSignature`; P2W cites the occurrence, assertion or description returned there without repeating its defining rules in ClaimContent. Use `A.6.RCD`, `E.24`, and `E.24.UK` for any later P2W relation-kind candidate and admission, while `A.6.0` declares a `RelationSignature` only after that settlement. F.8/F.18/F.17 open only when an external naming or publication use is current; the header's Tech/Plain pattern label and local note-field phrases create no NameCard, term row, U-kind, relation or MethodDescription.
 
 **Canonical question-to-pattern map.** Read each row independently. The row order is not a declaration or work sequence, and each pattern keeps the definition, test, and basis of the result it returns.

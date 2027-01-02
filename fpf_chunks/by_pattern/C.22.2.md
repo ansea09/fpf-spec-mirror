@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.2.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.22.2 — ProblemCard"
-line_start: 72850
-line_end: 73480
+line_start: 73269
+line_end: 73899
 dependencies:
   - "A.10"
   - "A.15"
@@ -382,14 +382,14 @@ The problem card may ask whether a first-principles or mathematical structure he
 
 The practitioner-facing use is:
 
-> If the structure is unclear and you have only a record, trace how it was made and what anyone could do with it. Try to find two histories that would leave the same record but call for different action. Trace the difference to evidence that could still be obtained (§20.1a). For a proposed or attempted operation, follow it from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
+> If the structure is unclear and you have only a record, trace how it was made and what anyone could do with it. For a definite answer, could two histories leave the same record but require different answers? If one suitable action will do, can the performer choose one that works in every history still possible on the information available in time? To rule out a common action, take each available action in turn and find a history still possible for the performer in which it fails. The histories can differ. If a common action remains, can the performer find and carry it out in time? You may need more than two histories ([C.22 §5.2](https://fpf.tools/C.22:5.2)). Trace the differences to evidence that could still be obtained (§20.1a). Which differences would a report have to reveal? Could a change in the operation make them immaterial ([C.39.MWP §4.5](https://fpf.tools/C.39.MWP:4.5))? For a proposed or attempted operation, follow it from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
 
 Distribution by principles:
 
 | Source-side cue | Current FPF pattern or relation | `C.22.2` use |
 |---|---|---|
 | Zero-principles and first-principles invariants, constraints, symmetry, composition, multi-scale description, variational structure, probability or information, and resource limits | The subject pattern for the claim; `C.29` when mathematical representation choice, transfer or reliance remains unresolved; `A.19`, `C.16`, `C.25` or `G.9` when their characteristic, measurement, quality-bundle or parity question is current | Carry the structure and consequence that help formulate the problem, with the assumptions and limitations needed for their use. |
-| Second-principles method-family implications | `G.5`, `A.15`, `E.18`, `A.19` as applicable | Name the method-family cue; do not perform method selection in the problem card. |
+| Second-principles method-family implications | [C.39.PTW](https://fpf.tools/C.39.PTW:4.3) to devise a way to bring about the effect, [C.39.MWP](https://fpf.tools/C.39.MWP:4) to adapt one to the subject and available means, `G.5`, `A.15`, `E.18`, `A.19` as applicable | Name the method-family cue and what it changes in the question. Leave selection to the work that compares the candidates. |
 | Third-principles reproducibility, checks, templates, records, logs, rollback, evidence | `A.10`, `G.6`, `B.3`, `A.21`, `G.11`, `E.16` as applicable | Name the reproducibility or evidence cue and apply the subject pattern for the claim kind named by value before relying on that claim. |
 
 When no useful mathematical construction is needed, proceed with the ordinary formulation. Keep an unresolved candidate cue only when it can guide the next observation or construction.

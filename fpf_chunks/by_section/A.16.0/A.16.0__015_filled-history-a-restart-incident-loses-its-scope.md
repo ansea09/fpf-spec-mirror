@@ -6,12 +6,12 @@ section_id: "A.16.0:14"
 section_title: "Filled history: a restart incident loses its scope"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__015_filled-history-a-restart-incident-loses-its-scope.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:14 — Filled history: a restart incident loses its scope"
-line_start: 40012
-line_end: 40027
+line_start: 40194
+line_end: 40209
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -56,5 +56,5 @@ Here an incident note continues S0 exactly when it uses S0, keeps that System an
 
 Recovering S0 exposes the lost scope and discarded rivals. This warrants reopening the diagnosis under A.16. Here a note at AE2 or above that preserves both rivals and the observation window suffices to start framing the diagnostic question under B.5.2.0. S2 qualifies. To see how a reader could proceed, trace where each account predicts a delay. For each affected request look for a cache miss and time spent waiting for a database connection. If a miss leads to a query, both can occur. Did the wait for a connection even begin before that request timed out? If the records cannot tell, plan to capture the timings on a comparable restart. Keep the diagnosis of the original incident open where those observations cannot settle it. Check B.5.2.0 separately before claiming a `U.AbductivePrompt`. Plan and perform any further measurement the inquiry needs under its own rule. Admit distinct Work when claimed. No authority to add replicas follows.
 
-**Who omitted the alternatives?** S0 and S1 locate the loss between notes. Suppose an editor prepared S1 from a draft based on S0. Both rivals could already be missing from the draft. Compare the draft as delivered with the editor's changes. S0 alone lets the next shift reopen both explanations even if the editor's part remains unknown. If one local note already answers the receiving question, stop there (§4.3). No successor publication, fork, responsibility transfer or history of H17 is needed.
+**Who omitted the alternatives?** S0 and S1 locate the loss between notes. Suppose an editor prepared S1 from a draft based on S0. Both rivals could already be missing from the draft. Compare the draft as delivered with the editor's changes. S0 already gives the shortlist. S2 supplies a question as well. To learn who first saw a need to investigate, look at the work before that selection. S0 alone lets the next shift reopen both explanations even if the editor's part remains unknown. If one local note already answers the receiving question, stop there (§4.3). No successor publication, fork, responsibility transfer or history of H17 is needed.
 

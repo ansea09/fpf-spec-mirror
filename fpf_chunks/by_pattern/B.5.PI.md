@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.PI.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
-line_start: 58093
-line_end: 58336
+line_start: 58287
+line_end: 58530
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -143,7 +143,7 @@ Trace a concern from whoever could notice it to whoever could act in time. If on
 
 What did the occasion bring to light? What did it cost to notice and act? Move a disruptive question, replace one nobody could answer or drop a ritual. Use [C.41](https://fpf.tools/C.41:4.2) for known checks. Keep a way to find what they omit.
 
-**Who opened the question?** Work back from the first proposal to look again. Who noticed the occasion, who suggested the comparison and who chose to act on it? Recover the instructions, conversation and [help already available before each choice](https://fpf.tools/C.40:4.2.6). Leave open what the record cannot settle. A recipient given the question may still have invented the comparison. For a claim about what they can initiate now, look for comparable work in which the choice was theirs. If this still matters and remains open, leave that choice open in [another piece of work](https://fpf.tools/C.39.RQ:4.1.1) before giving a hint. [What could the hint itself make impossible to observe?](https://fpf.tools/B.5.PI:5.1)
+**Who opened the question?** Work back from the first proposal to look again. Who noticed the occasion, who suggested the comparison and who chose to act on it? Recover the instructions, conversation and [help already available before each choice](https://fpf.tools/C.40:4.2.6). Leave open what the record cannot settle. A recipient given the question may still have invented the comparison. For a claim about what they can initiate now, look for comparable work in which the choice was theirs. If this still matters and remains open, leave that choice open in [another piece of work](https://fpf.tools/C.39.RQ:4.1.1) before giving a hint. [What could the hint itself make impossible to observe?](https://fpf.tools/B.5.PI:5.1) To find missed occasions too, start instead with the work that might have benefited from a question ([C.39.SMS §4.3](https://fpf.tools/C.39.SMS:4.3)). What could have called for inquiry even if nobody proposed one?
 
 A single action can deliver a result, preserve it and help the performer learn. Does the Method call for that inquiry (B.1.5)? What part did it play on this occasion (B.1.5.EW)? For a change in human skill, in an AI system’s behaviour or in what a team can do together, compare similar work before and after, allowing for the help and access available each time. For a team, trace what each member could initiate and how their contributions could reach a joint decision. A change in how they work together can matter even if each member’s skill stays the same.
 

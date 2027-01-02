@@ -6,12 +6,12 @@ section_id: "C.39.SC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__011_architectural-rationale.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:10 — Architectural Rationale"
-line_start: 99491
-line_end: 99494
+line_start: 100660
+line_end: 100663
 dependencies:
   - "A.17"
   - "A.18"

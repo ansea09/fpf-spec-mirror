@@ -6,12 +6,12 @@ section_id: "C.40.CD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__008_conformance-checklist.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:7 — Conformance Checklist"
-line_start: 106195
-line_end: 106207
+line_start: 107394
+line_end: 107406
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -39,5 +39,5 @@ keywords:
 - If a trial itself was due, what was done and observed? A proposal or prediction leaves the trial outstanding.
 - For a further attempt of your own choosing, justify the contribution and cost or stop.
 - Retained material can support the stated continuation with the receiving participant's means.
-- If both a working method and further invention are due, the method works under the stated conditions and the next developer can still make the agreed changes or comparisons. What choice today made that possible? Which limits remain?
+- If both a working method and further invention are due, the method works under the stated conditions and the next developer can still make the agreed changes or comparisons. What choice today made that possible? Which limits remain? If discovering when to revise the method is also due, can the developer find a reason to look again with the means left to them (§4.5)?
 

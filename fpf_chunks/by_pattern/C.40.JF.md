@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.JF.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
-line_start: 108057
-line_end: 108279
+line_start: 109260
+line_end: 109482
 dependencies:
   - "A.10"
   - "A.15.9"

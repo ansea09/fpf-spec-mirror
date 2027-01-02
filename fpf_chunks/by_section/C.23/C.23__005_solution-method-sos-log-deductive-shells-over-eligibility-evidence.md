@@ -6,12 +6,12 @@ section_id: "C.23:4"
 section_title: "Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__005_solution-method-sos-log-deductive-shells-over-eligibility-evidence.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:4 — Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
-line_start: 73516
-line_end: 73687
+line_start: 73935
+line_end: 74106
 dependencies:
   - "A.10"
   - "B.3"
@@ -161,9 +161,9 @@ These descriptions qualify report entries; they do not extend the S2 value sets 
 
 `Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. Use R2 for the changed use. Failure of R0 or an applicable R0.QD, or an Eligibility violation, still requires `Abstain` for the original attempt.
 
-**How could the decision be reopened?** When the applicant needs a review, start with the reason for the refusal. For a proven violation, identify which members and uses it rules out. What could the developer change and which authorized check would distinguish the revised method? For a gap in support, work back from the first missing ground. Who can obtain a result that bears on that claim and get it to the decision maker? Check where the relevant cases could be generated, which would pass selection and which outcomes anyone would observe. If earlier decisions determined which outcomes became observable ([the selective labels problem](https://doi.org/10.1145/3097983.3098066)), the available record can leave out precisely the cases needed for review.
+**How could the decision be reopened?** For a refusal, recover what ruled the proposal out. For an admitted or restricted use, what did the decision cover, on what grounds and for how long? Could a failure there have escaped every check? Trace the conditions it would defeat back to their grounds. Did the terms exclude a use that now matters? For a proven violation, identify which members and uses it rules out. What could the developer change and which authorized check would distinguish the revised method? For a gap in support, work back from the first missing ground. Who can obtain a result that bears on that claim and get it to the decision maker? Check where the relevant cases could be generated, which would pass selection and which outcomes anyone would observe. If earlier decisions determined which outcomes became observable ([the selective labels problem](https://doi.org/10.1145/3097983.3098066)), the available record can leave out precisely the cases needed for review.
 
-Can any permitted sequence supply the missing grounds? For a finite set of possible grounds for review, look for a group of findings or other prerequisites with none initially available. If every permitted way to obtain one depends on already having one from that group, no operation can produce the first one. To rule out review on this basis, show why every accepted route to review needs at least one member of the group. Check substitutes and permitted joint production before relying on this argument. If the admission standard itself prevents a review, refer the missing starting condition to whoever can change it. For instance, a new family cannot earn a required service record if only admitted families can enter service and there is no other accepted route. The original decision stands.
+Can any permitted sequence supply the missing grounds? For a finite set of possible grounds for review, look for a group of findings or other prerequisites with none initially available. If every permitted way to obtain one depends on already having one from that group, no operation can produce the first one. To rule out review on this basis, show why every accepted route to review needs at least one member of the group. Check substitutes and permitted joint production before relying on this argument. If the admission standard itself prevents a review, refer the missing starting condition to whoever can change it. For instance, a new family cannot earn a required service record if only admitted families can enter service and there is no other accepted route. The refusal in this example stands. For a new use or an expired qualification, apply the current rules again (§4.2).
 
 Start with evidence and permissions already usable. Find an authorized operation whose prerequisites can hold together ([B.1.1:4.4](https://fpf.tools/B.1.1:4.4)). With consumable inputs, check what will still be available at each step. Could the attainable findings together change the conclusion, even if they could only rule the family out? A separate trial needs its own grounds and permission, including R0 and any applicable R0.QD for the proposed use. It cannot turn a failed gate on the original use into `Degrade`. Arrange an authorized return of the finding, even an adverse one, to the developer and admission decision maker in time and in a form each may use. Identify any gap that still prevents review or correction.
 

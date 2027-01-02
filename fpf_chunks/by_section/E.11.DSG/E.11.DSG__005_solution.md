@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 131942
-line_end: 132120
+line_start: 133189
+line_end: 133379
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -138,7 +138,7 @@ Add a DPF product series' or edition's state, field promise, detailed locator, a
 
 State a boundary shared by the entries once at Reference or section level. Do not repeat empty fields or turn ordinary architectural decisions into pattern-index entries. Use section addresses for the account. If the publication also carries declared E.8 patterns, retain their distinct entries and full bodies under E.11.PFP.
 
-**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. What must they establish, do or decide first? Can they tell how and why from that entry? If the entry gives a conclusion without its grounds, restore the reasoning. Try the work without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
+**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. What must they establish, do or decide first? Can they tell how and why from that entry? If the entry gives a conclusion without its grounds, restore the reasoning. Try the work without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer. If readers can begin with different parts of the work already done, [which contributions can serve them together](https://fpf.tools/E.11.DSG:4.4)?
 
 At Reference level, state whose information need is served, how the publication is presented and made available, how readers return to its sources, and where later review or retirement is decided. Future revision or continued availability requires a separate commitment.
 
@@ -183,6 +183,18 @@ Recommendation, alternative, dependency, compatibility, and co-listing remain se
 #### E.11.DSG:4.4 - Test sufficiency and each item's necessity
 
 What must the reader be able to establish or decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, try the work with what readers already have. Where they would have to guess, describe what is available and what the next operation requires. Use those words to look for a resource that supplies the missing step or its grounds (E.11.FIND §§4.1–4.4). Follow it to the point of use. Can they obtain and use the contributions together, with the time, help and access they can count on? Check the resulting combination against the requested result and the sufficiency rule (E.11.PUR §4.3). If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
+
+**What can we put in one entry for readers with different starting points?** For each reader, ask [what they can take as settled](https://fpf.tools/E.8:4.2.1.1). What in their work could lead them to the explanation? At each choice, including the choice of where to read next, find a step that works across **all** the situations the reader cannot yet tell apart. Follow every possible result. Include what the entry itself lets them distinguish ([E.11.FIND §4.5](https://fpf.tools/E.11.FIND:4.5)). If the reader cannot tell which task they face, work out how to proceed on all of them together. In the calculation below take as one requirement all the work that needs one joint solution. For each sufficient way, what must the entry supply beyond what those readers already have? Keep alternatives. One reader may need nothing more.
+
+Suppose you can meet the requirements independently, combine the contributions freely and add material without spoiling a sufficient answer. Pick one sufficient set of additions for each requirement. [Put the sets together](https://fpf.tools/C.40:4.2.10). Count a contribution once where the same account serves everyone who needs it. If one answer will do, stop when you have one that works.
+
+For **all** the minimal common selections, take a finite collection of materials. Cover all the requirements, listing them or showing why the ones you examine settle the rest. For each, find every sufficient set from which nothing more can be removed. Combine one set per requirement in every possible way. Discard duplicates and strict supersets. Why does this suffice? Every adequate common selection contains a sufficient set for each requirement. Shrink each set as far as possible. Their union still serves everyone and lies inside the original selection. So if that selection was minimal, the union is that selection. If you cannot decide sufficiency, limit the finding to what you can establish.
+
+**Could an addition give away a decision?** First fix how, when and to whom each contribution would be shown. For each way to proceed, identify what readers need to see and what you must keep back. Show that the way works for every allowed selection of the remaining material, including [what the selection itself reveals](https://fpf.tools/C.40:4.6.1). Otherwise narrow the conditions. With the presentation fixed you can always specify a working selection exactly by listing everything to show and everything to withhold.
+
+Choose one such way per requirement. Collect all the contributions to show, and separately all those to withhold. The same disclosure required and forbidden under the same conditions rules out **this combination**. Otherwise find one permitted selection that meets both lists. With independent use, that selection works for everyone. To rule out any common selection, cover all the ways readers could succeed. Any working selection would itself give a compatible choice for every requirement.
+
+Can you change who gets an explanation or when? The same words can settle a choice before a first attempt and teach the reader how to check it afterwards ([E.23.CDI §4.2.1](https://fpf.tools/E.23.CDI:4.2.1)). Try the revised order from the start. Could whoever provides the help tell when to give it? If readers share limited help, [can they all get it in time](https://fpf.tools/C.39.SMS.MP:4.2)?
 
 To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each finding and decision the practitioner owes, including a change of course. Which difference would alter the conclusion, its grounds or the choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 

@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:End"
 section_title: "C.37.MM.IE:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__014_c-37-mm-ie-end.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:End — C.37.MM.IE:End"
-line_start: 96918
-line_end: 96919
+line_start: 97638
+line_end: 97639
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

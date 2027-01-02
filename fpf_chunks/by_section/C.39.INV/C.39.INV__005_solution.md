@@ -6,12 +6,12 @@ section_id: "C.39.INV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:4 — Solution"
-line_start: 98810
-line_end: 99003
+line_start: 99578
+line_end: 99773
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -86,6 +86,8 @@ If a familiar purpose keeps getting in the way, compare two things normally used
 **No source in sight?** Describe the obstacle as a dependence. Which action needs an effect, and what can prevent the effect or its use? Keep that relation and replace one participant, material or process by another subject to it. Ask how work in that practice gets started, how it continues through the obstruction or how it avoids the need. Trace back to the means that make this possible. Look for something that could do the same work here. Even an unsolved second problem can suggest a source if a different part of the work succeeds there.
 
 **Can I turn a prediction into a way of acting?** [Read the predicted effects backwards](https://fpf.tools/A.6.3.RT:4.1). Which action could give me the result? Take an outcome of that action that would fall short. Which further action could complete the job? Derive what it requires, including the time and means left. Now look for a first action that either finishes the job or secures those conditions. If different outcomes call for different continuations, [what could tell them apart in time](https://fpf.tools/C.39.INV:4.3.1)? Check the whole proposal from the start (§4.5).
+
+**What if the law leaves the action open?** Hold the law fixed. Where could what you want to happen and what you want to prevent first differ? Trace that difference back to an interaction and follow an action within reach forward to what it could change there. [What grounds do you have for expecting that response if you intervene?](https://fpf.tools/C.39.PTW:4.3) Bring the supported effect and its conditions back to the search. A condition you can arrange becomes a further contribution to devise.
 
 **Reverse a dependence.** Suppose the response you need depends on a signal whose absence is itself a reason to act. Remove the signal and everything initiated only by it. Under the applicable rule or agreement, when does the result fall due? How could you recognise that occasion in time from what remains? Try arranging the response in advance. Let [evidence that the result is usable cancel it](https://fpf.tools/C.43:4.2). With this change, silence can cause an unnecessary response where it used to prevent a necessary one. Which loss can you afford?
 

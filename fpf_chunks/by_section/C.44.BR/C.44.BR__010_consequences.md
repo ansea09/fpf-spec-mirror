@@ -6,12 +6,12 @@ section_id: "C.44.BR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__010_consequences.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:9 — Consequences"
-line_start: 113430
-line_end: 113433
+line_start: 114653
+line_end: 114656
 dependencies:
   - "A.15.10"
   - "A.15.7"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.NET.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
-line_start: 140326
-line_end: 140824
+line_start: 141595
+line_end: 142093
 dependencies:
   - "A.1.STM"
   - "A.12"

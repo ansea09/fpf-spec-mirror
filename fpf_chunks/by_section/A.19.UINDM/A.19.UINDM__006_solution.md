@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__006_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:4 — Solution"
-line_start: 44023
-line_end: 44127
+line_start: 44205
+line_end: 44309
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -26,7 +26,7 @@ keywords:
 
 Resolve the indicator policy against the characteristic-space basis and return the selected positions with their Characteristic, Scale and original relative order. Keep their values unchanged. If the policy is absent or an unresolved choice could change the set of returned positions, apply the declared abstain behavior. An evidence-gated policy also needs its CG-Spec and effective MinimalEvidence.
 
-Use the operation and guard declarations below for eligibility and bindings. Audit keeps the selected editions and the bearer, scope/window, evidence basis and intended use needed for replay. A receiving use adds relation references only for relations it relies on. Gate decisions, publication and telemetry follow their own patterns; methods for choosing indicators can be supplied through G.2 and extension declarations. To propose a policy, start with the judgements and reports required of the recipient. For each judgement, trace the conclusion to the facts it depends on. Vary those facts as the work permits, together where necessary. Which differences must the recipient detect to justify the conclusion? For a report, follow each entry back to the observations that would warrant it. Match these needs to positions and scales. Check which observations can be obtained in time and what to do if some are missing. Try omitting positions together (§4.2). If even the full profile leaves the answer open, locate the missing distinction. If the profile would settle it but cannot be obtained in time, which combinations can be obtained together? Try each against the required answers and any other information available at the decision (A.19 §0). If none works, identify the limit on acquiring or using the readings. Obtain a declared policy before applying the operation.
+Use the operation and guard declarations below for eligibility and bindings. Audit keeps the selected editions and the bearer, scope/window, evidence basis and intended use needed for replay. A receiving use adds relation references only for relations it relies on. Gate decisions, publication and telemetry follow their own patterns; methods for choosing indicators can be supplied through G.2 and extension declarations. To propose a policy, start with the judgements and reports required of the recipient. For each judgement, trace the conclusion to the facts it depends on. Vary those facts as the work permits, together where necessary. Which differences must the recipient detect to justify the conclusion? For a report, follow each entry back to the observations that would warrant it. If it must cover a class of events, find out which events qualify independently of what was recorded. Could a change in what gets observed or sent alter the reported value of an indicator while performance stayed the same ([A.19.CPM §6](https://fpf.tools/A.19.CPM:6))? Match these needs to positions and scales. Check which observations can be obtained in time and what to do if some are missing. Try omitting positions together (§4.2). If even the full profile leaves the answer open, locate the missing distinction. If the profile would settle it but cannot be obtained in time, which combinations can be obtained together? Try each against the required answers and any other information available at the decision (A.19 §0). If none works, identify the limit on acquiring or using the readings. Obtain a declared policy before applying the operation.
 
 #### A.19.UINDM:4.1 - Operation declaration (normative)
 

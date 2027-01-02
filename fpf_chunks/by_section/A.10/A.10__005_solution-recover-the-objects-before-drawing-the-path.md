@@ -6,12 +6,12 @@ section_id: "A.10:4"
 section_title: "Solution — recover the objects before drawing the path"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__005_solution-recover-the-objects-before-drawing-the-path.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:4 — Solution — recover the objects before drawing the path"
-line_start: 32002
-line_end: 32271
+line_start: 32176
+line_end: 32445
 dependencies:
   - "A.10"
   - "A.13"

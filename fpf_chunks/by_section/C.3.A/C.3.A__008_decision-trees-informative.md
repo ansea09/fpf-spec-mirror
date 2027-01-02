@@ -6,12 +6,12 @@ section_id: "C.3.A:7"
 section_title: "Decision trees (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__008_decision-trees-informative.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:7 — Decision trees (informative)"
-line_start: 64306
-line_end: 64333
+line_start: 64500
+line_end: 64529
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -49,7 +49,9 @@ Producer to consumer? Use §4.3. For successive stages check the reachable input
 
 Use §4.5 for independent lines supporting the same claim. Keep the exact supported union, line-specific judgements and bridge consequences. With a shared essential premise, use a case argument and check that premise wherever it is needed (A.2.6 §7.3).
 
-**D5 — Reconsider a refusal after a change.**
+**D5 — Reconsider a refusal after a change, or check for cases that never reached you.**
+
+For a question about coverage start at step 3, even if no refusal is on record. If the rule has not changed, apply it to the facts and time of each use in question.
 
 *What was refused? What did we actually test? Would the same reason still suffice? Which candidates never got this far? Who can now make the missing check?*
 

@@ -6,12 +6,12 @@ section_id: "C.37:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__004_forces.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:3 — Forces"
-line_start: 95755
-line_end: 95765
+line_start: 96475
+line_end: 96485
 dependencies:
   - "A.10"
   - "A.2.4"

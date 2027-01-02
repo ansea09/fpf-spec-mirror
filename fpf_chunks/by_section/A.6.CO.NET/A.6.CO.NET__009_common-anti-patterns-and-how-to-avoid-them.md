@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 18892
-line_end: 18895
+line_start: 19066
+line_end: 19069
 dependencies:
   - "A.6.C"
   - "A.6.CO"

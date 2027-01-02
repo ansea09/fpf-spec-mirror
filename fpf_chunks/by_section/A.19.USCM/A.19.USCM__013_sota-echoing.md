@@ -6,12 +6,12 @@ section_id: "A.19.USCM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__013_sota-echoing.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:11 — SoTA-Echoing"
-line_start: 44533
-line_end: 44554
+line_start: 44715
+line_end: 44736
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

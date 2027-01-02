@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.A.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
-line_start: 64124
-line_end: 64644
+line_start: 64318
+line_end: 64840
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -32,7 +32,7 @@ keywords:
 
 ## C.3.A - Typed Guard Macros for Kinds + USM (Annex)
 
-> **Use this when** a typed claim, candidate or piece of work needs an admission decision. Check the declaration without inventing a candidate. For an actual candidate establish whether you can judge it and on what grounds. If an earlier refusal is being reconsidered, which checks ran and which, if any, did the refusal prevent (§7)?
+> **Use this when** a typed claim, candidate or piece of work needs an admission decision. Check the declaration without inventing a candidate. For an actual candidate establish whether you can judge it and on what grounds. If an earlier refusal is being reconsidered, which checks ran and which, if any, did the refusal prevent? If every eligible case must be covered, could every submission pass while a case you need never reaches the check (§7, D5)?
 
 **Normativity:** Normative for macro obligations, evaluation order, three-valued/fail-closed discipline, and the conformance checklist; informative for decision trees, examples, and implementation-like skeletons.
 
@@ -230,7 +230,9 @@ Producer to consumer? Use §4.3. For successive stages check the reachable input
 
 Use §4.5 for independent lines supporting the same claim. Keep the exact supported union, line-specific judgements and bridge consequences. With a shared essential premise, use a case argument and check that premise wherever it is needed (A.2.6 §7.3).
 
-**D5 — Reconsider a refusal after a change.**
+**D5 — Reconsider a refusal after a change, or check for cases that never reached you.**
+
+For a question about coverage start at step 3, even if no refusal is on record. If the rule has not changed, apply it to the facts and time of each use in question.
 
 *What was refused? What did we actually test? Would the same reason still suffice? Which candidates never got this far? Who can now make the missing check?*
 

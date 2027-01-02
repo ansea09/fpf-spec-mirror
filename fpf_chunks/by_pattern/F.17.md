@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.17.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
-line_start: 153678
-line_end: 154857
+line_start: 154951
+line_end: 156130
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -124,7 +124,7 @@ Recover the naming objects needed for the declared reuse, then constitute a row 
 7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value. Its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Hold the name and the value fixed. Could two readers still need different rules for using the name, or could one citation need revision while the other remains valid? Recover which conditions govern each. Split unlike governed values or independently different uses into separate rows.
 8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. For availability, trace the selected edition through its expression and carrier to the intended audience under E.24.PUB. If admitting the row already gives those readers access, one act can serve both purposes. Otherwise identify the missing access or publication step. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
 
-Apply the static and regression checks to the affected row and the uses that depend on it (§§10–11). If the question is about several entries together, follow the citation through all of them before stopping (§14). The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
+Apply the static and regression checks to the affected row and the uses that depend on it (§§10–11). If the question is about several entries together, follow the citation through all of them before stopping (§14). When a ground for the choice can change, start where a later reader would use the name. Could they notice the change from there and [recover which alternatives it affects](https://fpf.tools/F.18:4)? Restore the way back to the decision where this use needs it. The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
 
 ### F.17:5 - Minimal vocabulary
 

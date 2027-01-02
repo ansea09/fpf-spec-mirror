@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.11.OP.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
-line_start: 32911
-line_end: 33186
+line_start: 33085
+line_end: 33360
 dependencies:
   - "A.10"
   - "A.11"
@@ -111,7 +111,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 #### A.11.OP:4.1 - Name the use and nearest substantive horizon
 
 1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
-2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Identify who relies on that contribution and by when.
+2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Even the same dispatcher may know the facts before action is possible. What will draw attention back to the job when action becomes possible ([A.15.8 §4.2.1](https://fpf.tools/A.15.8:4.2.1))? Identify who relies on that contribution and by when.
 3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. Leave speculative uses out. An intervening event with no identified use need not cut off a later, established dependency.
@@ -158,7 +158,7 @@ For an ordinary decision, identify the work affected and the grounds for retaini
 
 **Example of an optional report.**
 
-> Leave the second report optional. The repair team sees the same current information in the first report, and everyone who needs an audit trail or a way to resume can use the first one too.
+> Leave the second report optional. The repair team gets the same current facts from the first report. The job stays in view until the decision, and everyone who needs an audit trail or a way to resume can use the first report.
 
 If a proposed inquiry has a contribution but is unavailable or not worthwhile, finish with the current supported answer and selected continuation. Keep a short reason or limitation in that result when the recipient needs it; add no empty probe fields or separate omission account.
 
@@ -174,7 +174,7 @@ FPF supplies the test for making a step mandatory. A Method Engineering DPF can 
 
 #### A.11.OP:5.1 - Duplicate status update and deterministic publication build
 
-**Example of judging a duplicate by its use.** A team proposes a second status update before a repair decision. The first update already reports the same current facts. The second would give the team no new observation on which to change its choice to repair, stop or publish. No one needs a second report for assurance or recovery, and the first remains available. The team can set the frequency and owes no repeat. It leaves the second update optional.
+**Example of judging a duplicate by its use.** A team proposes a second status update before a repair decision. The team decides as soon as it receives the first update. A repeat would supply the same current facts and do nothing to bring the decision to anyone’s attention. The team can already choose whether to repair, stop or publish. No one needs a second report for assurance or recovery, and the first remains available. The team can set the frequency and owes no repeat. It leaves the second update optional.
 
 **Example of deciding when to repeat a necessary operation.** The team also prepares a publication. Given the selected sources and settings, a deterministic build produces that edition. When the edition is missing, the team keeps the build because it creates the publication. After a build, the team can compare the selected inputs, including the build tools and settings, with the recorded inputs and verify the resulting file. If the order calls only for the edition and the verified file meets the delivery terms, the team can use it. If the record omits a setting that affects the output, the team must establish the match another way or rebuild. When the order includes an independent rebuild to check reproducibility, the team performs it and compares the outputs. The first copy then serves as a basis for comparison. The publisher decides whether to release the edition.
 

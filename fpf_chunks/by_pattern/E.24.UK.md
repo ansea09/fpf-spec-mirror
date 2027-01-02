@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.UK.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
-line_start: 146080
-line_end: 146631
+line_start: 147353
+line_end: 147904
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -65,7 +65,7 @@ Put the proposed criterion, candidate individuals, intended extent and non-membe
 
 **Primary working reader.** The first reader is an FPF pattern author or reviewer deciding whether a public FPF name should remain `U.*`. The downstream reader is the practitioner who uses public pattern titles, headings, ToC rows, and names as orientation cues and needs those cues to point to the real governed object.
 
-**First useful move.** Establish which distinction the practitioner needs and what turns on classifying the proposed individuals. Identify the local kind, proposal episteme or source construct to which the admission question applies. An inquiry with no identifiable subject remains open.
+**First useful move.** Establish which distinction the practitioner needs and what turns on classifying the proposed individuals. Identify the local kind, proposal episteme or source construct to which the admission question applies. If the distinction is still hard to name, try the next step in the work. What would change if two descriptions were of the same individual? What if they described different individuals ([E.24 §4](https://fpf.tools/E.24:4))? For the same individual, could a change of circumstances alter membership? What would that change in the work? An inquiry with no identifiable subject remains open.
 
 Then recover the proposed governed individuals, identity or membership rule, intended extent and non-member boundary, and the action-facing claim that needs the kind. Test whether existing U-kinds, direct relations, declaration SlotKinds, C.3 local kinds, or selected structures already preserve that distinction. Judge the public spelling only after the admission disposition is stable.
 
@@ -349,7 +349,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
    Fill the shared E.24-family decision and separately test the need for additional durable coordination. Direct-rule sufficiency permits positive kind admission with an explicit no-additional-ontic conclusion; use atomic co-decision only when both new outputs are needed.
 
    Apply A.11 and A.8 when kernel status is claimed. A fresh kernel proposal supplies A.8 with the independent candidate inputs of the shared decision; its projection finding contributes to that decision before step 6. An already admitted kind uses its applicable accepted result when its kernel placement is reconsidered.
-6. **Close or leave unresolved, then name.** When the selected form passes every condition, record the supported disposition. For a claim of effective admission, use the decision and authority required under `E.24:4`. A missing branch law or fact leaves admission unresolved. Use `reject` only when no classification result is needed for the receiving use, and recover the non-kind object under the rule that defines or tests it. Only after one disposition and governed object are stable may F.8, F.5, F.18, or F.17 expose a public name.
+6. **Close or leave unresolved, then name.** When the selected form passes every condition, record the supported disposition. For a claim of effective admission, use the decision and authority required under `E.24:4`. If a later use could depend on a distinction the earlier decision did not need, take up that question from step 1. Keep the earlier decision for uses its grounds still cover. You can investigate what would settle the distinction while a missing rule or fact still leaves admission unresolved. Use `reject` only when no classification result is needed for the receiving use, and recover the non-kind object under the rule that defines or tests it. Only after one disposition and governed object are stable may F.8, F.5, F.18, or F.17 expose a public name.
 
 The PatternID locates the applicable rule content. C.3 states the membership and continuity rules for kinds. A.6.REL states the common relation-occurrence discipline. Each direct relation pattern states participant meanings, obtaining, applicability, and occurrence identity. A.6.0/A.6.5 define reusable declarations. E.24 defines ontic-settlement predicates. F.8/F.5/F.18/F.17 constrain names after ontology is settled.
 
@@ -458,7 +458,7 @@ In each closed replay, the `E24UK-*` reference identifies the admission-result e
 2. **Coverage.** The holder retains `U.System` identity. An identified ability assertion uses C.2.1 `U.Episteme` identity. The proposition, its assertion, support and demand-fit result need no second capability individual; no additional local classification is needed for those uses.
 3. **Discriminating cases.** New evidence can change support without performance change. A stricter throughput demand can change fit for the pumping question. A different maintenance operation or loss of access to the necessary equipment can change the workshop’s ability to carry out the service. Calibration can change actual performance with the paperwork unchanged. Loss and recovery change the qualified predicate at the stated times; replacing the holder changes the assertion's subject. None requires reidentifying a second individual.
 4. **Tests and result.** No additional classificatory distinction survives recovery, so `E24UK-NAR-U-CAPABILITY-01` records `reject`. This rejects the new kind commitment, not the reality of the holder's ability. A holder-indexed tuple cannot substitute for an independently needed subject and identity rule.
-5. **Reopening condition.** Reopen only when a concrete receiving use depends on continuity of a separate object and the available evidence supplies its required identity facts, including any obtaining dependence relation and its identity effect. A new record, evidence window, ability label or local-kind declaration alone does not supply that need.
+5. **Reopening condition.** Take up the question again if a concrete use could depend on the continuity of a separate object. Hold the ability reports fixed. Could different histories still require different answers to the question of what continued? What would settle it? For a positive finding establish the need and the required identity facts, including any dependence relation that must hold and how it affects identity. A new record, evidence window, ability label or local-kind declaration alone does not supply that need.
 
 **Rejected near-miss — `U.EpistemePublication`.**
 

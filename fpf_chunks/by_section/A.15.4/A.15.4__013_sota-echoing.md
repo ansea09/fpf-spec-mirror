@@ -6,12 +6,12 @@ section_id: "A.15.4:8"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__013_sota-echoing.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:8 — SoTA-Echoing"
-line_start: 36361
-line_end: 36375
+line_start: 36539
+line_end: 36553
 dependencies:
   - "A.10"
   - "A.13"

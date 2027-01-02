@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.FM.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
-line_start: 55560
-line_end: 55835
+line_start: 55750
+line_end: 56025
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 97159
-line_end: 97176
+line_start: 97879
+line_end: 97898
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -38,6 +38,8 @@ keywords:
 You might develop a Method for yourself or others. You might instead need to explain how several independently useful Methods fit together. Trace what each participant does, what they start with and what help they can get. Try doing without one contribution to see which later action would suffer. One method may supply what another needs even when there is no occasion to choose them as a single composite Method. No framework role or pattern format is required.
 
 Reuse a suitable result or method. Where a known way breaks down, try supplying what the next action needs (§4.3). If you cannot see how to produce that effect, [use it to search for an operation](https://fpf.tools/C.39.INV:4). For repeated use, keep the reasons that tell the next practitioner what can change.
+
+**What can I make of a principle?** Take a condition under which the result would follow. [How could you find out whether it holds, bring it about or do without it?](https://fpf.tools/C.39.PTW:4) If you know a way to do the work but cannot yet say what it will take on this subject, [try a commitment while you can still change it](https://fpf.tools/C.39.MWP:4.1).
 
 **When do we need a methodological synthesis?** One practice knows how to produce what another takes for granted. Or several schools have learnt to act on the same relation in different terms. Try supplying what one practitioner needs with what another can obtain. Even if the schools agree, follow the work to the first obstacle or to a new use of the result. [Recover the task and what would count as solving it](https://fpf.tools/C.39.SMS:4.1.1). Recover the shared distinctions, relations and operations. Use them to [derive the way of working at the scale the job requires](https://fpf.tools/C.39.SMS:4.5) (§4.3.3). Use established concepts where they suffice. F.0.2 helps recover differences in meaning that change the method. A question about those differences can end there.
 

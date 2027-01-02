@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__006_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:4 — Solution"
-line_start: 37830
-line_end: 37919
+line_start: 38008
+line_end: 38097
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -78,7 +78,7 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 
     **What can the next user change?** If a rejected option might become eligible, recover what ruled it out. Suppose that condition changes. Can the successor obtain or generate the option, check it under the revised conditions and use the result before the deadline? Try without the retiring supplier. A saved rejection can explain the old choice. To support [resumption by another performer](https://fpf.tools/A.15.10:4.6), follow that explanation into the new decision (§5.1.1).
 
-    For continued development, work back from a difference that would now reverse the verdict. Can the successor [produce a variation and observe the difference it makes](https://fpf.tools/C.40:4.2.10)? If every proposal inherits the old restriction, return to the choice that fixed it and vary that input. If the check loses the difference, find where the two results first come to look alike and recover that distinction while it is still available. Can the successor obtain the inputs, change the rules and run the revised test together? If supplying the missing input also suggested the change, look for independent evidence of how the successor came up with it. If independent invention still needs assessment, [try fresh work without the suggestion](https://fpf.tools/C.39.INV:4.1), keeping ordinary access to the necessary material. This can establish what the successor does on the fresh task. If the successor must pass on the revised method, remove contributions that depend on the original supplier. Starting with what the next user can access and do, show how to locate, apply and, where required, revise the step that produced the new result.
+    For continued development, consider what could reverse the verdict. If a result was accepted, [follow it into use](https://fpf.tools/A.15.6:4.0a). What can the user now do or investigate? What is still out of reach? Try changing how the result was obtained. Even with the verdict unchanged, could we lose its grounds or a chance to try something else? Work back from a difference that matters to the user. Can the successor [produce a variation and observe the difference it makes](https://fpf.tools/C.40:4.2.10)? If every proposal inherits the old restriction, return to the choice that fixed it and vary that input. If the check loses the difference, find where the two results first come to look alike and recover that distinction while it is still available. Can the successor obtain the inputs, change the rules and run the revised test together? If supplying the missing input also suggested the change, look for independent evidence of how the successor came up with it. If independent invention still needs assessment, [try fresh work without the suggestion](https://fpf.tools/C.39.INV:4.1), keeping ordinary access to the necessary material. This can establish what the successor does on the fresh task. If the successor must pass on the revised method, remove contributions that depend on the original supplier. Starting with what the next user can access and do, show how to locate, apply and, where required, revise the step that produced the new result.
 
     For separate or combined disruptions use [A.15.8 §4.2](https://fpf.tools/A.15.8:4.2). Try to defeat the arrangement by combining demands on the same resources under the permitted conditions (step 4, §5.7). Count an operation once only if the same performance can serve all the uses that rely on it. Use records or a trial where needed. Admit distinct test Work when you claim it occurred.
 12. **Repair, recompare, and recheck the affected uses.** Change the material, System, relation, constraint, access condition, assignment, permission, authority, capability input, edition fact, provider boundary, feedback path, or user step that defeated a criterion. Preserve unaffected collection, proposal, candidate, and task facts. Recheck each affected use against its own criteria, including uses of shared support. If the bounded task set, candidate universe, criteria, scope, evidence status, or window changes, make a new comparison or selection use rather than reusing the prior minimum.

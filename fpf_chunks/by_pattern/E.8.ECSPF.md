@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.8.ECSPF.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
-line_start: 124051
-line_end: 124315
+line_start: 125286
+line_end: 125550
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -95,7 +95,7 @@ When an accepted `A.19.ECS` specification is selected for durable FPF publicatio
 2. **Put recognition before coordinates.** The opening text names evaluated object kind, declared use, working reader, qualification window, first evaluation use, FPF-publication boundary, what goes wrong, and what the pattern buys before any dense table.
 3. **Carry the complete accepted specification by value.** Put every required value, and every optional value whose trigger holds, where a practitioner needs it. Do not discharge this move by citing `A.19.ECS`, copying field names, or pointing to an author-only record. The `Solution` and its nearby practitioner-use sections carry the selected values from the accepted specification.
 4. **Publish the grounds for the distinctions.** Explain the rule the evaluator can use throughout the intended range, including kind fit and the floor where they can vary. Where the evaluator must change how a decision is reached, work through that change and its grounds. One derivation may establish the decision for a whole range of values. Add a contrasting case where readers need it to recognize another way of deciding. If the accepted specification excludes an outcome, explain what excludes it and how the evaluator can recognize those conditions. Report an empty domain or unresolved attainability under A.19.ECS §4.4.
-5. **Keep ordinal coordinates separate and protect against proxy improvement.** Do not create an undeclared total, average, or “overall score” from ordinal coordinates. Whenever a visible value improves, ask whether any intended value or protected trade-off became worse. If the published guidance would reward that loss, stop the comparison and reopen the specification.
+5. **Keep ordinal coordinates separate and protect against proxy improvement.** Do not create an undeclared total, average, or “overall score” from ordinal coordinates. Whenever a visible value improves, ask whether any intended value or protected trade-off became worse. If the published guidance would reward that loss, stop the comparison and reopen the specification. Even with all the same scores, try changing who chose the material, supplied a judgement or made a correction. Would the result still warrant the same conclusion? A correct result can support an evaluation of the finished work while leaving open who made the discovery. For each use, show what the evaluation establishes and [what the evidence leaves open](https://fpf.tools/E.22:4.3). If the scale promises to distinguish those contributions and cannot, return to the specification.
 
    If a bounded use needs scalarization, name the method, its use, any information loss, and its applicability and stop or return conditions; do not present that scalar as “the evaluation”.
 6. **Keep checklist rows secondary.** Conformance checks verify that the evaluation is recoverable and usable. They do not become the user's method.

@@ -6,12 +6,12 @@ section_id: "A.20:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__011_consequences.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:9 — Consequences"
-line_start: 45752
-line_end: 45755
+line_start: 45934
+line_end: 45937
 dependencies:
   - "A.10"
   - "A.15"

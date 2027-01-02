@@ -6,12 +6,12 @@ section_id: "C.26.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:4 — Solution"
-line_start: 75626
-line_end: 75828
+line_start: 76047
+line_end: 76249
 dependencies:
   - "A.10"
   - "A.15"
@@ -97,7 +97,7 @@ If both are to change, follow the **proposed pairing** through to use. The new p
 
 **If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
 
-For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. From the recipient’s authority, access and time, trace a permitted way to revise or replace the rule and obtain the result the change needs. Use the applicable mechanism or existing records where they determine it. For a missing trial, identify how to run it in the required state (C.26.1 §4.4.1). Distinguish that ability from actually resuming the search.
+If the next developer needs the relation to make a change, supply it. If finding the relation is itself the skill to develop, show how to trace a desired change back to what must vary together. On the next job, what could they recognise from the work before anyone points out the link? If they must both make the change and learn to find the relation, leave a first attempt open where possible and supply the link in time. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. From the recipient’s authority, access and time, trace a permitted way to revise or replace the rule and obtain the result the change needs. Use the applicable mechanism or existing records where they determine it. For a missing trial, identify how to run it in the required state (C.26.1 §4.4.1). Distinguish that ability from actually resuming the search.
 
 #### C.26.2:4.4 - Export-loss discipline
 

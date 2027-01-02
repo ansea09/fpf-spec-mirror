@@ -6,12 +6,12 @@ section_id: "C.40.OCN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:4 — Solution"
-line_start: 106576
-line_end: 106731
+line_start: 107775
+line_end: 107930
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -77,7 +77,7 @@ Begin in the direction the receiving question leaves open. Work from an affected
 | Neighboring characteristic | Could a different latency, reliability, reversibility, accessibility, interpretability or burden create a useful contribution even without a new technology? |
 | Combination or changed support | Could a known contribution become useful through different access, review, interfaces, resources or a bounded sequence of supported steps? |
 
-**Where might the first list have missed a direction?** Ask what matters to each affected party and why. Which ends would still matter if the proposed means became unavailable? Take each end in turn, including one the current offers serve poorly. If you were free to pursue that end, what could someone do differently? Work back to a contribution that would let them do it. When people are likely to follow the first suggestion, let each generate possibilities before discussing the joint list. Ask what each separate proposal neglects. Could an operation devised for one end remove an obstacle to another? Compare each proposal against all those ends together. Trace what it would enable or hinder for each affected party, and check the commitments already made. This uses [Keeney’s value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) and the comparison in [§11](https://fpf.tools/C.40.OCN:11). It can reveal a different use for a familiar ability ([§5.2](https://fpf.tools/C.40.OCN:5.2)).
+**Where might the first list have missed a direction?** Ask what matters to each affected party and why. Which ends would still matter if the proposed means became unavailable? Take each end in turn, including one the current offers serve poorly. If you were free to pursue that end, what could someone do differently? Work back to a contribution that would let them do it. When people are likely to follow the first suggestion and already have what they need, let each generate possibilities before discussing the joint list. What might emerge only if they compare their work? Consider what would become apparent if one described an effect and another an obstacle in their work. What would the choice of material itself reveal? [Choose when to bring them together](https://fpf.tools/C.32.CT:4.2). Leave time for a new direction to emerge and protect any independent judgements still needed. Ask what each separate proposal neglects. Could an operation devised for one end remove an obstacle to another? Compare each proposal against all those ends together. Trace what it would enable or hinder for each affected party, and check the commitments already made. This uses [Keeney’s value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) and the comparison in [§11](https://fpf.tools/C.40.OCN:11). It can reveal a different use for a familiar ability ([§5.2](https://fpf.tools/C.40.OCN:5.2)).
 
 Keep the change that produced the lead, its source and date, the search boundary and the reason for stopping. What would be different for the recipient? Finding something unfamiliar can prompt that question.
 

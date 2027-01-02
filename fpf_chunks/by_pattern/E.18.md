@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.18 — Transformation Flow Structure"
-line_start: 138007
-line_end: 138820
+line_start: 139268
+line_end: 140084
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -106,6 +106,8 @@ Under one function-oriented viewpoint P selected through a `U.ViewpointRef`, tho
 Apply the adjacent result-claim assurance check only when a named reliance use needs it, and never mistake the flow position for assurance.
 
 A P2W use may skip, branch, split, stop, return or reopen. Select the connection needed to carry the accepted problem into the next question (§5.1). For a first-principles specialization see §6. There a plan may include declaration-local A.15.3 planned-filling rows.
+
+A different question can arise with or without an accepted problem formulation. **How could we use a principle to bring about or establish an effect?** [Principles-to-Work](https://fpf.tools/C.39.PTW:4) helps us find an operation and its grounds. If we know the method in outline, we may still have to [work out what it would take on this subject](https://fpf.tools/C.39.MWP:4). When describing a flow, select the connections the work actually calls for. The [long mantra](https://fpf.tools/C.39.PTW:4.8) recalls choices and returns that a single path can leave out.
 
 Without a common **structure discipline**:
 
@@ -423,6 +425,7 @@ For current selector, archive, pool, selected-set result-declaration, comparator
 #### E.18:5.6 - S6 - Cycle discipline (Selection ↔ Planning)
 
 * The selected structure may center a loop between the `SelectionAndTuning` locus, whose relation satisfies the named selector and comparator definitions or tests, and the `WorkPlanning` locus, which binds one `A.15.2 U.WorkPlan`. Any A.15.3 planned-filling row remains declaration-local content inside that WorkPlan.
+* **What goes round the loop?** From a proposed way of working derive what it would need, in what condition and when. Try allocating the means. Work back from what that allocation would leave available at each choice. Which operations would still work on this subject? Which observations and preparations would still be possible in time? Apply those limits to the proposed method. Return the demands of the revised proposal to planning, including the cost of establishing its conditions. [C.39.MWP §4.4](https://fpf.tools/C.39.MWP:4.4) develops this reasoning. Keep a combination that meets the commitment or carry forward the unresolved condition. Identify what each return changes in the comparison or the plan. If the comparison basis changes, establish it again before relying on the new comparison.
 * Declare the local **budget and max_iter** for the loop. Identify the applicable time window and what counts against each allowance. When choosing them, work back from the time and resources needed to use or report the result. Allow for obtaining fresh inputs and checking a revised plan. For a first iteration limit, see how many complete rounds would fit at a justified upper cost and duration per round. With estimates only, treat the count as provisional and enforce the budget separately. Before another iteration, check what can still finish within the remaining allowance. At expiry report the outcome supported under G.5:4.4b–4.4e. An admitted selection may have returned a set, including an empty shortlist under its criteria. Missing required grounds can justify abstention, and the declared handoff or escalation requires its own grounds. A search stopped by the budget establishes optimality only with a proof or adequate coverage of the stated domain. For a result over explored candidates, give that extent. If further tuning is needed, identify a separate `U.WorkPlan` with any A.15.3 declaration-local planned-filling rows, or a configuration or policy that passes its applicable rule. Carry it into the next `PathSlice` through its planning, configuration, policy or refresh relation.
 * **Establish the comparison basis before the loop.** Use it directly when adequate; apply UNM when normalization is required. If the applicable measurement, currentness or UNM check finds missing or stale measurements, retain that finding. A request for fresh measurements does not by itself establish a refresh plan.
 
@@ -588,7 +591,7 @@ A second acquisition M18 may return the same 40 counts with another rM18; equali
 A new uncertainty or suitability valuation may preserve S; substituting a selected occurrence reopens it. Corrected 42 A remains inside the original WorkScope, while 46 A falls outside it without changing that scope's extension. A publication scope containing two admissible slices still selects no unique L or P/Evec/D. These variations apply the same identity, valuation and dependency rules.
 
 
-*One first-principles P2W specialization.* A first-principles-to-work path is one path through a selected transformation-flow structure, not P2W as a whole: `U.Signature(profile=FormalSubstrate)` declaration, principle frame, mechanism, normalization, selection, planning, pre-run work-entry claim, later Work occurrence when one exists, and current evaluation or currentness relations occupy identified positions. `E.18.1` separately carries the accepted problem-side claim through whichever of those relations becomes current.
+*One first-principles P2W specialization.* One possible path through a selected transformation-flow structure uses [Principles-to-Work](https://fpf.tools/C.39.PTW:4) within P2W. On that path the `U.Signature(profile=FormalSubstrate)` declaration, principle frame, mechanism, normalization, selection, planning, pre-run work-entry claim, later Work occurrence when one exists, and current evaluation or currentness relations occupy identified positions. `E.18.1` separately carries the accepted problem-side claim through whichever of those relations becomes current.
 
 *Cooling-loop first use.* Did the loop stabilize under the emergency load, or is the reviewer asking how the team plans to test it? For the planned test, follow the WorkPlan to the specified load, measurements and setting changes. For the outcome of an actual run, find which load the loop experienced, how stabilization was defined and which observations establish whether it occurred. If the question is what brought about stabilization, trace the control-law mechanism through the commands actually applied and the response. Establish the work-to-change relation under its direct predicate or the local claim route stated in the Intent. A response also compatible with a fall in load leaves the cause open. Use the relations supported for the question to select the structure under §5.1. Locate the needed path or slice. Stop at that first useful selection when no crossing, launch, publication, comparison, cycle, refresh or assurance claim is current. An emergency-load model valuation can reuse S only while its selected constituents and obtaining relations remain unchanged.
 

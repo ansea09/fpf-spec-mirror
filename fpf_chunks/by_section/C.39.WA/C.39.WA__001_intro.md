@@ -6,12 +6,12 @@ section_id: "C.39.WA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__001_intro.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:intro — Intro"
-line_start: 101300
-line_end: 101304
+line_start: 102484
+line_end: 102488
 dependencies:
   - "C.20"
   - "C.39.QR"

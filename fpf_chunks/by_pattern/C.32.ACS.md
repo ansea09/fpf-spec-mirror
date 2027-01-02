@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACS.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
-line_start: 90152
-line_end: 90450
+line_start: 90615
+line_end: 90913
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -188,7 +188,7 @@ Work in this order:
 8. What does the intended use call for? Which criteria follow from it, which come from agreements or rules, and which express something a participant would like to achieve? What does the design with the evidence at hand already establish? To assess whether a method covers the work, derive what the work requires independently of what the method happens to find. Compare that with what its rules ensure under the stated conditions. Could one observation settle several of the remaining questions? Include any required independent assessment and evidence of actual performance. Compare the effort of obtaining and renewing the evidence for the set, allowing for shared data. Keep an unanswered criterion visible if the affordable observations miss the distinction it needs. Use [C.32.ACE](https://fpf.tools/C.32.ACE:4) to develop an evaluation for the declared rows, including inputs to `A.19.SelectorMechanism`.
 9. Reopen the affected criteria when the recipients change what they want to achieve or how they value the outcomes, when a rule or commitment changes, or when a change in the work or its environment could make an old limit inadequate. Reopen the set also when the holon family changes, a B.2 whole reidentification changes the bearer, a guardrail degrades, an eval program no longer fits its use conditions, including a parity frame when the inference relies on one, or the source-currentness relation changes the acceptable trade-off.
 
-**Did the performer improve, or did someone take over the difficult choices?** A dispatcher used to pick out which changes deserved a call. Now a colleague or a monitoring service flags those changes. The dispatcher makes every call and a larger share of the remaining choices is correct. Start from the same requests for service before either selection. Which choices did each still have to make? Include choices that disappeared, moved or arose under the new arrangement. A call made in time can count for the service even when the dispatcher never got a chance to recognise the need independently. Keep the extent of those opportunities beside the success rate. If the choice is whether to withdraw help after a lapse, compare who noticed the lapse and redirected attention, even when the call went out on time. [Assess attentional reliability](https://fpf.tools/C.44.AR:4) on the chosen bearer and [test the required combination](https://fpf.tools/C.25:4.4) on the same requests.
+**Did the performer improve, or did someone take over the difficult choices?** A dispatcher used to pick out which changes deserved a call. Now a colleague or a monitoring service flags those changes. The dispatcher makes every call and a larger share of the remaining choices is correct. Start from the work that might call for service. When the requests are fixed, take the same requests before either selection. If the new help can change who asks, trace that change too, including needs nobody reports. Which choices did each still have to make? Include choices that disappeared, moved or arose under the new arrangement. A call made in time can count for the service even when the dispatcher never got a chance to recognise the need independently. Keep the extent of those opportunities beside the success rate. If the choice is whether to withdraw help after a lapse, compare who noticed the lapse and redirected attention, even when the call went out on time. [Assess attentional reliability](https://fpf.tools/C.44.AR:4) on the chosen bearer. [Test the required combination](https://fpf.tools/C.25:4.4) on each occasion the criterion covers. Where several conditions concern one request, check them on that same request. For a claim about meeting needs, include occasions when nobody asked.
 
 #### C.32.ACS:4.3 - Row use classes
 

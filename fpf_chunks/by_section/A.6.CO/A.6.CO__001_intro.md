@@ -6,12 +6,12 @@ section_id: "A.6.CO:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO/A.6.CO__001_intro.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.CO — Design Cooperation Between Autonomous Agents"
   - "A.6.CO:intro — Intro"
-line_start: 18634
-line_end: 18638
+line_start: 18806
+line_end: 18810
 dependencies:
   - "A.2.3"
   - "A.6.C"

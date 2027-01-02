@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__006_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:5 — Archetypal Grounding"
-line_start: 96851
-line_end: 96880
+line_start: 97571
+line_end: 97600
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

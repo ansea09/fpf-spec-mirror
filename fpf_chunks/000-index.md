@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `6673b6bac5ceacc10f1da24b639b7229d7c60a13`
+Commit SHA: `aebe2cf754b8d505f213b52bab30d3707638f76a`
 
 Chunking method: `pattern-aware`
 
-Patterns: `449`
+Patterns: `454`
 
 ## Patterns
 
@@ -17,6 +17,7 @@ Patterns: `449`
 - [A.1.SCR — Finding the Acting or Changed System](by_pattern/A.1.SCR.md)
 - [A.1.CSD — Discovering Systems That May Bear Consequences](by_pattern/A.1.CSD.md)
 - [A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)](by_pattern/A.1.STM.md)
+- [A.1.USE — Develop a Concept for a Whole in Use](by_pattern/A.1.USE.md)
 - [A.2 — System-Role Kinds and Assignments](by_pattern/A.2.md)
 - [A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment](by_pattern/A.2.1.md)
 - [A.2.2 — System Capability: Conditions, Measures and Fit](by_pattern/A.2.2.md)
@@ -204,6 +205,7 @@ Patterns: `449`
 - [C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)](by_pattern/C.3.5.md)
 - [C.3.A — Typed Guard Macros for Kinds + USM (Annex)](by_pattern/C.3.A.md)
 - [C.11 — Decision Theory (Decsn-CAL)](by_pattern/C.11.md)
+- [C.11.GD — Choose How to Decide as a Group](by_pattern/C.11.GD.md)
 - [C.11.CRC — Configuration-Relative Contribution Comparison](by_pattern/C.11.CRC.md)
 - [C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes](by_pattern/C.11.DBR.md)
 - [C.11.DUA — Make Advice and Evidence Demands Worth Their Burden](by_pattern/C.11.DUA.md)
@@ -268,6 +270,7 @@ Patterns: `449`
 - [C.32.ACS — Architecture Characteristic Criteria Set](by_pattern/C.32.ACS.md)
 - [C.32.ACE — Architecture Characteristic Eval Programs](by_pattern/C.32.ACE.md)
 - [C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence](by_pattern/C.32.CONWAY.md)
+- [C.32.CT — Design a Creator Team and Its Work Together](by_pattern/C.32.CT.md)
 - [C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals](by_pattern/C.32.MLAO.md)
 - [C.32.MWA — Synthesize an Architecture Account of Methods and Their Use](by_pattern/C.32.MWA.md)
 - [C.32.MWA.RL — Choose Which Changes to Release Together](by_pattern/C.32.MWA.RL.md)
@@ -289,6 +292,8 @@ Patterns: `449`
 - [C.38 — Construct Comparable Ways to Obtain One Result](by_pattern/C.38.md)
 - [C.39 — Find and Develop a Way to Obtain a Result](by_pattern/C.39.md)
 - [C.39.INV — Invent a Method](by_pattern/C.39.INV.md)
+- [C.39.PTW — Principles-to-Work](by_pattern/C.39.PTW.md)
+- [C.39.MWP — Refine a Method and a Work Plan Together](by_pattern/C.39.MWP.md)
 - [C.39.PAR — Change How You Devise Methods](by_pattern/C.39.PAR.md)
 - [C.39.SC — Track Structural Coordinates in Reasoning](by_pattern/C.39.SC.md)
 - [C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices](by_pattern/C.39.SMS.md)

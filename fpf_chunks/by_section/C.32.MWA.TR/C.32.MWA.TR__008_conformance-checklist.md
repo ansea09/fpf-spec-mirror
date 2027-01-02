@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__008_conformance-checklist.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:7 — Conformance Checklist"
-line_start: 93180
-line_end: 93187
+line_start: 93900
+line_end: 93907
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"

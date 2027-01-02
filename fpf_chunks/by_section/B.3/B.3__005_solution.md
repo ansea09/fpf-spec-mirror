@@ -6,12 +6,12 @@ section_id: "B.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:4 — Solution"
-line_start: 51296
-line_end: 51444
+line_start: 51480
+line_end: 51632
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -54,6 +54,10 @@ When a recipient relies on the assessor’s independence, establish who may fram
 When you must choose the argument, start from a difference that could matter to the recipient. If no test has been chosen, trace the claim to something that could go wrong, such as the loss of a supply it depends on. Follow how it could fail and look for an observable consequence or a calculation that would expose the failure. Could the evidence still look the same? If so, check what the test would miss. For an existing component test, hold its result fixed and vary the assembly in which the tested part is used. Hold the reported performance of the assembly fixed and vary which part supplied it. If the assurance judgement changes, trace the relevant part, its connection or its enclosing system until the evidence reaches the subject of the claim. Choose the extent of each other inquiry by the same test. The operations required by an assessment Method can differ from the work performed on one occasion. A report may identify the work that supplied a premise. Establish the relation on which the inference depends.
 
 At each relevant scale, ask whether situations your model describes alike could require different assurance conclusions or explanations. Recover a missing distinction when it matters, or show that the available grounds suffice throughout the admitted range. For an assessment of future cases, use those differences to choose what to examine, how the assessor can obtain it in time and what follows from each relevant finding. An assessment designed under stated assumptions can be delivered before it is performed.
+
+**Could all the reviewers miss the same fault?** Could the complete evidence be the same for a satisfactory submission and a faulty one? If so, another reading of that evidence alone cannot guarantee the distinction. Look for what could still reveal or prevent the fault, or make the decision safe either way.
+
+If the combined evidence would settle the question, consider what each reviewer could use in time. Could one faulty submission give every reviewer evidence that obliges them to approve it? For each reviewer, try to find a submission that must pass and could show that reviewer the same thing. These submissions may differ. Where acceptance requires and follows from all the approvals, [work out what needs checking together](https://fpf.tools/C.32.MWA.PP:4.6.1). Can anyone check the connection and get an objection to someone able to act in time? If an independent assessment is due, [establish who could still give it](https://fpf.tools/C.32.CT:4.4) before inviting help with the design. For work already done, check how any earlier help bears on the assessment. Which decisions did the assessor influence, what responsibility did they take and what rule applies to this assessment?
 
 Keep the following objects separate:
 

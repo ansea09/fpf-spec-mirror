@@ -6,12 +6,12 @@ section_id: "C.40.OCN:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__003_problem.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:2 — Problem"
-line_start: 106562
-line_end: 106565
+line_start: 107761
+line_end: 107764
 dependencies:
   - "A.15.9"
   - "C.11"

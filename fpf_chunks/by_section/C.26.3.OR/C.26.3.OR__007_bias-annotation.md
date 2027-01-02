@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__007_bias-annotation.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:6 — Bias-Annotation"
-line_start: 76547
-line_end: 76550
+line_start: 76968
+line_end: 76971
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

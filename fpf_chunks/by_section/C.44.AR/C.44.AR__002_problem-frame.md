@@ -6,12 +6,12 @@ section_id: "C.44.AR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.AR/C.44.AR__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.44.AR — Evaluate Attentional Reliability in Work"
   - "C.44.AR:1 — Problem frame"
-line_start: 113641
-line_end: 113652
+line_start: 114864
+line_end: 114875
 dependencies:
   - "C.25"
   - "C.32.ACE"

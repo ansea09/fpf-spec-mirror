@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.TA.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
-line_start: 76997
-line_end: 77252
+line_start: 77418
+line_end: 77681
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -171,7 +171,7 @@ Use this account when cadence or rhythm affects transformation, work planning, c
 
 **Which report still supports the decision?** Fix what it must establish and until when. Start from the time its information describes. Allow for uncertainty there and for the changes possible up to the required effect. Find the times through which those grounds still hold ([C.27 §3.5](https://fpf.tools/C.27:3.5)). Intersect the supported times for acting with the times the chooser can actually use the report, allowing for the delay to the effect ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). An older, more precise reading can give longer cover ([§5.2](https://fpf.tools/C.27.TA:5.2)). A forecast can already guide planning. Reconsider it when the proposal it describes changes (C.43 §4.1.1).
 
-**Can several reports keep one decision open?** If a result can expire or be withdrawn, locate the choice between the start and end of usable access. Both comparisons must hold in the same history. A different report in each history can suffice when the recipient automatically gets a usable result and can act on it. If the recipient has to choose a source first, which one can they rely on given what they know then? If they must judge which reports to trust, [restore what they can tell apart](https://fpf.tools/C.27.RTA:4.4).
+**Can several reports keep one decision open?** If a result can expire or be withdrawn, locate the choice between the start and end of usable access. Both comparisons must hold in the same history. Work back from the effect to the times at which action can still help ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Check the boundary before assuming there is a last such time. A different report in each history can suffice when the recipient automatically gets a usable result and can act on it. If the recipient has to choose a source first, which one can they rely on given what they know then? If they must judge which reports to trust, [restore what they can tell apart](https://fpf.tools/C.27.RTA:4.4).
 
 **Could all the reports fail the same choice?** Consider finitely many reports that could each justify the action on their own. Each becomes usable once and stays usable through an expiry time. Take the choice as time zero. A report can fail by starting too late or by expiring too early. Try one reason per report. Could all those reasons hold together? If so the set gives no guarantee. If every assignment is impossible, at least one report covers the choice in every history.
 
@@ -181,7 +181,15 @@ There is a shorter test for a fixed assignment of reasons when the possible sche
 2. If any test fails, reject this assignment. If all pass, take one late start. Combine its paired schedules by taking the earlier time of each event. That start stays late in every one, so even its earliest time is late. Every assigned early expiry now occurs.
 3. Do the same for each late start. Combine these resulting schedules by taking the later time of each event. Every assigned start is now late and all the early expiries remain early. If the failures are all of one kind, combine their individual schedules directly, taking later times for late starts or earlier times for early expiries.
 
-This proves sufficiency of the pair tests for these reasons under the stated closure conditions. Rejection of one assignment leaves the others to check. Use the actual endpoint rule for each comparison. With several modes, repeat within each mode covering the possible histories. With dependence outside these conditions, a different matching of messages or a missing report, test joint failure on the allowed histories ([§5.2](https://fpf.tools/C.27.TA:5.2)).
+This proves sufficiency of the pair tests for these reasons under the stated closure conditions. Ruling out one assignment can leave others. Use the actual endpoint rule for each comparison.
+
+**Which reports would have to expire early for all of them to fail?** Fix the moment of choice. Establish that a schedule is possible. Apply the closure conditions above to times measured from that moment. If the decision time itself varies, check closure again on these relative times.
+
+* Mark every report whose window cannot start late. To miss the choice, it would have to expire early.
+* For each marked report, could it expire early while another started late? If that combination is impossible, mark the other report too. Keep the reason for the mark. Continue until no more marks follow.
+* A marked report that cannot expire early rules out a joint failure. Trace the marks back to see which timing constraints give the guarantee. Otherwise assign early expiry to every marked report and a late start to each remaining one. Every assigned failure is possible. Each late start is compatible with each early expiry, or we would have marked that report too. By the preceding argument all the failures can occur together. In a finite list each report needs marking at most once.
+
+With several modes, apply the argument within each, covering every possible history. This settles whether some report covers the choice. If the source has to be chosen in advance, one source must work across the modes and histories the chooser still cannot tell apart then. With dependence outside these conditions, a different matching of messages or a missing report, test joint failure on the allowed histories ([§5.2](https://fpf.tools/C.27.TA:5.2)).
 
 A rule may independently require a particular edition, a current authorization or a fresh check. Establish provenance, benchmark parity or actual updating separately.
 

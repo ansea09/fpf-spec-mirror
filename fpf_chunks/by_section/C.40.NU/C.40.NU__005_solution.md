@@ -6,12 +6,12 @@ section_id: "C.40.NU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:4 — Solution"
-line_start: 107435
-line_end: 107499
+line_start: 108634
+line_end: 108698
 dependencies:
   - "C.17"
   - "C.18"
@@ -41,7 +41,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 #### C.40.NU:4.2 - Search from more than one direction when it can change the answer
 
-**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. Follow the step without the effect. Could something else supply what it needs? If you need to know what actually happens, use existing evidence from the work. Ask the performer or observe an attempt if the answer could still change which lead you pursue. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
+**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. Follow the step without the effect. Could something else supply what it needs? If you need to know what actually happens, use existing evidence from the work. Where an answer could still change the search, consider observing an attempt or asking the performer. Before you name the effect, what do you need them to recognise for themselves? A [first exchange](https://fpf.tools/C.32.CT:4.2) might also suggest a use neither of you had in mind. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
 
 **From a use to another means.** If a means is already proposed, trace what it supplies to the user’s work. Without it, where would the work first fail, cost more or lose a useful option? If you have only the request, take what the recipient needs to establish or do first. What must they have or know by then? Look earlier in that work or in another practice for a step that supplies the needed effect, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
 
@@ -58,7 +58,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 Protect binding limits, including safety, confidentiality, legal obligations and authority. To judge whether a protective limit or a prescribed precaution is warranted, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Establish separately who may revise that limit or precaution and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
 
-**What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer the search, let each participant try this before seeing the others’ suggestions. Check what the selection of material already reveals. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
+**What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer the search and participants have enough to go on, let each try this before seeing the others’ suggestions. Where the first use might only emerge through an exchange, [compare starting separately with starting together](https://fpf.tools/C.32.CT:4.2). Could one party describe an effect and the other a use for it while leaving each free to invent the means? Check what the selection of material already reveals. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
 
 #### C.40.NU:4.3 - Keep the operation, source, and claim status together
 

@@ -6,12 +6,12 @@ section_id: "E.18.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:1 — Problem frame"
-line_start: 138832
-line_end: 138874
+line_start: 140096
+line_end: 140142
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -57,6 +57,10 @@ keywords:
 Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Check that the card names a use and says what would count as improvement or how to test acceptance ([C.22.2 §2.1](https://fpf.tools/C.22.2:2.1)). Start with the finding or action the card calls for. Trace it back to what each participant would have to contribute. Where the card leaves that open, use §§4.0 and 4.2 to find a question whose answer could change the work or its justification.
 
 Distinguish method selection, planning, dated work, actual change and interpretation. For each question carry the supported answer or what leaves it open. Where answers must work together, show what they justify together.
+
+**What does the accepted distinction change?** Look for two situations that differ in what the card asks you to preserve. Would the same action serve both, even where the same law and means apply? Follow its consequences through the work to the recipient's use. The action may still serve both while the evidence needed to judge success differs. Keep the difference where it first matters and check that those who must act on it can tell in time. If the distinction makes no difference for this use, explain why.
+
+If you lack a way to produce or establish the effect, [Principles-to-Work](https://fpf.tools/C.39.PTW:4) helps you devise and justify one. If you have a general method and still need to know what this job will take, [refine the method and the plan together](https://fpf.tools/C.39.MWP:4). Bring the supported proposal or the reason it fails back to the same distinction. A failed proposal can leave the agreed problem intact. If even achieving the specified effect would miss the intended use, trace where that use was lost and reopen the formulation when the loss originates there.
 
 Distinguish the accepted ProblemCard, the subjects of the questions answered by the cited patterns, and the materials that describe those claims. The **accepted ProblemCard** is the `EntityOfConcern` of a materialized P2W note. The note is identified under `C.2.1` by its ClaimGraph, the accepted card, and its effective reference scheme; its ClaimGraph names the receiving use and designates a separately identified viewpoint or model-use structure only when the claim uses that object and its organization changes how the receiving claim is interpreted.
 

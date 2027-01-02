@@ -6,12 +6,12 @@ section_id: "G.10:4"
 section_title: "Solution — SoTA‑Pack(Core) as the shipping object and publication kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__005_solution-sota-pack-core-as-the-shipping-object-and-publication-kit.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:4 — Solution — SoTA‑Pack(Core) as the shipping object and publication kit"
-line_start: 162030
-line_end: 162315
+line_start: 163307
+line_end: 163596
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -206,7 +206,11 @@ The `selectorOutcomeKind`, `setResultFamily`, `handoffKind`, `sourceSetFamily`, 
 
 #### G.10:4.3 - Shipping procedure (normative)
 
-Work backwards from what the recipient has to do with the shipment. To replay a selection, recover the candidates, the information and rules the selector used and the choices actually made, including any draw that broke a tie (G.5 §4.4a). Take the recipient’s route back through the references. Check that the versions they can obtain supply these inputs. A link to the latest edition can leave an earlier selection impossible to reconstruct. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with the records needed to reconstruct its selection can meet the first commission while leaving the second open. Reuse one source for both when it supplies both. When the result depends on several contributions, trace how the recipient needs to combine them. Include the relations and grounds that allow that combination (§8). For an existence claim, show that at least one member satisfies all the required conditions together. A bound on the overlap can suffice. When the recipient also needs to identify or verify a particular member, supply the evidence linking all those findings to it. To establish absence, cover the whole claimed range or give a reason that rules out every possible witness. A retained subset may suffice for one direction alone (§7 and G.8 §6). Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
+Work backwards from what the recipient has to do with the shipment. To replay a selection, recover the candidates, the information and rules the selector used and the choices actually made, including any draw that broke a tie (G.5 §4.4a). Take the recipient’s route back through the references. Check that the versions they can obtain supply these inputs. A link to the latest edition can leave an earlier selection impossible to reconstruct. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with the records needed to reconstruct its selection can meet the first commission while leaving the second open. Reuse one source for both when it supplies both.
+
+**Must the recipient be able to develop the method further?** What did selection settle before they saw the material? Take a step you could skip once the result was secure. What could they revise there? What could prompt them to reconsider it? From what you plan to send, could they find a relevant alternative, devise a comparison and still try it? Follow an earlier rejection back to what it prevented anyone from proposing next. Before access ends, keep a way to [resume that search](https://fpf.tools/C.39.SMS:4.6) where the commission requires it. A way to recover the contribution in time may suffice.
+
+When the result depends on several contributions, trace how the recipient needs to combine them. Include the relations and grounds that allow that combination (§8). For an existence claim, show that at least one member satisfies all the required conditions together. A bound on the overlap can suffice. When the recipient also needs to identify or verify a particular member, supply the evidence linking all those findings to it. To establish absence, cover the whole claimed range or give a reason that rules out every possible witness. A retained subset may suffice for one direction alone (§7 and G.8 §6). Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
 
 1. **S‑1 — Gather & pin.** Collect upstream artefact ids and verify the **required pins** implied by the linkage manifest (edition pins, policy pins, UTS/Path pins).
 2. **S‑2 — Compose `SoTA‑Pack(Core)` + MOO disclosure.** Assemble the pack object. For shipped outcomes intended for downstream use, attach a **`MOOManifest`** with the applicable method, mechanism and policy ids and editions supported by the record. For an agreed set, cite the basis on which its members were included. A decision can establish the membership even when its proposer is unknown. Identify any missing execution or policy evidence that the recipient needs for a requested replay. Keep semantics with the governing definitions.

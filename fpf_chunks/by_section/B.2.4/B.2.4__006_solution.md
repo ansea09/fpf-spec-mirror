@@ -6,12 +6,12 @@ section_id: "B.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__006_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:4 — Solution"
-line_start: 50872
-line_end: 50922
+line_start: 51056
+line_end: 51106
 dependencies:
   - "A.10"
   - "A.15"
@@ -70,7 +70,7 @@ Perform B.2:4.2's ordinary existing-whole comparison for the named receiving cla
 
 **Who gained the ability to revise a method?** A supplier may have changed both the service and what the team may do with it. Compare the two services under the same permissions, then vary the permissions on one service. Keep the task, time and other help comparable. Include only feasible comparisons. If the old service could have delivered under the new terms, access alone may explain the gain. If the two changes are inseparable, qualify the gain for the arrangement you can establish.
 
-Who diagnosed the failure, chose the revision and put it to work? To establish what the team could decide without the supplier's answer, work out which revisions its evidence and permissions would support across the failures it could still face (A.2.2:2.1). To judge the team's own skill, look first for comparable choices it made. If that judgement still matters and is open, observe a choice with the evidence available but without a cue to the supplier's answer. To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing what the next job will call for, use C.40:4.2.3.
+Who diagnosed the failure, chose the revision and put it to work? To establish what the team could decide without the supplier's answer, work out which revisions its evidence and permissions would support across the failures it could still face (A.2.2:2.1). To judge the team's own skill, look first for comparable choices it made. If the team's skill still matters and remains uncertain, observe the choice in question. To assess whether the team notices a need to intervene, start in ordinary work before anyone picks out the case for it. Include work that can safely continue unchanged. To assess the choice of repair after a referral, keep the referral and the evidence, withholding any cue to the supplier's answer. Give any warning the work requires and establish what the team had already chosen by then. To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing what the next job will call for, use C.40:4.2.3.
 
 **Can separate abilities support a joint promise?** Start with the results that can be required together. For each, find what would count as delivery and who is entitled to use it. Which contributions could one performance supply to several recipients on those terms? Count it once wherever the same performance and result suffice. Keep separate demands where the content, timing or permission differs in a way that requires another performance.
 

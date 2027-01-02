@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.RG.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.44.RG — Redirect Attention When Work Drifts from the Goal"
-line_start: 113456
-line_end: 113634
+line_start: 114679
+line_end: 114857
 dependencies:
   - "A.6.CO"
   - "C.43"
@@ -83,7 +83,7 @@ Recover the grounds for the proposed move where possible before giving your answ
 
 Work back along the connection that would justify the action. Try the following distinctions where they change what you could do.
 
-* **Was this still the right question?** You may have changed the goal yourself. In shared work, find out who could change it and what they changed. Or a new fact may have invalidated a means without cancelling the end. Use the change from when it applies. If only the means failed, reopen the choice of means. Resolve a conflict of authority before turning a preference into a correction.
+* **Was this still the right question?** An entire team can stay focused on the wrong question. Compare its next decision with the original purpose. Could the reviewer confirm every point in the brief and still leave the user unable to rely on the result? Trace the first difference to what the team chose to examine. [Bring the purpose back into the review](https://fpf.tools/C.32.CT:4.4) while leaving the judgement to the reviewer. You may have changed the goal yourself. In shared work, find out who could change it and what they changed. Or a new fact may have invalidated a means without cancelling the end. Use the change from when it applies. If only the means failed, reopen the choice of means. Resolve a conflict of authority before turning a preference into a correction.
 * **Could the performer tell?** The difference you found may depend on material they could not obtain. Supply the missing observation, a way to obtain it or a way to act without it. More insistence on using what was inaccessible will not help.
 * **What drew attention to it?** A person may notice an occasion yet fail to recall an intended action. Another may know what to do if asked but miss the occasion entirely. [Give the intention or the occasion the support it needs](https://fpf.tools/A.15.8:4.2.1). If the question never occurred to the performer, ask what the work calls for and where to look for a change (§4.1). Did a competing task draw attention away before the intended action began? If so, find what would bring the intention back into focus while there is still time to act.
 * **What did it count for?** Try applying the performer's stated rule to your two situations. If both pass where only one should, change the inference or the comparison. If the stated rule distinguishes them, check which rule actually settled the choice. What appears first on the form? What makes it possible to mark the job done? What is the performer rewarded for? Make the missing consideration effective there.

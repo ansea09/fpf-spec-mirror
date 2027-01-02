@@ -6,12 +6,12 @@ section_id: "C.39.PAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:4 — Solution"
-line_start: 99121
-line_end: 99249
+line_start: 100286
+line_end: 100418
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -67,7 +67,11 @@ Try to do in both cases what you could do in only one. Check whether each still 
 
 At the first difficulty or the first consequence someone would like to change, [work back from the effect you need](https://fpf.tools/C.39.INV:4.1). Trace what happens back to the step that produces it. In thought, change what reaches the performer there or when it arrives. If that helps, look for a source, or try changing how the work is done so the help becomes unnecessary. If another practice already produces the effect, borrow the step that produces it and check what you would need to do it here. For a first proposal, look for part of the effect even in a step you usually undo. Try using it where that effect would help. Predict what it would achieve and what else it would disturb. Look for a consequence that could tell you where your proposal or its assumptions fail.
 
-Develop an account of that use with those who know the work. If you have to start from records of their work, mark what you still have to check with them. Turn the episode into a [test of the behaviour you expect](https://fpf.tools/SYSE.2:4.0). Try continuing the job from the moment the test says you have succeeded. Compare the consequences for each party with what they sought to accomplish or avoid. If a test can pass while someone still loses out, trace where that happens. Try changing the proposed behaviour, the way you bring it about or what the test observes. Reconsider the alternatives you set aside. Check any commitment on its own terms. A better idea may give you a reason to seek a change to an agreement. Only those with authority can make that change.
+Develop an account of that use with those who know the work. If you have to start from records of their work, mark what you still have to check with them. What will the recipient need to do or establish? If you have yet to decide what to create, [compare possible contributions](https://fpf.tools/A.1.USE:4.2). For a proposed explanation, try drawing the conclusion with the evidence the recipient could obtain. Change a premise. Can they tell which conclusions still hold and why? For a method, what would let them choose and carry out the operations on other work? [Check what the method allows and what it must provide](https://fpf.tools/C.39.RQ:4.1.1).
+
+For a system, turn the episode into a [test of the behaviour you expect](https://fpf.tools/SYSE.2:4.0). Try continuing the job from the moment the test says you have succeeded. Compare the consequences for each party with what they sought to accomplish or avoid. If a test can pass while someone still loses out, trace where that happens. Try changing the proposed behaviour, the way you bring it about or what the test observes.
+
+For each kind of contribution, compare the consequences for everyone affected. Reconsider the alternatives you set aside. Check any commitment on its own terms. A better idea may give you a reason to seek a change to an agreement. Only those with authority can make that change.
 
 **You have one correction, perhaps before anyone knows how far it should go.** Trace the corrected part back to where someone first supplied a value, applied a rule or made a choice. On a copy or in thought, try changing just the result. Then try to get the same correction by changing that earlier step. If only one proposal is available, compare it with leaving the work as it was.
 

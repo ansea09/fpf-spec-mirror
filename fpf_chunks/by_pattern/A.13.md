@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
-line_start: 33521
-line_end: 33747
+line_start: 33695
+line_end: 33923
 dependencies:
   - "A.10"
   - "A.12"
@@ -97,6 +97,8 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 **Who is pursuing the outcome?** Work back from what must happen. Identify what someone has to establish, change, keep in service or prevent. For a change, trace what could affect the subject. For continued service, find what has to remain available, when and for whom. Trace how it is maintained and how any calls can be answered. Consider a possible interruption and look for whoever could prevent it or restore service in time. For a finding, locate the observation or inference needed. Find who can start or correct those operations. For heating, follow the heat supply to the switch or valve and the control signal to whoever can issue or revise the command. Check what each candidate can observe and change in time. Identify the System that fulfils the local criterion. It may be a person, a deployed AI service, a robot, a department or an outside provider. Instructions can supply a Method and a tool can enable the action. Several performers can obtain the result together. Establish each contribution. To attribute the action to a team, establish that the team itself qualifies as a System, meets the local criterion and holds the assignment.
 
 **Who settled the choice?** If the job includes choosing a Method, which alternatives were still open when the participant acted? Trace what took effect back through the contributions that settled it. In an organisation, recover the rule for adoption and the acts that met it. In a distributed controller, follow the commands through the rule that combines or overrides them. Who determined what got considered, made a selection or stopped it? A decision can belong to the whole under its rule even when no member could take it alone. If the same result could come from a choice already supplied, look for a proposal or action [before that help](https://fpf.tools/C.46:4.2). Leave the attribution open if the evidence fits both histories.
+
+**Who could act on behalf of the group?** Try a change to the proposal. Can the representative agree to it, only submit it to the group or decline to consider it? Check the terms under which that representative may act. Where the group still has to choose [how to reach its decision](https://fpf.tools/C.11.GD:4), start with what its answer must settle. A vote can authorise the change while leaving the group unable to carry it out. A participant who controls the means may have no authority to commit the group.
 
 **What can we leave to that participant?** When the job requires a guarantee, name the result, deadline and conditions. For each action available at a given observation, find what could follow in every situation the participant cannot distinguish in time. Allow for others’ responses, default actions and disturbances. Include failure to finish. For a single decision, retain the actions that work throughout. Can the participant select one in time at each possible observation? For repeated decisions, [construct a course of action](https://fpf.tools/C.43:4.3) using only what the participant can still tell at each decision. Where different histories now look alike, give them the same response. Check the responses together through every outcome. To show a choice between incompatible results, find a course securing each from the same starting conditions. A result that follows whatever the participant does gives no evidence of that choice.
 

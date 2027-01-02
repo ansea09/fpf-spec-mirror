@@ -6,12 +6,12 @@ section_id: "C.37.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:4 — Solution"
-line_start: 96314
-line_end: 96400
+line_start: 97034
+line_end: 97120
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -76,7 +76,7 @@ Does the account show how to construct a rule for a discipline? Start with an op
 
 To credit someone with constructing the rule, look for work in which the relevant choices were still theirs. In a trial for that purpose supply the general method and the disciplinary material and leave those choices open and ask for a rule and its justification. A justified construction can already cover the variations in the commission. Fresh numbers for an already specified calculation test a different skill. B.5.MR:4.3 explains how to assess a claim that someone used a transdisciplinary principle (L3) to construct a repeatable rule for a discipline (L2).
 
-For selection of the general approach, start before naming it. From the claim or action in the request derive what it would require. Find which entry in the text points from that need to the relevant concept, what objects and relations to seek and how to establish them. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. For evidence of independent selection, examine separate occasions when the request left the approach open. In a trial, give a new request with the help permitted in the work. Leave the type and decisive records to the reader. Include an unfamiliar field when the claim covers that transfer.
+For selection of the general approach, start before naming it. From the claim or action in the request derive what it would require. Find which entry in the text points from that need to the relevant concept, what objects and relations to seek and how to establish them. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. For evidence of independent selection, examine separate occasions when the request left the approach open. In a trial of that choice, give a new request with the help permitted in the work. Leave the type and decisive records to the reader. Include an unfamiliar field when the claim covers that transfer. If the reader must also recognise a reason to ask, what could alert them in their work before a request supplied that part of the answer? Look there for evidence of that earlier judgement ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)).
 
 To learn where readers get stuck, compare what they can report or explain with what they do. Check the order. A question before the attempt can teach the move. Asked afterwards, it can elicit something the reader learnt from the attempt. Where reports give only separate totals for the same participants, work out how many must have had both outcomes and how many could have (§5.5, A.6.3 §4.5).
 

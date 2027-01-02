@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.PC.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
-line_start: 107603
-line_end: 107801
+line_start: 108802
+line_end: 109004
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -112,6 +112,10 @@ Compare the feasible cases with neither contribution, each on its own and both t
 Which implication would separate the explanations? If that difference still matters, trace it to evidence you can obtain in time, even if the first event went unrecorded. If both allow the same events, do they imply different chances of observing them? Where those chances have grounds, compare the predictions for what you can actually observe, including which events get recorded (C.40 §4.2.8). A finding can favour one account without settling which holds. If neither the possible records nor their warranted chances distinguish the accounts, what can you still offer on either account? Mark what the evidence supports and what remains conditional, disputed or hypothetical. [C.39.INV §4.1](https://fpf.tools/C.39.INV:4.1) develops the substitution when you need to construct another means.
 
 **What did trying the offer make visible?** Trace a newly possible action or a remaining obstruction to the work it would change. Ask who would value that change even if someone achieved it by other means. Set the offer aside and [form the new question](https://fpf.tools/C.40.CD:4.2). Would answering it change what counts as a satisfactory delivery? If so, treat the new criterion as a proposal. Compare what the earlier offers, including those you set aside, would achieve under each reading (§§4.2–4.4). A promising use can justify asking the recipient. It gives you no authority to change the order (§5.1).
+
+**Would making a commitment change the aim?** Take an offer that could open up a new use. Who might benefit? Could anyone obtain that benefit without the offer? What would they have to give up? Now consider the terms on which each party could take part. A promise can let others start work before delivery. It can also tie up the very resources they need. What could the parties do together on those terms while meeting their earlier commitments? What would still be possible if someone declined?
+
+Who stands to lose even if the project succeeds? If an early trial could change the decision, what is each party willing and entitled to risk? If the exchange suggests [a different use](https://fpf.tools/A.1.USE:4.1) or a change of aim, find out who would be affected and who could authorise a change. Compare ways to pursue it, including those you set aside earlier (§§4.2–4.3). You may have a new question or a reason to make no offer.
 
 Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](https://fpf.tools/A.15.9) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 

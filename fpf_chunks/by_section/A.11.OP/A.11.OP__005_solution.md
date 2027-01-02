@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 32974
-line_end: 33047
+line_start: 33148
+line_end: 33221
 dependencies:
   - "A.10"
   - "A.11"
@@ -49,7 +49,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 #### A.11.OP:4.1 - Name the use and nearest substantive horizon
 
 1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
-2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Identify who relies on that contribution and by when.
+2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Even the same dispatcher may know the facts before action is possible. What will draw attention back to the job when action becomes possible ([A.15.8 §4.2.1](https://fpf.tools/A.15.8:4.2.1))? Identify who relies on that contribution and by when.
 3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. Leave speculative uses out. An intervening event with no identified use need not cut off a later, established dependency.
@@ -96,7 +96,7 @@ For an ordinary decision, identify the work affected and the grounds for retaini
 
 **Example of an optional report.**
 
-> Leave the second report optional. The repair team sees the same current information in the first report, and everyone who needs an audit trail or a way to resume can use the first one too.
+> Leave the second report optional. The repair team gets the same current facts from the first report. The job stays in view until the decision, and everyone who needs an audit trail or a way to resume can use the first report.
 
 If a proposed inquiry has a contribution but is unavailable or not worthwhile, finish with the current supported answer and selected continuation. Keep a short reason or limitation in that result when the recipient needs it; add no empty probe fields or separate omission account.
 

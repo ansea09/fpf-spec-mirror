@@ -6,12 +6,12 @@ section_id: "A.11.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__006_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:5 — Archetypal Grounding"
-line_start: 33048
-line_end: 33099
+line_start: 33222
+line_end: 33273
 dependencies:
   - "A.10"
   - "A.11"
@@ -38,7 +38,7 @@ keywords:
 
 #### A.11.OP:5.1 - Duplicate status update and deterministic publication build
 
-**Example of judging a duplicate by its use.** A team proposes a second status update before a repair decision. The first update already reports the same current facts. The second would give the team no new observation on which to change its choice to repair, stop or publish. No one needs a second report for assurance or recovery, and the first remains available. The team can set the frequency and owes no repeat. It leaves the second update optional.
+**Example of judging a duplicate by its use.** A team proposes a second status update before a repair decision. The team decides as soon as it receives the first update. A repeat would supply the same current facts and do nothing to bring the decision to anyone’s attention. The team can already choose whether to repair, stop or publish. No one needs a second report for assurance or recovery, and the first remains available. The team can set the frequency and owes no repeat. It leaves the second update optional.
 
 **Example of deciding when to repeat a necessary operation.** The team also prepares a publication. Given the selected sources and settings, a deterministic build produces that edition. When the edition is missing, the team keeps the build because it creates the publication. After a build, the team can compare the selected inputs, including the build tools and settings, with the recorded inputs and verify the resulting file. If the order calls only for the edition and the verified file meets the delivery terms, the team can use it. If the record omits a setting that affects the output, the team must establish the match another way or rebuild. When the order includes an independent rebuild to check reproducibility, the team performs it and compares the outputs. The first copy then serves as a basis for comparison. The publisher decides whether to release the edition.
 

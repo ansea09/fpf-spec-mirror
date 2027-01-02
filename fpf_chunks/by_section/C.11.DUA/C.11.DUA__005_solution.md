@@ -6,12 +6,12 @@ section_id: "C.11.DUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:4 — Solution"
-line_start: 65784
-line_end: 65961
+line_start: 66191
+line_end: 66370
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -45,7 +45,9 @@ Read the advice alongside the request, if there is one. For a general instructio
 
 **Who needs a study, and for what?** Take the claim the recipient wants assessed. If no new study ever arrives, what can the present evidence tell them? For a criticism of one study, identify the conclusion the limitation weakens and which explanations remain possible. For a judgement about the phenomenon, check what other evidence bears on those explanations and whether the same error could affect it too ([RMP.7 §4](https://fpf.tools/RMP.7:4)). A reviewer can name a finding that would change the assessment. To recommend a study to a research team, show how it could obtain a useful finding and what else it could do with those resources (§4.2). To predict that the study will happen, look for evidence of who could and would undertake it. To advise someone to wait, compare what they could still do if the answer came late or never arrived with acting now. Identify any rule that makes the finding a prerequisite (§4.3). The same words can serve several purposes. Use the request, the surrounding argument and any commitments to settle which are supported. Keep the speaker’s motives open where the evidence leaves them open.
 
-**Could the recipient follow this advice?** Check each starting point the advice claims to cover. A criterion can suffice to judge a proposal. Someone asked to devise the proposal still needs a way to begin.
+**When might the advice be needed?** For advice meant to cover a class of work, find the occasions for action in that work. Which could pass before anyone asks for help? Compare them with the starting points the advice offers. If the recipient must recognise the need, what could bring it to their attention before anyone singles it out? If someone else will alert them, can that agent notice and reach them in time?
+
+**Could the recipient follow this advice?** Check each starting point the advice claims to cover. For any other occasion it was meant to serve, find a way in or explain what remains missing. A criterion can suffice to judge a proposal. Someone asked to devise the proposal still needs a way to begin.
 
 1. **Unpack the instruction.** Read it as something the recipient would do. For “if”, ask how they could tell whether the condition holds in time to act. For “the decision”, find who chooses between which actions. For “the answer”, find the question and what would justify an answer. For “identify”, find what to inspect and how to recognise it. For “try another test”, check the procedure for permitted tests, including whether a repeat counts, and the schedule for what remains possible. For “where the rule changes”, look at what varies. To find which jobs a revision covers, check its scope and effective date. To find where the same rule calls for a different action, vary the input across its stated limits, including the limits themselves. For a question, establish what the reader is to do with it. If the next step needs an answer, try obtaining it in time. If it is meant to prompt an attempt, check which choices it leaves open. For “preserve”, find the job that will have to continue or the comparison someone will have to make after a change. Try it under the new conditions. If two readings call for different work, how could the recipient tell which applies? Clarify the instruction or explain the choice they have ([F.19 §4.3](https://fpf.tools/F.19:4.3)).
 2. **Work back from what the recipient must accomplish.** Take the action or conclusion the advice calls for. Which objects, facts and skills does it require? Trace each to what the task provides, what the recipient knows or can do, or what an earlier step must supply. Repeat for that step. Follow a reference from the point where the reader needs it. If it assumes the very choice the reader has to make, which part can they still use? If the instructions lead in a circle, check for a starting value and a rule for revising it, or for a separate procedure that meets the conditions together. Can the reader start that procedure ([B.5.RC §4.3](https://fpf.tools/B.5.RC:4.3))?
@@ -191,7 +193,7 @@ When applying apparatus under `C.19.2`, compare eligible applications under the 
 
 Give the supported answer and available continuation in language the recipient can use. Retain uncertainty, attribution, a reason or a return condition when it changes that use. Where a substantive decision record is needed, put this content in the same result.
 
-In a review, explain what the instruction would have its reader do and how that affects the reader’s purpose. A finding can suffice when the author is to devise the repair. If replacement wording is due, supply enough of the passage for the reader to carry out the intended work. A short local change may do this. A fuller replacement may save the author or reader from having to reconstruct the missing reasoning. Keep an evidence demand whose contribution warrants its burden.
+In a review, explain what the instruction would have its reader do and how that affects the reader’s purpose. A finding can suffice when the author is to devise the repair. If the author needs to find such omissions independently, [show what first made you look](https://fpf.tools/C.40.NP:4.3). Where practice is needed, let the author choose where to look next without delaying a warning they need. If replacement wording is due, supply enough of the passage for the reader to carry out the intended work. A short local change may do this. A fuller replacement may save the author or reader from having to reconstruct the missing reasoning. Keep an evidence demand whose contribution warrants its burden.
 
 Follow the chosen Method to the point where the recipient can use the answer. Keep the grounds that support the recommendation or decision. If the choice is already settled, omit unused inquiry fields, waivers and explanations of omitted checks unless an applicable rule calls for them. Retain an explanation where a later user might otherwise apply the conclusion too broadly, assume a new observation was made or overlook a material limit.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OD.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
-line_start: 108807
-line_end: 109144
+line_start: 110010
+line_end: 110347
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -103,7 +103,7 @@ Try starting with what each participant can notice and is free to disclose. Supp
 
 Trace the reply to the participants it reaches. Compare what each could disclose, propose, revise or decline before receiving it and afterwards. Try negotiating from the proposals now open. Check each against the commitments and powers of all the parties who would have to agree. If someone would speak for others, check what [mandate](https://fpf.tools/CB.16:4.4) those represented can give, change or withdraw. Find out who can secure a hearing, arrange the trial or [change the decision](https://fpf.tools/C.32.MWA.PP:4.5.1). Allow for a refusal wherever participation is voluntary. What could the others still secure?
 
-**Could someone join before there is a project?** If introductions require a current assignment, someone seeking a first assignment cannot start that way. Who could invite a question, and who could respond? The opportunity to [speak and be heard](https://fpf.tools/CB.2:4.1) may itself be what the person wants. For people already working together, what would let them [reach one another again](https://fpf.tools/CB.2:4.6) after their assignment ends, even if the decision can no longer be changed? Who could still decline?
+**Could someone join before there is a project?** If [the first meeting could change the proposal itself](https://fpf.tools/C.32.CT:4.2), what could each party bring that the normal selection of work screens out? Who can arrange that meeting while preserving any first judgement still needed? If introductions require a current assignment, someone seeking a first assignment cannot start that way. Who could invite a question, and who could respond? The opportunity to [speak and be heard](https://fpf.tools/CB.2:4.1) may itself be what the person wants. For people already working together, what would let them [reach one another again](https://fpf.tools/CB.2:4.6) after their assignment ends, even if the decision can no longer be changed? Who could still decline?
 
 **Can the work begin?** A change to the method may require a capability that the performer can only acquire by using that method. Separate a decision they can already make from one for which they need an input, a comparison or feedback. Supply just the missing contribution where that is safe. On a later task, can they obtain it or make the comparison themselves? If the assistance must continue, include its provision. [Start with a capability the performer already has](https://fpf.tools/C.40.JD:4.2). After the attempt, [distinguish what the recipient received, what the performer could do and what changed in the method or its provision](https://fpf.tools/C.40.JD:4.3). For independent reconstruction and further change use C.36.RP.
 

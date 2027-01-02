@@ -6,12 +6,12 @@ section_id: "C.22.PFR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:1 — Problem frame"
-line_start: 72453
-line_end: 72476
+line_start: 72866
+line_end: 72889
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -38,7 +38,7 @@ keywords:
 
 **What this buys.** Actual Problems can exist before discovery, can be referenced while still ongoing, and can be distinguished across repeated adverse episodes. One applicability relation supplies the predicate, problem-for entity, claim scope, and declared criterion-applicability window used by PFR; its actual occurrence extent is separately derived from uninterrupted obtaining. Measurements, evaluations, evidence, claims, cards, and method search remain available without becoming Problem identity.
 
-**When the work succeeded, what was missing?** A customer may have received the right result while the team lacked a required way to check it independently. Ask separately what was delivered, what had to be possible for whom at the relevant choice, and what the available evidence can establish. To claim a loss, establish earlier availability under comparable conditions. To claim a loss of skill, account for changes in access, authority and assistance ([A.2.2:2.1](https://fpf.tools/A.2.2:2.1)). If the team needs to be ready now, check what it can do with the information, means and authority available today. A gap in that ability can already matter before any order fails. A forecast of a future failure has different grounds (§4.6).
+**When the work succeeded, what was missing?** A customer may have received the right result while the team lacked a required way to check it independently. Ask separately what was delivered, what had to be possible for whom at the relevant choice, and what the available evidence can establish. To claim a loss, establish earlier availability under comparable conditions. To claim a loss of skill, account for changes in access, authority and assistance ([A.2.2:2.1](https://fpf.tools/A.2.2:2.1)). If the team needs to be ready now, check what it can do with the information, means and authority available today. A gap in that ability can already matter before any order fails. Even if the check was possible at both inspections, [could someone have needed it and lost access in between](https://fpf.tools/C.22.PFR:4.5.1)? For a need that arises only on some occasions, could the need and the lapse have coincided in one possible history? A forecast of a future failure has different grounds (§4.6).
 
 **Battery example.** A technician needs to know whether a vehicle may be released for its intended start. Recover the release rule, its battery and load conditions, and what the available reading establishes under those conditions. A bound wholly below the permitted voltage can settle that decision. A different question arises if a service history must identify the particular low-voltage episode. That use needs an actual voltage-state relation with defined participants, conditions of occurrence and temporal identity. The reading, alarm and report can support the claim about the battery. The formal PFR occurrence remains unresolved while those grounds are missing.
 

@@ -6,12 +6,12 @@ section_id: "A.16.0:15"
 section_title: "Practitioner check"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__016_practitioner-check.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:15 — Practitioner check"
-line_start: 40028
-line_end: 40038
+line_start: 40210
+line_end: 40220
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -43,7 +43,7 @@ keywords:
 ---
 
 ### A.16.0:15 - Practitioner check
-Try reconstructing one conclusion from the history available to the recipient. Start with the later note and look for the evidence, the earlier alternatives and who had the choice (§§4.3, 14). Use these questions where they matter:
+Try reconstructing one conclusion from the history available to the recipient. For a change in a note, work back from it to the evidence, earlier alternatives and who had the choice. For a decision that could have gone unrecorded, start with the occasion for it in the work (§§4.3, 14). Use these questions where they matter:
 
 1. Is the author describing history over the declared language-state `U.CharacteristicSpace`, or only narrating progress informally?
 2. Is the selected episteme edition distinct from the grounds, publication form, occurrence, face, and carrier?

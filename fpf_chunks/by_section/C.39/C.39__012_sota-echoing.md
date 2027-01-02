@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 98667
-line_end: 98761
+line_start: 99433
+line_end: 99529
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -85,6 +85,8 @@ For §4.3.4.2, [Javdani et al., pp. 431–434](https://proceedings.mlr.press/v33
 For exact answers §4.3.4.6 adopts the Baker–Pixley argument ([Burris and Sankappanavar, Lemma 10.4](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf#page=186) and [Mary and Strozecki, Theorem 25](https://dmtcs.episciences.org/5549/pdf#page=16)). **Adapt** the construction to differing suitable answers. Use the largest minimal conflict to decide how many proposals to combine when only one may fail and recommendation is free. The proposal lists themselves supply a test of whether small successes suffice for this whole class of jobs. Compare keeping one expression per set of current points covered ([Alur et al., §4.1, Algorithm 2](https://www.cis.upenn.edu/~alur/Tacas17.pdf#page=8)) with using the expression’s value to build another answer ([C.40 §4.12.1](https://fpf.tools/C.40:4.12.1)).
 
 Section 4.3.4.17 adapts [Neider and Markgraf, Definition 1](https://theory.stanford.edu/~barrett/fmcad/papers/FMCAD2019_paper_11.pdf#page=3). Separate choosing a move from controlling its outcome. Staying inside a set of acceptable situations suffices to keep choices open when every required response is covered. It does not force an unfinished round to end. Revisit the construction when a new move or observation changes the continuations.
+
+**Which requests must we still honour?** In §4.3.4.18 we **adapt** the calculation of accessible states in [Comon et al., *Tree Automata Techniques and Applications*, §1.7, Theorem 10](https://www.eecs.harvard.edu/~shieber/Projects/Transducers/Papers/comon-tata.pdf#page=33). The state computed for a plan is a whole list of situations. Even a small service can have many such lists. For a given plan we need only its own branches. [Almagor and Kupferman, *Good-Enough Synthesis*, §3](https://arxiv.org/pdf/2109.03594#page=7) require a strategy to succeed on each input sequence admitting a successful output. Here what the customer may ask next can depend on our own earlier response. In reducing a failure to a chain, the predecessor can still handle the remaining requests as before. The successor has the same information and means up to the failure. Keep the full alternatives when the offer itself gives information or other branches must continue. For the response rule we use [Bloem, Chatterjee and Jobstmann on safety games, p. 928](https://jdeshmukh.github.io/teaching/cs699-fm-for-robotics-spring-2021/Papers/GraphGamesAndReactiveSynthesis-BloemEtAl.pdf#page=8) and [Chatterjee et al. on updating what a player knows, §3.1](https://lmcs.episciences.org/1094/pdf#page=7). The update here keeps the actual possibilities for performance together with what the customer can still require.
 
 [Mande and Sanyal, *One-way communication complexity and non-adaptive decision trees*, Appendix A, Definition A.1](https://eccc.weizmann.ac.il/report/2021/065/revision/1/download/#page=19) distinguish the bits of an address from the bit selected at that address. [Ghuge, Gupta and Nagarajan, *The Power of Adaptivity for Stochastic Submodular Cover*](https://arxiv.org/abs/2106.16115) compare the costs of gathering information with different opportunities to adapt. **Adapt** the distinction between choosing all inquiries in advance and using earlier answers to decide what to ask next. In §4.3.4.1 only part of the identity need be available when requesting records. The bound there follows from varying an omitted answer. It counts requests in the worst case for exact recovery under the stated access rule. An expected cost or a bound for another kind of query needs its own argument.
 

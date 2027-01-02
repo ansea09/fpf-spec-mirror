@@ -6,12 +6,12 @@ section_id: "C.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__006_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:4 — Solution"
-line_start: 73929
-line_end: 74100
+line_start: 74348
+line_end: 74521
 dependencies:
   - "A.10"
   - "A.15"
@@ -129,6 +129,8 @@ What changes when the `commitTrigger` is met? Identify the proposed plan and who
 **How cheap would the call have to be?** For a fixed plan and a single price per call, subtract all other costs from the budget on each possible course of execution. Divide the remainder by the number of chargeable calls on that course. For a guarantee meet every such limit. Where no chargeable call is made the other costs must fit on their own. This assumes the price alone changes. With fixed fees, discounts or shared calls, use the actual charge for the whole course. Recheck the other limits ([§5](https://fpf.tools/C.24:5)).
 
 **Can I defer producing part of the answer?** Separate what the next operation needs from what a later recipient requires. What could I release now and recover after peak demand? Include the inputs, rights, version and state needed for recovery. Compare both orders by [§4.1](https://fpf.tools/C.24:4.1), charging the recovery time and cost. A fresh run can give a usable new answer while leaving the original outcome unknown. If the job requires that earlier observation, establish how to recover it.
+
+**Could a successful run conceal a need to revise the plan?** Take a call that returned the answer you needed. What other response could the provider have given? After each permitted response, what time, means and rights would be left to complete the work (§4.1)? Can the performer tell in time which route to take, even if the reply is late or never comes? If a response would leave no way to finish, or no route works across the cases the performer still cannot tell apart, try changing the earlier call, what you reserve or what the provider undertakes.
 
 **When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Use the instructions, interface edition and conventions available to the performer at the time. Trace each planned call to the operation and inputs they specify. Where several readings fit, follow each to the required result. Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. If repetition could break a commitment, hold the repeat. Use a receipt, a status check tied to that request or evidence of the effect itself to establish what has already taken effect and what the provider could still do. Acceptance alone can leave both open. While the effect remains uncertain, look for a permitted route that works in all remaining cases, including partial completion, a late success or no reply (§4.1).
 

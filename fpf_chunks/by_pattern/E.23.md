@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
-line_start: 143208
-line_end: 143877
+line_start: 144479
+line_end: 145148
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -387,7 +387,7 @@ If the current method stalls, costs too much or no longer fits, compare a feasib
 
 A needed observation can prepare that continuation without itself changing the object under improvement. Identify the unresolved question, how the observation could change the finding, the next decision or its grounds, and what information would be enough. Complete any required observation even when the decision is settled. For example, §4.4.1 can return to current-process observation before selecting an intervention. Keep that preparatory result distinct from an improvement pass and from evidence that quality improved.
 
-An all-`5`, all-exceptional, current-front-reaching, or current-front-improving result is neither necessary nor sufficient to stop. Use the practical gain, protected trade-offs and attainable cost in the preceding rule. A stopped loop can reopen when a new use, `Q` component, source anchor, `SoTA` front, comparison set, affordability boundary or worthwhile proposal changes that judgement. If the object still fails its required use and no repair is feasible, choose replacement, withdrawal or another admissible continuation; stopping work does not make that object adequate.
+An all-`5`, all-exceptional, current-front-reaching, or current-front-improving result is neither necessary nor sufficient to stop. Use the practical gain, protected trade-offs and attainable cost in the preceding rule. A stopped loop can reopen when a new use, `Q` component, source anchor, `SoTA` front, comparison set, affordability boundary or worthwhile proposal changes that judgement. If the object still fails its required use and no repair is feasible, choose replacement, withdrawal or another admissible continuation; stopping work does not make that object adequate. When seeking a reason to reopen the work, try setting aside something that made it go well. What did it spare the user from having to do? Where else could it help? Who could [notice the opportunity](https://fpf.tools/C.36.RP:4.6.1) before anyone asks for another improvement? Return any proposal to the comparison in this section.
 
 Treat the five decision values as current continuation dispositions, not as Work states. When the admitted A.22 structure is used, a branch is usable only when its guarded continuation cites the exact current guard or constraint claim and the already-obtaining relation occurrences that make that alternative admissible. A stop or subject-assertion reconsideration is a boundary until an exact stronger predicate and current facts establish another relation. Naming A.15, E.22, G.11, G.5, or another subject pattern as a locator neither performs Work nor creates an object described there.
 

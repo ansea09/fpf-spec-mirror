@@ -6,12 +6,12 @@ section_id: "C.47:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.47/C.47__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.47 — Explain a Mathematical Method in Natural Language"
   - "C.47:4 — Solution"
-line_start: 114448
-line_end: 114496
+line_start: 115675
+line_end: 115725
 dependencies:
   - "A.6.3.RT.OE.LR"
   - "C.29"
@@ -23,7 +23,7 @@ keywords:
 
 #### C.47:4.1 - Find what the mathematics lets the reader do
 
-Which discipline studies the phenomenon? What was the practitioner trying to explain or do before choosing a model? Where did they get stuck? In their terms complete “Given …, I can now …, because …”. Follow the result to its first use. Vary what the job leaves open. Which differences must the model preserve? Who needs to tell them apart, and by when? If two ways of working give the same result but only one is permitted, checking the result alone cannot settle compliance.
+Which discipline studies the phenomenon? What was the practitioner trying to explain or do before choosing a model? Where did they get stuck? If the work went well, what did they have to notice, adjust or rule out before using the answer? In their terms complete “Given …, I can now …, because …”. Follow the result to its first use. Vary what the job leaves open. Which differences must the model preserve? Who needs to tell them apart, and by when? If two ways of working give the same result but only one is permitted, checking the result alone cannot settle compliance.
 
 **Who did the work hidden in “given”?** What has the practitioner yet to establish, choose or construct before the argument can start? Work back from the claim. What must stay together? What could matter separately? When grouping observations, what counts as one occurrence in this field? Trace the observations to what produced them. What marks the start of another occurrence? Use the grouping if the task fixes it. Otherwise keep the observations and the links already established. Try another grouping the work allows. Redo the steps that depend on it. Could even the same answer call for different grounds or advice? At the first difference, look for a rule of the field or evidence about the events that could settle the grouping in time. If it stays open, derive what holds across the possibilities.
 
@@ -63,6 +63,8 @@ Follow a verb such as “take” to the first step that needs its result. Keep t
 #### C.47:4.4 - Decide what to say, show or teach
 
 Start with what readers already do, in the language of their field. Compare the advice you would give a practitioner with the words you wrote. What did you think to ask before you could give that advice? Set your question aside with the illustration. What in the work could suggest it to the reader? [At the first unfamiliar operation](https://fpf.tools/EXD.3:4.1.1), find what the next step uses. Try producing that contribution with operations the reader knows. If readers need to learn the new move itself, take the familiar approach as far as it goes. Show what could suggest the next move there. A reason for rejecting a proposal can [guide the search](https://fpf.tools/Library.Reference:7.3.4). Establish which other proposals it rules out. Trace the failure to a part the reader could change and show how to check the revision. Where words obscure a dependency, put the formula beside them and read it in professional terms. Show a difficult correspondence and explain what still holds when circumstances change. In an exercise, leave the intended discovery to the learner.
+
+**Did I give away the question?** If the reader must decide when a test is worth making, asking them to devise a test can do that part for them. Go back to the work before you picked a telling case. What would they still have to find out before relying on a result? Look at what they stop checking, put aside or hand over after a success. Which change could matter to the next use and now go unnoticed? Show where the practitioner could still spot it or [devise a way to do so](https://fpf.tools/C.40.NP:4.2). Include the grounds for leaving a sound method alone. If they need to learn the calculation for a given question, give them the question.
 
 Set the illustration aside. If the author used a program to check the explanation, where did the programmer have to supply a choice, a conversion or a stopping rule? Can readers recover it from the words? A correct computation may depend on a step the explanation omits. Try other readings of a verb, a repeated name or the range of “each”. For every reading the text and professional conventions allow, derive what readers can do with their preparation, time and help. Exclude the skill you intend to teach. Change a premise. What else has to change with it? Could two changes matter only together? Follow the consequences through later chapters. Allow for what readers could have discarded by then, including combinations of omissions. Where the reasoning fails, when could the reader still keep the information or choice? Could another route work? Follow its dependencies. Using a result already available may save a derivation while still relying on the premise you meant to remove. One unwarranted move defeats a promise that **any** permitted move will be sound.
 

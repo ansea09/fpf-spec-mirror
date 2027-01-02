@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.19.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
-line_start: 155896
-line_end: 156546
+line_start: 157169
+line_end: 157821
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -386,7 +386,9 @@ When the repair serves a longer argument, read the resulting account from the or
 
 **Can the reader still get the result for which you cited a source?** Find the claim, operation or choice for which you used the source. Try omitting its contribution or using a competing account. Trace the reason for any difference to the first step it affects in your passage. Try that step before and after the rewrite with the illustration covered. If the source sets a limit, show on paper where the advice would cease to apply. Where the source supplies a finding, check what it establishes for this use and what assumptions let you carry it over. The citation and the conclusion can both survive the loss of the deciding step. Restore that step or a usable route to it. Say what the source warrants, what you have changed or derived and what would make you reconsider. See [§5.1](https://fpf.tools/F.19:5.1), [E.8 §11](https://fpf.tools/E.8:11) and [C.39.SQ §4.5](https://fpf.tools/C.39.SQ:4.5).
 
-**Check the transitions you introduced.** Read your additions as a new reader would, including the first sentence after you return from an example. Where did you first supply a fact, choose a way to proceed or invent a case? If the job supplies a fact, show where it comes from when that affects the decision. If you made a choice the reader needs to learn, restore how to make it (§4.3.1). Try the revision with the choice still open. Could the reader identify what to act on, carry out the operation and recognize its result in time ([C.11.DUA §4.1](https://fpf.tools/C.11.DUA:4.1))? In the grounding section a new example can begin just where the previous one ended. Signal what it illustrates before its first assumption. For a counterexample, identify the claim at risk before giving the case, then say which part of the claim fails and what still holds.
+**Check the transitions you introduced.** Read your additions as a new reader would, including the first sentence after you return from an example. Where did you first supply a fact, choose a way to proceed or invent a case? If the job supplies a fact, show where it comes from when that affects the decision. If you made a choice the reader needs to learn, restore how to make it (§4.3.1). Try the revision with the choice still open and the help the job provides. If readers must also notice the occasion for themselves, start before anyone points it out. Could the reader identify what to act on, carry out the operation and recognize its result in time ([C.11.DUA §4.1](https://fpf.tools/C.11.DUA:4.1))? In the grounding section a new example can begin just where the previous one ended. Signal what it illustrates before its first assumption. For a counterexample, identify the claim at risk before giving the case, then say which part of the claim fails and what still holds.
+
+If the job allows readers to rely on a decision already made, try your own advice from there. Does your repair send them back to discover it again? What grounds would require another check? Keep the work they still owe. Where you told readers to start with a request, a failure or an earlier attempt, could the need arise without it? Follow the answer through the next instruction and the reason to stop.
 
 The earlier semantic verdict does not transfer to new wording. Reuse a judgement about an unchanged passage when the repair leaves its meaning and use unaffected. Stop tracing a change along a particular path when you can show that the change leaves every remaining use on it unaffected, including the grounds and choices available to later users.
 

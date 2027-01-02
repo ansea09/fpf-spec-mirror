@@ -6,12 +6,12 @@ section_id: "E.9:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__002_use-this-when.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:0 — Use this when"
-line_start: 124322
-line_end: 124356
+line_start: 125557
+line_end: 125591
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -57,7 +57,7 @@ keywords:
 - Four components keep the Problem frame, Decision, Rationale, and Consequences available for later review and replay.
 - For a distributed change, the record holds the selected answer while authors draft the enduring Core text at the selected loci.
 
-**First useful move.** Before choosing which patterns to change, recover what the practitioner wants to explain or do. For commissioned work, read the original request and its corrections. For a proposal of your own, identify the use it might serve and what remains to establish about the need. What could a good answer to the proposed question still leave them unable to do? When someone needs a comparison before deciding, use §4.2 to show the feasible alternatives and their different consequences. When the record is to guide drafting from an adopted decision, state the selected answer, practical change, loci, first substantive drafting action and nearest boundary.
+**First useful move.** Before choosing which patterns to change, recover what the practitioner wants to explain or do. For commissioned work, read the original request and its corrections. For a proposal of your own, identify the use it might serve and what remains to establish about the need. What could a good answer to the proposed question still leave them unable to do? What might the proposal make them do twice or decide for them? When someone needs a comparison before deciding, use §4.2 to show the feasible alternatives and their different consequences. When the record is to guide drafting from an adopted decision, state the selected answer, practical change, loci, first substantive drafting action and nearest boundary.
 
 **Cheap stop.** If local wording repair, application of an accepted pattern, or editorial cleanup preserves FPF semantics, obligations, boundaries, names, admissible uses, and normative force, it needs no full DRR.
 

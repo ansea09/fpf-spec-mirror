@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.UA.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
-line_start: 110486
-line_end: 110651
+line_start: 111709
+line_end: 111874
 dependencies:
   - "A.10"
   - "A.15.1"

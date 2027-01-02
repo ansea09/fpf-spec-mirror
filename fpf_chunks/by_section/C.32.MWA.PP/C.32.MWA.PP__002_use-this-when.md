@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__002_use-this-when.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:0 — Use This When"
-line_start: 91927
-line_end: 91962
+line_start: 92600
+line_end: 92635
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -25,7 +25,7 @@ keywords:
 
 Use this pattern when a result depends on how several Methods can be performed and supported together. The work may depend on their composition, on overlap or order in actual Work, on allocation, on relations among Systems and means, on descriptions, on provider access or on cultural relations. A practice or development network can specify the intended transformations while leaving their local performance and support unresolved.
 
-Should I learn to do this myself, change how I work or use a service? A specialist may be available only after I need to act. A common service may save preparation but delay local decisions. Learning may consume the only expert time available for current delivery. Which contributions can we obtain together, and how? Assigning names to boxes leaves that question open.
+Should I learn to do this myself, change how I work or use a service? A specialist may be available only after I need to act. A common service may save preparation but delay local decisions. Learning may consume the only expert time available for current delivery. Which contributions can we obtain together, and how? Assigning names to boxes leaves that question open. What would the team have to do differently if the recipients had to notice when to ask for help or change the method themselves? [Find the difference before allocating the work](https://fpf.tools/C.32.MWA.PP:4.1).
 
 Start with what the practice must enable its recipients to obtain or maintain. If several outcomes are due, establish which must hold together and when. Follow the needed contributions to the Methods, performers and support that could provide them. Consider competence, time, equipment, evidence, permission and access where they affect this work. For one feasible arrangement, show how the contributions can meet those conditions together. To compare proposed arrangements, trace their differences through to the recipients. To [develop another arrangement](https://fpf.tools/C.32.MWA.PP:4.5), try changing one connection. Who else could supply a contribution? How else could it reach the next operation? What does that enable or rule out?
 

@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:4 — Solution"
-line_start: 49045
-line_end: 49149
+line_start: 49227
+line_end: 49333
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -82,6 +82,8 @@ The same signal may therefore work across cases in which the recipient must act 
 Can one adapter make a suitable choice in time for every group? Check constraints shared across groups and other uses of the same information. For a conversion meant to serve a whole class of jobs, see C.32.LCA §4.4.1.
 
 If a request affects what arrives, follow each rule through the requests and responses it can produce. For later choices, carry forward the same rule, including how it learns or adapts (C.43 §4.3).
+
+**Which alternative would we want to retain?** Look at what we could develop or test with each one, even when all give the same result today. What would we be unable to do if we kept only the first successes reported? If a useful starting point could disappear before selection, [find where it can still be recovered](https://fpf.tools/C.40:4.2.10).
 
 **When can we retain a specified alternative if reports arrive in a different order?** Take the alternatives still eligible for selection, the comparisons that exclude an alternative and the occasions on which selection is allowed. In choosing a parent for a further proposal, the alternatives are the candidate methods. Compare the orders of arrival under each service. Suppose a developer chooses which candidate methods to develop further after receiving k of n test reports. For each service assume the same eligible candidates, one report each, and allow exactly the orders respecting required precedence, without ties (B.1.4 §2.1). Establish that the requirements admit an order. Keep the preference between candidates fixed. Among candidates reported so far select all undominated ones, or the best under a total ranking with ties settled. For a particular parent X, identify every rival that beats X under that rule (C.18 §4.4).
 

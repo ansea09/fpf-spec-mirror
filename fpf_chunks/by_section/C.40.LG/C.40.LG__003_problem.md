@@ -6,12 +6,12 @@ section_id: "C.40.LG:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__003_problem.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:2 — Problem"
-line_start: 109381
-line_end: 109384
+line_start: 110586
+line_end: 110589
 dependencies:
   - "C.40"
   - "C.40.JD"

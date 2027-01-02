@@ -6,12 +6,12 @@ section_id: "B.5.TC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:1 — Problem frame"
-line_start: 56268
-line_end: 56277
+line_start: 56460
+line_end: 56469
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.TC:1 - Problem frame
 
-**Use this when** two theoretical accounts appear to give different answers, explanations or instructions for the work you are doing, and you need to decide how to use them. They may employ different objects, preserve different information or obtain a result by different operations. Comparing their vocabulary or final numbers has left the practical difference unclear.
+**Use this when** you need to decide how to use two theoretical accounts. They may give different answers, explanations or instructions. Even when the answers agree, one account may let you investigate something the other takes for granted. They may employ different objects, preserve different information or obtain a result by different operations. Comparing their vocabulary or final numbers has left the practical difference unclear.
 
 A theory supplies objects, relations and ways of reasoning. An application adds a question, an interpretation and premises. Compare the applications while keeping the accounts understandable on their own terms.
 

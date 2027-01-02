@@ -6,12 +6,12 @@ section_id: "A.2.5:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__009_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:6 — Archetypal Grounding"
-line_start: 7949
-line_end: 8013
+line_start: 8119
+line_end: 8183
 dependencies:
   - "A.15"
   - "A.15.1"

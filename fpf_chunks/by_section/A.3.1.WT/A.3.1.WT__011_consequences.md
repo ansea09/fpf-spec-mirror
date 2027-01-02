@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__011_consequences.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:9 — Consequences"
-line_start: 12530
-line_end: 12535
+line_start: 12702
+line_end: 12707
 dependencies:
   - "A.10"
   - "A.15.1"

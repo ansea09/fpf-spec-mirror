@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.JD.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
-line_start: 109145
-line_end: 109366
+line_start: 110348
+line_end: 110571
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -130,6 +130,8 @@ Use ordinary work terms while they settle the decision. Establish the relevant r
 #### C.40.JD:4.5 - Synthesize the organization from the work and conditions
 
 Begin with the work that must stay with a particular participant. A learner needs the chance to make the judgement they are to acquire. A person who must direct their own development also needs a chance to find a reason to change course. A supplier can take responsibility for the entire service where the terms allow.
+
+When it takes a meeting between specialties to recognise a use, try replacing the organiser. What could the next organiser see that would suggest [bringing those specialties together](https://fpf.tools/C.32.CT:4.2)? If they inherit only a contact list, try a change that would require a different combination. Who would notice it in ordinary work and be able to arrange the meeting in time?
 
 **Which contributions can be shared?** For each proposed shared performance work back from each recipient to the acceptable results, permitted inputs and times of use. Can one performance meet all these conditions together? If so, count it once and add the separate work of obtaining and using it at each site. Also consider sharing just the preparation, means or maintenance. Recalculate the total demand on each shared provider or resource, including existing work ([C.40.JF §4.3](https://fpf.tools/C.40.JF:4.3)). Compare the demands even when both arrangements work ([§5.3](https://fpf.tools/C.40.JD:5.3)).
 

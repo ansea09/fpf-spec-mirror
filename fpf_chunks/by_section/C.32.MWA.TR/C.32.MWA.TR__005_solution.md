@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:4 — Solution"
-line_start: 92994
-line_end: 93130
+line_start: 93710
+line_end: 93850
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"
@@ -116,7 +116,7 @@ Start with what the returning team must be able to deliver when the old supplier
 - When general expertise and the supplied rules and records suffice and the tasks need little adjustment, agree who delivers and accepts what, and by when. Follow the records to the first receiving action. If the recipients’ ability to use them is still in doubt and matters, check their work, arranging a trial if necessary.
 - When general expertise suffices but decisions call for frequent mutual adjustment, have each participant find who knows the fact or can make the decision they need. Try reaching one another in time as the work changes.
 - For local judgement on work that can stand alone, compare the two local readings of the same material. Where would they act differently? Use prior work or ask each side separately where its interpretation remains unclear. Recover the grounds together. Try fresh work when the transfer depends on applying the distinction independently and that ability remains unverified.
-- Where local judgements change one another’s work, follow a disagreement through the dependent decisions. Find who can authorise a change to the way the participants work together. Involve those making the judgements in devising it. Try the whole passage again with the returning team in charge.
+- Where local judgements change one another’s work, follow a disagreement through the dependent decisions. Find who can authorise a change to the way the participants work together. What may those making the judgements help devise and still assess? Arrange for any other review you need before committing to the division of work. Involve the participants on those terms. Try the whole passage again with the returning team in charge.
 
 Which help can the team still count on? Where help may continue, compare the cost and time of securing and using it with those of preparing the team to work without it. Who could renew an explanation that soon goes out of date? If the parties cannot yet tell how much joint work is missing, try a limited return while there is still time to change the arrangement. Include the learning and correction time. The supplier may cease to be available for teaching while the team still has time to start the work ([§5.2](https://fpf.tools/C.32.MWA.TR:5.2)).
 
@@ -132,11 +132,15 @@ For several possible notices, compare the time needed after each notice with the
 
 #### C.32.MWA.TR:4.6 - Use what the division of work has changed
 
-**Can we still reconsider this division of work next time?** Follow the work forward once with each serious proposal. Who will now see the original material, try a judgement, hear an objection and learn what followed? Where the participants disagree, have each show what would change their decision. Try using the contrast to frame a request the other can answer. They may discover a useful term, arrange a new reading or agree when to stop and correct the job. Find out which of these they can now use without the original intervention. Giving up a routine operation can also remove the occasion on which a reviewer used to discover changes.
+**Can we still reconsider this division of work next time?** Follow the work forward once with each serious proposal. Who will now see the original material, try a judgement, hear an objection and learn what followed? Where they agree, compare what each could take as given. Did one have to work out a step that the other received ready to use? To learn from that difference, [trace what suggested that step](https://fpf.tools/C.40.NP:4.3) and look for a place in the other practice where the same reasoning could help. Where the participants disagree, have each show what would change their decision. Try using the contrast to frame a request the other can answer. They may discover a useful term, arrange a new reading or agree when to stop and correct the job. Find out which of these they can now use without the original intervention. Giving up a routine operation can also remove the occasion on which a reviewer used to discover changes.
 
 During preparation as well as delivery, compare the agreed work with [what the participants now do](https://fpf.tools/C.32.MWA.PP:4.4). Which adjustments did they make without anyone commissioning a change? Trace what one such adjustment supplies. Without it, what could still prompt a check and what could the team still do in time (§§4.2–4.4)? Remove in thought all the help that would disappear together. Two adjustments may each replace the other. Use existing work to assess what the team has actually done on those terms. Consider a safe trial for a remaining question about performance or for practice. If the result depends on the help, find who could still provide it or an alternative after the transfer. Include the time, access and authority it takes.
 
 Try the next assignment with what this one actually leaves behind. Separate the effects of practice, a new tool, access to the material and a change in who is heard. An opportunity to practise establishes neither learning nor loss of skill. [Establish what the holder can now do](https://fpf.tools/C.40.JD:4.3). When the existing rule may cease to work, [who could devise and pass on a replacement](https://fpf.tools/C.36.RP:4.6.1)?
+
+**How could we find out that we have been asking the wrong specialist?** Who actually gets work on which that judgement could change? Look before the assignment. Find a feature the allocator takes as a reason to choose one specialist. Who else could have seen the relevant material, tried a different approach and learnt what came of it? What would reach the allocator if a colleague quietly supplied the missing step? Could everything the allocator can learn keep looking the same whether the specialist noticed the constraint or a colleague supplied it? If so, repeating that assignment alone cannot guarantee that the allocator can tell those contributions apart. What could show the difference? Would the answer change the next assignment?
+
+Look for a task the rule would put out of reach. What would let someone take the disputed decision while a colleague could still protect the delivery? Compare changing the assignment, getting an opinion before sharing the proposed answer and letting the specialists [develop an alternative together](https://fpf.tools/C.32.CT:4.6). Before a joint attempt, check who must still be free to give an independent judgement and whether that participation would affect their eligibility. Check who could get the next assignment changed as a result. The work that reveals a skill can also teach it. For a claim about earlier ability go back to what the specialist could do then.
 
 **How much practice would prevent a loss?** Name the skill that must remain available, who must exercise it and on what work. If a good result now leads to [more delegation next time](https://fpf.tools/C.32.MWA.PP:4.10), follow both effects. Which practice disappears, and how will the resulting change in performance affect the next allocation? Compare with protecting some opportunities in advance. Check who will get them and whether they include the hard part.
 

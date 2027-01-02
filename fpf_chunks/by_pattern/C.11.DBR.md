@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.DBR.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
-line_start: 65538
-line_end: 65738
+line_start: 65943
+line_end: 66145
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -66,6 +66,8 @@ Recover the reliance, compare the later result, separate affected from preserved
 **Which decision could this affect?** If the situation changed while the sources stayed the same, follow what became available, failed or changed hands to the work that could use it or do without it. Which earlier choices counted on its presence or absence? Work back too from the commitments, recommendations and rejected alternatives in scope. What had to be true for each to meet its terms, win the comparison or be ruled out? Look for that condition even under another name ([C.39.QR §4.6](https://fpf.tools/C.39.QR:4.6)). This gives you uses to inspect. Where a source has changed, use A.10.1 to find its uses.
 
 Start with one earlier result, its issuer or chooser and the receiving use now in question. Find the assumption, expected consequence, evidence-use claim, comparison value, constraint or condition on which that use depended. Recover the subject, configuration, horizon and any condition for reconsideration from the decision, calculation, instruction or responsible contributor.
+
+**For a group decision, would the old verdict suffice?** Establish what the group must decide again and who must participate. Hold the earlier verdict fixed. Could two ways of reaching it now [require different answers to the same new proposal](https://fpf.tools/C.11.GD:4.6)? If so, look for the distinguishing votes, reasons or terms while the participants can still supply them. Respect any obligation to seek fresh assent and any restrictions on disclosing the earlier positions.
 
 Which premise made an option admissible, supported its preference, promised an outcome or limited its use? Follow the derivation through intermediate judgements. Distinguish the stated reason, what the chooser actually relied on and what would justify the choice today. Use evidence of the original reasoning to establish past reliance. If several accounts still fit, take each in turn. Would the later finding leave the premise it used sufficient for this decision? Where the accounts exhaust the possibilities and agree on what must be reconsidered, report that common finding for the affected use. Where they differ, look for a record from the earlier choice that would distinguish them. A shared conclusion can leave open which reason the chooser used.
 

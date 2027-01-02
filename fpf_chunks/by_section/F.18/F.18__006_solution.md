@@ -6,12 +6,12 @@ section_id: "F.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__006_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:4 — Solution"
-line_start: 154928
-line_end: 155479
+line_start: 156201
+line_end: 156752
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,7 +51,7 @@ Use a local-first naming protocol:
 2. Decide whether the expression should remain local or the current use needs a durable reusable name; apply `F.14` before adding a card, cell, or row.
 3. For a durable name, reuse the applicable settlement or record the choice below in one `NameCard` episteme under `C.2.1`. Keep the value, its kind, the card, selected designations, exact local sense, and any basis or Bridge relation distinct.
 4. Choose the Tech label and any Plain designation needed for a stated didactic use from a set covering the live head-term families and plausible neighbouring objects. When the name will carry an explanation from a principle to a case, use §4.3.1 before selecting it. Try the other terms that must work in the same sentence.
-5. Record the covered alternatives, rejected candidates, selection reason, lineage, and the condition that reopens the settlement.
+5. Record the covered alternatives, rejected candidates, selection reason, lineage, and the condition that reopens the settlement. If the name still seems right, take a reason for the choice. A standard may prescribe this name or you may have ruled out a rival. Could a change of use remove that reason? Find where a later writer could notice the change before relying on the name. A reason to compare again may leave the original choice intact.
 6. Only for public, Core-facing, durable-across-context, or cross-context reuse, try the citation under `F.17:6`. If it needs a term row, check that the current `F.17` entry can accept the exact governed value and kind, NameCard episteme, by-value scheme, local sense, and any actual Bridge. Public or durable reuse alone creates no Bridge.
 
    When the row use relates different `<ReferenceScheme, LocalSenseClaim>` projections, F.17 must also accept the separate affirmative C.2.1 claim and current A.10 or B.3 reliance through the row rationale or notes rather than treating either as NameCard content.

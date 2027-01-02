@@ -6,12 +6,12 @@ section_id: "E.18:2"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__003_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:2 — Problem frame"
-line_start: 138066
-line_end: 138087
+line_start: 139327
+line_end: 139350
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -48,6 +48,8 @@ Under one function-oriented viewpoint P selected through a `U.ViewpointRef`, tho
 Apply the adjacent result-claim assurance check only when a named reliance use needs it, and never mistake the flow position for assurance.
 
 A P2W use may skip, branch, split, stop, return or reopen. Select the connection needed to carry the accepted problem into the next question (§5.1). For a first-principles specialization see §6. There a plan may include declaration-local A.15.3 planned-filling rows.
+
+A different question can arise with or without an accepted problem formulation. **How could we use a principle to bring about or establish an effect?** [Principles-to-Work](https://fpf.tools/C.39.PTW:4) helps us find an operation and its grounds. If we know the method in outline, we may still have to [work out what it would take on this subject](https://fpf.tools/C.39.MWP:4). When describing a flow, select the connections the work actually calls for. The [long mantra](https://fpf.tools/C.39.PTW:4.8) recalls choices and returns that a single path can leave out.
 
 Without a common **structure discipline**:
 

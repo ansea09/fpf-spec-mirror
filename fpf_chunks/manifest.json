@@ -1,8 +1,8 @@
 {
   "source_path": "FPF-Spec.md",
-  "commit_sha": "6673b6bac5ceacc10f1da24b639b7229d7c60a13",
+  "commit_sha": "aebe2cf754b8d505f213b52bab30d3707638f76a",
   "chunking_method": "pattern-aware",
-  "pattern_count": 449,
+  "pattern_count": 454,
   "deprecated_pattern_migrations": {
     "C.7": {
       "status": "deprecated_or_removed",
@@ -21,8 +21,8 @@
     {
       "pattern_id": "A.0",
       "pattern_title": "Generative Search Onboarding Glossary (NQD & E/E‑LOG)",
-      "line_start": 3160,
-      "line_end": 3421,
+      "line_start": 3177,
+      "line_end": 3438,
       "parent_chunk": "by_pattern/A.0.md",
       "child_chunks": [
         "by_section/A.0/A.0__001_intro.md",
@@ -92,8 +92,8 @@
     {
       "pattern_id": "A.1",
       "pattern_title": "Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)",
-      "line_start": 3422,
-      "line_end": 3828,
+      "line_start": 3439,
+      "line_end": 3847,
       "parent_chunk": "by_pattern/A.1.md",
       "child_chunks": [
         "by_section/A.1/A.1__001_intro.md",
@@ -146,8 +146,8 @@
     {
       "pattern_id": "A.1.RI",
       "pattern_title": "Reidentifying an Object across Observations",
-      "line_start": 3829,
-      "line_end": 4038,
+      "line_start": 3848,
+      "line_end": 4057,
       "parent_chunk": "by_pattern/A.1.RI.md",
       "child_chunks": [
         "by_section/A.1.RI/A.1.RI__001_intro.md",
@@ -182,8 +182,8 @@
     {
       "pattern_id": "A.1.1",
       "pattern_title": "Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)",
-      "line_start": 4039,
-      "line_end": 4570,
+      "line_start": 4058,
+      "line_end": 4589,
       "parent_chunk": "by_pattern/A.1.1.md",
       "child_chunks": [
         "by_section/A.1.1/A.1.1__001_intro.md",
@@ -230,8 +230,8 @@
     {
       "pattern_id": "A.1.SCR",
       "pattern_title": "Finding the Acting or Changed System",
-      "line_start": 4571,
-      "line_end": 4852,
+      "line_start": 4590,
+      "line_end": 4871,
       "parent_chunk": "by_pattern/A.1.SCR.md",
       "child_chunks": [
         "by_section/A.1.SCR/A.1.SCR__001_intro.md",
@@ -265,8 +265,8 @@
     {
       "pattern_id": "A.1.CSD",
       "pattern_title": "Discovering Systems That May Bear Consequences",
-      "line_start": 4853,
-      "line_end": 5167,
+      "line_start": 4872,
+      "line_end": 5186,
       "parent_chunk": "by_pattern/A.1.CSD.md",
       "child_chunks": [
         "by_section/A.1.CSD/A.1.CSD__001_intro.md",
@@ -314,8 +314,8 @@
     {
       "pattern_id": "A.1.STM",
       "pattern_title": "Connect Project Reasoning (System-Thinking Long Mantra)",
-      "line_start": 5168,
-      "line_end": 5671,
+      "line_start": 5187,
+      "line_end": 5692,
       "parent_chunk": "by_pattern/A.1.STM.md",
       "child_chunks": [
         "by_section/A.1.STM/A.1.STM__001_intro.md",
@@ -357,10 +357,41 @@
       "keywords": []
     },
     {
+      "pattern_id": "A.1.USE",
+      "pattern_title": "Develop a Concept for a Whole in Use",
+      "line_start": 5693,
+      "line_end": 5841,
+      "parent_chunk": "by_pattern/A.1.USE.md",
+      "child_chunks": [
+        "by_section/A.1.USE/A.1.USE__001_intro.md",
+        "by_section/A.1.USE/A.1.USE__002_problem-frame.md",
+        "by_section/A.1.USE/A.1.USE__003_problem.md",
+        "by_section/A.1.USE/A.1.USE__004_forces.md",
+        "by_section/A.1.USE/A.1.USE__005_solution.md",
+        "by_section/A.1.USE/A.1.USE__006_archetypal-grounding.md",
+        "by_section/A.1.USE/A.1.USE__007_bias-annotation.md",
+        "by_section/A.1.USE/A.1.USE__008_conformance-checklist.md",
+        "by_section/A.1.USE/A.1.USE__009_common-anti-patterns-and-how-to-avoid-them.md",
+        "by_section/A.1.USE/A.1.USE__010_consequences.md",
+        "by_section/A.1.USE/A.1.USE__011_architectural-rationale.md",
+        "by_section/A.1.USE/A.1.USE__012_sota-echoing.md",
+        "by_section/A.1.USE/A.1.USE__013_relations.md",
+        "by_section/A.1.USE/A.1.USE__014_a-1-use-end.md"
+      ],
+      "dependencies": [
+        "A.1",
+        "A.1.STM",
+        "B.3",
+        "C.32.CT",
+        "C.32.P2S"
+      ],
+      "keywords": []
+    },
+    {
       "pattern_id": "A.2",
       "pattern_title": "System-Role Kinds and Assignments",
-      "line_start": 5672,
-      "line_end": 6114,
+      "line_start": 5842,
+      "line_end": 6284,
       "parent_chunk": "by_pattern/A.2.md",
       "child_chunks": [
         "by_section/A.2/A.2__001_intro.md",
@@ -407,8 +438,8 @@
     {
       "pattern_id": "A.2.1",
       "pattern_title": "U.SystemRoleAssignment - Contextual System-Role Assignment",
-      "line_start": 6115,
-      "line_end": 6484,
+      "line_start": 6285,
+      "line_end": 6654,
       "parent_chunk": "by_pattern/A.2.1.md",
       "child_chunks": [
         "by_section/A.2.1/A.2.1__001_intro.md",
@@ -454,8 +485,8 @@
     {
       "pattern_id": "A.2.2",
       "pattern_title": "System Capability: Conditions, Measures and Fit",
-      "line_start": 6485,
-      "line_end": 6879,
+      "line_start": 6655,
+      "line_end": 7049,
       "parent_chunk": "by_pattern/A.2.2.md",
       "child_chunks": [
         "by_section/A.2.2/A.2.2__001_intro.md",
@@ -499,8 +530,8 @@
     {
       "pattern_id": "A.2.3",
       "pattern_title": "U.PromiseContent — Promised Outcomes and Acceptance Criteria",
-      "line_start": 6880,
-      "line_end": 7435,
+      "line_start": 7050,
+      "line_end": 7605,
       "parent_chunk": "by_pattern/A.2.3.md",
       "child_chunks": [
         "by_section/A.2.3/A.2.3__001_intro.md",
@@ -546,8 +577,8 @@
     {
       "pattern_id": "A.2.4",
       "pattern_title": "Episteme Evidence-Use and Status-Use Relations",
-      "line_start": 7436,
-      "line_end": 7743,
+      "line_start": 7606,
+      "line_end": 7913,
       "parent_chunk": "by_pattern/A.2.4.md",
       "child_chunks": [
         "by_section/A.2.4/A.2.4__001_intro.md",
@@ -591,8 +622,8 @@
     {
       "pattern_id": "A.2.5",
       "pattern_title": "SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission",
-      "line_start": 7744,
-      "line_end": 8114,
+      "line_start": 7914,
+      "line_end": 8284,
       "parent_chunk": "by_pattern/A.2.5.md",
       "child_chunks": [
         "by_section/A.2.5/A.2.5__001_intro.md",
@@ -637,8 +668,8 @@
     {
       "pattern_id": "A.2.6",
       "pattern_title": "Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes",
-      "line_start": 8115,
-      "line_end": 9121,
+      "line_start": 8285,
+      "line_end": 9291,
       "parent_chunk": "by_pattern/A.2.6.md",
       "child_chunks": [
         "by_section/A.2.6/A.2.6__001_intro.md",
@@ -688,8 +719,8 @@
     {
       "pattern_id": "A.2.7",
       "pattern_title": "SystemRoleKindRelationStructure - Relations among System-Role Kinds",
-      "line_start": 9122,
-      "line_end": 9641,
+      "line_start": 9292,
+      "line_end": 9811,
       "parent_chunk": "by_pattern/A.2.7.md",
       "child_chunks": [
         "by_section/A.2.7/A.2.7__001_intro.md",
@@ -729,8 +760,8 @@
     {
       "pattern_id": "A.2.8",
       "pattern_title": "U.Commitment — Individual Duties to Act or Refrain",
-      "line_start": 9642,
-      "line_end": 9984,
+      "line_start": 9812,
+      "line_end": 10154,
       "parent_chunk": "by_pattern/A.2.8.md",
       "child_chunks": [
         "by_section/A.2.8/A.2.8__001_intro.md",
@@ -782,8 +813,8 @@
     {
       "pattern_id": "A.2.8.PER",
       "pattern_title": "Granted Permission, Exercise, and Non-Prohibition",
-      "line_start": 9985,
-      "line_end": 10324,
+      "line_start": 10155,
+      "line_end": 10494,
       "parent_chunk": "by_pattern/A.2.8.PER.md",
       "child_chunks": [
         "by_section/A.2.8.PER/A.2.8.PER__001_intro.md",
@@ -827,8 +858,8 @@
     {
       "pattern_id": "A.2.8.RT",
       "pattern_title": "Establish Who Can Require or Change What",
-      "line_start": 10325,
-      "line_end": 10405,
+      "line_start": 10495,
+      "line_end": 10575,
       "parent_chunk": "by_pattern/A.2.8.RT.md",
       "child_chunks": [
         "by_section/A.2.8.RT/A.2.8.RT__001_intro.md",
@@ -858,8 +889,8 @@
     {
       "pattern_id": "A.2.9",
       "pattern_title": "U.SpeechAct — Communicative Work and Its Intended Use",
-      "line_start": 10406,
-      "line_end": 10846,
+      "line_start": 10576,
+      "line_end": 11016,
       "parent_chunk": "by_pattern/A.2.9.md",
       "child_chunks": [
         "by_section/A.2.9/A.2.9__001_intro.md",
@@ -914,8 +945,8 @@
     {
       "pattern_id": "A.3",
       "pattern_title": "Transformer Quartet: Distinguish Work, Performer, Method and Method Description",
-      "line_start": 10847,
-      "line_end": 11074,
+      "line_start": 11017,
+      "line_end": 11244,
       "parent_chunk": "by_pattern/A.3.md",
       "child_chunks": [
         "by_section/A.3/A.3__001_intro.md",
@@ -952,8 +983,8 @@
     {
       "pattern_id": "A.3.1",
       "pattern_title": "U.Method: Reusable Way of Doing with Explicit Applicability",
-      "line_start": 11075,
-      "line_end": 11611,
+      "line_start": 11245,
+      "line_end": 11783,
       "parent_chunk": "by_pattern/A.3.1.md",
       "child_chunks": [
         "by_section/A.3.1/A.3.1__001_intro.md",
@@ -1001,8 +1032,8 @@
     {
       "pattern_id": "A.3.1.MR",
       "pattern_title": "Candidate-Method Recovery from Work Evidence",
-      "line_start": 11612,
-      "line_end": 11843,
+      "line_start": 11784,
+      "line_end": 12015,
       "parent_chunk": "by_pattern/A.3.1.MR.md",
       "child_chunks": [
         "by_section/A.3.1.MR/A.3.1.MR__001_intro.md",
@@ -1039,8 +1070,8 @@
     {
       "pattern_id": "A.3.1.DR",
       "pattern_title": "Recover Method Contributions from Documentary Sources",
-      "line_start": 11844,
-      "line_end": 12082,
+      "line_start": 12016,
+      "line_end": 12254,
       "parent_chunk": "by_pattern/A.3.1.DR.md",
       "child_chunks": [
         "by_section/A.3.1.DR/A.3.1.DR__001_intro.md",
@@ -1069,8 +1100,8 @@
     {
       "pattern_id": "A.3.1.QM",
       "pattern_title": "Qualify a Method for Its Intended Contribution",
-      "line_start": 12083,
-      "line_end": 12273,
+      "line_start": 12255,
+      "line_end": 12445,
       "parent_chunk": "by_pattern/A.3.1.QM.md",
       "child_chunks": [
         "by_section/A.3.1.QM/A.3.1.QM__001_intro.md",
@@ -1103,8 +1134,8 @@
     {
       "pattern_id": "A.3.1.WT",
       "pattern_title": "Design and Interpret a Method Work Trial",
-      "line_start": 12274,
-      "line_end": 12561,
+      "line_start": 12446,
+      "line_end": 12733,
       "parent_chunk": "by_pattern/A.3.1.WT.md",
       "child_chunks": [
         "by_section/A.3.1.WT/A.3.1.WT__001_intro.md",
@@ -1135,8 +1166,8 @@
     {
       "pattern_id": "A.3.1.CC",
       "pattern_title": "Check the Coherence of a Method Claim",
-      "line_start": 12562,
-      "line_end": 12798,
+      "line_start": 12734,
+      "line_end": 12970,
       "parent_chunk": "by_pattern/A.3.1.CC.md",
       "child_chunks": [
         "by_section/A.3.1.CC/A.3.1.CC__001_intro.md",
@@ -1167,8 +1198,8 @@
     {
       "pattern_id": "A.3.1.FT",
       "pattern_title": "Qualify Method Fit and Transfer",
-      "line_start": 12799,
-      "line_end": 13057,
+      "line_start": 12971,
+      "line_end": 13229,
       "parent_chunk": "by_pattern/A.3.1.FT.md",
       "child_chunks": [
         "by_section/A.3.1.FT/A.3.1.FT__001_intro.md",
@@ -1198,8 +1229,8 @@
     {
       "pattern_id": "A.3.1.MV",
       "pattern_title": "Construct and Maintain a Method Variant",
-      "line_start": 13058,
-      "line_end": 13287,
+      "line_start": 13230,
+      "line_end": 13459,
       "parent_chunk": "by_pattern/A.3.1.MV.md",
       "child_chunks": [
         "by_section/A.3.1.MV/A.3.1.MV__001_intro.md",
@@ -1230,8 +1261,8 @@
     {
       "pattern_id": "A.3.1.MI",
       "pattern_title": "Introduce a Method into Practice and Decide What to Keep or Change",
-      "line_start": 13288,
-      "line_end": 13558,
+      "line_start": 13460,
+      "line_end": 13730,
       "parent_chunk": "by_pattern/A.3.1.MI.md",
       "child_chunks": [
         "by_section/A.3.1.MI/A.3.1.MI__001_intro.md",
@@ -1262,8 +1293,8 @@
     {
       "pattern_id": "A.3.2",
       "pattern_title": "U.MethodDescription: Description Episteme for a Way of Doing",
-      "line_start": 13559,
-      "line_end": 13887,
+      "line_start": 13731,
+      "line_end": 14059,
       "parent_chunk": "by_pattern/A.3.2.md",
       "child_chunks": [
         "by_section/A.3.2/A.3.2__001_intro.md",
@@ -1325,8 +1356,8 @@
     {
       "pattern_id": "A.3.2.DE",
       "pattern_title": "Describe a Method for Its Intended Use",
-      "line_start": 13888,
-      "line_end": 14105,
+      "line_start": 14060,
+      "line_end": 14277,
       "parent_chunk": "by_pattern/A.3.2.DE.md",
       "child_chunks": [
         "by_section/A.3.2.DE/A.3.2.DE__001_intro.md",
@@ -1356,8 +1387,8 @@
     {
       "pattern_id": "A.3.3",
       "pattern_title": "U.Dynamics: State-Space and Transition-Law Episteme",
-      "line_start": 14106,
-      "line_end": 14460,
+      "line_start": 14278,
+      "line_end": 14632,
       "parent_chunk": "by_pattern/A.3.3.md",
       "child_chunks": [
         "by_section/A.3.3/A.3.3__001_intro.md",
@@ -1412,8 +1443,8 @@
     {
       "pattern_id": "A.3.3.CC",
       "pattern_title": "Construct a Configuration Description under Constraints",
-      "line_start": 14461,
-      "line_end": 14707,
+      "line_start": 14633,
+      "line_end": 14879,
       "parent_chunk": "by_pattern/A.3.3.CC.md",
       "child_chunks": [
         "by_section/A.3.3.CC/A.3.3.CC__001_intro.md",
@@ -1447,8 +1478,8 @@
     {
       "pattern_id": "A.3.3.TR",
       "pattern_title": "Construct a Rule for State Change",
-      "line_start": 14708,
-      "line_end": 15005,
+      "line_start": 14880,
+      "line_end": 15177,
       "parent_chunk": "by_pattern/A.3.3.TR.md",
       "child_chunks": [
         "by_section/A.3.3.TR/A.3.3.TR__001_intro.md",
@@ -1482,8 +1513,8 @@
     {
       "pattern_id": "A.3.3.PI",
       "pattern_title": "Retain the Information Needed for Prediction",
-      "line_start": 15006,
-      "line_end": 15295,
+      "line_start": 15178,
+      "line_end": 15467,
       "parent_chunk": "by_pattern/A.3.3.PI.md",
       "child_chunks": [
         "by_section/A.3.3.PI/A.3.3.PI__001_intro.md",
@@ -1516,8 +1547,8 @@
     {
       "pattern_id": "A.3.4",
       "pattern_title": "U.Transformation: Actual Bounded Change Under Conditions",
-      "line_start": 15296,
-      "line_end": 15674,
+      "line_start": 15468,
+      "line_end": 15846,
       "parent_chunk": "by_pattern/A.3.4.md",
       "child_chunks": [
         "by_section/A.3.4/A.3.4__001_intro.md",
@@ -1580,8 +1611,8 @@
     {
       "pattern_id": "A.3.4.P",
       "pattern_title": "Transformation Wording Repair: Recover Objects and Claims",
-      "line_start": 15675,
-      "line_end": 15923,
+      "line_start": 15847,
+      "line_end": 16095,
       "parent_chunk": "by_pattern/A.3.4.P.md",
       "child_chunks": [
         "by_section/A.3.4.P/A.3.4.P__001_intro.md",
@@ -1634,8 +1665,8 @@
     {
       "pattern_id": "A.4",
       "pattern_title": "Compare a System's Intended Design with Its Operating Conditions",
-      "line_start": 15924,
-      "line_end": 16114,
+      "line_start": 16096,
+      "line_end": 16286,
       "parent_chunk": "by_pattern/A.4.md",
       "child_chunks": [
         "by_section/A.4/A.4__001_intro.md",
@@ -1670,8 +1701,8 @@
     {
       "pattern_id": "A.5",
       "pattern_title": "Open-Ended FPF Kernel and Extension Layering",
-      "line_start": 16115,
-      "line_end": 16150,
+      "line_start": 16287,
+      "line_end": 16322,
       "parent_chunk": "by_pattern/A.5.md",
       "child_chunks": [
         "by_section/A.5/A.5__001_intro.md",
@@ -1694,8 +1725,8 @@
     {
       "pattern_id": "A.6",
       "pattern_title": "Signature Stack: Classify and Place Boundary Claims",
-      "line_start": 16151,
-      "line_end": 16843,
+      "line_start": 16323,
+      "line_end": 17015,
       "parent_chunk": "by_pattern/A.6.md",
       "child_chunks": [
         "by_section/A.6/A.6__001_intro.md",
@@ -1761,8 +1792,8 @@
     {
       "pattern_id": "A.6.RSIG",
       "pattern_title": "Recognition Signatures: Find the Defining Episteme for a Description",
-      "line_start": 16844,
-      "line_end": 17197,
+      "line_start": 17016,
+      "line_end": 17369,
       "parent_chunk": "by_pattern/A.6.RSIG.md",
       "child_chunks": [
         "by_section/A.6.RSIG/A.6.RSIG__001_intro.md",
@@ -1797,8 +1828,8 @@
     {
       "pattern_id": "A.6.B",
       "pattern_title": "Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)",
-      "line_start": 17198,
-      "line_end": 18095,
+      "line_start": 17370,
+      "line_end": 18267,
       "parent_chunk": "by_pattern/A.6.B.md",
       "child_chunks": [
         "by_section/A.6.B/A.6.B__001_intro.md",
@@ -1889,8 +1920,8 @@
     {
       "pattern_id": "A.6.C",
       "pattern_title": "Contract Unpacking for Boundaries",
-      "line_start": 18096,
-      "line_end": 18633,
+      "line_start": 18268,
+      "line_end": 18805,
       "parent_chunk": "by_pattern/A.6.C.md",
       "child_chunks": [
         "by_section/A.6.C/A.6.C__001_intro.md",
@@ -1953,8 +1984,8 @@
     {
       "pattern_id": "A.6.CO",
       "pattern_title": "Design Cooperation Between Autonomous Agents",
-      "line_start": 18634,
-      "line_end": 18792,
+      "line_start": 18806,
+      "line_end": 18966,
       "parent_chunk": "by_pattern/A.6.CO.md",
       "child_chunks": [
         "by_section/A.6.CO/A.6.CO__001_intro.md",
@@ -1990,8 +2021,8 @@
     {
       "pattern_id": "A.6.CO.NET",
       "pattern_title": "Design an Offer Through a Group or Intermediary",
-      "line_start": 18793,
-      "line_end": 18917,
+      "line_start": 18967,
+      "line_end": 19091,
       "parent_chunk": "by_pattern/A.6.CO.NET.md",
       "child_chunks": [
         "by_section/A.6.CO.NET/A.6.CO.NET__001_intro.md",
@@ -2027,8 +2058,8 @@
     {
       "pattern_id": "A.6.CO.AL",
       "pattern_title": "Align What Participants Can Conclude About an Undertaking",
-      "line_start": 18918,
-      "line_end": 19023,
+      "line_start": 19092,
+      "line_end": 19197,
       "parent_chunk": "by_pattern/A.6.CO.AL.md",
       "child_chunks": [
         "by_section/A.6.CO.AL/A.6.CO.AL__001_intro.md",
@@ -2063,8 +2094,8 @@
     {
       "pattern_id": "A.6.CO.ST",
       "pattern_title": "Coordinate Through the Work Itself",
-      "line_start": 19024,
-      "line_end": 19120,
+      "line_start": 19198,
+      "line_end": 19294,
       "parent_chunk": "by_pattern/A.6.CO.ST.md",
       "child_chunks": [
         "by_section/A.6.CO.ST/A.6.CO.ST__001_intro.md",
@@ -2099,8 +2130,8 @@
     {
       "pattern_id": "A.6.CO.FIX",
       "pattern_title": "Make Local Corrections Work Together",
-      "line_start": 19121,
-      "line_end": 19228,
+      "line_start": 19295,
+      "line_end": 19402,
       "parent_chunk": "by_pattern/A.6.CO.FIX.md",
       "child_chunks": [
         "by_section/A.6.CO.FIX/A.6.CO.FIX__001_intro.md",
@@ -2136,8 +2167,8 @@
     {
       "pattern_id": "A.6.CO.RE",
       "pattern_title": "Decide What to Rely On and What to Check",
-      "line_start": 19229,
-      "line_end": 19351,
+      "line_start": 19403,
+      "line_end": 19525,
       "parent_chunk": "by_pattern/A.6.CO.RE.md",
       "child_chunks": [
         "by_section/A.6.CO.RE/A.6.CO.RE__001_intro.md",
@@ -2174,8 +2205,8 @@
     {
       "pattern_id": "A.6.RO",
       "pattern_title": "Choose Which Reporting Options to Offer Together",
-      "line_start": 19352,
-      "line_end": 19601,
+      "line_start": 19526,
+      "line_end": 19775,
       "parent_chunk": "by_pattern/A.6.RO.md",
       "child_chunks": [
         "by_section/A.6.RO/A.6.RO__001_intro.md",
@@ -2204,8 +2235,8 @@
     {
       "pattern_id": "A.6.REL",
       "pattern_title": "Relation Obtaining and Individuation: Distinguish Occurrences When Needed",
-      "line_start": 19602,
-      "line_end": 20082,
+      "line_start": 19776,
+      "line_end": 20256,
       "parent_chunk": "by_pattern/A.6.REL.md",
       "child_chunks": [
         "by_section/A.6.REL/A.6.REL__001_intro.md",
@@ -2237,8 +2268,8 @@
     {
       "pattern_id": "A.6.0",
       "pattern_title": "U.Signature - Reusable Law-Governed Declaration Episteme",
-      "line_start": 20083,
-      "line_end": 20653,
+      "line_start": 20257,
+      "line_end": 20827,
       "parent_chunk": "by_pattern/A.6.0.md",
       "child_chunks": [
         "by_section/A.6.0/A.6.0__001_intro.md",
@@ -2288,8 +2319,8 @@
     {
       "pattern_id": "A.6.1",
       "pattern_title": "U.Mechanism - Reusable Law-Governed Operation Declaration",
-      "line_start": 20654,
-      "line_end": 21296,
+      "line_start": 20828,
+      "line_end": 21470,
       "parent_chunk": "by_pattern/A.6.1.md",
       "child_chunks": [
         "by_section/A.6.1/A.6.1__001_intro.md",
@@ -2349,8 +2380,8 @@
     {
       "pattern_id": "A.6.2",
       "pattern_title": "Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes",
-      "line_start": 21297,
-      "line_end": 21767,
+      "line_start": 21471,
+      "line_end": 21941,
       "parent_chunk": "by_pattern/A.6.2.md",
       "child_chunks": [
         "by_section/A.6.2/A.6.2__001_intro.md",
@@ -2391,8 +2422,8 @@
     {
       "pattern_id": "A.6.3",
       "pattern_title": "Episteme viewing - EntityOfConcern-preserving episteme construction",
-      "line_start": 21768,
-      "line_end": 22029,
+      "line_start": 21942,
+      "line_end": 22203,
       "parent_chunk": "by_pattern/A.6.3.md",
       "child_chunks": [
         "by_section/A.6.3/A.6.3__001_intro.md",
@@ -2428,8 +2459,8 @@
     {
       "pattern_id": "A.6.3.CSC",
       "pattern_title": "Controlled Semantic Coarsening: Shorten an Account for a Bounded Use",
-      "line_start": 22030,
-      "line_end": 22401,
+      "line_start": 22204,
+      "line_end": 22575,
       "parent_chunk": "by_pattern/A.6.3.CSC.md",
       "child_chunks": [
         "by_section/A.6.3.CSC/A.6.3.CSC__001_intro.md",
@@ -2470,8 +2501,8 @@
     {
       "pattern_id": "A.6.3.CR",
       "pattern_title": "ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression",
-      "line_start": 22402,
-      "line_end": 22778,
+      "line_start": 22576,
+      "line_end": 22952,
       "parent_chunk": "by_pattern/A.6.3.CR.md",
       "child_chunks": [
         "by_section/A.6.3.CR/A.6.3.CR__001_intro.md",
@@ -2514,8 +2545,8 @@
     {
       "pattern_id": "A.6.3.RT",
       "pattern_title": "Representation Transition: Change Representation of the Same EntityOfConcern",
-      "line_start": 22779,
-      "line_end": 23306,
+      "line_start": 22953,
+      "line_end": 23480,
       "parent_chunk": "by_pattern/A.6.3.RT.md",
       "child_chunks": [
         "by_section/A.6.3.RT/A.6.3.RT__001_intro.md",
@@ -2573,8 +2604,8 @@
     {
       "pattern_id": "A.6.3.RT.OE",
       "pattern_title": "Construct an Operative Expression",
-      "line_start": 23307,
-      "line_end": 23816,
+      "line_start": 23481,
+      "line_end": 23990,
       "parent_chunk": "by_pattern/A.6.3.RT.OE.md",
       "child_chunks": [
         "by_section/A.6.3.RT.OE/A.6.3.RT.OE__001_intro.md",
@@ -2607,8 +2638,8 @@
     {
       "pattern_id": "A.6.3.RT.OE.LR",
       "pattern_title": "Express and Reconstruct a Line of Reasoning",
-      "line_start": 23817,
-      "line_end": 24199,
+      "line_start": 23991,
+      "line_end": 24373,
       "parent_chunk": "by_pattern/A.6.3.RT.OE.LR.md",
       "child_chunks": [
         "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__001_intro.md",
@@ -2638,8 +2669,8 @@
     {
       "pattern_id": "A.6.3.NAR",
       "pattern_title": "Structure-to-Narrative Rendering",
-      "line_start": 24200,
-      "line_end": 24675,
+      "line_start": 24374,
+      "line_end": 24849,
       "parent_chunk": "by_pattern/A.6.3.NAR.md",
       "child_chunks": [
         "by_section/A.6.3.NAR/A.6.3.NAR__001_intro.md",
@@ -2689,8 +2720,8 @@
     {
       "pattern_id": "A.6.4",
       "pattern_title": "EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities",
-      "line_start": 24676,
-      "line_end": 24950,
+      "line_start": 24850,
+      "line_end": 25124,
       "parent_chunk": "by_pattern/A.6.4.md",
       "child_chunks": [
         "by_section/A.6.4/A.6.4__001_intro.md",
@@ -2736,8 +2767,8 @@
     {
       "pattern_id": "A.6.P",
       "pattern_title": "Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims",
-      "line_start": 24951,
-      "line_end": 25512,
+      "line_start": 25125,
+      "line_end": 25686,
       "parent_chunk": "by_pattern/A.6.P.md",
       "child_chunks": [
         "by_section/A.6.P/A.6.P__001_intro.md",
@@ -2783,8 +2814,8 @@
     {
       "pattern_id": "A.6.P.RI",
       "pattern_title": "Recover Agent-Relative References for Action",
-      "line_start": 25513,
-      "line_end": 25708,
+      "line_start": 25687,
+      "line_end": 25882,
       "parent_chunk": "by_pattern/A.6.P.RI.md",
       "child_chunks": [
         "by_section/A.6.P.RI/A.6.P.RI__001_intro.md",
@@ -2814,8 +2845,8 @@
     {
       "pattern_id": "A.6.P.WMR",
       "pattern_title": "Relation Recovery for Method and Work Claims",
-      "line_start": 25709,
-      "line_end": 26199,
+      "line_start": 25883,
+      "line_end": 26373,
       "parent_chunk": "by_pattern/A.6.P.WMR.md",
       "child_chunks": [
         "by_section/A.6.P.WMR/A.6.P.WMR__001_intro.md",
@@ -2858,8 +2889,8 @@
     {
       "pattern_id": "A.6.RCD",
       "pattern_title": "Relation Claim Derivation and Relation-Kind Admission",
-      "line_start": 26200,
-      "line_end": 26623,
+      "line_start": 26374,
+      "line_end": 26797,
       "parent_chunk": "by_pattern/A.6.RCD.md",
       "child_chunks": [
         "by_section/A.6.RCD/A.6.RCD__001_intro.md",
@@ -2901,8 +2932,8 @@
     {
       "pattern_id": "A.6.RSIR",
       "pattern_title": "Relation, Signature, Interface, Role, and Slot Precision Restoration",
-      "line_start": 26624,
-      "line_end": 26874,
+      "line_start": 26798,
+      "line_end": 27048,
       "parent_chunk": "by_pattern/A.6.RSIR.md",
       "child_chunks": [
         "by_section/A.6.RSIR/A.6.RSIR__001_intro.md",
@@ -2968,8 +2999,8 @@
     {
       "pattern_id": "A.6.A",
       "pattern_title": "Affordance and Action-Invitation Precision Restoration (ACT-INV)",
-      "line_start": 26875,
-      "line_end": 27498,
+      "line_start": 27049,
+      "line_end": 27672,
       "parent_chunk": "by_pattern/A.6.A.md",
       "child_chunks": [
         "by_section/A.6.A/A.6.A__001_intro.md",
@@ -3026,8 +3057,8 @@
     {
       "pattern_id": "A.6.F",
       "pattern_title": "Function and Functional Precision Restoration (RPR-FUNCTION)",
-      "line_start": 27499,
-      "line_end": 27918,
+      "line_start": 27673,
+      "line_end": 28092,
       "parent_chunk": "by_pattern/A.6.F.md",
       "child_chunks": [
         "by_section/A.6.F/A.6.F__001_intro.md",
@@ -3104,8 +3135,8 @@
     {
       "pattern_id": "A.6.M",
       "pattern_title": "Module and Interface Claim Repair",
-      "line_start": 27919,
-      "line_end": 28335,
+      "line_start": 28093,
+      "line_end": 28509,
       "parent_chunk": "by_pattern/A.6.M.md",
       "child_chunks": [
         "by_section/A.6.M/A.6.M__001_intro.md",
@@ -3159,8 +3190,8 @@
     {
       "pattern_id": "A.6.5",
       "pattern_title": "Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline",
-      "line_start": 28336,
-      "line_end": 28698,
+      "line_start": 28510,
+      "line_end": 28872,
       "parent_chunk": "by_pattern/A.6.5.md",
       "child_chunks": [
         "by_section/A.6.5/A.6.5__001_intro.md",
@@ -3195,8 +3226,8 @@
     {
       "pattern_id": "A.6.6",
       "pattern_title": "Base Declaration Discipline: Say What Something Depends On",
-      "line_start": 28699,
-      "line_end": 29139,
+      "line_start": 28873,
+      "line_end": 29313,
       "parent_chunk": "by_pattern/A.6.6.md",
       "child_chunks": [
         "by_section/A.6.6/A.6.6__001_intro.md",
@@ -3243,8 +3274,8 @@
     {
       "pattern_id": "A.6.7",
       "pattern_title": "MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms",
-      "line_start": 29140,
-      "line_end": 29594,
+      "line_start": 29314,
+      "line_end": 29768,
       "parent_chunk": "by_pattern/A.6.7.md",
       "child_chunks": [
         "by_section/A.6.7/A.6.7__001_intro.md",
@@ -3291,8 +3322,8 @@
     {
       "pattern_id": "A.6.9",
       "pattern_title": "Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)",
-      "line_start": 29595,
-      "line_end": 29958,
+      "line_start": 29769,
+      "line_end": 30132,
       "parent_chunk": "by_pattern/A.6.9.md",
       "child_chunks": [
         "by_section/A.6.9/A.6.9__001_intro.md",
@@ -3357,8 +3388,8 @@
     {
       "pattern_id": "A.6.S",
       "pattern_title": "TargetSignature and optional ConstructorSignature - demand-driven signature engineering",
-      "line_start": 29959,
-      "line_end": 30306,
+      "line_start": 30133,
+      "line_end": 30480,
       "parent_chunk": "by_pattern/A.6.S.md",
       "child_chunks": [
         "by_section/A.6.S/A.6.S__001_intro.md",
@@ -3407,8 +3438,8 @@
     {
       "pattern_id": "A.6.H",
       "pattern_title": "Wholeness Language Unpacking — RPR-WHOLE",
-      "line_start": 30307,
-      "line_end": 30626,
+      "line_start": 30481,
+      "line_end": 30800,
       "parent_chunk": "by_pattern/A.6.H.md",
       "child_chunks": [
         "by_section/A.6.H/A.6.H__001_intro.md",
@@ -3479,8 +3510,8 @@
     {
       "pattern_id": "A.7",
       "pattern_title": "Distinction: Repair Conflations of FPF Objects (Clarity Lattice)",
-      "line_start": 30627,
-      "line_end": 30997,
+      "line_start": 30801,
+      "line_end": 31171,
       "parent_chunk": "by_pattern/A.7.md",
       "child_chunks": [
         "by_section/A.7/A.7__001_intro.md",
@@ -3538,8 +3569,8 @@
     {
       "pattern_id": "A.7.1",
       "pattern_title": "Consequence-Guided Ontological Problem Solving",
-      "line_start": 30998,
-      "line_end": 31181,
+      "line_start": 31172,
+      "line_end": 31355,
       "parent_chunk": "by_pattern/A.7.1.md",
       "child_chunks": [
         "by_section/A.7.1/A.7.1__001_intro.md",
@@ -3578,8 +3609,8 @@
     {
       "pattern_id": "A.7.2",
       "pattern_title": "FPF Ontology-Premise Reconciliation",
-      "line_start": 31182,
-      "line_end": 31420,
+      "line_start": 31356,
+      "line_end": 31594,
       "parent_chunk": "by_pattern/A.7.2.md",
       "child_chunks": [
         "by_section/A.7.2/A.7.2__001_intro.md",
@@ -3622,8 +3653,8 @@
     {
       "pattern_id": "A.7.CP",
       "pattern_title": "Constructive-Premise Compact and Reasoning-Basis Use",
-      "line_start": 31421,
-      "line_end": 31631,
+      "line_start": 31595,
+      "line_end": 31805,
       "parent_chunk": "by_pattern/A.7.CP.md",
       "child_chunks": [
         "by_section/A.7.CP/A.7.CP__001_intro.md",
@@ -3659,8 +3690,8 @@
     {
       "pattern_id": "A.8",
       "pattern_title": "Universal Core Principle: Test a U-Kind Across Domains",
-      "line_start": 31632,
-      "line_end": 31802,
+      "line_start": 31806,
+      "line_end": 31976,
       "parent_chunk": "by_pattern/A.8.md",
       "child_chunks": [
         "by_section/A.8/A.8__001_intro.md",
@@ -3697,8 +3728,8 @@
     {
       "pattern_id": "A.9",
       "pattern_title": "Choose and Check an Aggregation Law for the Intended Result",
-      "line_start": 31803,
-      "line_end": 31951,
+      "line_start": 31977,
+      "line_end": 32125,
       "parent_chunk": "by_pattern/A.9.md",
       "child_chunks": [
         "by_section/A.9/A.9__001_intro.md",
@@ -3735,8 +3766,8 @@
     {
       "pattern_id": "A.10",
       "pattern_title": "Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph",
-      "line_start": 31952,
-      "line_end": 32387,
+      "line_start": 32126,
+      "line_end": 32561,
       "parent_chunk": "by_pattern/A.10.md",
       "child_chunks": [
         "by_section/A.10/A.10__001_intro.md",
@@ -3799,8 +3830,8 @@
     {
       "pattern_id": "A.10.1",
       "pattern_title": "Revalidate Affected Uses When a Relied-on Source Changes",
-      "line_start": 32388,
-      "line_end": 32745,
+      "line_start": 32562,
+      "line_end": 32919,
       "parent_chunk": "by_pattern/A.10.1.md",
       "child_chunks": [
         "by_section/A.10.1/A.10.1__001_intro.md",
@@ -3833,8 +3864,8 @@
     {
       "pattern_id": "A.11",
       "pattern_title": "Ontological Parsimony",
-      "line_start": 32746,
-      "line_end": 32910,
+      "line_start": 32920,
+      "line_end": 33084,
       "parent_chunk": "by_pattern/A.11.md",
       "child_chunks": [
         "by_section/A.11/A.11__001_intro.md",
@@ -3869,8 +3900,8 @@
     {
       "pattern_id": "A.11.OP",
       "pattern_title": "Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory",
-      "line_start": 32911,
-      "line_end": 33186,
+      "line_start": 33085,
+      "line_end": 33360,
       "parent_chunk": "by_pattern/A.11.OP.md",
       "child_chunks": [
         "by_section/A.11.OP/A.11.OP__001_intro.md",
@@ -3913,8 +3944,8 @@
     {
       "pattern_id": "A.12",
       "pattern_title": "Acting-Side Externalization and Reflexive Split: Identify Who Acts on What",
-      "line_start": 33187,
-      "line_end": 33520,
+      "line_start": 33361,
+      "line_end": 33694,
       "parent_chunk": "by_pattern/A.12.md",
       "child_chunks": [
         "by_section/A.12/A.12__001_intro.md",
@@ -3961,8 +3992,8 @@
     {
       "pattern_id": "A.13",
       "pattern_title": "The Agential Role & Agency Spectrum",
-      "line_start": 33521,
-      "line_end": 33747,
+      "line_start": 33695,
+      "line_end": 33923,
       "parent_chunk": "by_pattern/A.13.md",
       "child_chunks": [
         "by_section/A.13/A.13__001_intro.md",
@@ -4008,8 +4039,8 @@
     {
       "pattern_id": "A.13.IP",
       "pattern_title": "Infer an Agent’s Policy or Aim from Its Actions",
-      "line_start": 33748,
-      "line_end": 33858,
+      "line_start": 33924,
+      "line_end": 34034,
       "parent_chunk": "by_pattern/A.13.IP.md",
       "child_chunks": [
         "by_section/A.13.IP/A.13.IP__001_intro.md",
@@ -4046,8 +4077,8 @@
     {
       "pattern_id": "A.14",
       "pattern_title": "Mereology: Components, Portions, Aspects & Phases",
-      "line_start": 33859,
-      "line_end": 34244,
+      "line_start": 34035,
+      "line_end": 34420,
       "parent_chunk": "by_pattern/A.14.md",
       "child_chunks": [
         "by_section/A.14/A.14__001_intro.md",
@@ -4112,8 +4143,8 @@
     {
       "pattern_id": "A.15",
       "pattern_title": "System-Role–Method–Work Alignment",
-      "line_start": 34245,
-      "line_end": 34668,
+      "line_start": 34421,
+      "line_end": 34844,
       "parent_chunk": "by_pattern/A.15.md",
       "child_chunks": [
         "by_section/A.15/A.15__001_intro.md",
@@ -4192,8 +4223,8 @@
     {
       "pattern_id": "A.15.1",
       "pattern_title": "U.Work: Dated Performed Work Occurrence",
-      "line_start": 34669,
-      "line_end": 35312,
+      "line_start": 34845,
+      "line_end": 35488,
       "parent_chunk": "by_pattern/A.15.1.md",
       "child_chunks": [
         "by_section/A.15.1/A.15.1__001_intro.md",
@@ -4265,8 +4296,8 @@
     {
       "pattern_id": "A.15.2",
       "pattern_title": "U.WorkPlan: Plan Content for Coordinating Future Work",
-      "line_start": 35313,
-      "line_end": 35651,
+      "line_start": 35489,
+      "line_end": 35829,
       "parent_chunk": "by_pattern/A.15.2.md",
       "child_chunks": [
         "by_section/A.15.2/A.15.2__001_intro.md",
@@ -4337,8 +4368,8 @@
     {
       "pattern_id": "A.15.3",
       "pattern_title": "SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member",
-      "line_start": 35652,
-      "line_end": 36016,
+      "line_start": 35830,
+      "line_end": 36194,
       "parent_chunk": "by_pattern/A.15.3.md",
       "child_chunks": [
         "by_section/A.15.3/A.15.3__001_intro.md",
@@ -4389,8 +4420,8 @@
     {
       "pattern_id": "A.15.4",
       "pattern_title": "Work-Relevant Appearance-Based Reliance Repair",
-      "line_start": 36017,
-      "line_end": 36403,
+      "line_start": 36195,
+      "line_end": 36581,
       "parent_chunk": "by_pattern/A.15.4.md",
       "child_chunks": [
         "by_section/A.15.4/A.15.4__001_intro.md",
@@ -4453,8 +4484,8 @@
     {
       "pattern_id": "A.15.5",
       "pattern_title": "Work-Entry Readiness and Full-Kit Preparation",
-      "line_start": 36404,
-      "line_end": 36660,
+      "line_start": 36582,
+      "line_end": 36838,
       "parent_chunk": "by_pattern/A.15.5.md",
       "child_chunks": [
         "by_section/A.15.5/A.15.5__001_intro.md",
@@ -4510,8 +4541,8 @@
     {
       "pattern_id": "A.15.6",
       "pattern_title": "Recover What Project, Process, or Case Wording Refers To",
-      "line_start": 36661,
-      "line_end": 37136,
+      "line_start": 36839,
+      "line_end": 37314,
       "parent_chunk": "by_pattern/A.15.6.md",
       "child_chunks": [
         "by_section/A.15.6/A.15.6__001_intro.md",
@@ -4559,8 +4590,8 @@
     {
       "pattern_id": "A.15.7",
       "pattern_title": "Situation-Responsive Work Steering and Next-Action Selection",
-      "line_start": 37137,
-      "line_end": 37408,
+      "line_start": 37315,
+      "line_end": 37586,
       "parent_chunk": "by_pattern/A.15.7.md",
       "child_chunks": [
         "by_section/A.15.7/A.15.7__001_intro.md",
@@ -4600,8 +4631,8 @@
     {
       "pattern_id": "A.15.8",
       "pattern_title": "Work-Performance Configuration and Recovery Testing",
-      "line_start": 37409,
-      "line_end": 37776,
+      "line_start": 37587,
+      "line_end": 37954,
       "parent_chunk": "by_pattern/A.15.8.md",
       "child_chunks": [
         "by_section/A.15.8/A.15.8__001_intro.md",
@@ -4649,8 +4680,8 @@
     {
       "pattern_id": "A.15.8.MS",
       "pattern_title": "Configure Methodological Support for Work",
-      "line_start": 37777,
-      "line_end": 38170,
+      "line_start": 37955,
+      "line_end": 38348,
       "parent_chunk": "by_pattern/A.15.8.MS.md",
       "child_chunks": [
         "by_section/A.15.8.MS/A.15.8.MS__001_intro.md",
@@ -4680,8 +4711,8 @@
     {
       "pattern_id": "A.15.9",
       "pattern_title": "Use or Request a Bounded Result from Another Practice",
-      "line_start": 38171,
-      "line_end": 38410,
+      "line_start": 38349,
+      "line_end": 38588,
       "parent_chunk": "by_pattern/A.15.9.md",
       "child_chunks": [
         "by_section/A.15.9/A.15.9__001_intro.md",
@@ -4720,8 +4751,8 @@
     {
       "pattern_id": "A.15.10",
       "pattern_title": "Resume Work",
-      "line_start": 38411,
-      "line_end": 38609,
+      "line_start": 38589,
+      "line_end": 38787,
       "parent_chunk": "by_pattern/A.15.10.md",
       "child_chunks": [
         "by_section/A.15.10/A.15.10__001_intro.md",
@@ -4757,8 +4788,8 @@
     {
       "pattern_id": "A.15.11",
       "pattern_title": "Make Methods Noticeable in Work",
-      "line_start": 38610,
-      "line_end": 38894,
+      "line_start": 38788,
+      "line_end": 39072,
       "parent_chunk": "by_pattern/A.15.11.md",
       "child_chunks": [
         "by_section/A.15.11/A.15.11__001_intro.md",
@@ -4796,8 +4827,8 @@
     {
       "pattern_id": "A.15.PROD",
       "pattern_title": "Production Work, Entity-Identity Inception, and Production Completion Recovery",
-      "line_start": 38895,
-      "line_end": 39502,
+      "line_start": 39073,
+      "line_end": 39680,
       "parent_chunk": "by_pattern/A.15.PROD.md",
       "child_chunks": [
         "by_section/A.15.PROD/A.15.PROD__001_intro.md",
@@ -4842,8 +4873,8 @@
     {
       "pattern_id": "A.16",
       "pattern_title": "Language-State Moves: Choose the Next Publication and Use of a Cue or Claim",
-      "line_start": 39503,
-      "line_end": 39749,
+      "line_start": 39681,
+      "line_end": 39927,
       "parent_chunk": "by_pattern/A.16.md",
       "child_chunks": [
         "by_section/A.16/A.16__001_intro.md",
@@ -4907,8 +4938,8 @@
     {
       "pattern_id": "A.16.0",
       "pattern_title": "Keep an Episteme's Language-State and Publication History Recoverable",
-      "line_start": 39750,
-      "line_end": 40040,
+      "line_start": 39928,
+      "line_end": 40222,
       "parent_chunk": "by_pattern/A.16.0.md",
       "child_chunks": [
         "by_section/A.16.0/A.16.0__001_intro.md",
@@ -4963,8 +4994,8 @@
     {
       "pattern_id": "A.16.1",
       "pattern_title": "PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use",
-      "line_start": 40041,
-      "line_end": 40262,
+      "line_start": 40223,
+      "line_end": 40444,
       "parent_chunk": "by_pattern/A.16.1.md",
       "child_chunks": [
         "by_section/A.16.1/A.16.1__001_intro.md",
@@ -5017,8 +5048,8 @@
     {
       "pattern_id": "A.16.2",
       "pattern_title": "Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication",
-      "line_start": 40263,
-      "line_end": 40448,
+      "line_start": 40445,
+      "line_end": 40630,
       "parent_chunk": "by_pattern/A.16.2.md",
       "child_chunks": [
         "by_section/A.16.2/A.16.2__001_intro.md",
@@ -5068,8 +5099,8 @@
     {
       "pattern_id": "A.17",
       "pattern_title": "Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured",
-      "line_start": 40449,
-      "line_end": 40592,
+      "line_start": 40631,
+      "line_end": 40774,
       "parent_chunk": "by_pattern/A.17.md",
       "child_chunks": [
         "by_section/A.17/A.17__001_intro.md",
@@ -5115,8 +5146,8 @@
     {
       "pattern_id": "A.18",
       "pattern_title": "CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)",
-      "line_start": 40593,
-      "line_end": 40769,
+      "line_start": 40775,
+      "line_end": 40951,
       "parent_chunk": "by_pattern/A.18.md",
       "child_chunks": [
         "by_section/A.18/A.18__001_intro.md",
@@ -5159,8 +5190,8 @@
     {
       "pattern_id": "A.19",
       "pattern_title": "CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)",
-      "line_start": 40770,
-      "line_end": 41203,
+      "line_start": 40952,
+      "line_end": 41385,
       "parent_chunk": "by_pattern/A.19.md",
       "child_chunks": [
         "by_section/A.19/A.19__001_intro.md",
@@ -5219,8 +5250,8 @@
     {
       "pattern_id": "A.19.ECS",
       "pattern_title": "CharacteristicSpace Construction: Define What Counts as Better",
-      "line_start": 41204,
-      "line_end": 41484,
+      "line_start": 41386,
+      "line_end": 41666,
       "parent_chunk": "by_pattern/A.19.ECS.md",
       "child_chunks": [
         "by_section/A.19.ECS/A.19.ECS__001_intro.md",
@@ -5256,8 +5287,8 @@
     {
       "pattern_id": "A.19.SPR",
       "pattern_title": "Repair State and Status Wording",
-      "line_start": 41485,
-      "line_end": 41737,
+      "line_start": 41667,
+      "line_end": 41919,
       "parent_chunk": "by_pattern/A.19.SPR.md",
       "child_chunks": [
         "by_section/A.19.SPR/A.19.SPR__001_intro.md",
@@ -5307,8 +5338,8 @@
     {
       "pattern_id": "A.19.SOURCE-SET-SPACE-SUBSTRATE",
       "pattern_title": "Source-Set and Search/Outcome-Space Substrate",
-      "line_start": 41738,
-      "line_end": 42146,
+      "line_start": 41920,
+      "line_end": 42328,
       "parent_chunk": "by_pattern/A.19.SOURCE-SET-SPACE-SUBSTRATE.md",
       "child_chunks": [
         "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__001_intro.md",
@@ -5359,8 +5390,8 @@
     {
       "pattern_id": "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW",
       "pattern_title": "Interpretive Views of Declared Source Sets and Search/Outcome Spaces",
-      "line_start": 42147,
-      "line_end": 42519,
+      "line_start": 42329,
+      "line_end": 42701,
       "parent_chunk": "by_pattern/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW.md",
       "child_chunks": [
         "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__001_intro.md",
@@ -5411,8 +5442,8 @@
     {
       "pattern_id": "A.19.CN",
       "pattern_title": "CN-frame: Specify and Maintain Comparability and Normalization",
-      "line_start": 42520,
-      "line_end": 42928,
+      "line_start": 42702,
+      "line_end": 43110,
       "parent_chunk": "by_pattern/A.19.CN.md",
       "child_chunks": [
         "by_section/A.19.CN/A.19.CN__001_intro.md",
@@ -5463,8 +5494,8 @@
     {
       "pattern_id": "A.19.CHR",
       "pattern_title": "Shared Rules for Characterization and Selection",
-      "line_start": 42929,
-      "line_end": 43508,
+      "line_start": 43111,
+      "line_end": 43690,
       "parent_chunk": "by_pattern/A.19.CHR.md",
       "child_chunks": [
         "by_section/A.19.CHR/A.19.CHR__001_intro.md",
@@ -5521,8 +5552,8 @@
     {
       "pattern_id": "A.19.UNM",
       "pattern_title": "Normalize Coordinate Values under Declared Invariants",
-      "line_start": 43509,
-      "line_end": 43974,
+      "line_start": 43691,
+      "line_end": 44156,
       "parent_chunk": "by_pattern/A.19.UNM.md",
       "child_chunks": [
         "by_section/A.19.UNM/A.19.UNM__001_intro.md",
@@ -5557,8 +5588,8 @@
     {
       "pattern_id": "A.19.UINDM",
       "pattern_title": "Indicatorization: Select Indicators Under a Declared Policy",
-      "line_start": 43975,
-      "line_end": 44266,
+      "line_start": 44157,
+      "line_end": 44448,
       "parent_chunk": "by_pattern/A.19.UINDM.md",
       "child_chunks": [
         "by_section/A.19.UINDM/A.19.UINDM__001_intro.md",
@@ -5590,8 +5621,8 @@
     {
       "pattern_id": "A.19.USCM",
       "pattern_title": "Scoring Mechanism",
-      "line_start": 44267,
-      "line_end": 44579,
+      "line_start": 44449,
+      "line_end": 44761,
       "parent_chunk": "by_pattern/A.19.USCM.md",
       "child_chunks": [
         "by_section/A.19.USCM/A.19.USCM__001_intro.md",
@@ -5624,8 +5655,8 @@
     {
       "pattern_id": "A.19.ULSAM",
       "pattern_title": "Unified Lawful Scale Aggregation Mechanism",
-      "line_start": 44580,
-      "line_end": 44830,
+      "line_start": 44762,
+      "line_end": 45012,
       "parent_chunk": "by_pattern/A.19.ULSAM.md",
       "child_chunks": [
         "by_section/A.19.ULSAM/A.19.ULSAM__001_intro.md",
@@ -5666,8 +5697,8 @@
     {
       "pattern_id": "A.19.CPM",
       "pattern_title": "Compare Admitted Profiles under a Declared Comparator",
-      "line_start": 44831,
-      "line_end": 45144,
+      "line_start": 45013,
+      "line_end": 45326,
       "parent_chunk": "by_pattern/A.19.CPM.md",
       "child_chunks": [
         "by_section/A.19.CPM/A.19.CPM__001_intro.md",
@@ -5700,8 +5731,8 @@
     {
       "pattern_id": "A.19.SelectorMechanism",
       "pattern_title": "Selection Kernel",
-      "line_start": 45145,
-      "line_end": 45525,
+      "line_start": 45327,
+      "line_end": 45707,
       "parent_chunk": "by_pattern/A.19.SelectorMechanism.md",
       "child_chunks": [
         "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__001_intro.md",
@@ -5748,8 +5779,8 @@
     {
       "pattern_id": "A.20",
       "pattern_title": "Constraint Validity for Transformation Steps",
-      "line_start": 45526,
-      "line_end": 45780,
+      "line_start": 45708,
+      "line_end": 45962,
       "parent_chunk": "by_pattern/A.20.md",
       "child_chunks": [
         "by_section/A.20/A.20__001_intro.md",
@@ -5788,8 +5819,8 @@
     {
       "pattern_id": "A.21",
       "pattern_title": "Gate Decisions from Independent Check Results",
-      "line_start": 45781,
-      "line_end": 46091,
+      "line_start": 45963,
+      "line_end": 46273,
       "parent_chunk": "by_pattern/A.21.md",
       "child_chunks": [
         "by_section/A.21/A.21__001_intro.md",
@@ -5831,8 +5862,8 @@
     {
       "pattern_id": "A.21.AU",
       "pattern_title": "Put Authority Checks Where They Can Still Govern Action",
-      "line_start": 46092,
-      "line_end": 46186,
+      "line_start": 46274,
+      "line_end": 46368,
       "parent_chunk": "by_pattern/A.21.AU.md",
       "child_chunks": [
         "by_section/A.21.AU/A.21.AU__001_intro.md",
@@ -5860,8 +5891,8 @@
     {
       "pattern_id": "A.22",
       "pattern_title": "Structure and Structural Views",
-      "line_start": 46187,
-      "line_end": 46695,
+      "line_start": 46369,
+      "line_end": 46877,
       "parent_chunk": "by_pattern/A.22.md",
       "child_chunks": [
         "by_section/A.22/A.22__001_intro.md",
@@ -5937,8 +5968,8 @@
     {
       "pattern_id": "A.22.CGUS",
       "pattern_title": "Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)",
-      "line_start": 46696,
-      "line_end": 47065,
+      "line_start": 46878,
+      "line_end": 47247,
       "parent_chunk": "by_pattern/A.22.CGUS.md",
       "child_chunks": [
         "by_section/A.22.CGUS/A.22.CGUS__001_intro.md",
@@ -5991,8 +6022,8 @@
     {
       "pattern_id": "B.1",
       "pattern_title": "Holon Aggregation and Part-Whole Construction",
-      "line_start": 47066,
-      "line_end": 47278,
+      "line_start": 47248,
+      "line_end": 47460,
       "parent_chunk": "by_pattern/B.1.md",
       "child_chunks": [
         "by_section/B.1/B.1__001_intro.md",
@@ -6035,8 +6066,8 @@
     {
       "pattern_id": "B.1.1",
       "pattern_title": "Dependency Structure and Relation Grounding",
-      "line_start": 47279,
-      "line_end": 47482,
+      "line_start": 47461,
+      "line_end": 47664,
       "parent_chunk": "by_pattern/B.1.1.md",
       "child_chunks": [
         "by_section/B.1.1/B.1.1__001_intro.md",
@@ -6075,8 +6106,8 @@
     {
       "pattern_id": "B.1.2",
       "pattern_title": "Coordinate Decisions About System Aggregation and Delimitation",
-      "line_start": 47483,
-      "line_end": 47707,
+      "line_start": 47665,
+      "line_end": 47889,
       "parent_chunk": "by_pattern/B.1.2.md",
       "child_chunks": [
         "by_section/B.1.2/B.1.2__001_intro.md",
@@ -6124,8 +6155,8 @@
     {
       "pattern_id": "B.1.3",
       "pattern_title": "Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation",
-      "line_start": 47708,
-      "line_end": 48087,
+      "line_start": 47890,
+      "line_end": 48269,
       "parent_chunk": "by_pattern/B.1.3.md",
       "child_chunks": [
         "by_section/B.1.3/B.1.3__001_intro.md",
@@ -6173,8 +6204,8 @@
     {
       "pattern_id": "B.1.4",
       "pattern_title": "Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)",
-      "line_start": 48088,
-      "line_end": 48377,
+      "line_start": 48270,
+      "line_end": 48559,
       "parent_chunk": "by_pattern/B.1.4.md",
       "child_chunks": [
         "by_section/B.1.4/B.1.4__001_intro.md",
@@ -6219,8 +6250,8 @@
     {
       "pattern_id": "B.1.5",
       "pattern_title": "Gamma_method - Order-Sensitive Method Composition and Work Enactment",
-      "line_start": 48378,
-      "line_end": 48812,
+      "line_start": 48560,
+      "line_end": 48994,
       "parent_chunk": "by_pattern/B.1.5.md",
       "child_chunks": [
         "by_section/B.1.5/B.1.5__001_intro.md",
@@ -6286,8 +6317,8 @@
     {
       "pattern_id": "B.1.5.EW",
       "pattern_title": "Recover How Constituent Actions Enact Encompassing Work",
-      "line_start": 48813,
-      "line_end": 49014,
+      "line_start": 48995,
+      "line_end": 49196,
       "parent_chunk": "by_pattern/B.1.5.EW.md",
       "child_chunks": [
         "by_section/B.1.5.EW/B.1.5.EW__001_intro.md",
@@ -6318,8 +6349,8 @@
     {
       "pattern_id": "B.1.5.RS",
       "pattern_title": "Evaluate a Method Replacement in Its Encompassing Uses",
-      "line_start": 49015,
-      "line_end": 49266,
+      "line_start": 49197,
+      "line_end": 49450,
       "parent_chunk": "by_pattern/B.1.5.RS.md",
       "child_chunks": [
         "by_section/B.1.5.RS/B.1.5.RS__001_intro.md",
@@ -6350,8 +6381,8 @@
     {
       "pattern_id": "B.1.5.CM",
       "pattern_title": "Construct and Qualify a Composite Method",
-      "line_start": 49267,
-      "line_end": 49471,
+      "line_start": 49451,
+      "line_end": 49655,
       "parent_chunk": "by_pattern/B.1.5.CM.md",
       "child_chunks": [
         "by_section/B.1.5.CM/B.1.5.CM__001_intro.md",
@@ -6382,8 +6413,8 @@
     {
       "pattern_id": "B.1.6",
       "pattern_title": "Work-Resource Aggregation",
-      "line_start": 49472,
-      "line_end": 49702,
+      "line_start": 49656,
+      "line_end": 49886,
       "parent_chunk": "by_pattern/B.1.6.md",
       "child_chunks": [
         "by_section/B.1.6/B.1.6__001_intro.md",
@@ -6436,8 +6467,8 @@
     {
       "pattern_id": "B.2",
       "pattern_title": "Meta-Holon Transition - Whole Reidentification",
-      "line_start": 49703,
-      "line_end": 50098,
+      "line_start": 49887,
+      "line_end": 50282,
       "parent_chunk": "by_pattern/B.2.md",
       "child_chunks": [
         "by_section/B.2/B.2__001_intro.md",
@@ -6493,8 +6524,8 @@
     {
       "pattern_id": "B.2.P",
       "pattern_title": "Clarify Emergence and Meta-Holon Transition (MHT) Claims",
-      "line_start": 50099,
-      "line_end": 50351,
+      "line_start": 50283,
+      "line_end": 50535,
       "parent_chunk": "by_pattern/B.2.P.md",
       "child_chunks": [
         "by_section/B.2.P/B.2.P__001_intro.md",
@@ -6549,8 +6580,8 @@
     {
       "pattern_id": "B.2.2",
       "pattern_title": "Test the Proposed New Whole as a System",
-      "line_start": 50352,
-      "line_end": 50573,
+      "line_start": 50536,
+      "line_end": 50757,
       "parent_chunk": "by_pattern/B.2.2.md",
       "child_chunks": [
         "by_section/B.2.2/B.2.2__001_intro.md",
@@ -6600,8 +6631,8 @@
     {
       "pattern_id": "B.2.3",
       "pattern_title": "Meta-Holon Transition With Episteme Result",
-      "line_start": 50574,
-      "line_end": 50823,
+      "line_start": 50758,
+      "line_end": 51007,
       "parent_chunk": "by_pattern/B.2.3.md",
       "child_chunks": [
         "by_section/B.2.3/B.2.3__001_intro.md",
@@ -6645,8 +6676,8 @@
     {
       "pattern_id": "B.2.4",
       "pattern_title": "Do Capability or Functioning Changes Require Whole Reidentification?",
-      "line_start": 50824,
-      "line_end": 50994,
+      "line_start": 51008,
+      "line_end": 51178,
       "parent_chunk": "by_pattern/B.2.4.md",
       "child_chunks": [
         "by_section/B.2.4/B.2.4__001_intro.md",
@@ -6691,8 +6722,8 @@
     {
       "pattern_id": "B.2.5",
       "pattern_title": "Supervisor-Subholon Feedback Relation",
-      "line_start": 50995,
-      "line_end": 51241,
+      "line_start": 51179,
+      "line_end": 51425,
       "parent_chunk": "by_pattern/B.2.5.md",
       "child_chunks": [
         "by_section/B.2.5/B.2.5__001_intro.md",
@@ -6743,8 +6774,8 @@
     {
       "pattern_id": "B.3",
       "pattern_title": "Is This Claim Supported for This Use? — Trust and Assurance Calculus",
-      "line_start": 51242,
-      "line_end": 51594,
+      "line_start": 51426,
+      "line_end": 51782,
       "parent_chunk": "by_pattern/B.3.md",
       "child_chunks": [
         "by_section/B.3/B.3__001_intro.md",
@@ -6793,8 +6824,8 @@
     {
       "pattern_id": "B.3.3",
       "pattern_title": "Assurance Subtypes & Levels",
-      "line_start": 51595,
-      "line_end": 51710,
+      "line_start": 51783,
+      "line_end": 51898,
       "parent_chunk": "by_pattern/B.3.3.md",
       "child_chunks": [
         "by_section/B.3.3/B.3.3__001_intro.md",
@@ -6821,8 +6852,8 @@
     {
       "pattern_id": "B.3.4",
       "pattern_title": "Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt",
-      "line_start": 51711,
-      "line_end": 51868,
+      "line_start": 51899,
+      "line_end": 52056,
       "parent_chunk": "by_pattern/B.3.4.md",
       "child_chunks": [
         "by_section/B.3.4/B.3.4__001_intro.md",
@@ -6851,8 +6882,8 @@
     {
       "pattern_id": "B.3.5",
       "pattern_title": "Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)",
-      "line_start": 51869,
-      "line_end": 52256,
+      "line_start": 52057,
+      "line_end": 52444,
       "parent_chunk": "by_pattern/B.3.5.md",
       "child_chunks": [
         "by_section/B.3.5/B.3.5__001_intro.md",
@@ -6885,8 +6916,8 @@
     {
       "pattern_id": "B.4",
       "pattern_title": "Coordinate Repeated Adaptation (Canonical Evolution Loop)",
-      "line_start": 52257,
-      "line_end": 52474,
+      "line_start": 52445,
+      "line_end": 52664,
       "parent_chunk": "by_pattern/B.4.md",
       "child_chunks": [
         "by_section/B.4/B.4__001_intro.md",
@@ -6919,8 +6950,8 @@
     {
       "pattern_id": "B.4.1",
       "pattern_title": "Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)",
-      "line_start": 52475,
-      "line_end": 52728,
+      "line_start": 52665,
+      "line_end": 52918,
       "parent_chunk": "by_pattern/B.4.1.md",
       "child_chunks": [
         "by_section/B.4.1/B.4.1__001_intro.md",
@@ -6966,8 +6997,8 @@
     {
       "pattern_id": "B.5",
       "pattern_title": "Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)",
-      "line_start": 52729,
-      "line_end": 53212,
+      "line_start": 52919,
+      "line_end": 53402,
       "parent_chunk": "by_pattern/B.5.md",
       "child_chunks": [
         "by_section/B.5/B.5__001_intro.md",
@@ -6998,8 +7029,8 @@
     {
       "pattern_id": "B.5.EA",
       "pattern_title": "Articulate a Distinction from Experience",
-      "line_start": 53213,
-      "line_end": 53390,
+      "line_start": 53403,
+      "line_end": 53580,
       "parent_chunk": "by_pattern/B.5.EA.md",
       "child_chunks": [
         "by_section/B.5.EA/B.5.EA__001_intro.md",
@@ -7029,8 +7060,8 @@
     {
       "pattern_id": "B.5.WN",
       "pattern_title": "Develop Lines of Thought with Notes",
-      "line_start": 53391,
-      "line_end": 53680,
+      "line_start": 53581,
+      "line_end": 53870,
       "parent_chunk": "by_pattern/B.5.WN.md",
       "child_chunks": [
         "by_section/B.5.WN/B.5.WN__001_intro.md",
@@ -7063,8 +7094,8 @@
     {
       "pattern_id": "B.5.MPC",
       "pattern_title": "Connect Physical, Mathematical and Computational Reasoning",
-      "line_start": 53681,
-      "line_end": 54212,
+      "line_start": 53871,
+      "line_end": 54402,
       "parent_chunk": "by_pattern/B.5.MPC.md",
       "child_chunks": [
         "by_section/B.5.MPC/B.5.MPC__001_intro.md",
@@ -7108,8 +7139,8 @@
     {
       "pattern_id": "B.5.MPC.R",
       "pattern_title": "Repair a Physical-Mathematical-Computational Connection",
-      "line_start": 54213,
-      "line_end": 54462,
+      "line_start": 54403,
+      "line_end": 54652,
       "parent_chunk": "by_pattern/B.5.MPC.R.md",
       "child_chunks": [
         "by_section/B.5.MPC.R/B.5.MPC.R__001_intro.md",
@@ -7144,8 +7175,8 @@
     {
       "pattern_id": "B.5.MPC.IC",
       "pattern_title": "Choose Indications and Commands for a Required Physical Effect",
-      "line_start": 54463,
-      "line_end": 54681,
+      "line_start": 54653,
+      "line_end": 54871,
       "parent_chunk": "by_pattern/B.5.MPC.IC.md",
       "child_chunks": [
         "by_section/B.5.MPC.IC/B.5.MPC.IC__001_intro.md",
@@ -7176,8 +7207,8 @@
     {
       "pattern_id": "B.5.RC",
       "pattern_title": "Recover a Construction from Its Description",
-      "line_start": 54682,
-      "line_end": 54924,
+      "line_start": 54872,
+      "line_end": 55114,
       "parent_chunk": "by_pattern/B.5.RC.md",
       "child_chunks": [
         "by_section/B.5.RC/B.5.RC__001_intro.md",
@@ -7208,8 +7239,8 @@
     {
       "pattern_id": "B.5.RA",
       "pattern_title": "Recover an Argument for Use",
-      "line_start": 54925,
-      "line_end": 55315,
+      "line_start": 55115,
+      "line_end": 55505,
       "parent_chunk": "by_pattern/B.5.RA.md",
       "child_chunks": [
         "by_section/B.5.RA/B.5.RA__001_intro.md",
@@ -7242,8 +7273,8 @@
     {
       "pattern_id": "B.5.RR",
       "pattern_title": "Revise Reasoning After a Premise or Question Changes",
-      "line_start": 55316,
-      "line_end": 55559,
+      "line_start": 55506,
+      "line_end": 55749,
       "parent_chunk": "by_pattern/B.5.RR.md",
       "child_chunks": [
         "by_section/B.5.RR/B.5.RR__001_intro.md",
@@ -7273,8 +7304,8 @@
     {
       "pattern_id": "B.5.FM",
       "pattern_title": "Construct a Model for the Question",
-      "line_start": 55560,
-      "line_end": 55835,
+      "line_start": 55750,
+      "line_end": 56025,
       "parent_chunk": "by_pattern/B.5.FM.md",
       "child_chunks": [
         "by_section/B.5.FM/B.5.FM__001_intro.md",
@@ -7307,8 +7338,8 @@
     {
       "pattern_id": "B.5.MR",
       "pattern_title": "Compare Models by Refinement and Abstraction",
-      "line_start": 55836,
-      "line_end": 56034,
+      "line_start": 56026,
+      "line_end": 56224,
       "parent_chunk": "by_pattern/B.5.MR.md",
       "child_chunks": [
         "by_section/B.5.MR/B.5.MR__001_intro.md",
@@ -7338,8 +7369,8 @@
     {
       "pattern_id": "B.5.TU",
       "pattern_title": "Construct a Use of an Unfamiliar Theory",
-      "line_start": 56035,
-      "line_end": 56261,
+      "line_start": 56225,
+      "line_end": 56453,
       "parent_chunk": "by_pattern/B.5.TU.md",
       "child_chunks": [
         "by_section/B.5.TU/B.5.TU__001_intro.md",
@@ -7371,8 +7402,8 @@
     {
       "pattern_id": "B.5.TC",
       "pattern_title": "Compare Theoretical Accounts for a Question",
-      "line_start": 56262,
-      "line_end": 56475,
+      "line_start": 56454,
+      "line_end": 56669,
       "parent_chunk": "by_pattern/B.5.TC.md",
       "child_chunks": [
         "by_section/B.5.TC/B.5.TC__001_intro.md",
@@ -7406,8 +7437,8 @@
     {
       "pattern_id": "B.5.QD",
       "pattern_title": "Develop a Question from a Result or Construction",
-      "line_start": 56476,
-      "line_end": 56793,
+      "line_start": 56670,
+      "line_end": 56987,
       "parent_chunk": "by_pattern/B.5.QD.md",
       "child_chunks": [
         "by_section/B.5.QD/B.5.QD__001_intro.md",
@@ -7439,8 +7470,8 @@
     {
       "pattern_id": "B.5.QD.CF",
       "pattern_title": "Reformulate a Problem by Examining Its Conflicting Assumptions",
-      "line_start": 56794,
-      "line_end": 57028,
+      "line_start": 56988,
+      "line_end": 57222,
       "parent_chunk": "by_pattern/B.5.QD.CF.md",
       "child_chunks": [
         "by_section/B.5.QD.CF/B.5.QD.CF__001_intro.md",
@@ -7472,8 +7503,8 @@
     {
       "pattern_id": "B.5.1",
       "pattern_title": "Coordinate Development States: Explore → Shape → Evidence → Operate",
-      "line_start": 57029,
-      "line_end": 57099,
+      "line_start": 57223,
+      "line_end": 57293,
       "parent_chunk": "by_pattern/B.5.1.md",
       "child_chunks": [
         "by_section/B.5.1/B.5.1__001_intro.md",
@@ -7497,8 +7528,8 @@
     {
       "pattern_id": "B.5.2",
       "pattern_title": "Generate and Compare Candidate Explanations (Abductive Loop)",
-      "line_start": 57100,
-      "line_end": 57386,
+      "line_start": 57294,
+      "line_end": 57580,
       "parent_chunk": "by_pattern/B.5.2.md",
       "child_chunks": [
         "by_section/B.5.2/B.5.2__001_intro.md",
@@ -7537,8 +7568,8 @@
     {
       "pattern_id": "B.5.2.0",
       "pattern_title": "Question Form for Entering Abduction (U.AbductivePrompt)",
-      "line_start": 57387,
-      "line_end": 57625,
+      "line_start": 57581,
+      "line_end": 57819,
       "parent_chunk": "by_pattern/B.5.2.0.md",
       "child_chunks": [
         "by_section/B.5.2.0/B.5.2.0__001_intro.md",
@@ -7590,8 +7621,8 @@
     {
       "pattern_id": "B.5.2.1",
       "pattern_title": "Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)",
-      "line_start": 57626,
-      "line_end": 57871,
+      "line_start": 57820,
+      "line_end": 58065,
       "parent_chunk": "by_pattern/B.5.2.1.md",
       "child_chunks": [
         "by_section/B.5.2.1/B.5.2.1__001_intro.md",
@@ -7626,8 +7657,8 @@
     {
       "pattern_id": "B.5.3",
       "pattern_title": "Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)",
-      "line_start": 57872,
-      "line_end": 57965,
+      "line_start": 58066,
+      "line_end": 58159,
       "parent_chunk": "by_pattern/B.5.3.md",
       "child_chunks": [
         "by_section/B.5.3/B.5.3__001_intro.md",
@@ -7675,8 +7706,8 @@
     {
       "pattern_id": "B.5.4",
       "pattern_title": "Recognize a Concept in a Situation",
-      "line_start": 57966,
-      "line_end": 58092,
+      "line_start": 58160,
+      "line_end": 58286,
       "parent_chunk": "by_pattern/B.5.4.md",
       "child_chunks": [
         "by_section/B.5.4/B.5.4__001_intro.md",
@@ -7705,8 +7736,8 @@
     {
       "pattern_id": "B.5.PI",
       "pattern_title": "Initiate Inquiry from Work",
-      "line_start": 58093,
-      "line_end": 58336,
+      "line_start": 58287,
+      "line_end": 58530,
       "parent_chunk": "by_pattern/B.5.PI.md",
       "child_chunks": [
         "by_section/B.5.PI/B.5.PI__001_intro.md",
@@ -7740,8 +7771,8 @@
     {
       "pattern_id": "B.5.SD",
       "pattern_title": "Construct an Answer through Substantive Discussion",
-      "line_start": 58337,
-      "line_end": 58542,
+      "line_start": 58531,
+      "line_end": 58736,
       "parent_chunk": "by_pattern/B.5.SD.md",
       "child_chunks": [
         "by_section/B.5.SD/B.5.SD__001_intro.md",
@@ -7770,8 +7801,8 @@
     {
       "pattern_id": "C.2",
       "pattern_title": "Epistemic holon composition (KD-CAL)",
-      "line_start": 58543,
-      "line_end": 58691,
+      "line_start": 58737,
+      "line_end": 58885,
       "parent_chunk": "by_pattern/C.2.md",
       "child_chunks": [
         "by_section/C.2/C.2__001_intro.md",
@@ -7820,8 +7851,8 @@
     {
       "pattern_id": "C.2.1",
       "pattern_title": "U.Episteme: Constitution, Empirical Grounding, and Edition Relations",
-      "line_start": 58692,
-      "line_end": 59697,
+      "line_start": 58886,
+      "line_end": 59891,
       "parent_chunk": "by_pattern/C.2.1.md",
       "child_chunks": [
         "by_section/C.2.1/C.2.1__001_intro.md",
@@ -7865,8 +7896,8 @@
     {
       "pattern_id": "C.2.P",
       "pattern_title": "Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)",
-      "line_start": 59698,
-      "line_end": 60228,
+      "line_start": 59892,
+      "line_end": 60422,
       "parent_chunk": "by_pattern/C.2.P.md",
       "child_chunks": [
         "by_section/C.2.P/C.2.P__001_intro.md",
@@ -7928,8 +7959,8 @@
     {
       "pattern_id": "C.2.2",
       "pattern_title": "Reliability R in the F–G–R triad",
-      "line_start": 60229,
-      "line_end": 60581,
+      "line_start": 60423,
+      "line_end": 60775,
       "parent_chunk": "by_pattern/C.2.2.md",
       "child_chunks": [
         "by_section/C.2.2/C.2.2__001_intro.md",
@@ -7986,8 +8017,8 @@
     {
       "pattern_id": "C.2.2a",
       "pattern_title": "Language-State Chart over U.CharacteristicSpace",
-      "line_start": 60582,
-      "line_end": 60792,
+      "line_start": 60776,
+      "line_end": 60986,
       "parent_chunk": "by_pattern/C.2.2a.md",
       "child_chunks": [
         "by_section/C.2.2a/C.2.2a__001_intro.md",
@@ -8045,8 +8076,8 @@
     {
       "pattern_id": "C.2.3",
       "pattern_title": "Formality of an Episteme",
-      "line_start": 60793,
-      "line_end": 61161,
+      "line_start": 60987,
+      "line_end": 61355,
       "parent_chunk": "by_pattern/C.2.3.md",
       "child_chunks": [
         "by_section/C.2.3/C.2.3__001_intro.md",
@@ -8098,8 +8129,8 @@
     {
       "pattern_id": "C.2.LS",
       "pattern_title": "Language-State Facet Profile: Publish Readings and Use Conditions Together",
-      "line_start": 61162,
-      "line_end": 61409,
+      "line_start": 61356,
+      "line_end": 61603,
       "parent_chunk": "by_pattern/C.2.LS.md",
       "child_chunks": [
         "by_section/C.2.LS/C.2.LS__001_intro.md",
@@ -8157,8 +8188,8 @@
     {
       "pattern_id": "C.2.4",
       "pattern_title": "Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?",
-      "line_start": 61410,
-      "line_end": 61638,
+      "line_start": 61604,
+      "line_end": 61832,
       "parent_chunk": "by_pattern/C.2.4.md",
       "child_chunks": [
         "by_section/C.2.4/C.2.4__001_intro.md",
@@ -8219,8 +8250,8 @@
     {
       "pattern_id": "C.2.5",
       "pattern_title": "Language-State Closure Degree — How Fixed Is the Current Candidate Space?",
-      "line_start": 61639,
-      "line_end": 61847,
+      "line_start": 61833,
+      "line_end": 62041,
       "parent_chunk": "by_pattern/C.2.5.md",
       "child_chunks": [
         "by_section/C.2.5/C.2.5__001_intro.md",
@@ -8269,8 +8300,8 @@
     {
       "pattern_id": "C.2.6",
       "pattern_title": "Sources, Evidence and Conditions for Using an Episteme",
-      "line_start": 61848,
-      "line_end": 62048,
+      "line_start": 62042,
+      "line_end": 62242,
       "parent_chunk": "by_pattern/C.2.6.md",
       "child_chunks": [
         "by_section/C.2.6/C.2.6__001_intro.md",
@@ -8328,8 +8359,8 @@
     {
       "pattern_id": "C.2.7",
       "pattern_title": "LanguageStateRepresentationFactorBundle — How Is the Representation Organized?",
-      "line_start": 62049,
-      "line_end": 62243,
+      "line_start": 62243,
+      "line_end": 62437,
       "parent_chunk": "by_pattern/C.2.7.md",
       "child_chunks": [
         "by_section/C.2.7/C.2.7__001_intro.md",
@@ -8380,8 +8411,8 @@
     {
       "pattern_id": "C.2.8",
       "pattern_title": "ExtractableStructuralInformation — Structure This Reader Can Recover",
-      "line_start": 62244,
-      "line_end": 62556,
+      "line_start": 62438,
+      "line_end": 62750,
       "parent_chunk": "by_pattern/C.2.8.md",
       "child_chunks": [
         "by_section/C.2.8/C.2.8__001_intro.md",
@@ -8425,8 +8456,8 @@
     {
       "pattern_id": "C.2.P.DR",
       "pattern_title": "Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)",
-      "line_start": 62557,
-      "line_end": 62911,
+      "line_start": 62751,
+      "line_end": 63105,
       "parent_chunk": "by_pattern/C.2.P.DR.md",
       "child_chunks": [
         "by_section/C.2.P.DR/C.2.P.DR__001_intro.md",
@@ -8479,8 +8510,8 @@
     {
       "pattern_id": "C.3",
       "pattern_title": "Kinds, Intent and Extent, and Typed Reasoning",
-      "line_start": 62912,
-      "line_end": 63090,
+      "line_start": 63106,
+      "line_end": 63284,
       "parent_chunk": "by_pattern/C.3.md",
       "child_chunks": [
         "by_section/C.3/C.3__001_intro.md",
@@ -8538,8 +8569,8 @@
     {
       "pattern_id": "C.3.1",
       "pattern_title": "Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)",
-      "line_start": 63091,
-      "line_end": 63265,
+      "line_start": 63285,
+      "line_end": 63459,
       "parent_chunk": "by_pattern/C.3.1.md",
       "child_chunks": [
         "by_section/C.3.1/C.3.1__001_intro.md",
@@ -8594,8 +8625,8 @@
     {
       "pattern_id": "C.3.2",
       "pattern_title": "Kind Intent, Membership Judgment, and Extension",
-      "line_start": 63266,
-      "line_end": 63525,
+      "line_start": 63460,
+      "line_end": 63719,
       "parent_chunk": "by_pattern/C.3.2.md",
       "child_chunks": [
         "by_section/C.3.2/C.3.2__001_intro.md",
@@ -8638,8 +8669,8 @@
     {
       "pattern_id": "C.3.3",
       "pattern_title": "KindBridge and CL^k — Correspondence between Distinct Kinds",
-      "line_start": 63526,
-      "line_end": 63747,
+      "line_start": 63720,
+      "line_end": 63941,
       "parent_chunk": "by_pattern/C.3.3.md",
       "child_chunks": [
         "by_section/C.3.3/C.3.3__001_intro.md",
@@ -8670,8 +8701,8 @@
     {
       "pattern_id": "C.3.4",
       "pattern_title": "KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind",
-      "line_start": 63748,
-      "line_end": 63969,
+      "line_start": 63942,
+      "line_end": 64163,
       "parent_chunk": "by_pattern/C.3.4.md",
       "child_chunks": [
         "by_section/C.3.4/C.3.4__001_intro.md",
@@ -8704,8 +8735,8 @@
     {
       "pattern_id": "C.3.5",
       "pattern_title": "KindAT — Intentional Abstraction Facet for Kinds (K0…K3)",
-      "line_start": 63970,
-      "line_end": 64123,
+      "line_start": 64164,
+      "line_end": 64317,
       "parent_chunk": "by_pattern/C.3.5.md",
       "child_chunks": [
         "by_section/C.3.5/C.3.5__001_intro.md",
@@ -8743,8 +8774,8 @@
     {
       "pattern_id": "C.3.A",
       "pattern_title": "Typed Guard Macros for Kinds + USM (Annex)",
-      "line_start": 64124,
-      "line_end": 64644,
+      "line_start": 64318,
+      "line_end": 64840,
       "parent_chunk": "by_pattern/C.3.A.md",
       "child_chunks": [
         "by_section/C.3.A/C.3.A__001_intro.md",
@@ -8783,8 +8814,8 @@
     {
       "pattern_id": "C.11",
       "pattern_title": "Decision Theory (Decsn-CAL)",
-      "line_start": 64645,
-      "line_end": 65313,
+      "line_start": 64841,
+      "line_end": 65513,
       "parent_chunk": "by_pattern/C.11.md",
       "child_chunks": [
         "by_section/C.11/C.11__001_intro.md",
@@ -8844,10 +8875,40 @@
       ]
     },
     {
+      "pattern_id": "C.11.GD",
+      "pattern_title": "Choose How to Decide as a Group",
+      "line_start": 65514,
+      "line_end": 65718,
+      "parent_chunk": "by_pattern/C.11.GD.md",
+      "child_chunks": [
+        "by_section/C.11.GD/C.11.GD__001_intro.md",
+        "by_section/C.11.GD/C.11.GD__002_problem-frame.md",
+        "by_section/C.11.GD/C.11.GD__003_problem.md",
+        "by_section/C.11.GD/C.11.GD__004_forces.md",
+        "by_section/C.11.GD/C.11.GD__005_solution.md",
+        "by_section/C.11.GD/C.11.GD__006_archetypal-grounding.md",
+        "by_section/C.11.GD/C.11.GD__007_bias-annotation.md",
+        "by_section/C.11.GD/C.11.GD__008_conformance-checklist.md",
+        "by_section/C.11.GD/C.11.GD__009_common-anti-patterns-and-how-to-avoid-them.md",
+        "by_section/C.11.GD/C.11.GD__010_consequences.md",
+        "by_section/C.11.GD/C.11.GD__011_architectural-rationale.md",
+        "by_section/C.11.GD/C.11.GD__012_sota-echoing.md",
+        "by_section/C.11.GD/C.11.GD__013_relations.md",
+        "by_section/C.11.GD/C.11.GD__014_c-11-gd-end.md"
+      ],
+      "dependencies": [
+        "A.9",
+        "C.11",
+        "C.32.CT",
+        "C.39.SMS"
+      ],
+      "keywords": []
+    },
+    {
       "pattern_id": "C.11.CRC",
       "pattern_title": "Configuration-Relative Contribution Comparison",
-      "line_start": 65314,
-      "line_end": 65537,
+      "line_start": 65719,
+      "line_end": 65942,
       "parent_chunk": "by_pattern/C.11.CRC.md",
       "child_chunks": [
         "by_section/C.11.CRC/C.11.CRC__001_intro.md",
@@ -8900,8 +8961,8 @@
     {
       "pattern_id": "C.11.DBR",
       "pattern_title": "Reconsider a Decision When Its Relied-on Basis Changes",
-      "line_start": 65538,
-      "line_end": 65738,
+      "line_start": 65943,
+      "line_end": 66145,
       "parent_chunk": "by_pattern/C.11.DBR.md",
       "child_chunks": [
         "by_section/C.11.DBR/C.11.DBR__001_intro.md",
@@ -8935,8 +8996,8 @@
     {
       "pattern_id": "C.11.DUA",
       "pattern_title": "Make Advice and Evidence Demands Worth Their Burden",
-      "line_start": 65739,
-      "line_end": 66127,
+      "line_start": 66146,
+      "line_end": 66536,
       "parent_chunk": "by_pattern/C.11.DUA.md",
       "child_chunks": [
         "by_section/C.11.DUA/C.11.DUA__001_intro.md",
@@ -8978,8 +9039,8 @@
     {
       "pattern_id": "C.11.MV",
       "pattern_title": "Compare the Worth of a Method Option",
-      "line_start": 66128,
-      "line_end": 66423,
+      "line_start": 66537,
+      "line_end": 66832,
       "parent_chunk": "by_pattern/C.11.MV.md",
       "child_chunks": [
         "by_section/C.11.MV/C.11.MV__001_intro.md",
@@ -9011,8 +9072,8 @@
     {
       "pattern_id": "C.13",
       "pattern_title": "Constructional Mereology (Compose‑CAL)",
-      "line_start": 66424,
-      "line_end": 66714,
+      "line_start": 66833,
+      "line_end": 67123,
       "parent_chunk": "by_pattern/C.13.md",
       "child_chunks": [
         "by_section/C.13/C.13__001_intro.md",
@@ -9050,8 +9111,8 @@
     {
       "pattern_id": "C.16",
       "pattern_title": "Measurement & Metrics Characterization (MM‑CHR)",
-      "line_start": 66715,
-      "line_end": 67092,
+      "line_start": 67124,
+      "line_end": 67501,
       "parent_chunk": "by_pattern/C.16.md",
       "child_chunks": [
         "by_section/C.16/C.16__001_intro.md",
@@ -9121,8 +9182,8 @@
     {
       "pattern_id": "C.16.MR",
       "pattern_title": "Construct a Measurement Relation",
-      "line_start": 67093,
-      "line_end": 67327,
+      "line_start": 67502,
+      "line_end": 67736,
       "parent_chunk": "by_pattern/C.16.MR.md",
       "child_chunks": [
         "by_section/C.16.MR/C.16.MR__001_intro.md",
@@ -9156,8 +9217,8 @@
     {
       "pattern_id": "C.16.IR",
       "pattern_title": "Determine What a Measurement Indication Can Resolve",
-      "line_start": 67328,
-      "line_end": 67598,
+      "line_start": 67737,
+      "line_end": 68007,
       "parent_chunk": "by_pattern/C.16.IR.md",
       "child_chunks": [
         "by_section/C.16.IR/C.16.IR__001_intro.md",
@@ -9189,8 +9250,8 @@
     {
       "pattern_id": "C.16.RM",
       "pattern_title": "Repair a Measurement Model or Arrangement",
-      "line_start": 67599,
-      "line_end": 67927,
+      "line_start": 68008,
+      "line_end": 68336,
       "parent_chunk": "by_pattern/C.16.RM.md",
       "child_chunks": [
         "by_section/C.16.RM/C.16.RM__001_intro.md",
@@ -9223,8 +9284,8 @@
     {
       "pattern_id": "C.16.P",
       "pattern_title": "Restore Precision to Characteristic and Scale Wording",
-      "line_start": 67928,
-      "line_end": 68135,
+      "line_start": 68337,
+      "line_end": 68544,
       "parent_chunk": "by_pattern/C.16.P.md",
       "child_chunks": [
         "by_section/C.16.P/C.16.P__001_intro.md",
@@ -9265,8 +9326,8 @@
     {
       "pattern_id": "C.16.Q",
       "pattern_title": "Quality-Term Precision Restoration",
-      "line_start": 68136,
-      "line_end": 68954,
+      "line_start": 68545,
+      "line_end": 69363,
       "parent_chunk": "by_pattern/C.16.Q.md",
       "child_chunks": [
         "by_section/C.16.Q/C.16.Q__001_intro.md",
@@ -9315,8 +9376,8 @@
     {
       "pattern_id": "C.17",
       "pattern_title": "Characterising Generative Novelty and Value",
-      "line_start": 68955,
-      "line_end": 69363,
+      "line_start": 69364,
+      "line_end": 69772,
       "parent_chunk": "by_pattern/C.17.md",
       "child_chunks": [
         "by_section/C.17/C.17__001_intro.md",
@@ -9380,8 +9441,8 @@
     {
       "pattern_id": "C.18",
       "pattern_title": "Open-Ended Search Archive and Front Stewardship",
-      "line_start": 69364,
-      "line_end": 69993,
+      "line_start": 69773,
+      "line_end": 70402,
       "parent_chunk": "by_pattern/C.18.md",
       "child_chunks": [
         "by_section/C.18/C.18__001_intro.md",
@@ -9432,8 +9493,8 @@
     {
       "pattern_id": "C.18.1",
       "pattern_title": "Scaling‑Law Lens Binding (SLL)",
-      "line_start": 69994,
-      "line_end": 70140,
+      "line_start": 70403,
+      "line_end": 70549,
       "parent_chunk": "by_pattern/C.18.1.md",
       "child_chunks": [
         "by_section/C.18.1/C.18.1__001_intro.md",
@@ -9486,8 +9547,8 @@
     {
       "pattern_id": "C.19",
       "pattern_title": "Explore-Exploit Live-Pool Governor",
-      "line_start": 70141,
-      "line_end": 70625,
+      "line_start": 70550,
+      "line_end": 71034,
       "parent_chunk": "by_pattern/C.19.md",
       "child_chunks": [
         "by_section/C.19/C.19__001_intro.md",
@@ -9544,8 +9605,8 @@
     {
       "pattern_id": "C.19.1",
       "pattern_title": "Bitter‑Lesson Preference (BLP)",
-      "line_start": 70626,
-      "line_end": 70837,
+      "line_start": 71035,
+      "line_end": 71246,
       "parent_chunk": "by_pattern/C.19.1.md",
       "child_chunks": [
         "by_section/C.19.1/C.19.1__001_intro.md",
@@ -9594,8 +9655,8 @@
     {
       "pattern_id": "C.19.2",
       "pattern_title": "Use-Bounded Apparatus Application",
-      "line_start": 70838,
-      "line_end": 71023,
+      "line_start": 71247,
+      "line_end": 71432,
       "parent_chunk": "by_pattern/C.19.2.md",
       "child_chunks": [
         "by_section/C.19.2/C.19.2__001_intro.md",
@@ -9640,8 +9701,8 @@
     {
       "pattern_id": "C.20",
       "pattern_title": "Composition of U.Discipline (Discipline-CAL)",
-      "line_start": 71024,
-      "line_end": 71459,
+      "line_start": 71433,
+      "line_end": 71872,
       "parent_chunk": "by_pattern/C.20.md",
       "child_chunks": [
         "by_section/C.20/C.20__001_intro.md",
@@ -9686,8 +9747,8 @@
     {
       "pattern_id": "C.21",
       "pattern_title": "Field Health & Structure (Discipline-CHR)",
-      "line_start": 71460,
-      "line_end": 71743,
+      "line_start": 71873,
+      "line_end": 72156,
       "parent_chunk": "by_pattern/C.21.md",
       "child_chunks": [
         "by_section/C.21/C.21__001_intro.md",
@@ -9747,8 +9808,8 @@
     {
       "pattern_id": "C.22",
       "pattern_title": "Task Typing and TaskSignature Assignment (Problem-CHR)",
-      "line_start": 71744,
-      "line_end": 72213,
+      "line_start": 72157,
+      "line_end": 72626,
       "parent_chunk": "by_pattern/C.22.md",
       "child_chunks": [
         "by_section/C.22/C.22__001_intro.md",
@@ -9792,8 +9853,8 @@
     {
       "pattern_id": "C.22.1",
       "pattern_title": "Task-family adaptation signature",
-      "line_start": 72214,
-      "line_end": 72444,
+      "line_start": 72627,
+      "line_end": 72857,
       "parent_chunk": "by_pattern/C.22.1.md",
       "child_chunks": [
         "by_section/C.22.1/C.22.1__001_intro.md",
@@ -9843,8 +9904,8 @@
     {
       "pattern_id": "C.22.PFR",
       "pattern_title": "Problematic-For Relation",
-      "line_start": 72445,
-      "line_end": 72849,
+      "line_start": 72858,
+      "line_end": 73268,
       "parent_chunk": "by_pattern/C.22.PFR.md",
       "child_chunks": [
         "by_section/C.22.PFR/C.22.PFR__001_intro.md",
@@ -9881,8 +9942,8 @@
     {
       "pattern_id": "C.22.2",
       "pattern_title": "ProblemCard",
-      "line_start": 72850,
-      "line_end": 73480,
+      "line_start": 73269,
+      "line_end": 73899,
       "parent_chunk": "by_pattern/C.22.2.md",
       "child_chunks": [
         "by_section/C.22.2/C.22.2__001_intro.md",
@@ -9960,8 +10021,8 @@
     {
       "pattern_id": "C.23",
       "pattern_title": "Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)",
-      "line_start": 73481,
-      "line_end": 73794,
+      "line_start": 73900,
+      "line_end": 74213,
       "parent_chunk": "by_pattern/C.23.md",
       "child_chunks": [
         "by_section/C.23/C.23__001_intro.md",
@@ -10005,8 +10066,8 @@
     {
       "pattern_id": "C.24",
       "pattern_title": "Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)",
-      "line_start": 73795,
-      "line_end": 74275,
+      "line_start": 74214,
+      "line_end": 74696,
       "parent_chunk": "by_pattern/C.24.md",
       "child_chunks": [
         "by_section/C.24/C.24__001_intro.md",
@@ -10059,8 +10120,8 @@
     {
       "pattern_id": "C.25",
       "pattern_title": "Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle",
-      "line_start": 74276,
-      "line_end": 74688,
+      "line_start": 74697,
+      "line_end": 75109,
       "parent_chunk": "by_pattern/C.25.md",
       "child_chunks": [
         "by_section/C.25/C.25__001_intro.md",
@@ -10114,8 +10175,8 @@
     {
       "pattern_id": "C.26",
       "pattern_title": "Quantum-Like Modeling Lens",
-      "line_start": 74689,
-      "line_end": 75235,
+      "line_start": 75110,
+      "line_end": 75656,
       "parent_chunk": "by_pattern/C.26.md",
       "child_chunks": [
         "by_section/C.26/C.26__001_intro.md",
@@ -10177,8 +10238,8 @@
     {
       "pattern_id": "C.26.1",
       "pattern_title": "Probe-Coupled Boundary Interaction",
-      "line_start": 75236,
-      "line_end": 75580,
+      "line_start": 75657,
+      "line_end": 76001,
       "parent_chunk": "by_pattern/C.26.1.md",
       "child_chunks": [
         "by_section/C.26.1/C.26.1__001_intro.md",
@@ -10227,8 +10288,8 @@
     {
       "pattern_id": "C.26.2",
       "pattern_title": "Enacted Distributed State Evidence",
-      "line_start": 75581,
-      "line_end": 75947,
+      "line_start": 76002,
+      "line_end": 76368,
       "parent_chunk": "by_pattern/C.26.2.md",
       "child_chunks": [
         "by_section/C.26.2/C.26.2__001_intro.md",
@@ -10263,8 +10324,8 @@
     {
       "pattern_id": "C.26.3",
       "pattern_title": "Viability-Envelope Boundary Regulation",
-      "line_start": 75948,
-      "line_end": 76362,
+      "line_start": 76369,
+      "line_end": 76783,
       "parent_chunk": "by_pattern/C.26.3.md",
       "child_chunks": [
         "by_section/C.26.3/C.26.3__001_intro.md",
@@ -10315,8 +10376,8 @@
     {
       "pattern_id": "C.26.3.OR",
       "pattern_title": "Choose Observations and Responses within a Shared Reserve",
-      "line_start": 76363,
-      "line_end": 76594,
+      "line_start": 76784,
+      "line_end": 77015,
       "parent_chunk": "by_pattern/C.26.3.OR.md",
       "child_chunks": [
         "by_section/C.26.3.OR/C.26.3.OR__001_intro.md",
@@ -10346,8 +10407,8 @@
     {
       "pattern_id": "C.27",
       "pattern_title": "Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change",
-      "line_start": 76595,
-      "line_end": 76996,
+      "line_start": 77016,
+      "line_end": 77417,
       "parent_chunk": "by_pattern/C.27.md",
       "child_chunks": [
         "by_section/C.27/C.27__001_intro.md",
@@ -10408,8 +10469,8 @@
     {
       "pattern_id": "C.27.TA",
       "pattern_title": "Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness",
-      "line_start": 76997,
-      "line_end": 77252,
+      "line_start": 77418,
+      "line_end": 77681,
       "parent_chunk": "by_pattern/C.27.TA.md",
       "child_chunks": [
         "by_section/C.27.TA/C.27.TA__001_intro.md",
@@ -10462,8 +10523,8 @@
     {
       "pattern_id": "C.27.RTA",
       "pattern_title": "Relate the Timing of Work across a System and Its Creators",
-      "line_start": 77253,
-      "line_end": 77537,
+      "line_start": 77682,
+      "line_end": 77966,
       "parent_chunk": "by_pattern/C.27.RTA.md",
       "child_chunks": [
         "by_section/C.27.RTA/C.27.RTA__001_intro.md",
@@ -10509,8 +10570,8 @@
     {
       "pattern_id": "C.28",
       "pattern_title": "CausalUse-CAL: Causal-Use Questions, Identification, and Realizability",
-      "line_start": 77538,
-      "line_end": 78431,
+      "line_start": 77967,
+      "line_end": 78860,
       "parent_chunk": "by_pattern/C.28.md",
       "child_chunks": [
         "by_section/C.28/C.28__001_intro.md",
@@ -10571,8 +10632,8 @@
     {
       "pattern_id": "C.28.CM",
       "pattern_title": "Construct and Challenge a Causal Model",
-      "line_start": 78432,
-      "line_end": 78803,
+      "line_start": 78861,
+      "line_end": 79232,
       "parent_chunk": "by_pattern/C.28.CM.md",
       "child_chunks": [
         "by_section/C.28.CM/C.28.CM__001_intro.md",
@@ -10607,8 +10668,8 @@
     {
       "pattern_id": "C.28.MR",
       "pattern_title": "Derive an Intervention Consequence by Mechanism Replacement",
-      "line_start": 78804,
-      "line_end": 79002,
+      "line_start": 79233,
+      "line_end": 79431,
       "parent_chunk": "by_pattern/C.28.MR.md",
       "child_chunks": [
         "by_section/C.28.MR/C.28.MR__001_intro.md",
@@ -10638,8 +10699,8 @@
     {
       "pattern_id": "C.28.IE",
       "pattern_title": "Intervene and Keep the Evidence Needed Later",
-      "line_start": 79003,
-      "line_end": 79271,
+      "line_start": 79432,
+      "line_end": 79700,
       "parent_chunk": "by_pattern/C.28.IE.md",
       "child_chunks": [
         "by_section/C.28.IE/C.28.IE__001_intro.md",
@@ -10669,8 +10730,8 @@
     {
       "pattern_id": "C.29",
       "pattern_title": "Mathematical Lens Use",
-      "line_start": 79272,
-      "line_end": 80288,
+      "line_start": 79701,
+      "line_end": 80717,
       "parent_chunk": "by_pattern/C.29.md",
       "child_chunks": [
         "by_section/C.29/C.29__001_intro.md",
@@ -10743,8 +10804,8 @@
     {
       "pattern_id": "C.29.1",
       "pattern_title": "Mathematical Result Transfer",
-      "line_start": 80289,
-      "line_end": 81238,
+      "line_start": 80718,
+      "line_end": 81667,
       "parent_chunk": "by_pattern/C.29.1.md",
       "child_chunks": [
         "by_section/C.29.1/C.29.1__001_intro.md",
@@ -10774,8 +10835,8 @@
     {
       "pattern_id": "C.29.2",
       "pattern_title": "Computational Formulation",
-      "line_start": 81239,
-      "line_end": 81642,
+      "line_start": 81668,
+      "line_end": 82073,
       "parent_chunk": "by_pattern/C.29.2.md",
       "child_chunks": [
         "by_section/C.29.2/C.29.2__001_intro.md",
@@ -10815,8 +10876,8 @@
     {
       "pattern_id": "C.29.3",
       "pattern_title": "Computational Realization",
-      "line_start": 81643,
-      "line_end": 82007,
+      "line_start": 82074,
+      "line_end": 82438,
       "parent_chunk": "by_pattern/C.29.3.md",
       "child_chunks": [
         "by_section/C.29.3/C.29.3__001_intro.md",
@@ -10846,8 +10907,8 @@
     {
       "pattern_id": "C.29.BB",
       "pattern_title": "Construct a Balance across a Boundary",
-      "line_start": 82008,
-      "line_end": 82249,
+      "line_start": 82439,
+      "line_end": 82680,
       "parent_chunk": "by_pattern/C.29.BB.md",
       "child_chunks": [
         "by_section/C.29.BB/C.29.BB__001_intro.md",
@@ -10877,8 +10938,8 @@
     {
       "pattern_id": "C.29.PO",
       "pattern_title": "Establish What an Order Allows You to Conclude",
-      "line_start": 82250,
-      "line_end": 82492,
+      "line_start": 82681,
+      "line_end": 82923,
       "parent_chunk": "by_pattern/C.29.PO.md",
       "child_chunks": [
         "by_section/C.29.PO/C.29.PO__001_intro.md",
@@ -10922,8 +10983,8 @@
     {
       "pattern_id": "C.30",
       "pattern_title": "Architecture and Selected-Structure Adequacy",
-      "line_start": 82493,
-      "line_end": 83204,
+      "line_start": 82924,
+      "line_end": 83635,
       "parent_chunk": "by_pattern/C.30.md",
       "child_chunks": [
         "by_section/C.30/C.30__001_intro.md",
@@ -11007,8 +11068,8 @@
     {
       "pattern_id": "C.30.AD",
       "pattern_title": "Architecture Description Adequacy",
-      "line_start": 83205,
-      "line_end": 83672,
+      "line_start": 83636,
+      "line_end": 84103,
       "parent_chunk": "by_pattern/C.30.AD.md",
       "child_chunks": [
         "by_section/C.30.AD/C.30.AD__001_intro.md",
@@ -11093,8 +11154,8 @@
     {
       "pattern_id": "C.30.AD.BA",
       "pattern_title": "Built-Asset Architecture Description and Reference Designation",
-      "line_start": 83673,
-      "line_end": 83973,
+      "line_start": 84104,
+      "line_end": 84404,
       "parent_chunk": "by_pattern/C.30.AD.BA.md",
       "child_chunks": [
         "by_section/C.30.AD.BA/C.30.AD.BA__001_intro.md",
@@ -11153,8 +11214,8 @@
     {
       "pattern_id": "C.30.P",
       "pattern_title": "Clarify Architecture and Structure Wording (Precision Restoration)",
-      "line_start": 83974,
-      "line_end": 84209,
+      "line_start": 84405,
+      "line_end": 84640,
       "parent_chunk": "by_pattern/C.30.P.md",
       "child_chunks": [
         "by_section/C.30.P/C.30.P__001_intro.md",
@@ -11222,8 +11283,8 @@
     {
       "pattern_id": "C.30.STRAT",
       "pattern_title": "Clarify Stratification and Architecture Source Labels",
-      "line_start": 84210,
-      "line_end": 84478,
+      "line_start": 84641,
+      "line_end": 84909,
       "parent_chunk": "by_pattern/C.30.STRAT.md",
       "child_chunks": [
         "by_section/C.30.STRAT/C.30.STRAT__001_intro.md",
@@ -11296,8 +11357,8 @@
     {
       "pattern_id": "C.30.ASV",
       "pattern_title": "Architecture Structural View Adequacy (ASV)",
-      "line_start": 84479,
-      "line_end": 85442,
+      "line_start": 84910,
+      "line_end": 85873,
       "parent_chunk": "by_pattern/C.30.ASV.md",
       "child_chunks": [
         "by_section/C.30.ASV/C.30.ASV__001_intro.md",
@@ -11370,8 +11431,8 @@
     {
       "pattern_id": "C.30.LCA",
       "pattern_title": "Control Structure View Adequacy (LCA)",
-      "line_start": 85443,
-      "line_end": 85806,
+      "line_start": 85874,
+      "line_end": 86237,
       "parent_chunk": "by_pattern/C.30.LCA.md",
       "child_chunks": [
         "by_section/C.30.LCA/C.30.LCA__001_intro.md",
@@ -11426,8 +11487,8 @@
     {
       "pattern_id": "C.30.ILC",
       "pattern_title": "Cross-Scope Architecture Residual Triage",
-      "line_start": 85807,
-      "line_end": 86169,
+      "line_start": 86238,
+      "line_end": 86600,
       "parent_chunk": "by_pattern/C.30.ILC.md",
       "child_chunks": [
         "by_section/C.30.ILC/C.30.ILC__001_intro.md",
@@ -11479,8 +11540,8 @@
     {
       "pattern_id": "C.30.TFS-REL",
       "pattern_title": "Use Transformation-Flow Structures and Networks in Architecture",
-      "line_start": 86170,
-      "line_end": 86657,
+      "line_start": 86601,
+      "line_end": 87088,
       "parent_chunk": "by_pattern/C.30.TFS-REL.md",
       "child_chunks": [
         "by_section/C.30.TFS-REL/C.30.TFS-REL__001_intro.md",
@@ -11541,8 +11602,8 @@
     {
       "pattern_id": "C.31",
       "pattern_title": "Modularity and Reusable Structure Characteristics",
-      "line_start": 86658,
-      "line_end": 87165,
+      "line_start": 87089,
+      "line_end": 87596,
       "parent_chunk": "by_pattern/C.31.md",
       "child_chunks": [
         "by_section/C.31/C.31__001_intro.md",
@@ -11596,8 +11657,8 @@
     {
       "pattern_id": "C.31.RSA",
       "pattern_title": "Reusable Structure Accounting",
-      "line_start": 87166,
-      "line_end": 87600,
+      "line_start": 87597,
+      "line_end": 88031,
       "parent_chunk": "by_pattern/C.31.RSA.md",
       "child_chunks": [
         "by_section/C.31.RSA/C.31.RSA__001_intro.md",
@@ -11645,8 +11706,8 @@
     {
       "pattern_id": "C.31.IA",
       "pattern_title": "Group Changes for Independent Adoption",
-      "line_start": 87601,
-      "line_end": 87805,
+      "line_start": 88032,
+      "line_end": 88236,
       "parent_chunk": "by_pattern/C.31.IA.md",
       "child_chunks": [
         "by_section/C.31.IA/C.31.IA__001_intro.md",
@@ -11677,8 +11738,8 @@
     {
       "pattern_id": "C.31.ASAP",
       "pattern_title": "Which Architecture Is Preferable Under Scale? (Scale Amenability)",
-      "line_start": 87806,
-      "line_end": 88203,
+      "line_start": 88237,
+      "line_end": 88634,
       "parent_chunk": "by_pattern/C.31.ASAP.md",
       "child_chunks": [
         "by_section/C.31.ASAP/C.31.ASAP__001_intro.md",
@@ -11737,8 +11798,8 @@
     {
       "pattern_id": "C.32",
       "pattern_title": "Architecture Candidate Synthesis",
-      "line_start": 88204,
-      "line_end": 88734,
+      "line_start": 88635,
+      "line_end": 89165,
       "parent_chunk": "by_pattern/C.32.md",
       "child_chunks": [
         "by_section/C.32/C.32__001_intro.md",
@@ -11809,8 +11870,8 @@
     {
       "pattern_id": "C.32.LCA",
       "pattern_title": "Construct and Compare a Control Architecture",
-      "line_start": 88735,
-      "line_end": 89415,
+      "line_start": 89166,
+      "line_end": 89874,
       "parent_chunk": "by_pattern/C.32.LCA.md",
       "child_chunks": [
         "by_section/C.32.LCA/C.32.LCA__001_intro.md",
@@ -11840,8 +11901,8 @@
     {
       "pattern_id": "C.32.P2S",
       "pattern_title": "Problem-to-Structure Architecturing Unfolding",
-      "line_start": 89416,
-      "line_end": 89939,
+      "line_start": 89875,
+      "line_end": 90402,
       "parent_chunk": "by_pattern/C.32.P2S.md",
       "child_chunks": [
         "by_section/C.32.P2S/C.32.P2S__001_intro.md",
@@ -11881,8 +11942,8 @@
     {
       "pattern_id": "C.32.HCS",
       "pattern_title": "Architecture-Bearing Family Characteristic Starter Packs",
-      "line_start": 89940,
-      "line_end": 90151,
+      "line_start": 90403,
+      "line_end": 90614,
       "parent_chunk": "by_pattern/C.32.HCS.md",
       "child_chunks": [
         "by_section/C.32.HCS/C.32.HCS__001_intro.md",
@@ -11928,8 +11989,8 @@
     {
       "pattern_id": "C.32.ACS",
       "pattern_title": "Architecture Characteristic Criteria Set",
-      "line_start": 90152,
-      "line_end": 90450,
+      "line_start": 90615,
+      "line_end": 90913,
       "parent_chunk": "by_pattern/C.32.ACS.md",
       "child_chunks": [
         "by_section/C.32.ACS/C.32.ACS__001_intro.md",
@@ -11986,8 +12047,8 @@
     {
       "pattern_id": "C.32.ACE",
       "pattern_title": "Architecture Characteristic Eval Programs",
-      "line_start": 90451,
-      "line_end": 90695,
+      "line_start": 90914,
+      "line_end": 91158,
       "parent_chunk": "by_pattern/C.32.ACE.md",
       "child_chunks": [
         "by_section/C.32.ACE/C.32.ACE__001_intro.md",
@@ -12046,8 +12107,8 @@
     {
       "pattern_id": "C.32.CONWAY",
       "pattern_title": "Architecture-Influence and Transformed-Architecture Correspondence",
-      "line_start": 90696,
-      "line_end": 91200,
+      "line_start": 91159,
+      "line_end": 91665,
       "parent_chunk": "by_pattern/C.32.CONWAY.md",
       "child_chunks": [
         "by_section/C.32.CONWAY/C.32.CONWAY__001_intro.md",
@@ -12106,10 +12167,44 @@
       ]
     },
     {
+      "pattern_id": "C.32.CT",
+      "pattern_title": "Design a Creator Team and Its Work Together",
+      "line_start": 91666,
+      "line_end": 91873,
+      "parent_chunk": "by_pattern/C.32.CT.md",
+      "child_chunks": [
+        "by_section/C.32.CT/C.32.CT__001_intro.md",
+        "by_section/C.32.CT/C.32.CT__002_problem-frame.md",
+        "by_section/C.32.CT/C.32.CT__003_problem.md",
+        "by_section/C.32.CT/C.32.CT__004_forces.md",
+        "by_section/C.32.CT/C.32.CT__005_solution.md",
+        "by_section/C.32.CT/C.32.CT__006_archetypal-grounding.md",
+        "by_section/C.32.CT/C.32.CT__007_bias-annotation.md",
+        "by_section/C.32.CT/C.32.CT__008_conformance-checklist.md",
+        "by_section/C.32.CT/C.32.CT__009_common-anti-patterns-and-how-to-avoid-them.md",
+        "by_section/C.32.CT/C.32.CT__010_consequences.md",
+        "by_section/C.32.CT/C.32.CT__011_architectural-rationale.md",
+        "by_section/C.32.CT/C.32.CT__012_sota-echoing.md",
+        "by_section/C.32.CT/C.32.CT__013_relations.md",
+        "by_section/C.32.CT/C.32.CT__014_c-32-ct-end.md"
+      ],
+      "dependencies": [
+        "A.1.USE",
+        "A.6.CO",
+        "C.11.GD",
+        "C.32.CONWAY",
+        "C.32.MWA.PP",
+        "C.32.MWA.TR",
+        "C.40.JD",
+        "C.46"
+      ],
+      "keywords": []
+    },
+    {
       "pattern_id": "C.32.MLAO",
       "pattern_title": "Architecture Candidates to Reduce Cross-Scope Residuals",
-      "line_start": 91201,
-      "line_end": 91495,
+      "line_start": 91874,
+      "line_end": 92168,
       "parent_chunk": "by_pattern/C.32.MLAO.md",
       "child_chunks": [
         "by_section/C.32.MLAO/C.32.MLAO__001_intro.md",
@@ -12170,8 +12265,8 @@
     {
       "pattern_id": "C.32.MWA",
       "pattern_title": "Synthesize an Architecture Account of Methods and Their Use",
-      "line_start": 91496,
-      "line_end": 91765,
+      "line_start": 92169,
+      "line_end": 92438,
       "parent_chunk": "by_pattern/C.32.MWA.md",
       "child_chunks": [
         "by_section/C.32.MWA/C.32.MWA__001_intro.md",
@@ -12215,8 +12310,8 @@
     {
       "pattern_id": "C.32.MWA.RL",
       "pattern_title": "Choose Which Changes to Release Together",
-      "line_start": 91766,
-      "line_end": 91920,
+      "line_start": 92439,
+      "line_end": 92593,
       "parent_chunk": "by_pattern/C.32.MWA.RL.md",
       "child_chunks": [
         "by_section/C.32.MWA.RL/C.32.MWA.RL__001_intro.md",
@@ -12244,8 +12339,8 @@
     {
       "pattern_id": "C.32.MWA.PP",
       "pattern_title": "Construct and Compare Method Performance and Provision Arrangements",
-      "line_start": 91921,
-      "line_end": 92966,
+      "line_start": 92594,
+      "line_end": 93682,
       "parent_chunk": "by_pattern/C.32.MWA.PP.md",
       "child_chunks": [
         "by_section/C.32.MWA.PP/C.32.MWA.PP__001_intro.md",
@@ -12276,8 +12371,8 @@
     {
       "pattern_id": "C.32.MWA.TR",
       "pattern_title": "Choose What to Hand Over and Keep the Means to Intervene",
-      "line_start": 92967,
-      "line_end": 93229,
+      "line_start": 93683,
+      "line_end": 93949,
       "parent_chunk": "by_pattern/C.32.MWA.TR.md",
       "child_chunks": [
         "by_section/C.32.MWA.TR/C.32.MWA.TR__001_intro.md",
@@ -12305,8 +12400,8 @@
     {
       "pattern_id": "C.32.FAIL",
       "pattern_title": "Architecture Failure Recognition and Repair",
-      "line_start": 93230,
-      "line_end": 93454,
+      "line_start": 93950,
+      "line_end": 94174,
       "parent_chunk": "by_pattern/C.32.FAIL.md",
       "child_chunks": [
         "by_section/C.32.FAIL/C.32.FAIL__001_intro.md",
@@ -12377,8 +12472,8 @@
     {
       "pattern_id": "C.32.PAD",
       "pattern_title": "Project Architecture Decision After Candidate Synthesis",
-      "line_start": 93455,
-      "line_end": 93850,
+      "line_start": 94175,
+      "line_end": 94570,
       "parent_chunk": "by_pattern/C.32.PAD.md",
       "child_chunks": [
         "by_section/C.32.PAD/C.32.PAD__001_intro.md",
@@ -12450,8 +12545,8 @@
     {
       "pattern_id": "C.32.ADR",
       "pattern_title": "Architecture Decision Record Projection",
-      "line_start": 93851,
-      "line_end": 94074,
+      "line_start": 94571,
+      "line_end": 94794,
       "parent_chunk": "by_pattern/C.32.ADR.md",
       "child_chunks": [
         "by_section/C.32.ADR/C.32.ADR__001_intro.md",
@@ -12503,8 +12598,8 @@
     {
       "pattern_id": "C.32.ADA",
       "pattern_title": "Architecture Decision Adequacy Scales",
-      "line_start": 94075,
-      "line_end": 94391,
+      "line_start": 94795,
+      "line_end": 95111,
       "parent_chunk": "by_pattern/C.32.ADA.md",
       "child_chunks": [
         "by_section/C.32.ADA/C.32.ADA__001_intro.md",
@@ -12568,8 +12663,8 @@
     {
       "pattern_id": "C.33",
       "pattern_title": "Assess Structural Information for Architecture Use",
-      "line_start": 94392,
-      "line_end": 94613,
+      "line_start": 95112,
+      "line_end": 95333,
       "parent_chunk": "by_pattern/C.33.md",
       "child_chunks": [
         "by_section/C.33/C.33__001_intro.md",
@@ -12629,8 +12724,8 @@
     {
       "pattern_id": "C.34",
       "pattern_title": "Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)",
-      "line_start": 94614,
-      "line_end": 94838,
+      "line_start": 95334,
+      "line_end": 95558,
       "parent_chunk": "by_pattern/C.34.md",
       "child_chunks": [
         "by_section/C.34/C.34__001_intro.md",
@@ -12684,8 +12779,8 @@
     {
       "pattern_id": "C.35",
       "pattern_title": "Assess Generated or Discovered Results for Architecture Use",
-      "line_start": 94839,
-      "line_end": 95158,
+      "line_start": 95559,
+      "line_end": 95878,
       "parent_chunk": "by_pattern/C.35.md",
       "child_chunks": [
         "by_section/C.35/C.35__001_intro.md",
@@ -12744,8 +12839,8 @@
     {
       "pattern_id": "C.36",
       "pattern_title": "Cultural Evolution and Cultural-Evolution Engineering",
-      "line_start": 95159,
-      "line_end": 95712,
+      "line_start": 95879,
+      "line_end": 96432,
       "parent_chunk": "by_pattern/C.36.md",
       "child_chunks": [
         "by_section/C.36/C.36__001_intro.md",
@@ -12813,8 +12908,8 @@
     {
       "pattern_id": "C.37",
       "pattern_title": "Select and Use Representations for One Action",
-      "line_start": 95713,
-      "line_end": 96024,
+      "line_start": 96433,
+      "line_end": 96744,
       "parent_chunk": "by_pattern/C.37.md",
       "child_chunks": [
         "by_section/C.37/C.37__001_intro.md",
@@ -12860,8 +12955,8 @@
     {
       "pattern_id": "C.37.MP",
       "pattern_title": "Maintain a Method Representation Profile",
-      "line_start": 96025,
-      "line_end": 96283,
+      "line_start": 96745,
+      "line_end": 97003,
       "parent_chunk": "by_pattern/C.37.MP.md",
       "child_chunks": [
         "by_section/C.37.MP/C.37.MP__001_intro.md",
@@ -12893,8 +12988,8 @@
     {
       "pattern_id": "C.37.CF",
       "pattern_title": "Compare Content and Form Changes",
-      "line_start": 96284,
-      "line_end": 96559,
+      "line_start": 97004,
+      "line_end": 97279,
       "parent_chunk": "by_pattern/C.37.CF.md",
       "child_chunks": [
         "by_section/C.37.CF/C.37.CF__001_intro.md",
@@ -12922,8 +13017,8 @@
     {
       "pattern_id": "C.37.MM",
       "pattern_title": "Coordinate Related Models for Use and Handover",
-      "line_start": 96560,
-      "line_end": 96740,
+      "line_start": 97280,
+      "line_end": 97460,
       "parent_chunk": "by_pattern/C.37.MM.md",
       "child_chunks": [
         "by_section/C.37.MM/C.37.MM__001_intro.md",
@@ -12952,8 +13047,8 @@
     {
       "pattern_id": "C.37.MM.IE",
       "pattern_title": "Design Independent Edits through Related Views",
-      "line_start": 96741,
-      "line_end": 96919,
+      "line_start": 97461,
+      "line_end": 97639,
       "parent_chunk": "by_pattern/C.37.MM.IE.md",
       "child_chunks": [
         "by_section/C.37.MM.IE/C.37.MM.IE__001_intro.md",
@@ -12982,8 +13077,8 @@
     {
       "pattern_id": "C.38",
       "pattern_title": "Construct Comparable Ways to Obtain One Result",
-      "line_start": 96920,
-      "line_end": 97152,
+      "line_start": 97640,
+      "line_end": 97872,
       "parent_chunk": "by_pattern/C.38.md",
       "child_chunks": [
         "by_section/C.38/C.38__001_intro.md",
@@ -13020,8 +13115,8 @@
     {
       "pattern_id": "C.39",
       "pattern_title": "Find and Develop a Way to Obtain a Result",
-      "line_start": 97153,
-      "line_end": 98783,
+      "line_start": 97873,
+      "line_end": 99551,
       "parent_chunk": "by_pattern/C.39.md",
       "child_chunks": [
         "by_section/C.39/C.39__001_intro.md",
@@ -13061,8 +13156,8 @@
     {
       "pattern_id": "C.39.INV",
       "pattern_title": "Invent a Method",
-      "line_start": 98784,
-      "line_end": 99098,
+      "line_start": 99552,
+      "line_end": 99868,
       "parent_chunk": "by_pattern/C.39.INV.md",
       "child_chunks": [
         "by_section/C.39.INV/C.39.INV__001_intro.md",
@@ -13101,10 +13196,79 @@
       ]
     },
     {
+      "pattern_id": "C.39.PTW",
+      "pattern_title": "Principles-to-Work",
+      "line_start": 99869,
+      "line_end": 100073,
+      "parent_chunk": "by_pattern/C.39.PTW.md",
+      "child_chunks": [
+        "by_section/C.39.PTW/C.39.PTW__001_intro.md",
+        "by_section/C.39.PTW/C.39.PTW__002_problem-frame.md",
+        "by_section/C.39.PTW/C.39.PTW__003_problem.md",
+        "by_section/C.39.PTW/C.39.PTW__004_forces.md",
+        "by_section/C.39.PTW/C.39.PTW__005_solution.md",
+        "by_section/C.39.PTW/C.39.PTW__006_archetypal-grounding.md",
+        "by_section/C.39.PTW/C.39.PTW__007_bias-annotation.md",
+        "by_section/C.39.PTW/C.39.PTW__008_conformance-checklist.md",
+        "by_section/C.39.PTW/C.39.PTW__009_common-anti-patterns-and-how-to-avoid-them.md",
+        "by_section/C.39.PTW/C.39.PTW__010_consequences.md",
+        "by_section/C.39.PTW/C.39.PTW__011_architectural-rationale.md",
+        "by_section/C.39.PTW/C.39.PTW__012_sota-echoing.md",
+        "by_section/C.39.PTW/C.39.PTW__013_relations.md",
+        "by_section/C.39.PTW/C.39.PTW__014_c-39-ptw-end.md"
+      ],
+      "dependencies": [
+        "A.22.CGUS",
+        "B.5.TU",
+        "C.28.CM",
+        "C.39.INV",
+        "C.39.MWP",
+        "E.18.1"
+      ],
+      "keywords": []
+    },
+    {
+      "pattern_id": "C.39.MWP",
+      "pattern_title": "Refine a Method and a Work Plan Together",
+      "line_start": 100074,
+      "line_end": 100263,
+      "parent_chunk": "by_pattern/C.39.MWP.md",
+      "child_chunks": [
+        "by_section/C.39.MWP/C.39.MWP__001_intro.md",
+        "by_section/C.39.MWP/C.39.MWP__002_problem-frame.md",
+        "by_section/C.39.MWP/C.39.MWP__003_problem.md",
+        "by_section/C.39.MWP/C.39.MWP__004_forces.md",
+        "by_section/C.39.MWP/C.39.MWP__005_solution.md",
+        "by_section/C.39.MWP/C.39.MWP__006_archetypal-grounding.md",
+        "by_section/C.39.MWP/C.39.MWP__007_bias-annotation.md",
+        "by_section/C.39.MWP/C.39.MWP__008_conformance-checklist.md",
+        "by_section/C.39.MWP/C.39.MWP__009_common-anti-patterns-and-how-to-avoid-them.md",
+        "by_section/C.39.MWP/C.39.MWP__010_consequences.md",
+        "by_section/C.39.MWP/C.39.MWP__011_architectural-rationale.md",
+        "by_section/C.39.MWP/C.39.MWP__012_sota-echoing.md",
+        "by_section/C.39.MWP/C.39.MWP__013_relations.md",
+        "by_section/C.39.MWP/C.39.MWP__014_c-39-mwp-end.md"
+      ],
+      "dependencies": [
+        "A.15.2",
+        "A.3.1",
+        "C.32.MWA.PP",
+        "C.39.PTW",
+        "E.18",
+        "G.5"
+      ],
+      "keywords": [
+        "estimation",
+        "method refinement",
+        "trial plan",
+        "tuning"
+      ]
+    },
+    {
       "pattern_id": "C.39.PAR",
       "pattern_title": "Change How You Devise Methods",
-      "line_start": 99099,
-      "line_end": 99305,
+      "line_start": 100264,
+      "line_end": 100474,
       "parent_chunk": "by_pattern/C.39.PAR.md",
       "child_chunks": [
         "by_section/C.39.PAR/C.39.PAR__001_intro.md",
@@ -13141,8 +13305,8 @@
     {
       "pattern_id": "C.39.SC",
       "pattern_title": "Track Structural Coordinates in Reasoning",
-      "line_start": 99306,
-      "line_end": 99520,
+      "line_start": 100475,
+      "line_end": 100689,
       "parent_chunk": "by_pattern/C.39.SC.md",
       "child_chunks": [
         "by_section/C.39.SC/C.39.SC__001_intro.md",
@@ -13173,8 +13337,8 @@
     {
       "pattern_id": "C.39.SMS",
       "pattern_title": "Build and Revise a Methodological Synthesis across Schools and Practices",
-      "line_start": 99521,
-      "line_end": 100382,
+      "line_start": 100690,
+      "line_end": 101561,
       "parent_chunk": "by_pattern/C.39.SMS.md",
       "child_chunks": [
         "by_section/C.39.SMS/C.39.SMS__001_intro.md",
@@ -13207,8 +13371,8 @@
     {
       "pattern_id": "C.39.SMS.MP",
       "pattern_title": "Decide Which Models to Supply and Whom to Teach",
-      "line_start": 100383,
-      "line_end": 100606,
+      "line_start": 101562,
+      "line_end": 101785,
       "parent_chunk": "by_pattern/C.39.SMS.MP.md",
       "child_chunks": [
         "by_section/C.39.SMS.MP/C.39.SMS.MP__001_intro.md",
@@ -13238,8 +13402,8 @@
     {
       "pattern_id": "C.39.SQ",
       "pattern_title": "Evaluate and Improve a Synthesis",
-      "line_start": 100607,
-      "line_end": 100926,
+      "line_start": 101786,
+      "line_end": 102110,
       "parent_chunk": "by_pattern/C.39.SQ.md",
       "child_chunks": [
         "by_section/C.39.SQ/C.39.SQ__001_intro.md",
@@ -13271,8 +13435,8 @@
     {
       "pattern_id": "C.39.QR",
       "pattern_title": "Return Results to the Original Question",
-      "line_start": 100927,
-      "line_end": 101299,
+      "line_start": 102111,
+      "line_end": 102483,
       "parent_chunk": "by_pattern/C.39.QR.md",
       "child_chunks": [
         "by_section/C.39.QR/C.39.QR__001_intro.md",
@@ -13301,8 +13465,8 @@
     {
       "pattern_id": "C.39.WA",
       "pattern_title": "Develop an Account of the Whole Subject",
-      "line_start": 101300,
-      "line_end": 101607,
+      "line_start": 102484,
+      "line_end": 102791,
       "parent_chunk": "by_pattern/C.39.WA.md",
       "child_chunks": [
         "by_section/C.39.WA/C.39.WA__001_intro.md",
@@ -13331,8 +13495,8 @@
     {
       "pattern_id": "C.39.GA",
       "pattern_title": "Restore a Missing General Argument",
-      "line_start": 101608,
-      "line_end": 101693,
+      "line_start": 102792,
+      "line_end": 102877,
       "parent_chunk": "by_pattern/C.39.GA.md",
       "child_chunks": [
         "by_section/C.39.GA/C.39.GA__001_intro.md",
@@ -13363,8 +13527,8 @@
     {
       "pattern_id": "C.39.SA",
       "pattern_title": "Choose Which Parts and Wholes Matter and What the Model Must Distinguish",
-      "line_start": 101694,
-      "line_end": 101944,
+      "line_start": 102878,
+      "line_end": 103128,
       "parent_chunk": "by_pattern/C.39.SA.md",
       "child_chunks": [
         "by_section/C.39.SA/C.39.SA__001_intro.md",
@@ -13395,8 +13559,8 @@
     {
       "pattern_id": "C.39.RO",
       "pattern_title": "Turn a Construction into a Reusable Operation",
-      "line_start": 101945,
-      "line_end": 102215,
+      "line_start": 103129,
+      "line_end": 103399,
       "parent_chunk": "by_pattern/C.39.RO.md",
       "child_chunks": [
         "by_section/C.39.RO/C.39.RO__001_intro.md",
@@ -13429,8 +13593,8 @@
     {
       "pattern_id": "C.39.MF",
       "pattern_title": "Choose and Reopen a Method Development Focus",
-      "line_start": 102216,
-      "line_end": 102405,
+      "line_start": 103400,
+      "line_end": 103589,
       "parent_chunk": "by_pattern/C.39.MF.md",
       "child_chunks": [
         "by_section/C.39.MF/C.39.MF__001_intro.md",
@@ -13461,8 +13625,8 @@
     {
       "pattern_id": "C.39.WI",
       "pattern_title": "Discover Worthwhile Method Improvements",
-      "line_start": 102406,
-      "line_end": 102858,
+      "line_start": 103590,
+      "line_end": 104042,
       "parent_chunk": "by_pattern/C.39.WI.md",
       "child_chunks": [
         "by_section/C.39.WI/C.39.WI__001_intro.md",
@@ -13492,8 +13656,8 @@
     {
       "pattern_id": "C.39.RP",
       "pattern_title": "Organize a Repertoire for Method Development",
-      "line_start": 102859,
-      "line_end": 103074,
+      "line_start": 104043,
+      "line_end": 104258,
       "parent_chunk": "by_pattern/C.39.RP.md",
       "child_chunks": [
         "by_section/C.39.RP/C.39.RP__001_intro.md",
@@ -13525,8 +13689,8 @@
     {
       "pattern_id": "C.39.RQ",
       "pattern_title": "Derive Criteria for a Method in Use",
-      "line_start": 103075,
-      "line_end": 103404,
+      "line_start": 104259,
+      "line_end": 104588,
       "parent_chunk": "by_pattern/C.39.RQ.md",
       "child_chunks": [
         "by_section/C.39.RQ/C.39.RQ__001_intro.md",
@@ -13557,8 +13721,8 @@
     {
       "pattern_id": "C.39.MC",
       "pattern_title": "Continue Method Development from Changed Conditions",
-      "line_start": 103405,
-      "line_end": 103728,
+      "line_start": 104589,
+      "line_end": 104914,
       "parent_chunk": "by_pattern/C.39.MC.md",
       "child_chunks": [
         "by_section/C.39.MC/C.39.MC__001_intro.md",
@@ -13589,8 +13753,8 @@
     {
       "pattern_id": "C.40",
       "pattern_title": "Develop Branching Search from Reusable Material",
-      "line_start": 103729,
-      "line_end": 105974,
+      "line_start": 104915,
+      "line_end": 107173,
       "parent_chunk": "by_pattern/C.40.md",
       "child_chunks": [
         "by_section/C.40/C.40__001_intro.md",
@@ -13620,8 +13784,8 @@
     {
       "pattern_id": "C.40.CD",
       "pattern_title": "Develop Problems and Ways of Solving Them Together",
-      "line_start": 105975,
-      "line_end": 106268,
+      "line_start": 107174,
+      "line_end": 107467,
       "parent_chunk": "by_pattern/C.40.CD.md",
       "child_chunks": [
         "by_section/C.40.CD/C.40.CD__001_intro.md",
@@ -13658,8 +13822,8 @@
     {
       "pattern_id": "C.40.CU",
       "pattern_title": "Develop a Useful and Reproducible Use of a Construct",
-      "line_start": 106269,
-      "line_end": 106545,
+      "line_start": 107468,
+      "line_end": 107744,
       "parent_chunk": "by_pattern/C.40.CU.md",
       "child_chunks": [
         "by_section/C.40.CU/C.40.CU__001_intro.md",
@@ -13696,8 +13860,8 @@
     {
       "pattern_id": "C.40.OCN",
       "pattern_title": "Construct a Bounded Opportunity",
-      "line_start": 106546,
-      "line_end": 106833,
+      "line_start": 107745,
+      "line_end": 108032,
       "parent_chunk": "by_pattern/C.40.OCN.md",
       "child_chunks": [
         "by_section/C.40.OCN/C.40.OCN__001_intro.md",
@@ -13732,8 +13896,8 @@
     {
       "pattern_id": "C.40.OI",
       "pattern_title": "Bound an Opportunity Inquiry",
-      "line_start": 106834,
-      "line_end": 107096,
+      "line_start": 108033,
+      "line_end": 108295,
       "parent_chunk": "by_pattern/C.40.OI.md",
       "child_chunks": [
         "by_section/C.40.OI/C.40.OI__001_intro.md",
@@ -13765,8 +13929,8 @@
     {
       "pattern_id": "C.40.OC",
       "pattern_title": "Characterize a Subject for a Possible Change",
-      "line_start": 107097,
-      "line_end": 107403,
+      "line_start": 108296,
+      "line_end": 108602,
       "parent_chunk": "by_pattern/C.40.OC.md",
       "child_chunks": [
         "by_section/C.40.OC/C.40.OC__001_intro.md",
@@ -13797,8 +13961,8 @@
     {
       "pattern_id": "C.40.NU",
       "pattern_title": "Search Neighboring Uses and Means",
-      "line_start": 107404,
-      "line_end": 107602,
+      "line_start": 108603,
+      "line_end": 108801,
       "parent_chunk": "by_pattern/C.40.NU.md",
       "child_chunks": [
         "by_section/C.40.NU/C.40.NU__001_intro.md",
@@ -13834,8 +13998,8 @@
     {
       "pattern_id": "C.40.PC",
       "pattern_title": "Construct a Worthwhile Problem and Proposed Contribution",
-      "line_start": 107603,
-      "line_end": 107801,
+      "line_start": 108802,
+      "line_end": 109004,
       "parent_chunk": "by_pattern/C.40.PC.md",
       "child_chunks": [
         "by_section/C.40.PC/C.40.PC__001_intro.md",
@@ -13868,8 +14032,8 @@
     {
       "pattern_id": "C.40.DC",
       "pattern_title": "Construct Directions with Support Configurations",
-      "line_start": 107802,
-      "line_end": 108056,
+      "line_start": 109005,
+      "line_end": 109259,
       "parent_chunk": "by_pattern/C.40.DC.md",
       "child_chunks": [
         "by_section/C.40.DC/C.40.DC__001_intro.md",
@@ -13901,8 +14065,8 @@
     {
       "pattern_id": "C.40.JF",
       "pattern_title": "Qualify Dependencies and Joint Reachability",
-      "line_start": 108057,
-      "line_end": 108279,
+      "line_start": 109260,
+      "line_end": 109482,
       "parent_chunk": "by_pattern/C.40.JF.md",
       "child_chunks": [
         "by_section/C.40.JF/C.40.JF__001_intro.md",
@@ -13934,8 +14098,8 @@
     {
       "pattern_id": "C.40.OP",
       "pattern_title": "Maintain Opportunities and Stepping Stones",
-      "line_start": 108280,
-      "line_end": 108569,
+      "line_start": 109483,
+      "line_end": 109772,
       "parent_chunk": "by_pattern/C.40.OP.md",
       "child_chunks": [
         "by_section/C.40.OP/C.40.OP__001_intro.md",
@@ -13970,8 +14134,8 @@
     {
       "pattern_id": "C.40.RQ",
       "pattern_title": "Requalify Changed Opportunities",
-      "line_start": 108570,
-      "line_end": 108806,
+      "line_start": 109773,
+      "line_end": 110009,
       "parent_chunk": "by_pattern/C.40.RQ.md",
       "child_chunks": [
         "by_section/C.40.RQ/C.40.RQ__001_intro.md",
@@ -14002,8 +14166,8 @@
     {
       "pattern_id": "C.40.OD",
       "pattern_title": "Construct and Continue Open-Ended Development",
-      "line_start": 108807,
-      "line_end": 109144,
+      "line_start": 110010,
+      "line_end": 110347,
       "parent_chunk": "by_pattern/C.40.OD.md",
       "child_chunks": [
         "by_section/C.40.OD/C.40.OD__001_intro.md",
@@ -14034,8 +14198,8 @@
     {
       "pattern_id": "C.40.JD",
       "pattern_title": "Develop a Way, Its Holder and Its Provision Together",
-      "line_start": 109145,
-      "line_end": 109366,
+      "line_start": 110348,
+      "line_end": 110571,
       "parent_chunk": "by_pattern/C.40.JD.md",
       "child_chunks": [
         "by_section/C.40.JD/C.40.JD__001_intro.md",
@@ -14069,8 +14233,8 @@
     {
       "pattern_id": "C.40.LG",
       "pattern_title": "Establish What Learning Would Add",
-      "line_start": 109367,
-      "line_end": 109555,
+      "line_start": 110572,
+      "line_end": 110760,
       "parent_chunk": "by_pattern/C.40.LG.md",
       "child_chunks": [
         "by_section/C.40.LG/C.40.LG__001_intro.md",
@@ -14097,8 +14261,8 @@
     {
       "pattern_id": "C.40.EV",
       "pattern_title": "Explain and Shape Evolvability",
-      "line_start": 109556,
-      "line_end": 109752,
+      "line_start": 110761,
+      "line_end": 110957,
       "parent_chunk": "by_pattern/C.40.EV.md",
       "child_chunks": [
         "by_section/C.40.EV/C.40.EV__001_intro.md",
@@ -14128,8 +14292,8 @@
     {
       "pattern_id": "C.40.NP",
       "pattern_title": "Continue from a Result to New Attainable Problems",
-      "line_start": 109753,
-      "line_end": 109899,
+      "line_start": 110958,
+      "line_end": 111122,
       "parent_chunk": "by_pattern/C.40.NP.md",
       "child_chunks": [
         "by_section/C.40.NP/C.40.NP__001_intro.md",
@@ -14164,8 +14328,8 @@
     {
       "pattern_id": "C.41",
       "pattern_title": "Select Checklist Questions for a Work Result",
-      "line_start": 109900,
-      "line_end": 110133,
+      "line_start": 111123,
+      "line_end": 111356,
       "parent_chunk": "by_pattern/C.41.md",
       "child_chunks": [
         "by_section/C.41/C.41__001_intro.md",
@@ -14198,8 +14362,8 @@
     {
       "pattern_id": "C.41.TF",
       "pattern_title": "Construct a Checklist Template That Preserves Its Questions",
-      "line_start": 110134,
-      "line_end": 110307,
+      "line_start": 111357,
+      "line_end": 111530,
       "parent_chunk": "by_pattern/C.41.TF.md",
       "child_chunks": [
         "by_section/C.41.TF/C.41.TF__001_intro.md",
@@ -14228,8 +14392,8 @@
     {
       "pattern_id": "C.41.OF",
       "pattern_title": "Fit a Checklist to Its Occasion of Use",
-      "line_start": 110308,
-      "line_end": 110485,
+      "line_start": 111531,
+      "line_end": 111708,
       "parent_chunk": "by_pattern/C.41.OF.md",
       "child_chunks": [
         "by_section/C.41.OF/C.41.OF__001_intro.md",
@@ -14258,8 +14422,8 @@
     {
       "pattern_id": "C.41.UA",
       "pattern_title": "Use a Checklist to Answer Questions and Act on the Results",
-      "line_start": 110486,
-      "line_end": 110651,
+      "line_start": 111709,
+      "line_end": 111874,
       "parent_chunk": "by_pattern/C.41.UA.md",
       "child_chunks": [
         "by_section/C.41.UA/C.41.UA__001_intro.md",
@@ -14290,8 +14454,8 @@
     {
       "pattern_id": "C.41.SR",
       "pattern_title": "Reconcile Checklist Results Across Shared Work",
-      "line_start": 110652,
-      "line_end": 110841,
+      "line_start": 111875,
+      "line_end": 112064,
       "parent_chunk": "by_pattern/C.41.SR.md",
       "child_chunks": [
         "by_section/C.41.SR/C.41.SR__001_intro.md",
@@ -14320,8 +14484,8 @@
     {
       "pattern_id": "C.41.QC",
       "pattern_title": "Qualify Checklist Criteria and Checking Means",
-      "line_start": 110842,
-      "line_end": 111034,
+      "line_start": 112065,
+      "line_end": 112257,
       "parent_chunk": "by_pattern/C.41.QC.md",
       "child_chunks": [
         "by_section/C.41.QC/C.41.QC__001_intro.md",
@@ -14350,8 +14514,8 @@
     {
       "pattern_id": "C.42",
       "pattern_title": "Reduce Work While Preserving the Needed Result",
-      "line_start": 111035,
-      "line_end": 111434,
+      "line_start": 112258,
+      "line_end": 112657,
       "parent_chunk": "by_pattern/C.42.md",
       "child_chunks": [
         "by_section/C.42/C.42__001_intro.md",
@@ -14382,8 +14546,8 @@
     {
       "pattern_id": "C.43",
       "pattern_title": "Control a Process: Coordinate Planning and Correction",
-      "line_start": 111435,
-      "line_end": 112392,
+      "line_start": 112658,
+      "line_end": 113615,
       "parent_chunk": "by_pattern/C.43.md",
       "child_chunks": [
         "by_section/C.43/C.43__001_intro.md",
@@ -14418,8 +14582,8 @@
     {
       "pattern_id": "C.43.EX",
       "pattern_title": "Explain a Control Response",
-      "line_start": 112393,
-      "line_end": 112580,
+      "line_start": 113616,
+      "line_end": 113803,
       "parent_chunk": "by_pattern/C.43.EX.md",
       "child_chunks": [
         "by_section/C.43.EX/C.43.EX__001_intro.md",
@@ -14450,8 +14614,8 @@
     {
       "pattern_id": "C.43.CT",
       "pattern_title": "Keep Control through a Change of Controller",
-      "line_start": 112581,
-      "line_end": 112775,
+      "line_start": 113804,
+      "line_end": 113998,
       "parent_chunk": "by_pattern/C.43.CT.md",
       "child_chunks": [
         "by_section/C.43.CT/C.43.CT__001_intro.md",
@@ -14482,8 +14646,8 @@
     {
       "pattern_id": "C.44",
       "pattern_title": "Engineer Attention Control for Work with Multiple Demands",
-      "line_start": 112776,
-      "line_end": 113263,
+      "line_start": 113999,
+      "line_end": 114486,
       "parent_chunk": "by_pattern/C.44.md",
       "child_chunks": [
         "by_section/C.44/C.44__001_intro.md",
@@ -14515,8 +14679,8 @@
     {
       "pattern_id": "C.44.BR",
       "pattern_title": "Decide What Can Wait Until You Return",
-      "line_start": 113264,
-      "line_end": 113455,
+      "line_start": 114487,
+      "line_end": 114678,
       "parent_chunk": "by_pattern/C.44.BR.md",
       "child_chunks": [
         "by_section/C.44.BR/C.44.BR__001_intro.md",
@@ -14546,8 +14710,8 @@
     {
       "pattern_id": "C.44.RG",
       "pattern_title": "Redirect Attention When Work Drifts from the Goal",
-      "line_start": 113456,
-      "line_end": 113634,
+      "line_start": 114679,
+      "line_end": 114857,
       "parent_chunk": "by_pattern/C.44.RG.md",
       "child_chunks": [
         "by_section/C.44.RG/C.44.RG__001_intro.md",
@@ -14577,8 +14741,8 @@
     {
       "pattern_id": "C.44.AR",
       "pattern_title": "Evaluate Attentional Reliability in Work",
-      "line_start": 113635,
-      "line_end": 113833,
+      "line_start": 114858,
+      "line_end": 115056,
       "parent_chunk": "by_pattern/C.44.AR.md",
       "child_chunks": [
         "by_section/C.44.AR/C.44.AR__001_intro.md",
@@ -14608,8 +14772,8 @@
     {
       "pattern_id": "C.45",
       "pattern_title": "Design How Signs Guide Thought and Action",
-      "line_start": 113834,
-      "line_end": 114212,
+      "line_start": 115057,
+      "line_end": 115435,
       "parent_chunk": "by_pattern/C.45.md",
       "child_chunks": [
         "by_section/C.45/C.45__001_intro.md",
@@ -14652,8 +14816,8 @@
     {
       "pattern_id": "C.46",
       "pattern_title": "Choose and Revise Help by What It Makes Possible",
-      "line_start": 114213,
-      "line_end": 114425,
+      "line_start": 115436,
+      "line_end": 115652,
       "parent_chunk": "by_pattern/C.46.md",
       "child_chunks": [
         "by_section/C.46/C.46__001_intro.md",
@@ -14682,8 +14846,8 @@
     {
       "pattern_id": "C.47",
       "pattern_title": "Explain a Mathematical Method in Natural Language",
-      "line_start": 114426,
-      "line_end": 114544,
+      "line_start": 115653,
+      "line_end": 115773,
       "parent_chunk": "by_pattern/C.47.md",
       "child_chunks": [
         "by_section/C.47/C.47__001_intro.md",
@@ -14711,8 +14875,8 @@
     {
       "pattern_id": "C.36.P",
       "pattern_title": "Clarify Cultural-Evolution Wording for a Claim or Action",
-      "line_start": 114545,
-      "line_end": 114719,
+      "line_start": 115774,
+      "line_end": 115948,
       "parent_chunk": "by_pattern/C.36.P.md",
       "child_chunks": [
         "by_section/C.36.P/C.36.P__001_intro.md",
@@ -14773,8 +14937,8 @@
     {
       "pattern_id": "C.36.RP",
       "pattern_title": "Sustain and Renew Shared Ways of Working",
-      "line_start": 114720,
-      "line_end": 115088,
+      "line_start": 115949,
+      "line_end": 116317,
       "parent_chunk": "by_pattern/C.36.RP.md",
       "child_chunks": [
         "by_section/C.36.RP/C.36.RP__001_intro.md",
@@ -14811,8 +14975,8 @@
     {
       "pattern_id": "C.36.MC",
       "pattern_title": "Qualify and Develop a Method Culture",
-      "line_start": 115089,
-      "line_end": 115506,
+      "line_start": 116318,
+      "line_end": 116735,
       "parent_chunk": "by_pattern/C.36.MC.md",
       "child_chunks": [
         "by_section/C.36.MC/C.36.MC__001_intro.md",
@@ -14844,8 +15008,8 @@
     {
       "pattern_id": "D.1",
       "pattern_title": "Clarify an Ethical Claim's Value Basis (Value Plurality)",
-      "line_start": 115507,
-      "line_end": 115734,
+      "line_start": 116736,
+      "line_end": 116963,
       "parent_chunk": "by_pattern/D.1.md",
       "child_chunks": [
         "by_section/D.1/D.1__001_intro.md",
@@ -14889,8 +15053,8 @@
     {
       "pattern_id": "D.2",
       "pattern_title": "Identify Who May Benefit or Bear Harm",
-      "line_start": 115735,
-      "line_end": 115899,
+      "line_start": 116964,
+      "line_end": 117128,
       "parent_chunk": "by_pattern/D.2.md",
       "child_chunks": [
         "by_section/D.2/D.2__001_intro.md",
@@ -14930,8 +15094,8 @@
     {
       "pattern_id": "D.3",
       "pattern_title": "Describe the Claims and Grounds of an Ethical Conflict",
-      "line_start": 115900,
-      "line_end": 116162,
+      "line_start": 117129,
+      "line_end": 117391,
       "parent_chunk": "by_pattern/D.3.md",
       "child_chunks": [
         "by_section/D.3/D.3__001_intro.md",
@@ -14982,8 +15146,8 @@
     {
       "pattern_id": "D.4",
       "pattern_title": "Ethical Mediation and Decision Use",
-      "line_start": 116163,
-      "line_end": 116450,
+      "line_start": 117392,
+      "line_end": 117679,
       "parent_chunk": "by_pattern/D.4.md",
       "child_chunks": [
         "by_section/D.4/D.4__001_intro.md",
@@ -15028,8 +15192,8 @@
     {
       "pattern_id": "D.5",
       "pattern_title": "Bias Audit and Ethical Assurance",
-      "line_start": 116451,
-      "line_end": 116735,
+      "line_start": 117680,
+      "line_end": 117966,
       "parent_chunk": "by_pattern/D.5.md",
       "child_chunks": [
         "by_section/D.5/D.5__001_intro.md",
@@ -15069,8 +15233,8 @@
     {
       "pattern_id": "D.6",
       "pattern_title": "Multiscale Ethics — Choosing Ends, Means and Your Part in the Work",
-      "line_start": 116736,
-      "line_end": 116961,
+      "line_start": 117967,
+      "line_end": 118192,
       "parent_chunk": "by_pattern/D.6.md",
       "child_chunks": [
         "by_section/D.6/D.6__001_intro.md",
@@ -15114,8 +15278,8 @@
     {
       "pattern_id": "D.7",
       "pattern_title": "Design a Service That Protects Those at Risk",
-      "line_start": 116962,
-      "line_end": 117202,
+      "line_start": 118193,
+      "line_end": 118433,
       "parent_chunk": "by_pattern/D.7.md",
       "child_chunks": [
         "by_section/D.7/D.7__001_intro.md",
@@ -15149,8 +15313,8 @@
     {
       "pattern_id": "E.1",
       "pattern_title": "Vision & Mission",
-      "line_start": 117203,
-      "line_end": 117315,
+      "line_start": 118434,
+      "line_end": 118546,
       "parent_chunk": "by_pattern/E.1.md",
       "child_chunks": [
         "by_section/E.1/E.1__001_intro.md",
@@ -15181,8 +15345,8 @@
     {
       "pattern_id": "E.2",
       "pattern_title": "FPF's Eleven Pillars and Bitter-Lesson Preference (BLP)",
-      "line_start": 117316,
-      "line_end": 117454,
+      "line_start": 118547,
+      "line_end": 118685,
       "parent_chunk": "by_pattern/E.2.md",
       "child_chunks": [
         "by_section/E.2/E.2__001_intro.md",
@@ -15232,8 +15396,8 @@
     {
       "pattern_id": "E.2.DA",
       "pattern_title": "Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)",
-      "line_start": 117455,
-      "line_end": 117733,
+      "line_start": 118686,
+      "line_end": 118964,
       "parent_chunk": "by_pattern/E.2.DA.md",
       "child_chunks": [
         "by_section/E.2.DA/E.2.DA__001_intro.md",
@@ -15268,8 +15432,8 @@
     {
       "pattern_id": "E.3",
       "pattern_title": "Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)",
-      "line_start": 117734,
-      "line_end": 117922,
+      "line_start": 118965,
+      "line_end": 119153,
       "parent_chunk": "by_pattern/E.3.md",
       "child_chunks": [
         "by_section/E.3/E.3__001_intro.md",
@@ -15309,8 +15473,8 @@
     {
       "pattern_id": "E.4",
       "pattern_title": "FPF Ecosystem Architecture: Framework Families, Products and DPF Suites",
-      "line_start": 117923,
-      "line_end": 118337,
+      "line_start": 119154,
+      "line_end": 119568,
       "parent_chunk": "by_pattern/E.4.md",
       "child_chunks": [
         "by_section/E.4/E.4__001_intro.md",
@@ -15364,8 +15528,8 @@
     {
       "pattern_id": "E.4.CM",
       "pattern_title": "Develop Connected Methods as Framework Contributions",
-      "line_start": 118338,
-      "line_end": 118845,
+      "line_start": 119569,
+      "line_end": 120076,
       "parent_chunk": "by_pattern/E.4.CM.md",
       "child_chunks": [
         "by_section/E.4.CM/E.4.CM__001_intro.md",
@@ -15405,8 +15569,8 @@
     {
       "pattern_id": "E.4.FPF",
       "pattern_title": "FPF Edition Assembly: Publication Forms, Carriers and Access Routes",
-      "line_start": 118846,
-      "line_end": 119199,
+      "line_start": 120077,
+      "line_end": 120430,
       "parent_chunk": "by_pattern/E.4.FPF.md",
       "child_chunks": [
         "by_section/E.4.FPF/E.4.FPF__001_intro.md",
@@ -15453,8 +15617,8 @@
     {
       "pattern_id": "E.4.PFAD",
       "pattern_title": "Principle-Framework Architecture Decision",
-      "line_start": 119200,
-      "line_end": 119744,
+      "line_start": 120431,
+      "line_end": 120975,
       "parent_chunk": "by_pattern/E.4.PFAD.md",
       "child_chunks": [
         "by_section/E.4.PFAD/E.4.PFAD__001_intro.md",
@@ -15514,8 +15678,8 @@
     {
       "pattern_id": "E.4.DPF",
       "pattern_title": "Domain and Local Principle Frameworks: Whether and How to Author and Publish",
-      "line_start": 119745,
-      "line_end": 120595,
+      "line_start": 120976,
+      "line_end": 121826,
       "parent_chunk": "by_pattern/E.4.DPF.md",
       "child_chunks": [
         "by_section/E.4.DPF/E.4.DPF__001_intro.md",
@@ -15581,8 +15745,8 @@
     {
       "pattern_id": "E.4.DPF.DA",
       "pattern_title": "Evaluate a DPF or LPF Package for Its Declared Use (Package-Adequacy CharacteristicSpace)",
-      "line_start": 120596,
-      "line_end": 121074,
+      "line_start": 121827,
+      "line_end": 122305,
       "parent_chunk": "by_pattern/E.4.DPF.DA.md",
       "child_chunks": [
         "by_section/E.4.DPF.DA/E.4.DPF.DA__001_intro.md",
@@ -15648,8 +15812,8 @@
     {
       "pattern_id": "E.4.PFR",
       "pattern_title": "Pattern-Framework Relation and Edition Discipline",
-      "line_start": 121075,
-      "line_end": 121551,
+      "line_start": 122306,
+      "line_end": 122782,
       "parent_chunk": "by_pattern/E.4.PFR.md",
       "child_chunks": [
         "by_section/E.4.PFR/E.4.PFR__001_intro.md",
@@ -15707,8 +15871,8 @@
     {
       "pattern_id": "E.4.PFIP",
       "pattern_title": "Principle-Framework Publication Integration and Preservation",
-      "line_start": 121552,
-      "line_end": 121861,
+      "line_start": 122783,
+      "line_end": 123092,
       "parent_chunk": "by_pattern/E.4.PFIP.md",
       "child_chunks": [
         "by_section/E.4.PFIP/E.4.PFIP__001_intro.md",
@@ -15744,8 +15908,8 @@
     {
       "pattern_id": "E.5",
       "pattern_title": "Four Guard‑Rails of FPF",
-      "line_start": 121862,
-      "line_end": 121957,
+      "line_start": 123093,
+      "line_end": 123188,
       "parent_chunk": "by_pattern/E.5.md",
       "child_chunks": [
         "by_section/E.5/E.5__001_intro.md",
@@ -15773,8 +15937,8 @@
     {
       "pattern_id": "E.5.1",
       "pattern_title": "DevOps Lexical Firewall",
-      "line_start": 121958,
-      "line_end": 122039,
+      "line_start": 123189,
+      "line_end": 123270,
       "parent_chunk": "by_pattern/E.5.1.md",
       "child_chunks": [
         "by_section/E.5.1/E.5.1__001_intro.md",
@@ -15797,8 +15961,8 @@
     {
       "pattern_id": "E.5.2",
       "pattern_title": "Notational Independence",
-      "line_start": 122040,
-      "line_end": 122168,
+      "line_start": 123271,
+      "line_end": 123399,
       "parent_chunk": "by_pattern/E.5.2.md",
       "child_chunks": [
         "by_section/E.5.2/E.5.2__001_intro.md",
@@ -15825,8 +15989,8 @@
     {
       "pattern_id": "E.5.2.L",
       "pattern_title": "Languages, Expressions and Interpretation",
-      "line_start": 122169,
-      "line_end": 122272,
+      "line_start": 123400,
+      "line_end": 123503,
       "parent_chunk": "by_pattern/E.5.2.L.md",
       "child_chunks": [
         "by_section/E.5.2.L/E.5.2.L__001_intro.md",
@@ -15855,8 +16019,8 @@
     {
       "pattern_id": "E.5.3",
       "pattern_title": "Unidirectional Dependency between FPF Families",
-      "line_start": 122273,
-      "line_end": 122351,
+      "line_start": 123504,
+      "line_end": 123582,
       "parent_chunk": "by_pattern/E.5.3.md",
       "child_chunks": [
         "by_section/E.5.3/E.5.3__001_intro.md",
@@ -15880,8 +16044,8 @@
     {
       "pattern_id": "E.5.4",
       "pattern_title": "Cross‑Disciplinary Bias Audit",
-      "line_start": 122352,
-      "line_end": 122422,
+      "line_start": 123583,
+      "line_end": 123653,
       "parent_chunk": "by_pattern/E.5.4.md",
       "child_chunks": [
         "by_section/E.5.4/E.5.4__001_intro.md",
@@ -15905,8 +16069,8 @@
     {
       "pattern_id": "E.6",
       "pattern_title": "Didactic Architecture of the FPF Specification",
-      "line_start": 122423,
-      "line_end": 122508,
+      "line_start": 123654,
+      "line_end": 123739,
       "parent_chunk": "by_pattern/E.6.md",
       "child_chunks": [
         "by_section/E.6/E.6__001_intro.md",
@@ -15929,8 +16093,8 @@
     {
       "pattern_id": "E.7",
       "pattern_title": "Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule",
-      "line_start": 122509,
-      "line_end": 122649,
+      "line_start": 123740,
+      "line_end": 123880,
       "parent_chunk": "by_pattern/E.7.md",
       "child_chunks": [
         "by_section/E.7/E.7__001_intro.md",
@@ -15953,8 +16117,8 @@
     {
       "pattern_id": "E.8",
       "pattern_title": "FPF Authoring Conventions & Style Guide",
-      "line_start": 122650,
-      "line_end": 123822,
+      "line_start": 123881,
+      "line_end": 125057,
       "parent_chunk": "by_pattern/E.8.md",
       "child_chunks": [
         "by_section/E.8/E.8__001_intro.md",
@@ -16021,8 +16185,8 @@
     {
       "pattern_id": "E.8.ML",
       "pattern_title": "Construct a Pattern Language for Connected Methods",
-      "line_start": 123823,
-      "line_end": 124050,
+      "line_start": 125058,
+      "line_end": 125285,
       "parent_chunk": "by_pattern/E.8.ML.md",
       "child_chunks": [
         "by_section/E.8.ML/E.8.ML__001_intro.md",
@@ -16055,8 +16219,8 @@
     {
       "pattern_id": "E.8.ECSPF",
       "pattern_title": "Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification",
-      "line_start": 124051,
-      "line_end": 124315,
+      "line_start": 125286,
+      "line_end": 125550,
       "parent_chunk": "by_pattern/E.8.ECSPF.md",
       "child_chunks": [
         "by_section/E.8.ECSPF/E.8.ECSPF__001_intro.md",
@@ -16091,8 +16255,8 @@
     {
       "pattern_id": "E.9",
       "pattern_title": "Design-Rationale Record (DRR) for FPF Content Decisions",
-      "line_start": 124316,
-      "line_end": 124706,
+      "line_start": 125551,
+      "line_end": 125947,
       "parent_chunk": "by_pattern/E.9.md",
       "child_chunks": [
         "by_section/E.9/E.9__001_intro.md",
@@ -16138,8 +16302,8 @@
     {
       "pattern_id": "E.9.DA",
       "pattern_title": "Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)",
-      "line_start": 124707,
-      "line_end": 125187,
+      "line_start": 125948,
+      "line_end": 126430,
       "parent_chunk": "by_pattern/E.9.DA.md",
       "child_chunks": [
         "by_section/E.9.DA/E.9.DA__001_intro.md",
@@ -16173,8 +16337,8 @@
     {
       "pattern_id": "E.10",
       "pattern_title": "Unified Lexical Rules for FPF",
-      "line_start": 125188,
-      "line_end": 126974,
+      "line_start": 126431,
+      "line_end": 128219,
       "parent_chunk": "by_pattern/E.10.md",
       "child_chunks": [
         "by_section/E.10/E.10__001_intro.md",
@@ -16252,8 +16416,8 @@
     {
       "pattern_id": "E.10.LRN",
       "pattern_title": "Recover What “Learning” Means in This Claim",
-      "line_start": 126975,
-      "line_end": 127194,
+      "line_start": 128220,
+      "line_end": 128439,
       "parent_chunk": "by_pattern/E.10.LRN.md",
       "child_chunks": [
         "by_section/E.10.LRN/E.10.LRN__001_intro.md",
@@ -16309,8 +16473,8 @@
     {
       "pattern_id": "E.10.INT",
       "pattern_title": "Recovering What Interest or Curiosity Means Here",
-      "line_start": 127195,
-      "line_end": 127382,
+      "line_start": 128440,
+      "line_end": 128627,
       "parent_chunk": "by_pattern/E.10.INT.md",
       "child_chunks": [
         "by_section/E.10.INT/E.10.INT__001_intro.md",
@@ -16344,8 +16508,8 @@
     {
       "pattern_id": "E.10.DEV",
       "pattern_title": "Recovering What Development or Evolution Means in the Current Claim",
-      "line_start": 127383,
-      "line_end": 127615,
+      "line_start": 128628,
+      "line_end": 128860,
       "parent_chunk": "by_pattern/E.10.DEV.md",
       "child_chunks": [
         "by_section/E.10.DEV/E.10.DEV__001_intro.md",
@@ -16388,8 +16552,8 @@
     {
       "pattern_id": "E.10.MOVE",
       "pattern_title": "Clarify Wording About Moves, Readiness and Trajectories",
-      "line_start": 127616,
-      "line_end": 128006,
+      "line_start": 128861,
+      "line_end": 129251,
       "parent_chunk": "by_pattern/E.10.MOVE.md",
       "child_chunks": [
         "by_section/E.10.MOVE/E.10.MOVE__001_intro.md",
@@ -16449,8 +16613,8 @@
     {
       "pattern_id": "E.10.ARCH",
       "pattern_title": "Architecture for Recovering Ontological Meaning in Wording",
-      "line_start": 128007,
-      "line_end": 128457,
+      "line_start": 129252,
+      "line_end": 129702,
       "parent_chunk": "by_pattern/E.10.ARCH.md",
       "child_chunks": [
         "by_section/E.10.ARCH/E.10.ARCH__001_intro.md",
@@ -16531,8 +16695,8 @@
     {
       "pattern_id": "E.10.ROLE",
       "pattern_title": "Recover What “Role” Means in This Claim",
-      "line_start": 128458,
-      "line_end": 128647,
+      "line_start": 129703,
+      "line_end": 129892,
       "parent_chunk": "by_pattern/E.10.ROLE.md",
       "child_chunks": [
         "by_section/E.10.ROLE/E.10.ROLE__001_intro.md",
@@ -16576,8 +16740,8 @@
     {
       "pattern_id": "E.10.P",
       "pattern_title": "Conceptual Prefixes policy & registry",
-      "line_start": 128648,
-      "line_end": 128680,
+      "line_start": 129893,
+      "line_end": 129925,
       "parent_chunk": "by_pattern/E.10.P.md",
       "child_chunks": [
         "by_section/E.10.P/E.10.P__001_intro.md",
@@ -16614,8 +16778,8 @@
     {
       "pattern_id": "E.10.D1",
       "pattern_title": "Recovering What “Context” Means in Use",
-      "line_start": 128681,
-      "line_end": 128858,
+      "line_start": 129926,
+      "line_end": 130103,
       "parent_chunk": "by_pattern/E.10.D1.md",
       "child_chunks": [
         "by_section/E.10.D1/E.10.D1__001_intro.md",
@@ -16660,8 +16824,8 @@
     {
       "pattern_id": "E.10.D2",
       "pattern_title": "EntityOfConcern, Description Episteme, and Specification-Use Discipline",
-      "line_start": 128859,
-      "line_end": 129281,
+      "line_start": 130104,
+      "line_end": 130526,
       "parent_chunk": "by_pattern/E.10.D2.md",
       "child_chunks": [
         "by_section/E.10.D2/E.10.D2__001_intro.md",
@@ -16712,8 +16876,8 @@
     {
       "pattern_id": "E.11",
       "pattern_title": "First-Practical Entry and Pattern-Use Discoverability Discipline",
-      "line_start": 129282,
-      "line_end": 130117,
+      "line_start": 130527,
+      "line_end": 131364,
       "parent_chunk": "by_pattern/E.11.md",
       "child_chunks": [
         "by_section/E.11/E.11__001_intro.md",
@@ -16756,8 +16920,8 @@
     {
       "pattern_id": "E.11.FIND",
       "pattern_title": "Find a Pattern for Your Work",
-      "line_start": 130118,
-      "line_end": 130313,
+      "line_start": 131365,
+      "line_end": 131560,
       "parent_chunk": "by_pattern/E.11.FIND.md",
       "child_chunks": [
         "by_section/E.11.FIND/E.11.FIND__001_intro.md",
@@ -16787,8 +16951,8 @@
     {
       "pattern_id": "E.11.PUA",
       "pattern_title": "Apply a Selected Pattern and Use Its Result in the Original Work",
-      "line_start": 130314,
-      "line_end": 130989,
+      "line_start": 131561,
+      "line_end": 132236,
       "parent_chunk": "by_pattern/E.11.PUA.md",
       "child_chunks": [
         "by_section/E.11.PUA/E.11.PUA__001_intro.md",
@@ -16831,8 +16995,8 @@
     {
       "pattern_id": "E.11.PUR",
       "pattern_title": "Pattern-Use Applicability, Recommendation, and Coordination",
-      "line_start": 130990,
-      "line_end": 131435,
+      "line_start": 132237,
+      "line_end": 132682,
       "parent_chunk": "by_pattern/E.11.PUR.md",
       "child_chunks": [
         "by_section/E.11.PUR/E.11.PUR__001_intro.md",
@@ -16873,8 +17037,8 @@
     {
       "pattern_id": "E.11.PFP",
       "pattern_title": "Framework Publication Form Profile for Markdown",
-      "line_start": 131436,
-      "line_end": 131894,
+      "line_start": 132683,
+      "line_end": 133141,
       "parent_chunk": "by_pattern/E.11.PFP.md",
       "child_chunks": [
         "by_section/E.11.PFP/E.11.PFP__001_intro.md",
@@ -16919,8 +17083,8 @@
     {
       "pattern_id": "E.11.DSG",
       "pattern_title": "Architectural Reference",
-      "line_start": 131895,
-      "line_end": 132236,
+      "line_start": 133142,
+      "line_end": 133495,
       "parent_chunk": "by_pattern/E.11.DSG.md",
       "child_chunks": [
         "by_section/E.11.DSG/E.11.DSG__001_intro.md",
@@ -16962,8 +17126,8 @@
     {
       "pattern_id": "E.12",
       "pattern_title": "Didactic Primacy & Cognitive Ergonomics",
-      "line_start": 132237,
-      "line_end": 132403,
+      "line_start": 133496,
+      "line_end": 133662,
       "parent_chunk": "by_pattern/E.12.md",
       "child_chunks": [
         "by_section/E.12/E.12__001_intro.md",
@@ -16997,8 +17161,8 @@
     {
       "pattern_id": "E.13",
       "pattern_title": "Pragmatic Utility and Proxy-to-Value Alignment",
-      "line_start": 132404,
-      "line_end": 132655,
+      "line_start": 133663,
+      "line_end": 133914,
       "parent_chunk": "by_pattern/E.13.md",
       "child_chunks": [
         "by_section/E.13/E.13__001_intro.md",
@@ -17047,8 +17211,8 @@
     {
       "pattern_id": "E.14",
       "pattern_title": "Human-Centric Working-Model: Readable Claims and Recoverable Assurance",
-      "line_start": 132656,
-      "line_end": 133111,
+      "line_start": 133915,
+      "line_end": 134370,
       "parent_chunk": "by_pattern/E.14.md",
       "child_chunks": [
         "by_section/E.14/E.14__001_intro.md",
@@ -17082,8 +17246,8 @@
     {
       "pattern_id": "E.15",
       "pattern_title": "Pattern Change, Edition Continuity, and Impact Analysis",
-      "line_start": 133112,
-      "line_end": 133364,
+      "line_start": 134371,
+      "line_end": 134623,
       "parent_chunk": "by_pattern/E.15.md",
       "child_chunks": [
         "by_section/E.15/E.15__001_intro.md",
@@ -17122,8 +17286,8 @@
     {
       "pattern_id": "E.16",
       "pattern_title": "RoC‑Autonomy Budget & Enforcement",
-      "line_start": 133365,
-      "line_end": 133661,
+      "line_start": 134624,
+      "line_end": 134920,
       "parent_chunk": "by_pattern/E.16.md",
       "child_chunks": [
         "by_section/E.16/E.16__001_intro.md",
@@ -17178,8 +17342,8 @@
     {
       "pattern_id": "E.17.0",
       "pattern_title": "Viewpoint and View Recognition for Multi-View Describing",
-      "line_start": 133662,
-      "line_end": 134229,
+      "line_start": 134921,
+      "line_end": 135488,
       "parent_chunk": "by_pattern/E.17.0.md",
       "child_chunks": [
         "by_section/E.17.0/E.17.0__001_intro.md",
@@ -17215,8 +17379,8 @@
     {
       "pattern_id": "E.17.1",
       "pattern_title": "Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles",
-      "line_start": 134230,
-      "line_end": 134692,
+      "line_start": 135489,
+      "line_end": 135951,
       "parent_chunk": "by_pattern/E.17.1.md",
       "child_chunks": [
         "by_section/E.17.1/E.17.1__001_intro.md",
@@ -17268,8 +17432,8 @@
     {
       "pattern_id": "E.17.2",
       "pattern_title": "TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons",
-      "line_start": 134693,
-      "line_end": 135086,
+      "line_start": 135952,
+      "line_end": 136345,
       "parent_chunk": "by_pattern/E.17.2.md",
       "child_chunks": [
         "by_section/E.17.2/E.17.2__001_intro.md",
@@ -17304,8 +17468,8 @@
     {
       "pattern_id": "E.17",
       "pattern_title": "Multi‑View Publication Kit",
-      "line_start": 135087,
-      "line_end": 135705,
+      "line_start": 136346,
+      "line_end": 136964,
       "parent_chunk": "by_pattern/E.17.md",
       "child_chunks": [
         "by_section/E.17/E.17__001_intro.md",
@@ -17364,8 +17528,8 @@
     {
       "pattern_id": "E.17.EFP",
       "pattern_title": "ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces",
-      "line_start": 135706,
-      "line_end": 136301,
+      "line_start": 136965,
+      "line_end": 137562,
       "parent_chunk": "by_pattern/E.17.EFP.md",
       "child_chunks": [
         "by_section/E.17.EFP/E.17.EFP__001_intro.md",
@@ -17415,8 +17579,8 @@
     {
       "pattern_id": "E.17.ID.CR",
       "pattern_title": "Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)",
-      "line_start": 136302,
-      "line_end": 137025,
+      "line_start": 137563,
+      "line_end": 138286,
       "parent_chunk": "by_pattern/E.17.ID.CR.md",
       "child_chunks": [
         "by_section/E.17.ID.CR/E.17.ID.CR__001_intro.md",
@@ -17468,8 +17632,8 @@
     {
       "pattern_id": "E.17.AUD",
       "pattern_title": "Keep a Publication Unit Stable (PublicationUnit Stability Discipline)",
-      "line_start": 137026,
-      "line_end": 137296,
+      "line_start": 138287,
+      "line_end": 138557,
       "parent_chunk": "by_pattern/E.17.AUD.md",
       "child_chunks": [
         "by_section/E.17.AUD/E.17.AUD__001_intro.md",
@@ -17508,8 +17672,8 @@
     {
       "pattern_id": "E.17.AUD.LHR",
       "pattern_title": "Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)",
-      "line_start": 137297,
-      "line_end": 137631,
+      "line_start": 138558,
+      "line_end": 138892,
       "parent_chunk": "by_pattern/E.17.AUD.LHR.md",
       "child_chunks": [
         "by_section/E.17.AUD.LHR/E.17.AUD.LHR__001_intro.md",
@@ -17550,8 +17714,8 @@
     {
       "pattern_id": "E.17.AUD.OOTD",
       "pattern_title": "Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)",
-      "line_start": 137632,
-      "line_end": 138006,
+      "line_start": 138893,
+      "line_end": 139267,
       "parent_chunk": "by_pattern/E.17.AUD.OOTD.md",
       "child_chunks": [
         "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__001_intro.md",
@@ -17599,8 +17763,8 @@
     {
       "pattern_id": "E.18",
       "pattern_title": "Transformation Flow Structure",
-      "line_start": 138007,
-      "line_end": 138820,
+      "line_start": 139268,
+      "line_end": 140084,
       "parent_chunk": "by_pattern/E.18.md",
       "child_chunks": [
         "by_section/E.18/E.18__001_intro.md",
@@ -17653,8 +17817,8 @@
     {
       "pattern_id": "E.18.1",
       "pattern_title": "P2W Problem-to-Work Carry-Through",
-      "line_start": 138821,
-      "line_end": 139459,
+      "line_start": 140085,
+      "line_end": 140728,
       "parent_chunk": "by_pattern/E.18.1.md",
       "child_chunks": [
         "by_section/E.18.1/E.18.1__001_intro.md",
@@ -17715,8 +17879,8 @@
     {
       "pattern_id": "E.18.2",
       "pattern_title": "Transformation Flow Mathematical Description",
-      "line_start": 139460,
-      "line_end": 139751,
+      "line_start": 140729,
+      "line_end": 141020,
       "parent_chunk": "by_pattern/E.18.2.md",
       "child_chunks": [
         "by_section/E.18.2/E.18.2__001_intro.md",
@@ -17761,8 +17925,8 @@
     {
       "pattern_id": "E.18.3",
       "pattern_title": "Constraint-Governed Transformation-Flow Unfolding Structure",
-      "line_start": 139752,
-      "line_end": 140325,
+      "line_start": 141021,
+      "line_end": 141594,
       "parent_chunk": "by_pattern/E.18.3.md",
       "child_chunks": [
         "by_section/E.18.3/E.18.3__001_intro.md",
@@ -17811,8 +17975,8 @@
     {
       "pattern_id": "E.18.NET",
       "pattern_title": "Network of Transformation-Flow Structures",
-      "line_start": 140326,
-      "line_end": 140824,
+      "line_start": 141595,
+      "line_end": 142093,
       "parent_chunk": "by_pattern/E.18.NET.md",
       "child_chunks": [
         "by_section/E.18.NET/E.18.NET__001_intro.md",
@@ -17858,8 +18022,8 @@
     {
       "pattern_id": "E.19",
       "pattern_title": "Pattern Quality Gates: Review and Refresh Profiles",
-      "line_start": 140825,
-      "line_end": 141633,
+      "line_start": 142094,
+      "line_end": 142904,
       "parent_chunk": "by_pattern/E.19.md",
       "child_chunks": [
         "by_section/E.19/E.19__001_intro.md",
@@ -17910,8 +18074,8 @@
     {
       "pattern_id": "E.20",
       "pattern_title": "Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms",
-      "line_start": 141634,
-      "line_end": 142031,
+      "line_start": 142905,
+      "line_end": 143302,
       "parent_chunk": "by_pattern/E.20.md",
       "child_chunks": [
         "by_section/E.20/E.20__001_intro.md",
@@ -17961,8 +18125,8 @@
     {
       "pattern_id": "E.21",
       "pattern_title": "FPF Pattern-Quality Evaluation CharacteristicSpace",
-      "line_start": 142032,
-      "line_end": 142727,
+      "line_start": 143303,
+      "line_end": 143998,
       "parent_chunk": "by_pattern/E.21.md",
       "child_chunks": [
         "by_section/E.21/E.21__001_intro.md",
@@ -18005,8 +18169,8 @@
     {
       "pattern_id": "E.22",
       "pattern_title": "Improvement-Oriented Quality Evaluation Question Framing",
-      "line_start": 142728,
-      "line_end": 143207,
+      "line_start": 143999,
+      "line_end": 144478,
       "parent_chunk": "by_pattern/E.22.md",
       "child_chunks": [
         "by_section/E.22/E.22__001_intro.md",
@@ -18043,8 +18207,8 @@
     {
       "pattern_id": "E.23",
       "pattern_title": "Quality Improvement Loop Method",
-      "line_start": 143208,
-      "line_end": 143877,
+      "line_start": 144479,
+      "line_end": 145148,
       "parent_chunk": "by_pattern/E.23.md",
       "child_chunks": [
         "by_section/E.23/E.23__001_intro.md",
@@ -18081,8 +18245,8 @@
     {
       "pattern_id": "E.23.CDI",
       "pattern_title": "Developing Capability for a Named Work Family",
-      "line_start": 143878,
-      "line_end": 144187,
+      "line_start": 145149,
+      "line_end": 145458,
       "parent_chunk": "by_pattern/E.23.CDI.md",
       "child_chunks": [
         "by_section/E.23.CDI/E.23.CDI__001_intro.md",
@@ -18115,8 +18279,8 @@
     {
       "pattern_id": "E.23.CAE",
       "pattern_title": "Capability Access and Expression Differential Probe",
-      "line_start": 144188,
-      "line_end": 144492,
+      "line_start": 145459,
+      "line_end": 145763,
       "parent_chunk": "by_pattern/E.23.CAE.md",
       "child_chunks": [
         "by_section/E.23.CAE/E.23.CAE__001_intro.md",
@@ -18149,8 +18313,8 @@
     {
       "pattern_id": "E.24",
       "pattern_title": "U.Ontic and Ontic Introduction Discipline",
-      "line_start": 144493,
-      "line_end": 145301,
+      "line_start": 145764,
+      "line_end": 146574,
       "parent_chunk": "by_pattern/E.24.md",
       "child_chunks": [
         "by_section/E.24/E.24__001_intro.md",
@@ -18200,8 +18364,8 @@
     {
       "pattern_id": "E.24.CD",
       "pattern_title": "Ontic Candidate Detection and First-Use Disposition",
-      "line_start": 145302,
-      "line_end": 145663,
+      "line_start": 146575,
+      "line_end": 146936,
       "parent_chunk": "by_pattern/E.24.CD.md",
       "child_chunks": [
         "by_section/E.24.CD/E.24.CD__001_intro.md",
@@ -18263,8 +18427,8 @@
     {
       "pattern_id": "E.24.PUB",
       "pattern_title": "Episteme Publication: Availability, Form and Carrier",
-      "line_start": 145664,
-      "line_end": 146079,
+      "line_start": 146937,
+      "line_end": 147352,
       "parent_chunk": "by_pattern/E.24.PUB.md",
       "child_chunks": [
         "by_section/E.24.PUB/E.24.PUB__001_intro.md",
@@ -18310,8 +18474,8 @@
     {
       "pattern_id": "E.24.UK",
       "pattern_title": "U-kind Admission and Ontic Settlement",
-      "line_start": 146080,
-      "line_end": 146631,
+      "line_start": 147353,
+      "line_end": 147904,
       "parent_chunk": "by_pattern/E.24.UK.md",
       "child_chunks": [
         "by_section/E.24.UK/E.24.UK__001_intro.md",
@@ -18362,8 +18526,8 @@
     {
       "pattern_id": "F.0.1",
       "pattern_title": "Source-Local Meaning Recovery",
-      "line_start": 146632,
-      "line_end": 146882,
+      "line_start": 147905,
+      "line_end": 148155,
       "parent_chunk": "by_pattern/F.0.1.md",
       "child_chunks": [
         "by_section/F.0.1/F.0.1__001_intro.md",
@@ -18402,8 +18566,8 @@
     {
       "pattern_id": "F.0.2",
       "pattern_title": "Semantic Synthesis across Source Ontologies",
-      "line_start": 146883,
-      "line_end": 147149,
+      "line_start": 148156,
+      "line_end": 148422,
       "parent_chunk": "by_pattern/F.0.2.md",
       "child_chunks": [
         "by_section/F.0.2/F.0.2__001_intro.md",
@@ -18444,8 +18608,8 @@
     {
       "pattern_id": "F.0.2.OA",
       "pattern_title": "Build a Shared Ontology from Different Accounts",
-      "line_start": 147150,
-      "line_end": 147333,
+      "line_start": 148423,
+      "line_end": 148606,
       "parent_chunk": "by_pattern/F.0.2.OA.md",
       "child_chunks": [
         "by_section/F.0.2.OA/F.0.2.OA__001_intro.md",
@@ -18476,8 +18640,8 @@
     {
       "pattern_id": "F.0.2.MA",
       "pattern_title": "Synthesize and Allocate Method Contributions",
-      "line_start": 147334,
-      "line_end": 147494,
+      "line_start": 148607,
+      "line_end": 148767,
       "parent_chunk": "by_pattern/F.0.2.MA.md",
       "child_chunks": [
         "by_section/F.0.2.MA/F.0.2.MA__001_intro.md",
@@ -18509,8 +18673,8 @@
     {
       "pattern_id": "F.0.2.RC",
       "pattern_title": "Test Constructive Coverage and Refresh Dependent Explanations",
-      "line_start": 147495,
-      "line_end": 147678,
+      "line_start": 148768,
+      "line_end": 148951,
       "parent_chunk": "by_pattern/F.0.2.RC.md",
       "child_chunks": [
         "by_section/F.0.2.RC/F.0.2.RC__001_intro.md",
@@ -18541,8 +18705,8 @@
     {
       "pattern_id": "F.1",
       "pattern_title": "Find and Select Sources for a Current Question",
-      "line_start": 147679,
-      "line_end": 148164,
+      "line_start": 148952,
+      "line_end": 149437,
       "parent_chunk": "by_pattern/F.1.md",
       "child_chunks": [
         "by_section/F.1/F.1__001_intro.md",
@@ -18584,8 +18748,8 @@
     {
       "pattern_id": "F.2",
       "pattern_title": "Source-Local Term Harvesting & Normalisation",
-      "line_start": 148165,
-      "line_end": 148375,
+      "line_start": 149438,
+      "line_end": 149648,
       "parent_chunk": "by_pattern/F.2.md",
       "child_chunks": [
         "by_section/F.2/F.2__001_intro.md",
@@ -18630,8 +18794,8 @@
     {
       "pattern_id": "F.3",
       "pattern_title": "Source-Local Sense Clustering",
-      "line_start": 148376,
-      "line_end": 148634,
+      "line_start": 149649,
+      "line_end": 149907,
       "parent_chunk": "by_pattern/F.3.md",
       "child_chunks": [
         "by_section/F.3/F.3__001_intro.md",
@@ -18678,8 +18842,8 @@
     {
       "pattern_id": "F.4",
       "pattern_title": "SystemRoleKindDescription — Describing an Exact System-Role Kind",
-      "line_start": 148635,
-      "line_end": 148978,
+      "line_start": 149908,
+      "line_end": 150251,
       "parent_chunk": "by_pattern/F.4.md",
       "child_chunks": [
         "by_section/F.4/F.4__001_intro.md",
@@ -18737,8 +18901,8 @@
     {
       "pattern_id": "F.5",
       "pattern_title": "Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions",
-      "line_start": 148979,
-      "line_end": 149277,
+      "line_start": 150252,
+      "line_end": 150550,
       "parent_chunk": "by_pattern/F.5.md",
       "child_chunks": [
         "by_section/F.5/F.5__001_intro.md",
@@ -18800,8 +18964,8 @@
     {
       "pattern_id": "F.6",
       "pattern_title": "SystemRoleAssignment and Performed-Work Attribution Check",
-      "line_start": 149278,
-      "line_end": 149668,
+      "line_start": 150551,
+      "line_end": 150941,
       "parent_chunk": "by_pattern/F.6.md",
       "child_chunks": [
         "by_section/F.6/F.6__001_intro.md",
@@ -18862,8 +19026,8 @@
     {
       "pattern_id": "F.7",
       "pattern_title": "Display Source-Local Comparisons in a Concept-Set Table",
-      "line_start": 149669,
-      "line_end": 149914,
+      "line_start": 150942,
+      "line_end": 151187,
       "parent_chunk": "by_pattern/F.7.md",
       "child_chunks": [
         "by_section/F.7/F.7__001_intro.md",
@@ -18914,8 +19078,8 @@
     {
       "pattern_id": "F.8",
       "pattern_title": "Mint-or-Reuse Decision for a Name",
-      "line_start": 149915,
-      "line_end": 150382,
+      "line_start": 151188,
+      "line_end": 151655,
       "parent_chunk": "by_pattern/F.8.md",
       "child_chunks": [
         "by_section/F.8/F.8__001_intro.md",
@@ -18989,8 +19153,8 @@
     {
       "pattern_id": "F.9",
       "pattern_title": "Relate Local Meanings across Contexts (Alignment and Bridge)",
-      "line_start": 150383,
-      "line_end": 151030,
+      "line_start": 151656,
+      "line_end": 152303,
       "parent_chunk": "by_pattern/F.9.md",
       "child_chunks": [
         "by_section/F.9/F.9__001_intro.md",
@@ -19072,8 +19236,8 @@
     {
       "pattern_id": "F.9.1",
       "pattern_title": "Bridge Stance Note — Clarify a Bounded Use",
-      "line_start": 151031,
-      "line_end": 151241,
+      "line_start": 152304,
+      "line_end": 152514,
       "parent_chunk": "by_pattern/F.9.1.md",
       "child_chunks": [
         "by_section/F.9.1/F.9.1__001_intro.md",
@@ -19117,8 +19281,8 @@
     {
       "pattern_id": "F.10",
       "pattern_title": "Apply and Interpret Evidence, Standard and Clause Statuses",
-      "line_start": 151242,
-      "line_end": 151584,
+      "line_start": 152515,
+      "line_end": 152857,
       "parent_chunk": "by_pattern/F.10.md",
       "child_chunks": [
         "by_section/F.10/F.10__001_intro.md",
@@ -19170,8 +19334,8 @@
     {
       "pattern_id": "F.11",
       "pattern_title": "Distinguish Method, MethodDescription, Work and Outputs",
-      "line_start": 151585,
-      "line_end": 151827,
+      "line_start": 152858,
+      "line_end": 153100,
       "parent_chunk": "by_pattern/F.11.md",
       "child_chunks": [
         "by_section/F.11/F.11__001_intro.md",
@@ -19228,8 +19392,8 @@
     {
       "pattern_id": "F.12",
       "pattern_title": "Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)",
-      "line_start": 151828,
-      "line_end": 152218,
+      "line_start": 153101,
+      "line_end": 153491,
       "parent_chunk": "by_pattern/F.12.md",
       "child_chunks": [
         "by_section/F.12/F.12__001_intro.md",
@@ -19291,8 +19455,8 @@
     {
       "pattern_id": "F.13",
       "pattern_title": "Lexical Continuity & Deprecation",
-      "line_start": 152219,
-      "line_end": 152522,
+      "line_start": 153492,
+      "line_end": 153795,
       "parent_chunk": "by_pattern/F.13.md",
       "child_chunks": [
         "by_section/F.13/F.13__001_intro.md",
@@ -19338,8 +19502,8 @@
     {
       "pattern_id": "F.14",
       "pattern_title": "Anti-Explosion Control for System-Role and Status Name Families",
-      "line_start": 152523,
-      "line_end": 152862,
+      "line_start": 153796,
+      "line_end": 154135,
       "parent_chunk": "by_pattern/F.14.md",
       "child_chunks": [
         "by_section/F.14/F.14__001_intro.md",
@@ -19401,8 +19565,8 @@
     {
       "pattern_id": "F.15",
       "pattern_title": "Static and Regression Conformance Harness for Naming and Semantic Unification",
-      "line_start": 152863,
-      "line_end": 153369,
+      "line_start": 154136,
+      "line_end": 154642,
       "parent_chunk": "by_pattern/F.15.md",
       "child_chunks": [
         "by_section/F.15/F.15__001_intro.md",
@@ -19479,8 +19643,8 @@
     {
       "pattern_id": "F.16",
       "pattern_title": "Worked-Example Template (Cross-Domain)",
-      "line_start": 153370,
-      "line_end": 153677,
+      "line_start": 154643,
+      "line_end": 154950,
       "parent_chunk": "by_pattern/F.16.md",
       "child_chunks": [
         "by_section/F.16/F.16__001_intro.md",
@@ -19544,8 +19708,8 @@
     {
       "pattern_id": "F.17",
       "pattern_title": "Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)",
-      "line_start": 153678,
-      "line_end": 154857,
+      "line_start": 154951,
+      "line_end": 156130,
       "parent_chunk": "by_pattern/F.17.md",
       "child_chunks": [
         "by_section/F.17/F.17__001_intro.md",
@@ -19613,8 +19777,8 @@
     {
       "pattern_id": "F.18",
       "pattern_title": "Local-First Unification Naming Protocol",
-      "line_start": 154858,
-      "line_end": 155895,
+      "line_start": 156131,
+      "line_end": 157168,
       "parent_chunk": "by_pattern/F.18.md",
       "child_chunks": [
         "by_section/F.18/F.18__001_intro.md",
@@ -19666,8 +19830,8 @@
     {
       "pattern_id": "F.19",
       "pattern_title": "Rewrite Technical Prose So Readers Can Use It",
-      "line_start": 155896,
-      "line_end": 156546,
+      "line_start": 157169,
+      "line_end": 157821,
       "parent_chunk": "by_pattern/F.19.md",
       "child_chunks": [
         "by_section/F.19/F.19__001_intro.md",
@@ -19709,8 +19873,8 @@
     {
       "pattern_id": "G.Core",
       "pattern_title": "Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)",
-      "line_start": 156547,
-      "line_end": 156987,
+      "line_start": 157822,
+      "line_end": 158262,
       "parent_chunk": "by_pattern/G.Core.md",
       "child_chunks": [
         "by_section/G.Core/G.Core__001_intro.md",
@@ -19752,8 +19916,8 @@
     {
       "pattern_id": "G.0",
       "pattern_title": "Define Admissible Comparison and Aggregation for a Frame (CG-Spec)",
-      "line_start": 156988,
-      "line_end": 157372,
+      "line_start": 158263,
+      "line_end": 158647,
       "parent_chunk": "by_pattern/G.0.md",
       "child_chunks": [
         "by_section/G.0/G.0__001_intro.md",
@@ -19815,8 +19979,8 @@
     {
       "pattern_id": "G.1",
       "pattern_title": "Author a Reusable CG-Frame Generator and Selector Kit",
-      "line_start": 157373,
-      "line_end": 157847,
+      "line_start": 158648,
+      "line_end": 159122,
       "parent_chunk": "by_pattern/G.1.md",
       "child_chunks": [
         "by_section/G.1/G.1__001_intro.md",
@@ -19878,8 +20042,8 @@
     {
       "pattern_id": "G.2",
       "pattern_title": "Harvest and Synthesize SoTA for a CG-Frame",
-      "line_start": 157848,
-      "line_end": 158391,
+      "line_start": 159123,
+      "line_end": 159666,
       "parent_chunk": "by_pattern/G.2.md",
       "child_chunks": [
         "by_section/G.2/G.2__001_intro.md",
@@ -19939,8 +20103,8 @@
     {
       "pattern_id": "G.3",
       "pattern_title": "CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates",
-      "line_start": 158392,
-      "line_end": 158870,
+      "line_start": 159667,
+      "line_end": 160145,
       "parent_chunk": "by_pattern/G.3.md",
       "child_chunks": [
         "by_section/G.3/G.3__001_intro.md",
@@ -20008,8 +20172,8 @@
     {
       "pattern_id": "G.4",
       "pattern_title": "CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring",
-      "line_start": 158871,
-      "line_end": 159332,
+      "line_start": 160146,
+      "line_end": 160607,
       "parent_chunk": "by_pattern/G.4.md",
       "child_chunks": [
         "by_section/G.4/G.4__001_intro.md",
@@ -20076,8 +20240,8 @@
     {
       "pattern_id": "G.5",
       "pattern_title": "Method-Family Registry, Dispatch and Selected-Set Result Declaration",
-      "line_start": 159333,
-      "line_end": 160129,
+      "line_start": 160608,
+      "line_end": 161406,
       "parent_chunk": "by_pattern/G.5.md",
       "child_chunks": [
         "by_section/G.5/G.5__001_intro.md",
@@ -20144,8 +20308,8 @@
     {
       "pattern_id": "G.6",
       "pattern_title": "Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths",
-      "line_start": 160130,
-      "line_end": 160469,
+      "line_start": 161407,
+      "line_end": 161746,
       "parent_chunk": "by_pattern/G.6.md",
       "child_chunks": [
         "by_section/G.6/G.6__001_intro.md",
@@ -20215,8 +20379,8 @@
     {
       "pattern_id": "G.7",
       "pattern_title": "Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)",
-      "line_start": 160470,
-      "line_end": 160880,
+      "line_start": 161747,
+      "line_end": 162157,
       "parent_chunk": "by_pattern/G.7.md",
       "child_chunks": [
         "by_section/G.7/G.7__001_intro.md",
@@ -20279,8 +20443,8 @@
     {
       "pattern_id": "G.8",
       "pattern_title": "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)",
-      "line_start": 160881,
-      "line_end": 161389,
+      "line_start": 162158,
+      "line_end": 162666,
       "parent_chunk": "by_pattern/G.8.md",
       "child_chunks": [
         "by_section/G.8/G.8__001_intro.md",
@@ -20334,8 +20498,8 @@
     {
       "pattern_id": "G.9",
       "pattern_title": "Parity and Benchmark Harness",
-      "line_start": 161390,
-      "line_end": 161983,
+      "line_start": 162667,
+      "line_end": 163260,
       "parent_chunk": "by_pattern/G.9.md",
       "child_chunks": [
         "by_section/G.9/G.9__001_intro.md",
@@ -20392,8 +20556,8 @@
     {
       "pattern_id": "G.10",
       "pattern_title": "SoTA Pack Shipping",
-      "line_start": 161984,
-      "line_end": 162399,
+      "line_start": 163261,
+      "line_end": 163680,
       "parent_chunk": "by_pattern/G.10.md",
       "child_chunks": [
         "by_section/G.10/G.10__001_intro.md",
@@ -20455,8 +20619,8 @@
     {
       "pattern_id": "G.11",
       "pattern_title": "Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)",
-      "line_start": 162400,
-      "line_end": 162900,
+      "line_start": 163681,
+      "line_end": 164181,
       "parent_chunk": "by_pattern/G.11.md",
       "child_chunks": [
         "by_section/G.11/G.11__001_intro.md",
@@ -20513,8 +20677,8 @@
     {
       "pattern_id": "G.12",
       "pattern_title": "DHC Dashboards (Discipline-Health Time Series and Views)",
-      "line_start": 162901,
-      "line_end": 163176,
+      "line_start": 164182,
+      "line_end": 164457,
       "parent_chunk": "by_pattern/G.12.md",
       "child_chunks": [
         "by_section/G.12/G.12__001_intro.md",
@@ -20573,8 +20737,8 @@
     {
       "pattern_id": "G.13",
       "pattern_title": "External Interop Hooks for SoTA Discipline Packs (conceptual)",
-      "line_start": 163177,
-      "line_end": 163571,
+      "line_start": 164458,
+      "line_end": 164852,
       "parent_chunk": "by_pattern/G.13.md",
       "child_chunks": [
         "by_section/G.13/G.13__001_intro.md",

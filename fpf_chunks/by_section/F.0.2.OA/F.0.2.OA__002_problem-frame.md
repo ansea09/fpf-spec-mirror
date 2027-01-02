@@ -6,12 +6,12 @@ section_id: "F.0.2.OA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.OA/F.0.2.OA__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.0.2.OA — Build a Shared Ontology from Different Accounts"
   - "F.0.2.OA:1 — Problem frame"
-line_start: 147156
-line_end: 147165
+line_start: 148429
+line_end: 148438
 dependencies:
   - "A.6.REL"
   - "C.39.SC"

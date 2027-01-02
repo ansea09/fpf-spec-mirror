@@ -6,12 +6,12 @@ section_id: "B.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:4 — Solution"
-line_start: 52289
-line_end: 52375
+line_start: 52477
+line_end: 52565
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -92,7 +92,9 @@ The Canonical Reasoning Cycle (`B.5`) can supply reasoning Work within Observe a
 
 For a cue worth publishing while its interpretation remains open, use `A.16.1` (`PreArticulationCuePack`). After stabilization, use `B.4.1` to publish possible continuations or a choice when needed. For a recurring choice see B.4.1 §20.2. A grounded action may proceed directly. A selected route may lead to Refine or another subject pattern under its entry conditions.
 
-**Will the change hide the next reason to revise it?** Take the work that would trigger a revision. Follow it under the present rule and the proposed remedy to see what evidence could still reach the person or system making the next choice. If another remedy is needed for comparison, try detecting a failure at the receiving step and preventing it earlier at the source. What observation would tell the next developer to revisit either one? Follow its source through each change. For an exclusion, vary the condition that justified it until the excluded option can be useful again. Trace the first operation that suppresses it. What could the developer observe by then that would differ if the exclusion still held good? If the two situations call for different decisions but leave exactly the same observations, no decision based on those observations alone can distinguish them.
+**Where could a reason to revise the method first appear?** Even when everything went well, what did someone have to notice, rule out or put right? In thought, obtain the same result without that contribution if you can. What could the recipient do now? What would they lose a chance to do? If you supplied a missing step and can share the reasoning, [show the author how you noticed](https://fpf.tools/C.40.NP:4.3). What could alert them to another such occasion in their own work?
+
+**Will the change hide the next reason to revise it?** Take the work that could prompt that revision. Follow it under the present rule and the proposed remedy to see what evidence could still reach the person or system making the next choice. If another remedy is needed for comparison, try detecting a failure at the receiving step and preventing it earlier at the source. What observation would tell the next developer to revisit either one? Follow its source through each change. For an exclusion, vary the condition that justified it until the excluded option can be useful again. Trace the first operation that suppresses it. What could the developer observe by then that would differ if the exclusion still held good? If the two situations call for different decisions but leave exactly the same observations, no decision based on those observations alone can distinguish them.
 
 Follow the ground for exclusion back to where it can change. Obtain notice there, or preserve a way to submit the excluded option directly for reconsideration before the decision. Ask for the finding on the disputed condition if another failure could mask it. Who can use that finding to change the rule in time? A response adequate under both conditions can settle the choice. If the recipient also needs to know which condition held, secure the relevant observation while it is available.
 

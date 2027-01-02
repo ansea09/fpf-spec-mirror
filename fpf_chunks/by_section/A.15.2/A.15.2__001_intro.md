@@ -6,12 +6,12 @@ section_id: "A.15.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__001_intro.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:intro — Intro"
-line_start: 35313
-line_end: 35342
+line_start: 35489
+line_end: 35520
 dependencies:
   - "A.10"
   - "A.15"
@@ -69,6 +69,8 @@ keywords:
 **Use this when.** Coordinate possible future Work through a schedule, rota, ticket or other plan content. Identify the existing subject of the plan, its horizon and reference scheme. Choose the performances and constraints needed to make the current coordination decision. Use §4.3 when schedule or workflow wording leaves the claim unclear.
 
 **First useful object.** One WorkPlan about a present subject, interpreted under one reference scheme, with a horizon and one or more PlanItems that together support the coordination decision. Later fulfilment or variance checking is a separate use.
+
+**What if we know the method but have no sound estimate yet?** Try a reservation. With what it would leave, which operating conditions would the method require of the subject? Include the work of securing those conditions. [Refine the method and the plan together](https://fpf.tools/C.39.MWP:4.4) and bring back the demands with the choices they depend on. To leave a choice open, include the [common preparation](https://fpf.tools/C.39.MWP:4.6) and when each participant must learn enough to respond. If disclosure moves later, check that the same commitment can still be met, even if every option remains individually feasible.
 
 **Ordinary path.**
 

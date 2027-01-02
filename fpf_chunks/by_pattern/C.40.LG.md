@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.LG.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
-line_start: 109367
-line_end: 109555
+line_start: 110572
+line_end: 110760
 dependencies:
   - "C.40"
   - "C.40.JD"
@@ -88,7 +88,7 @@ Follow the proposed change back to §4.2. Did it make one preparation possible f
 
 #### C.40.LG:4.4 - Can others use what one performer learnt without learning it again?
 
-Identify what a performer can now do again without further learning. Try supplying the result, the rule for producing it or access to the trained performer. What would recipients still have to find out, practise or change locally? Can the recipients obtain every required result under all the intended conditions without having to acquire that ability themselves? If the acquisition in question is the operator’s, the supplied tool may still learn locally. Include what that takes. Can you supply the proposed help, with [what it still needs to work](https://fpf.tools/C.22.1:7.1), to all the recipients within the allowance? If so, compare this ready alternative with local learning by the recipients (§4.6), including who will be able to revise the rule.
+Identify what a performer can now do again without further learning. Try supplying the result, the rule for producing it or access to the trained performer. What would recipients still have to find out, practise or change locally? Did the earlier performer also notice when to intervene? A service that answers every call can leave its users to discover when to call. Trace how they could notice the need in their work, including what it would take to [revise the rule that draws their attention](https://fpf.tools/C.40.NP:4.3). Can the recipients obtain every required result under all the intended conditions without having to acquire that ability themselves? If the acquisition in question is the operator’s, the supplied tool may still learn locally. Include what that takes. Can you supply the proposed help, with [what it still needs to work](https://fpf.tools/C.22.1:7.1), to all the recipients within the allowance? If so, compare this ready alternative with local learning by the recipients (§4.6), including who will be able to revise the rule.
 
 If the first performer has yet to learn, a single possible successful outcome gives only a conditional alternative. For a guarantee from the start, include every possible outcome of training. What could you supply or do instead in each case, with what you would then know and have left?
 

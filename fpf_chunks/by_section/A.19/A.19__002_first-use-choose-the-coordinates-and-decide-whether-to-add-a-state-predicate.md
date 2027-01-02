@@ -6,12 +6,12 @@ section_id: "A.19:0"
 section_title: "First use: choose the coordinates and decide whether to add a state predicate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__002_first-use-choose-the-coordinates-and-decide-whether-to-add-a-state-predicate.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:0 — First use: choose the coordinates and decide whether to add a state predicate"
-line_start: 40781
-line_end: 40812
+line_start: 40963
+line_end: 40994
 dependencies:
   - "A.10"
   - "A.15"

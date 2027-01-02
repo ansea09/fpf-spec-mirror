@@ -6,12 +6,12 @@ section_id: "B.5.TC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:4 — Solution"
-line_start: 56294
-line_end: 56368
+line_start: 56486
+line_end: 56562
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -52,6 +52,8 @@ If you use a collaborator’s proof or a tool’s calculation, recover the inter
 #### B.5.TC:4.3 - Relate the contributions to the same question
 
 Give competing accounts corresponding inputs and interpret their results in the terms of the question. When both use the same inputs, compare the rules step by step. At a difference, derive what each rule gives and follow both results forward. If you can vary a common input that affects this step, try that too, respecting any constraints on combinations. To test for missing information, hold fixed everything one account uses and vary the inputs used only by the other, together where necessary, within the possible combinations. If the required answer changes, the first account alone cannot determine it. If an input is unavailable, identify what it prevents you from deriving and what the other account already supplies.
+
+**Would a different question help even if both accounts work?** What does one practitioner know how to vary that the other takes as given? Trace that change to a consequence in the first practice. What would correspond to it in the second? Check that the change is possible there and that the same relation holds on the grounds of that practice ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Could this guide the choice of an operation or suggest something new to observe? Keep the original answers where their grounds hold.
 
 **Can we combine the contributions?** Follow one account to the first step for which it lacks a premise or a means of proceeding. Read the other forward from what it can use. Does one of its consequences, even an intermediate one, supply the missing contribution? To construct the connection, leave what the first step needs unknown. Express the conditions on it in both accounts for the same occasion, including any shared choices. Find what satisfies them together and check how the recipient can obtain or rely on it. If there is no such value, look for another connection before ruling out the use. Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
 
@@ -94,7 +96,7 @@ Reopen when the question, premises, interpretation, available operation or relev
 
 #### B.5.TC:4.6 - Separate recognition from assurance
 
-Recognize the need from an unresolved disagreement or a choice between accounts. One worked comparison can reveal an omitted premise or a useful complementary answer.
+An unresolved disagreement, a choice between accounts or an operation available in only one practice can make the comparison worthwhile. One worked comparison can reveal an omitted premise or a useful complementary answer.
 
 A mathematical equivalence needs a derivation over its domain, a physical prediction its model and observation basis, and an implemented approximation an adequate error account. Use the relevant subject Methods and B.3 for a named assurance claim. Stop at the scope the use needs.
 

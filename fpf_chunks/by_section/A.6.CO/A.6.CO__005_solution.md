@@ -6,12 +6,12 @@ section_id: "A.6.CO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO/A.6.CO__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.CO — Design Cooperation Between Autonomous Agents"
   - "A.6.CO:4 — Solution"
-line_start: 18651
-line_end: 18734
+line_start: 18823
+line_end: 18908
 dependencies:
   - "A.2.3"
   - "A.6.C"
@@ -37,6 +37,8 @@ Start from the work someone wants to do, including occasions when nobody asked f
 Work back through the response. What would the recipient need to notice, understand, trust for this purpose and still be able to do? Which uncertainty could a provider resolve? Could it instead perform a part whose effect the recipient could check? Try changing the recipient's own means as well. Working independently may be the better choice.
 
 **Where could we work together?** Start before anyone picked the job. Follow a result someone already produces, even in passing, to work where another agent waits for that effect or makes do without it. What could each now offer the other? Let a possible use suggest a change in the offer, then try the changed offer in the work again. Where the purpose is still open, who could propose a change? Give those who can revise the proposal the contributions they need in time to decide. For a team that depends on people choosing to take part, [find out what they consider worth pursuing together](https://fpf.tools/LDR.5:4.4).
+
+**Whom should we ask first?** Who can change what this use takes for granted? Who would notice a consequence the first party might miss? Before introducing them, [consider what they could discover together](https://fpf.tools/C.32.CT:4.2) and which of their judgements you will still need independently. Can you arrange that participation without making either party responsible for an offer it has yet to consider?
 
 To tell who found the connection, recover what had reached each agent and what it had already compared or proposed before the connection was supplied to it. What had the request itself already revealed? Who picked the occasion, who saw a use for the contribution and who worked out how to supply it? Another agent may have selected just the cases that needed help. The recipient may still have devised the response (§4.5).
 

@@ -6,12 +6,12 @@ section_id: "A.6.A:4"
 section_title: "Solution - Recover the claim, apply its subject rule and return sufficient wording"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__005_solution-recover-the-claim-apply-its-subject-rule-and-return-sufficient-wording.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:4 — Solution - Recover the claim, apply its subject rule and return sufficient wording"
-line_start: 26977
-line_end: 27280
+line_start: 27151
+line_end: 27454
 dependencies:
   - "A.15"
   - "A.16"
@@ -155,7 +155,7 @@ Consider these candidate meanings and any source-local alternative that can chan
 * In **ecological and embodied** contexts, consider the physical-opportunity reading, while checking whether the claim instead concerns its perception or detection.
 * In a design discussion, *an affordance* may name the construct selected for a function. What is the designer asking you to identify? Trace the selection to the effect required in use. To say what the arrangement affords an agent, establish how that agent could act with it in the circumstances of use. To go from one question to the other, use [C.40.CU §4.2](https://fpf.tools/C.40.CU:4.2).
 * In **operator-interface, alarm, or operator-panel** contexts, distinguish the action the interface suggests from the control the operator has. Attribute each claim only where the source supports it. If the source leaves the choice open, keep the readings as alternatives and say what would distinguish them (§4.0a). If the wording instead claims module interface, functional port, API, protocol, signature, interface specification, or service-access compatibility, use `A.6.RSIR`, `A.6.M`, `A.6.F`, or `A.6.0` according to the recovered EoC.
-* In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover any question or proposal the source already gives. To propose one, try the step the draft leaves open. Which readings would lead to different answers, and what would distinguish them? For a proposed formalization, try expressing each reading and interpreting it back in the original scope. Compare the choices left open (A.6.3.RT.OE.LR §4.4.1). For an unexpected observation, compare a change in the subject with a change in how it was observed. Look for a prediction on which the accounts differ. Keep your proposed question distinct from one the source posed.
+* In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover any question or proposal the source already gives. To propose one, try the step the draft leaves open. Which readings would lead to different answers, and what would distinguish them? For a proposed formalization, try expressing each reading and interpreting it back in the original scope. Compare the choices left open (A.6.3.RT.OE.LR §4.4.1). For an unexpected observation, compare a change in the subject with a change in how it was observed. Look for a prediction on which the accounts differ. If the work went as expected, what else did it make possible? Try [varying when a result becomes available](https://fpf.tools/A.6.F:4.1) or [who could use it](https://fpf.tools/A.6.CO:4.1). What would let them notice the opportunity? Keep your proposed question distinct from one the source posed.
 * In **learned world-model, active-inference, or policy** contexts, consider a learned policy tendency and a control option as different readings. A model state does not by itself establish a control decision, duty or performed action.
 * If the difficulty is what **better, worse, fit, or merit** means in the judgement, use **C.16.Q**.
 

@@ -6,12 +6,12 @@ section_id: "A.2.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__001_intro.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:intro — Intro"
-line_start: 6880
-line_end: 6883
+line_start: 7050
+line_end: 7053
 dependencies:
   - "A.2.2"
   - "A.2.8"

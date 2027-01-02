@@ -6,12 +6,12 @@ section_id: "C.32:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:4 — Solution"
-line_start: 88363
-line_end: 88537
+line_start: 88794
+line_end: 88968
 dependencies:
   - "A.10"
   - "A.15"
@@ -155,7 +155,7 @@ Improvement-question framing and repeated-improvement method stay with `E.22` or
 
 Use `A.19.CPM` for comparison, `A.19.SelectorMechanism` for set-returning selection, `G.5` for selected-set result declaration, `C.11` for local choice, and `C.32.PAD` for a project architecture decision. For publication, use `E.24.PUB` for occurrence and audience availability, with `E.17` when a source-backed face and return are needed.
 
-For this loop, bring only the changed characteristic pressure into C.32 and return the next candidate palette. Open another synthesis question only when an evaluation result, front relation, retained alternative, rejected candidate or source-return trigger changes what must be configured.
+In this loop bring the changed demands on the architecture into C.32 and return the resulting alternatives. Does a new evaluation, a change in which candidates dominate, a retained or rejected alternative or a return to a source change what you need to configure? Reopen synthesis when it does. A change in what users need or a newly discovered dependence can also require another arrangement even if every existing proposal keeps its rating.
 
 To use an evaluation result as feedback, recover the bearer, criterion or characteristic, scale or qualitative basis, affected structures and conditions of comparison. [What has the evaluation established](https://fpf.tools/C.32.ACE:4)? A loss of margin can rule out an intended extension while leaving the present design usable. Find which operation or combination would exhaust the margin. Check what would have to run together. Try spreading the load over time, sharing it with another provider or changing what the work consumes. Follow the proposed extension back to the use that calls for it and try meeting that need another way. Compare the resulting options under the same demands and allowances.
 

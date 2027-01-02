@@ -6,12 +6,12 @@ section_id: "A.19.ECS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ECS/A.19.ECS__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.19.ECS — CharacteristicSpace Construction: Define What Counts as Better"
   - "A.19.ECS:4 — Solution"
-line_start: 41270
-line_end: 41377
+line_start: 41452
+line_end: 41559
 dependencies:
   - "A.17-A.19"
   - "C.16"
@@ -124,7 +124,7 @@ Use the following comparison to decide whether to adopt a change:
 
 1. **Identify what would improve for the recipient.** State what the recipient could establish or justify better, which decision or action could change, or how a change could reduce the cost of obtaining the result. Keep the present evaluation as the basis of comparison. Where judgements disagree, trace the disagreement back through the rule to the evidence and try changing the step that led to it. If the rule treats two different performances alike, try recovering the missing distinction from the evidence already collected. If the evidence itself makes them look alike, look for a point in the work where you could observe the difference. For excessive cost, try omitting a step and check what it contributed (move 2).
 2. **Establish the relevant differences independently.** Derive from the use which outcomes, costs and protected qualities matter and which variations can occur. Exercise attainable disagreements when they can change the adoption decision. A subject rule can establish the comparison across its domain. For example, removing a duplicate calculation preserves verdicts if the retained calculation entails the same result for every admitted input. If the second calculation was independently obtained to expose an error, account for the checking function it served.
-3. **Apply both evaluations to the same material.** Keep object versions, task conditions and available evidence comparable. Inspect missed defects, false objections, the proposed action, damage from that action and the work needed to obtain and use the answer. Investigate disagreement through the conflicting grounds and conditions; neither majority agreement, stricter verdicts nor a larger finding count establishes practical improvement.
+3. **What will each evaluation get to examine?** To compare the judgements themselves, apply both evaluations to the same material. Keep object versions, task conditions and available evidence comparable. If an evaluation also determines what reaches it, work back from the [work it should cover](https://fpf.tools/A.19.CPM:6). Which cases would enter under each arrangement? Which could both miss? Include changes in what anyone would propose or record. Follow each selection into the judgement and its use. Inspect missed defects, false objections, the proposed action, damage from that action and the work needed to obtain and use the answer. Investigate disagreement through the conflicting grounds and conditions. A majority, a stricter verdict or a larger finding count alone cannot establish practical improvement.
 4. **Justify adoption for the intended use.** A change fitted to known cases needs independent grounds covering the claim made for it. These may include new observations under the intended conditions or a subject argument establishing the result across the required domain. State what the evidence covers and any prior exposure or help in an empirical trial. An individual new case can settle its own decision. A wider adoption claim needs grounds for that reach.
 5. **Choose at attainable cost.** Use `C.11.DUA` to weigh the gain in what the recipient can establish, justify or do, including any saving in effort, against preparation, data collection, independent judgement, interpretation, repair, repeated evaluation, maintenance, transition and displaced useful work. Keep uncertain and non-commensurable costs visible. Adopt for the supported use, retain on a bounded trial, revise, reject, or keep the existing adequate evaluation.
 6. **Preserve scoped results.** Keep earlier results with their original scope. For the same earlier report, try varying what was left out within the limits of the evidence. If the new comparison changes, seek the omitted readings. Otherwise use the common answer where established. Check which earlier comparisons still apply and which require a conversion or a correspondence between local meanings (A.19 §5.2.4). Establish the required links between subjects, scales and conditions of use, or leave that comparison open. Revisit the affected conclusions. If only the preference changes, can you recover the new choice from the retained readings (A.6.0 §4.10.1)? If the evaluation also determined which variants could be developed further, compare what can still be built (C.18 §4.4.3).

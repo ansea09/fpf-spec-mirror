@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
-line_start: 3422
-line_end: 3828
+line_start: 3439
+line_end: 3847
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -184,6 +184,8 @@ Return the judgment to the original decision. If the project relies on this enti
 *Where does the result come from? → What has to work together? → Which contributors belong to this whole? → What could change while it remains the same whole? → Where could the whole itself serve as a part?*
 
 **From a result to its possible sources.** Where would a change affect what the recipient can do or explain? Work back from there to the interaction, operation or inference that supplies the result. What could prevent it? Look for what overcomes that difficulty and for other ways to do so. Keep together the contributions each way needs ([B.1 §4.4](https://fpf.tools/B.1:4.4)).
+
+**What if you have yet to choose what to create?** At the same step in the recipient’s work, try supplying grounds for a conclusion, a way of acting or something they could use directly. Which changes would suffice together? [Develop a concept for the whole in use](https://fpf.tools/A.1.USE:4). To establish what already belongs to a whole, follow the rule for its kind below.
 
 **Does the source belong?** Try supplying the same contribution from outside the proposed whole. What connection or event would distinguish that exchange from incorporating the source itself? Apply the construction rule for this kind of whole. Look for a connection or event the rule requires for inclusion and find out whether it occurred or holds. Compare the arrangements that fit the result and the other facts. If none fits, revisit the premises. Once you have established that at least one fits, check what they have in common. If the rule puts the source inside in every one, it belongs. If it puts the source outside in every one, it does not. To show that the facts leave the question open, find two arrangements that fit them, one with the source as a part and one without. For a Method, its construction can admit an alternative submethod no one has used yet. To count work as part of a particular performance, establish how the actions combined to make up that performance ([§4.3](https://fpf.tools/A.1:4.3), [B.1.5 §4.1](https://fpf.tools/B.1.5:4.1), [B.1.5.EW §4.2](https://fpf.tools/B.1.5.EW:4.2)). Even an indispensable input can come from separate work.
 

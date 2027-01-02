@@ -6,12 +6,12 @@ section_id: "C.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:4 — Solution"
-line_start: 64702
-line_end: 65094
+line_start: 64900
+line_end: 65296
 dependencies:
   - "A.10"
   - "A.13"
@@ -436,6 +436,10 @@ This minimal choice doctrine does not fully settle the broader questions that ca
 - one full multilevel or geometry-heavy formal package for those cross-scale or cross-collective questions.
 
 If one of these questions matters to the choice, retain the unresolved aggregation, social-expectation or multilevel premise and obtain its needed support. The local choice record alone does not settle it.
+
+**How should we reach a decision together?** If an existing procedure meets the need, apply it. To [choose or revise the procedure](https://fpf.tools/C.11.GD:4), try using the answer. Do we need authority to act, a consistent set of judgements, an order of preference or a single choice? Who can put forward another option or require a reconsideration? When considering an offer, ask these questions on both sides. Each side may need a decision of its own.
+
+For connected judgements, try to find a combination of answers the group must never adopt. Could the rules for the separate questions let them all through, even if no member held that combination? If you can propose a different procedure, compare changes to who considers which questions, which premises to decide together or what to leave open. Check who could authorise the change. A vote on whether to undertake the work can settle that choice without establishing that the group can perform it.
 
 #### C.11:4.6 - Minimal decision tuple and finish condition
 

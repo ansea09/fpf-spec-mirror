@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__006_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:5 — Archetypal Grounding"
-line_start: 54596
-line_end: 54633
+line_start: 54786
+line_end: 54823
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"

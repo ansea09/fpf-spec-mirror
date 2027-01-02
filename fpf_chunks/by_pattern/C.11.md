@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
-line_start: 64645
-line_end: 65313
+line_start: 64841
+line_end: 65513
 dependencies:
   - "A.10"
   - "A.13"
@@ -56,6 +56,8 @@ keywords:
 > **Normativity:** Normative unless marked informative
 
 **At a glance.** `C.11` is the choice-calculus pattern for the moment when options exist and the working question is which option to choose, including whether another probe is worth its cost before commitment.
+
+If several parties have yet to decide who can speak for them or how they could reach a decision, [start with what the answer must settle](https://fpf.tools/C.11.GD:4.1).
 
 The alternatives may include a policy or a trajectory. Use C.43 to devise and revise a course of action as observations come in. If the problem itself is in doubt, [suppose the proposed change succeeds](https://fpf.tools/PSDA.1:4.2). Whose difficulty could remain? If every proposal works, [what other means could serve the same purpose](https://fpf.tools/PSDA.5:4.2)? Return to the comparison when you have the options it needs (§4.4).
 
@@ -493,6 +495,10 @@ This minimal choice doctrine does not fully settle the broader questions that ca
 
 If one of these questions matters to the choice, retain the unresolved aggregation, social-expectation or multilevel premise and obtain its needed support. The local choice record alone does not settle it.
 
+**How should we reach a decision together?** If an existing procedure meets the need, apply it. To [choose or revise the procedure](https://fpf.tools/C.11.GD:4), try using the answer. Do we need authority to act, a consistent set of judgements, an order of preference or a single choice? Who can put forward another option or require a reconsideration? When considering an offer, ask these questions on both sides. Each side may need a decision of its own.
+
+For connected judgements, try to find a combination of answers the group must never adopt. Could the rules for the separate questions let them all through, even if no member held that combination? If you can propose a different procedure, compare changes to who considers which questions, which premises to decide together or what to leave open. Check who could authorise the change. A vote on whether to undertake the work can settle that choice without establishing that the group can perform it.
+
 #### C.11:4.6 - Minimal decision tuple and finish condition
 
 Can the recipient recover **who chooses, from which options, on what grounds, by which rule and with what result**? Use the meanings and conditions in §4.5.1 and the decision record in §4.2.5. Show how the rule yields the result under the applicable dependence assumptions. For a live inquiry resolve feasibility, cost and gain far enough to justify the choice. Retain the reasons and limits the recipient will need.
@@ -715,6 +721,4 @@ C.11 may cite `C.26` as the common quantum-like modeling lens only for the resid
 > `C.29` may supply a lens-supported prediction, distinction, obstruction, diagnostic boundary, or rival-lens note that a decision record can cite. If the output is a `ChoiceResult` or local choice record, use `C.11` to state and test the decision. Any `G.5` selector-result declaration and `G.9` benchmark result remain separate. When one of those results must be available to an audience, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability. `C.29` does not select the option by mathematical elegance.
 
 ### C.11:End
-
-
 

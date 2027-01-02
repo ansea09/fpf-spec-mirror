@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 103405
-line_end: 103728
+line_start: 104589
+line_end: 104914
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -77,6 +77,8 @@ Find who will use the result and what they need it for. If you have a way of pro
 | --- | --- | --- |
 | Someone needs a different outcome or has changed the assignment. What should we work on, or how should we judge success? | [C.39.MF](https://fpf.tools/C.39.MF:4) for the focus, [C.39.RQ](https://fpf.tools/C.39.RQ:4) for the criteria. | Use the new focus or criteria to revisit the choices and qualifications that depend on them. |
 | The relevant alternatives or source editions are unknown. | C.39.RP; A.3.1.DR for documentary recovery, A.3.1.MR and, when needed, an applicable research Method for occurrence-evidence recovery. | A bounded repertoire, dossier, candidate account, or gap, with its source and status. |
+| The principle still holds. Can we produce the effect here, and what would show that we had? | [Principles-to-Work](https://fpf.tools/C.39.PTW:4.3). | The intervention and its grounds, or the condition we still need to secure or investigate. Keep a derivation that remains valid. |
+| We know a way, but what will it take on this subject with the means now available? | [Refine a Method and a Work Plan Together](https://fpf.tools/C.39.MWP:4). | A supported combination of instruction and provision, the choice left open or the conflict to resolve. Return any doubtful operating premise to its source. |
 | One Method or individually scoped candidate needs qualification. | A.3.1.QM and the applicable A.3.1 identity question. | The individual qualification or unresolved identity condition; not a verdict on a whole. |
 | Several possible arrangements differ in relations, combined demand, or burden. | C.32.MWA.PP. | The compared arrangements and architecture decision, preserving proposed versus obtaining relations. |
 | A proposed Method whole lacks supported identity or composition. | B.1.5.CM with A.3.1 and B.1.5. | Establish how the identified Methods actually compose, show how the proposed parts could work together or give the narrower conclusion the evidence supports. |

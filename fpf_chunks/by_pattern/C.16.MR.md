@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.MR.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
-line_start: 67093
-line_end: 67327
+line_start: 67502
+line_end: 67736
 dependencies:
   - "A.3.3"
   - "B.5.FM"

@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 135809
-line_end: 136074
+line_start: 137068
+line_end: 137335
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,6 +53,8 @@ keywords:
 `ExplanationFaithfulnessProfile` is a **review profile**. Its cases concern passive publication expressions or representations of an exact `U.Episteme`.
 
 Identify the episteme through its claim content, exact concern and effective scheme. Test the expression's sufficiency for the declared use. Then classify that explanation use. Partial expression can preserve the source identity. Missing needed content blocks that use, while a changed target needs a C.2.1 identity and an independently obtaining source-to-target relation. An EFP class supplies none of these prerequisites.
+
+**Does the explanation still let readers find the question?** They may need only the conclusion or a way to locate its grounds. If readers are to learn to spot the need for comparison, keep any alternatives the job gives them and start before a hint discloses the need. If they must find the alternatives too, start before anyone names them. With what they could then see in their own work, could they recognise what to compare and why? A summary can accurately report a comparison while leaving out how to discover it. Keep the use it supports. For the missing step, try returning to the source [before that choice](https://fpf.tools/E.8:4.2.1.1). Could the reader recover that reasoning from the source? If you add a step yourself, check which claims and connections the source actually warrants (§4.3).
 
 #### E.17.EFP:4.1.b - How to read this profile
 

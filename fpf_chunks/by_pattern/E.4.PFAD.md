@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.PFAD.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
-line_start: 119200
-line_end: 119744
+line_start: 120431
+line_end: 120975
 dependencies:
   - "A.15.1"
   - "A.22"

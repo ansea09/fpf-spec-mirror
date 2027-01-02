@@ -6,12 +6,12 @@ section_id: "F.0.2.OA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.OA/F.0.2.OA__013_relations.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.0.2.OA — Build a Shared Ontology from Different Accounts"
   - "F.0.2.OA:12 — Relations"
-line_start: 147328
-line_end: 147331
+line_start: 148601
+line_end: 148604
 dependencies:
   - "A.6.REL"
   - "C.39.SC"

@@ -6,12 +6,12 @@ section_id: "A.3.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:4 — Solution"
-line_start: 11131
-line_end: 11419
+line_start: 11301
+line_end: 11591
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -266,6 +266,8 @@ Different control flow, proof notation, programming paradigm, diagram notation, 
 Keep one method across parameter ranges, equipment envelopes, or representation variants only when its declared applicability and the bases used by the comparison admit that variation. A change to an intended result, participant meaning, safety bound, semantic basis, or acceptance criterion that matters to identity requires reconsidering the Method identification under §§4.7–4.8 before asserting refinement, substitution, or a distinct Method.
 
 A discipline may teach a family of methods or one method with variable inputs. To choose for a particular job, work back from what the recipient will do with the result, or what must be established (§4.1). Compare each candidate’s operations with the means available and any rules or commitments that apply. Where several ways would serve, compare their consequences for those affected and establish whose preferences govern the choice. State which member you selected and why, or keep the admissible candidates when that is all the receiving decision needs. Binding a value already admitted by the selected way selects a setting of that method. If a required operation changes, compare its meaning and applicability with the original and examine the proposed variant under A.3.1.MV where appropriate. Assigning a date, resources and a performer makes a plan for the job. Its performance is Work. G.5 supplies a grouping or selector when the repertoire needs one. C.11 supports the local choice.
+
+When a trial plan forces a change, ask what the earlier way allowed the performer to decide. Setting an admitted value now can leave the Method intact. Requiring the performer to obtain evidence and choose that value according to a new rule can change the Method. Did the rule already govern the work and merely go unmentioned? Recover that distinction before [revising the instruction and the allocation together](https://fpf.tools/C.39.MWP:4.3).
 
 **Example of two methods with one name.** An emergency-department `Triage` method applies to patient presentations awaiting clinical assessment. A clinician uses clinical signs to assign urgency, escalates unsafe cases, and stops when the evidence cannot support that assignment. A software-defect `Triage` method applies to defect reports awaiting product handling. A product team uses reproduction evidence, severity, and ownership to choose routing and release impact, and stops when the report cannot support that choice. The shared label identifies neither method. Their participants, applicability, local senses, intended results, and stops distinguish them without a generic context object.
 

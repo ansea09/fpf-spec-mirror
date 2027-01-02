@@ -6,12 +6,12 @@ section_id: "C.31.IA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__003_problem.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:2 — Problem"
-line_start: 87617
-line_end: 87620
+line_start: 88048
+line_end: 88051
 dependencies:
   - "C.31"
   - "C.32"

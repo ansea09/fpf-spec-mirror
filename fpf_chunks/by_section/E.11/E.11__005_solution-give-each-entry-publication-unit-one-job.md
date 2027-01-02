@@ -6,12 +6,12 @@ section_id: "E.11:4"
 section_title: "Solution - Give Each Entry Publication Unit One Job"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__005_solution-give-each-entry-publication-unit-one-job.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:4 — Solution - Give Each Entry Publication Unit One Job"
-line_start: 129326
-line_end: 129872
+line_start: 130571
+line_end: 131119
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -576,7 +576,9 @@ Give counts with their denominators, including misses and known refusals. For a 
 
 #### E.11:4.7 - Replay and currentness
 
-Replay one public entry first from its recognizable situation, practical question, first useful result or blocker, direct pattern or plausible set, boundary and any walkthrough it uses. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
+**Could this change affect whether the question ever arises?** If readers must notice the need themselves, start before anyone suggests looking (§4.6.3). What in the work could prompt the reader to reconsider in time? Removing a reminder from the work and keeping it in the instructions for reconsidering can leave every existing query just as useful. How would the reader decide to ask? What does receiving a reminder tell the reader? What about seeing none by the time they must act? If a reminder comes only when a review is due, receiving one can settle that question. Before relying on silence, check what the reader knows about delivery. Could a needed reminder be missing or late? Distinguish a useful warning from evidence of what someone noticed independently.
+
+For the entry itself, start by following one public route. Check the situation readers can recognise, their practical question, the first useful result or obstacle, the pattern or plausible alternatives, the limits of the advice and any walkthrough it uses. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
 
 Recheck the smallest affected entry slice when its recognizable situation, question, first result or blocker, direct `Solution`, selection condition, stop, return, or true consumer changes, or when use evidence shows a recurrent wrong turn. When a note about a new edition serves as an entry, compare the earlier and current explanations of the same work. Set the illustrations aside. What could readers work out, devise or justify with their previous knowledge in each edition? Tell them which inference, choice or operation changed and where they can recover its grounds. If only the way of explaining it changed, identify the step the revised account helps them follow. Recheck exact result and basis fields only when the changed entry uses them. Use `G.11` for edition, telemetry, currentness-window, and decay orchestration; E.11 supplies the entry-specific values and change conditions that orchestration inspects.
 

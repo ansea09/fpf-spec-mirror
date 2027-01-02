@@ -6,12 +6,12 @@ section_id: "E.5.4:4"
 section_title: "Solution — Principle‑Taxonomy‑Guided Bias Audit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.4/E.5.4__005_solution-principle-taxonomy-guided-bias-audit.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
   - "E.5.4:4 — Solution — Principle‑Taxonomy‑Guided Bias Audit"
-line_start: 122371
-line_end: 122386
+line_start: 123602
+line_end: 123617
 dependencies:
   - "E.3"
   - "E.5"
@@ -22,7 +22,7 @@ keywords:
 
 **Examine the rule from all five classes in E.3.** Gov asks who can decide or change what the rule relies on. Arch asks which parts, interfaces or invariants the result depends on. Epist asks what the terms refer to and what supports the inference. Prag asks whether the work is feasible and worth doing for its intended use. Did asks what the reader needs to recognize and do in their role, with the help available for the intended use. If independent performance is promised, check which choices the reader must make. For each, ask whether the emphasis is justified and whether an omission would change how someone uses the rule. E.3:4.1 assigns a principle to one class for precedence. Here the same rule is examined from all five. Give each concern the weight its effect on use warrants.
 
-**State what carries across disciplines.** Locate the rule and its grounds wherever the author develops them. Which features of the situation does the inference require, and which may vary within its declared range? Name the action or conclusion it licenses and the conditions it relies on. For each discipline in which you claim it applies, explain what plays the relevant parts there and how its practice supplies the conditions. One argument can cover several disciplines when their definitions or work arrangements establish the same relation. Read the argument without its illustrations. Which field assumptions did the author leave implicit? A shared word, an attractive analogy or successful joint work can suggest a transfer to investigate.
+**State what carries across disciplines.** Locate the rule and its grounds wherever the author develops them. Which features of the situation does the inference require, and which may vary within its declared range? Name the action or conclusion it licenses and the conditions it relies on. For each discipline in which you claim it applies, explain what plays the relevant parts there and how its practice supplies the conditions. One argument can cover several disciplines when their definitions or work arrangements establish the same relation. Read the argument without its illustrations. Which field assumptions did the author leave implicit? A shared word, an attractive analogy or successful joint work can suggest a transfer to investigate. What came ready to use in one practice? Who supplies it in the other? Trace what each practitioner would first have to notice, invent or verify, including the choice of when to use the rule. If the proposed account teaches that choice, set aside your own suggestion of when to look. [What could prompt the question in that field](https://fpf.tools/C.39.SQ:4.3)?
 
 Match the grounds to the conclusion. A derivation together with a warranted interpretation can establish what follows under specified conditions. For a predicted change in performance, use an adequate comparison in the receiving practice or explain why evidence from elsewhere bears on the effect under the receiving conditions. Account for material differences such as workload or case mix. To say who may act, recover the decision or rule that gives that authority.
 

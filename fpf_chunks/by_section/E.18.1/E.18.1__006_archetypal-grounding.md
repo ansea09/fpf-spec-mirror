@@ -6,12 +6,12 @@ section_id: "E.18.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__006_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:5 — Archetypal Grounding"
-line_start: 139207
-line_end: 139346
+line_start: 140475
+line_end: 140614
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -89,7 +89,7 @@ For a planning continuation (§5.1, item 2), cite any planned filling through it
 
 4. **Result interpretation without a generic result.** The sentence *the work result proves the approach worked* leaves the result question unresolved. Apply `A.6.P.WMR`; carry each concrete returned claim or blocker on its own continuation. No returned item becomes a generic result or production value merely because the source used the word *result*.
 
-5. **Functional explanatory order.** A source diagram places formal declaration, principle framing, mechanism, normalization, method selection, planning, performed work, and measurement in one readable order. Treat each as a possible question, apply its defining pattern only when that question is current, and carry the separate returned values or stops. Display order supplies no project sequence or authority.
+5. **Functional explanatory order.** A source diagram places formal declaration, principle framing, mechanism, normalization, method selection, planning, performed work, and measurement in one readable order. Treat each as a possible question, apply its defining pattern only when that question is current, and carry the separate returned values or stops. Display order supplies no project sequence or authority. For the reasoning behind the order see [Principles-to-Work §4.8](https://fpf.tools/C.39.PTW:4.8). For the effect of the accepted distinction see §1 above.
 
 6. **Interface split before P2W use.** A port limit constrains an integration. Which flows use that port and when? Use the answer with the limit (§5.4). Planning, work, evidence, gate, function and architecture each need their own grounds.
 

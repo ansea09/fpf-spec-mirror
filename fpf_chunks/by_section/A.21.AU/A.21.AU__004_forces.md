@@ -6,12 +6,12 @@ section_id: "A.21.AU:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__004_forces.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:3 — Forces"
-line_start: 46105
-line_end: 46108
+line_start: 46287
+line_end: 46290
 dependencies:
   - "A.2.8.RT"
   - "A.21"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.IE.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
-line_start: 79003
-line_end: 79271
+line_start: 79432
+line_end: 79700
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"
@@ -28,7 +28,7 @@ keywords:
 
 ### C.28.IE:1 - Problem frame
 
-Use this when **how you intervene affects what you or someone else can establish later**. Can you put things right in time and still find out what went wrong? Sometimes the only chance to observe a difference comes during the intervention itself.
+Use this when **how you intervene affects what you or someone else can establish later**. Can you put things right in time and still find out what went wrong? Even after success, what would you need to know before omitting or changing a step next time? Sometimes the only chance to observe a difference comes during the intervention itself.
 
 **What would I still be able to tell if I did this?** For a definite answer, could two courses requiring different conclusions leave the same evidence? Where several answers would do, check for one acceptable across all the courses that look alike (§4.3). If the evidence could leave no adequate answer, look for a different way to intervene, a change in the order of the work or an observation you can keep.
 

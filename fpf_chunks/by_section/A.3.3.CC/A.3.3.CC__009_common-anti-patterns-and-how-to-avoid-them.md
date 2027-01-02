@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 14654
-line_end: 14666
+line_start: 14826
+line_end: 14838
 dependencies:
   - "A.17"
   - "A.18"

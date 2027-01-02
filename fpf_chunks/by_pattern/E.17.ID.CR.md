@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.ID.CR.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
-line_start: 136302
-line_end: 137025
+line_start: 137563
+line_end: 138286
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -127,7 +127,7 @@ Make one bounded comparison from the claims the reviewed sources support. Start 
 
 Turn the difference into a question you can put to each source. For a comparison of the accounts themselves, you can ask what each covers or emphasises. State what you are comparing. Look for any required conditions or priorities in the request and the rules that apply.
 
-If you are to devise a criterion, follow the work the comparison must help with. What must someone obtain or avoid? Where could that fail? Try a question about that step for each source. Show what a difference in the answers would mean for the task.
+If you are to devise a criterion, follow the work the comparison must help with. What must someone obtain or avoid? Where could that fail? Try a question about that step for each source. Show what a difference in the answers would mean for the task. If you must also find the alternatives, what did the choice of sources take for granted? Look for another way to achieve the required effect without relying on the familiar means ([E.11.FIND §4.2](https://fpf.tools/E.11.FIND:4.2)). A comparison of named sources can finish with those sources. If you rely on their silence to exclude an alternative, what ensures they would have covered it? A constraint they establish may itself rule it out.
 
 If the task also calls for setting priorities and the choice is yours, compare the consequences for that work and justify your choice. If someone else must choose, obtain their priorities or report what follows under each. Keep any useful contrast whose basis is already clear.
 

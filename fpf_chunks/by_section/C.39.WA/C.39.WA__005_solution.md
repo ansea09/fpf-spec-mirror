@@ -6,12 +6,12 @@ section_id: "C.39.WA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:4 — Solution"
-line_start: 101332
-line_end: 101481
+line_start: 102516
+line_end: 102665
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -138,7 +138,7 @@ When the account solves a narrower problem and leaves the more general inference
 
 For a principle, establish why the relation holds over the promised range. Try changing a fact or assumption the explanation relies on. Can the reader work out what still follows and what to reconsider? Keep a demonstration where it helps the reader see how to apply the rule. If the reader must also construct that rule, restore the choices, comparisons and grounds needed before the rule is known. A request to explain one event can be complete once the connection is established for that event.
 
-**Could a narrower account still pass?** Take away the contribution you think indispensable. Can a reader still meet the stated criteria with the help and preparation allowed? Try the intended work too. What can the next participant do with the result, under the conditions of use? If an inadequate account could pass, find where readers would lose the grounds for a decision, a way to construct the answer or a choice entrusted to them. Could they give every right answer while someone else chose what to investigate? Revise the appraisal to require the missing contribution. Start before the choice readers must make. Ask them to make it and give the grounds the task calls for, without suggesting the reasoning. Admit any sound construction. If another route still gives the reader what was promised, the contribution you removed was optional for that use. Recheck the explanation and the appraisal together.
+**Could a narrower account still pass?** Take away the contribution you think indispensable. Can a reader still meet the stated criteria with the help and preparation allowed? Try the intended work too. What can the next participant do with the result, under the conditions of use? If an inadequate account could pass, find where readers would lose the grounds for a decision, a way to construct the answer or a choice entrusted to them. Could they give every right answer while someone else chose what to investigate? Revise the appraisal to require the missing contribution. Start before the choice readers must make. If they must also notice when a choice is called for, what in the work could bring it to their attention? To credit them with noticing, look before any request or selection that settled that judgement. Where the occasion is given, ask for the choice and its grounds without suggesting the reasoning. If readers have to discover a connection between fields, leave that connection open. If they must also find the other field, [set aside your choice of it](https://fpf.tools/C.39.SQ:4.3). What in the receiving work could lead them there? Admit any sound construction. If another route still gives the reader what was promised, the contribution you removed was optional for that use. Recheck the explanation and the appraisal together.
 
 For repeated assessments, ask whether the omission is peculiar to one sample or built into how tasks are chosen and answers credited. Which decisions can participants always leave to the question setter? Restore opportunities to make and justify those decisions. Check what is actually taught and attempted before attributing a change in practice to the assessment ([§5.2](https://fpf.tools/C.39.WA:5.2)).
 

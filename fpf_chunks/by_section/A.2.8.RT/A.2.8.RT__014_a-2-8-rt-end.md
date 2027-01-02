@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:End"
 section_title: "A.2.8.RT:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__014_a-2-8-rt-end.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:End — A.2.8.RT:End"
-line_start: 10404
-line_end: 10405
+line_start: 10574
+line_end: 10575
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"

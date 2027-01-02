@@ -6,12 +6,12 @@ section_id: "G.5:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__002_use-this-when.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:0 — Use this when"
-line_start: 159343
-line_end: 159454
+line_start: 160618
+line_end: 160731
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -64,6 +64,8 @@ Use `Shortlist` or `RankedShortlist` for alternatives retained for later choice.
 When an earlier choice or another current inclusion basis has fixed the members, use `G.5-6 DeclareSetResult`. Supply their exact refs, named use for `JointUseSet`, inclusion or selection conditions, ordering, next use and sufficient basis pins. Declaring the set neither registers method families nor runs `G.5-3 Select`. For a `JointUseSet` over non-Method members, it is the required branch (CC-G5.46).
 
 For ordinary method-family dispatch, open `G.5` when two or more already admitted Methods are live under grounded selector rows for the same declared task and the current question is the selector-facing set result: which candidates remain admissible, whether the admitted comparison orders them, and whether the result must be a shortlist, narrowed handoff, abstention, or escalation. For one local choice among available options, first identify the chooser and apply the choice rule (C.11 §4.2). State what that rule warrants, including what remains open if it cannot settle a single choice. Reuse existing grounded method-family rows. Create a new reusable row only when the grouping itself must recur, carry family-level policy, be versioned, or be published. Use the crossing, evidence/reliance, assurance, stable public identity and publication branches when their conditions apply.
+
+**What does a failed setting exclude?** Recover the unit of selection. If it is a particular configuration, apply the criterion to that configuration. If the Method admits other settings, determine which the task requires it to support. Failure of one can defeat a promise covering them all while leaving a usable choice. Where eligibility depends on what can be provided for this job, [find which settings and allocations work together](https://fpf.tools/C.39.MWP:4.4). Apply the selector's criteria with those grounds. Keep an unresolved qualification distinct from an exclusion.
 
 
 For Method dispatch, resolve each exact A.3.1 Method and the row's independent grouping basis under S1 (§4.2). For generator dispatch, resolve each generator under its subject pattern and the row's grouping basis and signature under S1′. An unresolved member or grouping basis blocks its row. For actual selection, use S3 to recover the application and its bindings. Apply its Work-admission conditions when the account asserts dated Work or the receiving contract requires it. A result declaration alone establishes neither occurrence. S5 governs any separately needed result episteme, public identity and publication claim.

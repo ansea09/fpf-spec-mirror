@@ -6,12 +6,12 @@ section_id: "A.1.STM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__006_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:4 — Solution"
-line_start: 5251
-line_end: 5429
+line_start: 5270
+line_end: 5450
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -51,6 +51,8 @@ Thus the point where attention starts and the order of justification have differ
 
 **Who or what uses the result?** Follow it to the next operation. Name what receives it, when and in what condition. What could no longer happen if it were missing, unusable or no longer maintained? Which effect do we want to obtain, preserve or end? Trace the effect to whoever benefits or suffers. If the benefit that justified the undertaking no longer holds, take the case for changing or stopping it to those entitled to decide.
 
+If a system is only one possible answer, try changing what the user knows or how the work is done without changing the equipment. Could that serve the purpose? [Compare what each kind of whole would contribute](https://fpf.tools/A.1.USE:4.3). When a physical change is needed, work out what behaviour the system must provide and what its surroundings must supply.
+
 **Name each role by the work.** If “the user” could mean several things, identify the method and what performs which operation. A person, a team or a machine may do the work. A flow may reach a part that makes no choice. For a decision, find the agent that can make it. Who operates, buys, pays, owns or accepts the result? Even one participant may need incompatible things in different roles. Vary the proposed behaviour and ask what changes for each. Use existing accounts of the work. Where the performers are unavailable, their representatives can suggest what to expect. Check a consequential prediction against evidence about the performers’ own work. Establish the representatives’ mandate separately.
 
 Recover the extended enterprise alongside that use. Identify which enterprises and other organizations have agreed to create, change, sustain in use or retire the product, what each has undertaken, and which agents may establish or accept the relevant objectives and commitments. Existing agreements and knowledge of the work can supply this account. A supplier can contribute one alteration without undertaking the whole product's creation or later operation. Distinguish the organization of joint work from the projects performed within it and from the product System.
@@ -75,7 +77,7 @@ If an explanation of functioning depends on a larger whole still unknown, find h
 
 Derive the proposed contribution of the SoI from what the receiving use depends on. Where the SoI contributes as a part, work back from how the larger whole functions. Refine its boundary. A functional name suggests a kind of system to investigate. Establish the physical boundary and the A.1 system criterion separately.
 
-**Design the black box.** Examine the receiving operation with those who know it. Trace what reaches the recipient, or could reach them in a proposed use. Try changing what arrives or when, even if the operation already succeeds. Follow the effect on each participant, including what they value about the response itself. Express the proposed behaviour as a test programme. Describe each operating situation and what the system would do at its boundary, including any response it must sustain without a new request. Identify separately any behaviour prescribed by a rule or agreement. In this use of [acceptance test-driven development (ATDD)](https://fpf.tools/SYSE.2:4), those who know the intended use agree on these tests with developers and testers before implementation. Use those tests in deciding whether to accept the system into operation. Check what other evidence or approval the decision calls for. The hypothesis is that the programme adequately describes the intended use.
+**Design the black box.** Who knows the receiving operation? Before involving them in design, [check who must still be able to assess the result independently](https://fpf.tools/C.32.CT:4.4). Examine that operation with those who can take part. Trace what reaches the recipient, or could reach them in a proposed use. Try changing what arrives or when, even if the operation already succeeds. Follow the effect on each participant, including what they value about the response itself. Express the proposed behaviour as a test programme. Describe each operating situation and what the system would do at its boundary, including any response it must sustain without a new request. Identify separately any behaviour prescribed by a rule or agreement. In this use of [acceptance test-driven development (ATDD)](https://fpf.tools/SYSE.2:4), those who know the intended use agree on these tests with developers and testers before implementation. Use those tests in deciding whether to accept the system into operation. Check what other evidence or approval the decision calls for. The hypothesis is that the programme adequately describes the intended use.
 
 Include the qualities on which that use depends. For each, specify what to measure, on which system, under which conditions and over what interval. What result would be acceptable? If a limit must hold throughout, what would [rule out a breach between readings](https://fpf.tools/C.27:3.5)? Use a [fitness function](https://fpf.tools/C.32.ACE:4) to evaluate the characteristic against that criterion. If success depends on [several measures together](https://fpf.tools/C.25:4.4), which conditions must hold on the same result or during the same use? Repeat the affected checks when the design changes.
 
@@ -112,7 +114,7 @@ A changed product purpose requires reconsidering the sought results, recipients,
 
 ##### A.1.STM:4.1.1 - Develop a creator from the use its products must support
 
-**Build the builder.** A system that creates or changes a product is operating while doing that work. Keep the product as the SoI of the original undertaking. Apply the black-box reasoning of [§4.1](https://fpf.tools/A.1.STM:4.1) to the creator, whether equipment or an organization. Follow its output into the receiving operation. Establish any part relation separately.
+**Build the builder.** A system that creates or changes a product is operating while doing that work. Keep the product as the SoI of the original undertaking. Apply the black-box reasoning of [§4.1](https://fpf.tools/A.1.STM:4.1) to the creator, whether equipment or an organization. Follow its output into the receiving operation. Establish any part relation separately. If the participants still have to devise what to make, [consider how to organise their work](https://fpf.tools/C.32.CT:4.2) while their choices could still change the product.
 
 1. **Start from the product use and benefit.** Which change or continuing condition matters, to whom and when? Include the products or classes of use whose demands could affect this choice. Consider shared support through the work that accounting, maintenance, learning, finance and investment enable.
 2. **What can operations undertake today?** For each way to obtain the effect (§4.3), trace what must arrive, in what condition and by when. For each choice the recipient must retain, what must the creator make available before handover? [Test what the creator can supply](https://fpf.tools/A.2.2:3) under demands that can coincide. Can we meet them by [changing the division or timing of work](https://fpf.tools/C.32.MWA.PP:4.7) within our authority? Compare the effects on all affected uses and commitments. Who may reassign resources or accept a loss? Secure the resources and agreements or take the unresolved conflict to those entitled to decide.

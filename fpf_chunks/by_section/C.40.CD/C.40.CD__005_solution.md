@@ -6,12 +6,12 @@ section_id: "C.40.CD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:4 — Solution"
-line_start: 106009
-line_end: 106123
+line_start: 107208
+line_end: 107322
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -89,7 +89,7 @@ When the attempt also supplies evidence for choosing the next problem, ask which
 
 #### C.40.CD:4.5 - Use the result to choose the next problem
 
-What does this result settle for the original job? What remains to do? When choosing what to do next, [look for a worthwhile question](https://fpf.tools/C.40.NP:4.2). What can the result change in the work that follows?
+What does this result settle for the original job? What remains to do? When choosing what to do next, [look for a worthwhile question](https://fpf.tools/C.40.NP:4.2). What can the result change in the work that follows? If someone else will have to discover which change to try, set your proposed comparison aside. What in their work could alert them? Recover what they will still encounter after you hand over, including work in which the present method suffices ([C.40.NP §4.3](https://fpf.tools/C.40.NP:4.3)).
 
 - **Partial result.** Where can someone use it now? Which remaining requirement still needs a contribution?
 - **Obstruction.** Can a change in means meet the requirement while protecting the other uses of those means?

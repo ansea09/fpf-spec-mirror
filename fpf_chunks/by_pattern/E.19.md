@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.19.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
-line_start: 140825
-line_end: 141633
+line_start: 142094
+line_end: 142904
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -466,6 +466,8 @@ retrieval-facing.
 
 Select only evidence modes needed for the changed entry risk. An unselected
 mode needs no result row. Existing evidence can satisfy a selected mode when it covers the claim. Where the commission specifies a fresh observation or a new independent assessment, obtain that performance with the stipulated access and assistance.
+**Who first noticed a reason to look?** If discovery includes that step, start before anyone selects the work for review or asks for an entry ([E.11 §4.6.3](https://fpf.tools/E.11:4.6.3)). From the work itself, identify occasions for reconsidering a choice, including ones nobody reported. What could alert the reader in time? Could the selection, invitation or earlier help already have raised the question? To credit the reader, look for what they actually noticed or did before that cue. A justified decision to carry on can answer the question. Where the evidence starts with a given situation, judge what the reader could still choose from there.
+
 Selected evidence modes may include:
 
 1. **PCP-ENTRY-E1 — cold-reader recognition or pattern-selection task**
@@ -482,7 +484,7 @@ Selected evidence modes may include:
 
 2. **PCP-ENTRY-E2 — wrong-pattern and wrong-entry trap**
    For an observed or independently plausible misclassification, find where the two patterns would first direct the user differently. Trace the distinction back to what the entry and ordinary preparation supply. If that leaves both readings open, restore the missing cue or keep both candidates when both are warranted.
-   To test spontaneous recognition, give the problem in the terms of the practice and observe what the reader chooses before introducing either candidate. To test discrimination between supplied candidates, present both and ask for the grounds for choosing between them. State the rejected alternative only when F.19’s grounded-guard test warrants it.
+   For spontaneous recognition of a useful entry **given the problem**, present it in the terms of the practice and observe what the reader chooses before introducing either candidate. To test discrimination between supplied candidates, present both and ask for the grounds for choosing between them. State the rejected alternative only when F.19’s grounded-guard test warrants it.
 
 3. **PCP-ENTRY-E3 — lexical query check**
    Does subject-domain phrasing retrieve the governing entry or applicable
@@ -571,7 +573,7 @@ For `PCP-ENTRY`, the ordinary compact pattern-local change note remains enough w
 
 ##### E.19:4.3.3 - Pattern-Edition Use-Value Replay
 
-Use this replay when an exact candidate pattern edition changes materially under `E.8:4.1.2`. Use the replay on the stable candidate before acceptance or landing. An applicable replay already performed on that candidate can supply the result. Perform any new replay the commission expressly requires. Start with the bounded E.8 loop over the actual predecessor and proposed prose. For a way of reasoning, take the task the reader originally brought to the text. Trace what a reader could discover, justify or change from each account, including what they can obtain only by combining passages. Use the comparison to select the affected uses below. Pin each to its own grounds and the places on which it depends. A use can change at an unchanged instruction.
+Use this replay when an exact candidate pattern edition changes materially under `E.8:4.1.2`. Use the replay on the stable candidate before acceptance or landing. An applicable replay already performed on that candidate can supply the result. Perform any new replay the commission expressly requires. Start with the bounded E.8 loop over the actual predecessor and proposed prose. For a way of reasoning, take the task the reader originally brought to the text. Trace what a reader could discover, justify or change from each account, including what they can obtain only by combining passages. Use the comparison to select the affected uses below. A practitioner applying a decision and one investigating its grounds may return the same answer. Where both uses are due, follow each from what the practitioner could know and do before the first choice. If readers must notice a reason to look for themselves, what in their work could alert them in time? To credit them with independent recognition, look for evidence from before anyone pointed out the need. Did the revision settle a choice for them or impose a new one? What warrants that change? Pin each to its own grounds and the places on which it depends. A use can change at an unchanged instruction.
 
 Treat a change as mechanical only when the smallest relevant comparison shows that every materiality value named in `E.8:4.1.2` is preserved. A genuinely bounded local semantic edit opens only its affected use probe and changed wording group; the physical size of the rewrite does not establish its scope.
 

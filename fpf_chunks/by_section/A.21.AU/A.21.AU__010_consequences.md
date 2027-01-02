@@ -6,12 +6,12 @@ section_id: "A.21.AU:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__010_consequences.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:9 — Consequences"
-line_start: 46169
-line_end: 46172
+line_start: 46351
+line_end: 46354
 dependencies:
   - "A.2.8.RT"
   - "A.21"

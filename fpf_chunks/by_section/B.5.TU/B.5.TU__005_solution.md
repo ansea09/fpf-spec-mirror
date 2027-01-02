@@ -6,12 +6,12 @@ section_id: "B.5.TU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__005_solution.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:4 — Solution"
-line_start: 56071
-line_end: 56145
+line_start: 56261
+line_end: 56337
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -95,6 +95,8 @@ For a new physical reliance, address the model assumptions whose failure could c
 #### B.5.TU:4.6 - Return the result and choose the continuation
 
 Return the interpreted answer with its conditions. Preserve the reasoning if someone will need to reconstruct or change the application. In open inquiry, a new question can be worth pursuing before you know its practical use. If you were given a question, say what you have established for it and what remains open. Agree on any change of assignment with whoever can authorize it. Stop once the answer and its grounds suffice for your inquiry and you have supplied any work you owe. B.5.RR follows a changed premise and B.5 coordinates a changed inquiry.
+
+If the implication itself answers the question, keep it with its hypotheses. If the job also requires the effect, take a condition on which the argument relies. [Can you establish it here, arrange for it to hold or devise a way that needs less?](https://fpf.tools/C.39.PTW:4.3) Return the resulting operation or the limit on its use. The proof can still stand when its proposed application fails.
 
 To credit someone with an adaptation, find where the new operation entered the construction. What did the tool already supply? Who selected the change and who used it? Judge independent capability from what that participant did under the relevant conditions.
 

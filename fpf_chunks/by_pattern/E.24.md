@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
-line_start: 144493
-line_end: 145301
+line_start: 145764
+line_end: 146574
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -136,6 +136,8 @@ For a dependent use requiring an adopted unit, establish the decision or applica
 A kind’s membership rule alone supplies no further ontology unit. Where direct rules suffice, use them or constitute the bounded account needed (§4.5). Adding an unused relation cannot establish connected coordination.
 
 **When two rules lead to different decisions**, recover the question each was designed to answer. Apply both to the same proposed action with the information available to the practitioner. Which cases would one rule group together that the other would distinguish? Work out whether the proposed action would still achieve its purpose in those cases. Preserve a distinction where losing it would change what the practitioner could safely do or infer. If the two rules serve different purposes, show when to use each. If they make conflicting claims for the same use, compare their grounds with how the subject works (B.5.TC). Correct an unsound rule where it is defined and reconsider the conclusions that used it. While the dispute is open, give unconditionally only what follows on both accounts. State what each would support separately and what could settle the dispute.
+
+**What if the accounts agree?** Follow one result into the work that uses it. Where did you recognise the same participant, assignment or occasion again? Hold the two accounts fixed. Try to match the occurrences differently while respecting what each account and the work establish. Does the next inference still hold? If it fails, recover the rule that warrants the match, or find what would settle it. If the conclusion stands, check any reasons and options you owe the recipient too. Where the existing rules settle the question, [use them directly](https://fpf.tools/E.24:4.3). To find [which relations need a shared explanation](https://fpf.tools/F.0.2.OA:4.6), try changing the interpretation in just one of the dependent uses.
 
 Keep two layers explicit:
 

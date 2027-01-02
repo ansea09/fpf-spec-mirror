@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.OA.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "F.0.2.OA — Build a Shared Ontology from Different Accounts"
-line_start: 147150
-line_end: 147333
+line_start: 148423
+line_end: 148606
 dependencies:
   - "A.6.REL"
   - "C.39.SC"
@@ -61,7 +61,7 @@ Distinguish the part of the world under discussion from what someone says about 
 
 Try putting one practitioner's result to work where the other needs grounds. At the first doubtful step, what must be true about the participants, things, events or conditions involved for the step to work? For two explanations of the same phenomenon, try replacing a premise in one with what the other can establish. What does the rest of the argument still need?
 
-**Look for structure.** Pick a relation that carries an inference in one account. In the other, look for something that would do the same job. Follow each participant into the next relation. If one position must be filled twice by the same thing, try following its counterpart both times. Then carry the proposed correspondence to another inference that depends on those relations. Does it explain why a change there would matter? A similarity in several consequences gives you more to investigate than a shared name.
+**Look for structure.** Pick a relation that carries an inference in one account. In the other, look for something that would do the same job. Follow each participant into the next relation. If one position must be filled twice by the same thing, try following its counterpart both times. Then carry the proposed correspondence to another inference that depends on those relations. Does it explain why a change there would matter? A similarity in several consequences gives you more to investigate than a shared name. Where the match seems obvious, keep both descriptions and try another way of pairing up the occurrences. Which inference changes? For instance, work may meet a customer’s requirements whoever performed it. To establish that a particular agent did the work in an assigned role, [trace its contribution back to that assignment](https://fpf.tools/F.6:4.4). Even the same agent could have done the work in another capacity.
 
 **Try another division of the subject.** At a mismatch, expand a noun into what constitutes it or a compound verb into the activities it covers. Let a different participant occupy each newly exposed place wherever the practice allows it. Try distinguishing aspects of one thing, a whole and its constituents, a plan and its execution, or several occurrences of a recurring relation. In the other direction, look for an effect none of the parts could produce alone. What arrangement of the parts could produce it? Can you treat that arrangement as one participant in the next explanation and still recover the distinctions needed inside it?
 

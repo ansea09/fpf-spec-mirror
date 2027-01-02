@@ -6,12 +6,12 @@ section_id: "C.39.INV:End"
 section_title: "C.39.INV:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__014_c-39-inv-end.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:End — C.39.INV:End"
-line_start: 99097
-line_end: 99098
+line_start: 99867
+line_end: 99868
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

@@ -6,12 +6,12 @@ section_id: "C.29.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__002_problem-frame.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:1 — Problem frame"
-line_start: 81245
-line_end: 81262
+line_start: 81674
+line_end: 81693
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -34,6 +34,8 @@ keywords:
 ### C.29.2:1 - Problem frame
 
 **Use this when.** You know what a mathematical answer would mean, but the available expression, data and operations do not yet explain how to obtain it. An equation may characterize a solution without giving a procedure; a proposed procedure may need information its stored state has discarded; or a short calculation may expand into an unaffordable representation.
+
+**Do you have the means to compute but no question yet?** What could they help someone tell apart, estimate or construct? [Look for work that could use that result or operation](https://fpf.tools/C.40.CU:4.2). From the first step that could use it, work out what answer would suffice, over which inputs and by when. Return here to work out how to obtain it.
 
 Try a permitted change in the input. If that calls for a different result, find how the computation can tell the two inputs apart. For example, if an executor must accept either “increment, then double” or “double, then increment”, storing only the two operation names loses a distinction: on input 3 the required answers are 8 and 7. Ordered instructions and a current position make that distinction operable.
 

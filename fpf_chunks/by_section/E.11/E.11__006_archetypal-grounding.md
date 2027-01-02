@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "6673b6bac5ceacc10f1da24b639b7229d7c60a13"
+commit_sha: "aebe2cf754b8d505f213b52bab30d3707638f76a"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 129873
-line_end: 130014
+line_start: 131120
+line_end: 131261
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -73,7 +73,7 @@ Now hold the list of results fixed. One designer needs to tell reviewers what an
 
 If one entry mixes architecture, diagrams, evidence, dashboard use and commitment, recover the choice first. Use `ARCHITECTURE` for structural design, `WORKING-DOCUMENTS` and E.17/C.30.AD for description and display. Use `OPTION-COMPARISON` when evidence or commitment distinguishes alternatives, with A.10/B.3/A.21 where applicable. Preserve dependencies that change where to begin. Keep search phrases available in the ToC or retrieval.
 
-Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Before deleting the duplicate, account for each use it serves. Can readers still reach the corresponding help in time from every starting question and recover any conditions they need before acting? Remove the entry when these uses are preserved (§4.5.1).
+Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Before deleting the duplicate, account for each use it serves. Can readers still reach the corresponding help in time from every starting question and recover any conditions they need before acting? If the entry could have prompted the question, check that earlier use too (§4.7). Remove the entry when these uses are preserved (§4.5.1).
 
 
 
